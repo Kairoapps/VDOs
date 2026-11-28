@@ -142,7 +142,7 @@ def plan(day: str | None = None, seed: int | None = None) -> dict:
         capped = {p: _capped_slots(d, times, int(cap[p]), _recent_platform_posts(con, p, d), tz)
                   for p in pl if p in cap and int(cap[p]) < len(times)}
         # Animations: `animation.min_per_day`..`max_per_day` of the day's slots are animated videos (Chika, 2026-11-25:
-        # 4 videos a day, 1-2 of them animations). Which slots get them is random, so they are spread over all times.
+        # 3 videos a day, 2 of them animations). Which slots get them is random, so they are spread over all times.
         acfg = cfg.get("animation") or {}
         anim_ready = [r for r in avail if r["topic"] == "animation"]
         lo_a, hi_a = int(acfg.get("min_per_day", 0)), int(acfg.get("max_per_day", 0))

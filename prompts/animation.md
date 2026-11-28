@@ -47,7 +47,7 @@
 - **Sound.** Music is louder (`music_gain` in `config.toml`). Every cut gets a whoosh and every card a pop automatically; add at
   least 4 story sound effects with a beat's `"sfx"` list (bus, steps, bell, scratch, sad, tick, flop, sparkle, ding... see `anim/README.md`).
 
-Each day 2 of the 4 slots are animated videos (Chika, 2026-11-27; was 1-2). This step makes one new animation a night so the library never runs dry
+Each day 2 of the 3 slots are animated videos (Chika, 2026-11-27; 3 slots since 2026-11-28). This step makes one new animation a night so the library never runs dry
 (each animation is used at most 3 times, like a clip). Tool docs: `anim/README.md`. Don't stop to ask questions.
 
 1. `python3 -m vdos anim-status` — `next_style`, `concepts_used`, `in_stock`, `uses_left`. Only `low_poly` is live.
