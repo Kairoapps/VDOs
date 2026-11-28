@@ -3,7 +3,10 @@
 **Chika, 2026-11-28 ("all animations still look the exact same... the voice sounds too enthusiastic"). These override anything older below:**
 - **Length: 30-50 seconds** (Chika, later on 2026-11-28; was 45-60), 10-16 beats. Check `seconds` in the build output; add or trim beats until it is in range.
 - **Talk to the viewer (Chika, 2026-11-28, after studying a Renno video she likes).** Write to "you", not about "I" or "he": the viewer is the
-  one who snoozes ("you slept four hours." "you get up anyway."). The structure that works:
+  one who snoozes ("you slept four hours." "you get up anyway."). Chika again the same day: "we have to use the
+  word 'you' more in our animations." Check before building: **"you" or "your" appears in at least two thirds of the story lines,
+  including the hook**, and no line is narrated as "I" / "my" / "he" (a narrator character such as the alarm may say "I" only while
+  talking to "you"). Count them and put the count in the summary. The structure that works:
   1. **One idea carried all the way through.** Open on a comparison or claim the viewer instantly recognises ("your dog has never let
      you snooze."), make the case with it, and END on a callback to it ("make your alarm as stubborn as your dog."). Not a story that
      switches topic to an app at the end.
