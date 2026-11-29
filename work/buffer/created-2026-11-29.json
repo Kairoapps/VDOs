@@ -1,0 +1,118 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261128-005_v1",
+   "scheduled_at": "2026-11-29T09:00:00-05:00",
+   "time_slot": "09:00",
+   "hashtag_set": "unsnooze-brand",
+   "post_caption_style": "question",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b0bb84a5e276ead9f019c1f",
+     "caption": "Download the Unsnooze app\nlate so often my boss stopped asking why ☕💀\nwhat's the most trouble snoozing has ever gotten you into?\n\n#unsnooze #alarmapp #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b0bb84b64285fb3376624cb",
+     "caption": "Download the Unsnooze app\nwhat's the most trouble snoozing has ever gotten you into? ☕💀 #unsnooze #alarmapp #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b0bb84b5d4376bde307a976",
+     "caption": "Download the Unsnooze app\nwhat's the worst thing snoozing has ever made you late for? ☕😬\n#unsnooze #alarmapp #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b0bb84c5e276ead9f019c53",
+     "caption": "Download the Unsnooze app\nlate so often my boss stopped asking why ☕💀\nwhat's the most trouble snoozing has ever gotten you into?\n\n#unsnooze #alarmapp #alarm #morningroutine",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "R20261117-002__v15",
+   "scheduled_at": "2026-11-29T14:30:00-05:00",
+   "time_slot": "14:30",
+   "hashtag_set": "app-challenge",
+   "post_caption_style": "relatable",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b0bb84d5d4376bde307a9e8",
+     "caption": "Download the Unsnooze app\nme trying to remember a tap sequence with one eye open 🧠🫠\nthe alarm keeps going until i get the whole thing right\n\n#alarmapp #wakeupchallenge #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b0bb84d6deb644351099a2f",
+     "caption": "Download the Unsnooze app\nme failing a memory game before my eyes are even open 🧠🫠 #alarmapp #wakeupchallenge #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b0bb84e6deb644351099a60",
+     "caption": "Download the Unsnooze app\nme doing a memory game half asleep because the alarm won't stop otherwise 🧠😩\n#alarmapp #wakeupchallenge #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b0bb84e64285fb33766253f",
+     "caption": "Download the Unsnooze app\nme trying to remember a tap sequence with one eye open 🧠🫠\nthe alarm keeps going until i get the whole thing right\n\n#alarmapp #wakeupchallenge #alarm #morningroutine",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261129-001_v1",
+   "scheduled_at": "2026-11-29T18:30:00-05:00",
+   "time_slot": "18:30",
+   "hashtag_set": "minimal-3",
+   "post_caption_style": "question",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b0bb84f64285fb337662570",
+     "caption": "Download the Unsnooze app\nyour alarm woke up everyone except you ⏰😤\nwho does your alarm wake up before it wakes you?\n\n#alarm #snooze #wakeup",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b0bb8506deb644351099adf",
+     "caption": "Download the Unsnooze app\nwho does your alarm wake up before it wakes you? ⏰😤 #alarm #snooze #wakeup",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b0bb8505d4376bde307aab5",
+     "caption": "Download the Unsnooze app\nwho gets woken up by your alarm before you do? ⏰🙄\n#alarm #snooze #wakeup",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b0bb85164285fb337662613",
+     "caption": "Download the Unsnooze app\nyour alarm woke up everyone except you ⏰😤\nwho does your alarm wake up before it wakes you?\n\n#alarm #snooze #wakeup",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

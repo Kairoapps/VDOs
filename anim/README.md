@@ -75,6 +75,12 @@ Needs Node, ffmpeg, Pillow, numpy and Chrome (`/usr/bin/google-chrome`, or set `
 | `dog_door` | the dog waits at the bedroom door, leash in its mouth; he shuffles over. `p.close`: close on the dog | added 2026-11-28 |
 | `dog_walk` | PLACE: the street at sunrise; he walks the dog on a leash | added 2026-11-28; needs >= 2 s |
 | `dog_end` | street at sunrise, low and close on the dog sitting, looking up; he stands behind | added 2026-11-28 |
+| `roommate_wake` | bedroom: the phone rings, you sleep on, the roommate stands by the bed with both hands over their ears | added 2026-11-29; put `"ring": true` on the beat |
+| `kitchen_mate` | PLACE: the kitchen at 6 a.m. The roommate stares at the camera over a mug. `p.mode` `text`: texting you, furious | added 2026-11-29; good under `bubble` texts |
+| `kitchen_you` | kitchen in daylight, you awake, talking to the camera. `p.phone` holds the phone up, `p.mug` a coffee instead (calm, smiling), `p.view` `close` | added 2026-11-29 |
+| `kitchen_walk` | the walking challenge: ringing phone in hand, you shuffle across the kitchen toward the camera | added 2026-11-29; `phone` `walk` |
+| `neighbor` | PLACE: the flat downstairs. The neighbour bangs the ceiling with a broom (0.3 s, then every 0.6 s). `p.mode` `asleep`: asleep on the sofa | added 2026-11-29; `thud` sfx on the hits |
+| `building` | PLACE: the building from the street at night; the windows light up one by one, yours stays dark and ringing. `p.mode` `quiet`: dawn, only yours lit | added 2026-11-29 |
 | `store_art` | the real "15+ ways to wake up" App Store screenshot, full screen | no overlays |
 | `alarm_slapped` | the alarm itself (a phone with a face) rears up ringing on the nightstand and gets slapped flat at 0.75 / 1.5 / 2.25 s; he sleeps on | added 2026-11-28; needs >= 3 s; stamp at 0.75 |
 | `alarm_talk` | the alarm talks to the camera from the nightstand | added 2026-11-28; `p`: `face` annoyed/dead/determined/happy, `bg` asleep/gone/made, `view` 0 close / 1 wide with the bed / 2 low hero, plus `mood`, `clock` |
@@ -118,6 +124,8 @@ track is picked from the video's id, so it changes from video to video but repea
 - **Build**: `look` also has `tall` (0.9-1.08), `wide` (0.86-1.24), `headS` (0.9-1.2), `sleeves` long/short, `shorts`, `acc` none/headphones/scarf.
 - **Places**: other sets stand far from the bedroom in the same scene (`BX` bus stop, `CX` classroom, `FZ` cafe); a shot poses him there, moves
   the camera and calls `setSky(...)`. Copy that pattern for a new place.
+- **More places (2026-11-29)**: kitchen (`KX`,`KZ`), the flat downstairs (`NX`,`NZ`), the building front (`GX`,`GZ`). Extras with posable arms and faces: `mkExtra(...)` + `xPose(...)` (the roommate `mate`, the neighbour `nb`).
+- **`"ring": true`** on a beat plays the phone alarm through it (for shots not in the built-in ringing list).
 - **Sound effects**: a beat's `"sfx": [{"name": "bus", "at": 0.0, "dur": 2.8, "vol": 1}]`. Names: `whoosh`, `pop`, `ding`, `bell`, `bus`,
   `steps`, `scratch`, `sad`, `tick`, `flop`, `sparkle`, `thud` (all synthesised in `build.py`). Cuts get a whoosh and cards a pop automatically.
 - **Music level**: `music_gain` in `config.toml` `[animation]` (0.48; ducked to half under the voice).

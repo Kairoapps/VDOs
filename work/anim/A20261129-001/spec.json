@@ -1,0 +1,325 @@
+{
+ "id": "A20261129-001",
+ "style": "low_poly",
+ "render": "soft",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "your-alarm-woke-everyone-except-you",
+ "title": "your alarm woke up everyone except you.",
+ "summary": "Your alarm woke up everyone except you: your roommate, your neighbor downstairs, your whole building. You tapped it off without waking up, and now your roommate is texting you from the kitchen. Unsnooze rings until you walk 50 steps, do 10 push-ups or 20 squats, so by then you're actually awake and everyone else gets to sleep. Now your alarm only wakes up you.",
+ "beats": [
+  {
+   "shot": "roommate_wake",
+   "min": 2.8,
+   "cap_pos": "top",
+   "ring": true,
+   "line": "Your alarm woke up everyone except you.",
+   "caption": "your alarm woke up\n*everyone* except you."
+  },
+  {
+   "shot": "kitchen_mate",
+   "line": "Your roommate is up.",
+   "caption": "your roommate is up.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "RIGHT NOW",
+     "big": "6:00 AM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170
+    }
+   ]
+  },
+  {
+   "shot": "neighbor",
+   "min": 1.9,
+   "line": "Your neighbor downstairs is up.",
+   "caption": "your neighbor downstairs is up.",
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 0.3
+    },
+    {
+     "name": "thud",
+     "at": 0.9
+    },
+    {
+     "name": "thud",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "shot": "building",
+   "min": 2.0,
+   "ring": true,
+   "line": "Your whole building is up.",
+   "caption": "your *whole building* is up.",
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.15,
+     "dur": 1.6,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "bed_top",
+   "line": "And you? Still asleep.",
+   "caption": "and you? still asleep."
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true,
+    "once": true
+   },
+   "min": 1.9,
+   "line": "You tapped it off without waking up.",
+   "caption": "you tapped it off\nwithout waking up.",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "SNOOZED",
+     "at": 0.6,
+     "x": 690,
+     "y": 330
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_mate",
+   "p": {
+    "mode": "text"
+   },
+   "min": 2.4,
+   "line": "So your roommate texts you from the kitchen.",
+   "caption": "so your roommate texts you\nfrom the kitchen.",
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "roommate",
+     "text": "your alarm. AGAIN.",
+     "side": "left",
+     "at": 0.25,
+     "x": 430,
+     "y": 230
+    },
+    {
+     "type": "bubble",
+     "from": "roommate",
+     "text": "are you even alive??",
+     "side": "left",
+     "at": 1.15,
+     "x": 470,
+     "y": 420
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_you",
+   "p": {
+    "phone": true
+   },
+   "lift": true,
+   "min": 1.8,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "grid",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_walk",
+   "ring": true,
+   "line": "It rings until you walk fifty steps.",
+   "caption": "it rings until you walk fifty steps.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "walk",
+     "from": 31,
+     "to": 50,
+     "total": 50,
+     "at": 0.05,
+     "x": 540,
+     "y": 330,
+     "rot": 0,
+     "scale": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "dur": 1.4,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "pushups",
+   "line": "Or until you do ten push-ups.",
+   "caption": "or until you do ten push-ups.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "pushups",
+     "from": 6,
+     "to": 10,
+     "total": 10,
+     "at": 0.05,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.58
+    }
+   ]
+  },
+  {
+   "shot": "squats",
+   "line": "Or you do twenty squats.",
+   "caption": "or you do twenty squats.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "squats",
+     "from": 14,
+     "to": 20,
+     "total": 20,
+     "at": 0.05,
+     "x": 540,
+     "y": 330,
+     "rot": 0,
+     "scale": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_you",
+   "p": {
+    "mug": true
+   },
+   "min": 1.9,
+   "line": "By then, you're actually awake.",
+   "caption": "by then, you're actually awake.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM",
+     "big": "DISMISSED",
+     "accent": "green",
+     "at": 0.5,
+     "x": 330,
+     "y": 170
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.5,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "building",
+   "p": {
+    "mode": "quiet"
+   },
+   "min": 2.0,
+   "line": "And everyone else gets to sleep.",
+   "caption": "and everyone else gets to sleep."
+  },
+  {
+   "shot": "neighbor",
+   "p": {
+    "mode": "asleep"
+   },
+   "min": 1.8,
+   "line": "Even your neighbor downstairs.",
+   "caption": "even your neighbor downstairs."
+  },
+  {
+   "shot": "kitchen_you",
+   "p": {
+    "mug": true,
+    "view": "close"
+   },
+   "min": 2.8,
+   "line": "Now your alarm only wakes up you.",
+   "caption": "now your alarm\nonly wakes up *you.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "green studio / long hair",
+  "room": "green studio",
+  "skin": "#e0ac84",
+  "skinD": "#b88260",
+  "cheek": "#d8826a",
+  "hair": "#6a3e1e",
+  "hairStyle": "long",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#3a9a6a",
+  "top2": "#2a7a52",
+  "pants": "#c8b89a",
+  "shoe": "#e8556a",
+  "sole": "#f06a39",
+  "beardColor": "#6a3e1e",
+  "pack": "#3a5a9a",
+  "capColor": "#3a5a9a",
+  "wall": "#a8d8b0",
+  "wallTex": "stripes",
+  "floorKind": "wood",
+  "floor": [
+   "#c89a60",
+   "#b88a54",
+   "#d0a468"
+  ],
+  "floorLine": "#8a6238",
+  "quilt": [
+   "#f2e2b0",
+   "#3a7a5a",
+   "#e07a3a",
+   "#f2e2b0"
+  ],
+  "rug": "#e8b23a",
+  "rugTrim": "#3a7a5a",
+  "curtain": "#f2e2b0",
+  "poster": "#3a7a5a",
+  "wood": "#a07040",
+  "frame": "#f2e2b0",
+  "sheet": "#fbf6e8",
+  "plant": true,
+  "lights": false,
+  "art": "#e07a3a",
+  "tall": 1.08,
+  "wide": 0.86,
+  "headS": 1.0,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "scarf"
+ },
+ "voice_dir": "vo"
+}

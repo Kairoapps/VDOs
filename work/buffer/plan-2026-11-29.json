@@ -1,0 +1,144 @@
+{
+ "date": "2026-11-29",
+ "slots": [
+  {
+   "variant_id": "A20261128-005_v1",
+   "clip_id": "A20261128-005",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261128-005_v1_7c1674.mp4",
+   "file": "A20261128-005_v1_7c1674.mp4",
+   "scheduled_at": "2026-11-29T09:00:00-05:00",
+   "time_slot": "09:00",
+   "hashtag_set": "unsnooze-brand",
+   "hashtags": [
+    "#unsnooze",
+    "#alarmapp",
+    "#alarm",
+    "#morningroutine"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "late so often my boss stopped asking why.",
+   "caption_text": "late so often my boss stopped asking why.",
+   "duration_s": 55.3,
+   "summary": "He opens a cafe at seven and was late so often his boss stopped asking why: the alarm and the boss's texts went off at six, he snoozed in his sleep, missed the bus and worked half asleep. The problem was never hearing the alarm, it was that turning it off took one tap. Now it won't stop until he does 10 push-ups, walks 50 steps or shakes his phone 40 times, and he's the one unlocking the shop.",
+   "transcript": "",
+   "use_number": 2,
+   "cap": 3,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "question",
+   "post_emoji": "2-3",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "R20261117-002__v15",
+   "clip_id": "R20261117-002",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/R20261117-002__v15__c3710e.mp4",
+   "file": "R20261117-002__v15__c3710e.mp4",
+   "scheduled_at": "2026-11-29T14:30:00-05:00",
+   "time_slot": "14:30",
+   "hashtag_set": "app-challenge",
+   "hashtags": [
+    "#alarmapp",
+    "#wakeupchallenge",
+    "#alarm",
+    "#morningroutine"
+   ],
+   "topic": "memory",
+   "format": "pov",
+   "hook_type": "mid_action",
+   "overlay_text": null,
+   "caption_text": "POV: your alarm won't stop until you beat a memory game 🧠",
+   "duration_s": 28.0,
+   "summary": "In bed at 12:20; memorize-the-sequence then tap-in-order challenge before the alarm stops.",
+   "transcript": "",
+   "use_number": 2,
+   "cap": 3,
+   "angle": "challenge",
+   "kind": "clip",
+   "style": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "relatable",
+   "post_emoji": "2-3",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "A20261129-001_v1",
+   "clip_id": "A20261129-001",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261129-001_v1_bda562.mp4",
+   "file": "A20261129-001_v1_bda562.mp4",
+   "scheduled_at": "2026-11-29T18:30:00-05:00",
+   "time_slot": "18:30",
+   "hashtag_set": "minimal-3",
+   "hashtags": [
+    "#alarm",
+    "#snooze",
+    "#wakeup"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "your alarm woke up everyone except you.",
+   "caption_text": "your alarm woke up everyone except you.",
+   "duration_s": 37.4,
+   "summary": "Your alarm woke up everyone except you: your roommate, your neighbor downstairs, your whole building, while you tapped it off without waking up. Unsnooze rings until you walk 50 steps, do 10 push-ups or 20 squats, so now your alarm only wakes up you.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 3,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "question",
+   "post_emoji": "2-3",
+   "cta": "none",
+   "cta_text": null
+  }
+ ],
+ "shortfall": 0,
+ "inventory": {
+  "days": 15,
+  "level": "healthy",
+  "remaining_uses": 47,
+  "active_clips": 21,
+  "clips_needed": 0,
+  "covered_through": "2026-12-13",
+  "first_gap": "2026-12-14",
+  "available_now": 0
+ },
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ],
+ "animations": {
+  "planned": 2,
+  "ready": 4,
+  "wanted": [
+   2,
+   2
+  ]
+ },
+ "limits": {}
+}

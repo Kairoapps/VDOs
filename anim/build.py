@@ -723,7 +723,7 @@ def build_audio(path, beats, total, cta0, voice):
             t = t0
             while t < t1 - 0.2:
                 tone(t, 0.16, 3150, 0.05); t += 0.42
-        if s in RINGING:
+        if s in RINGING or b.get("ring"):      # "ring": true on a beat = the phone alarm sounds through it (2026-11-29)
             ring_span(t0, t1)
         if s == "snooze_slaps":
             for r0, r1 in ((t0, t0 + 0.4), (t0 + 0.68, t0 + 1.05), (t0 + 1.33, t0 + 1.6)):
