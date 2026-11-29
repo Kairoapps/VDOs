@@ -39,7 +39,12 @@ def publish(remote: str) -> dict:
     try:
         subprocess.run(["git", "clone", "-q", "--depth", "1", "-b", BRANCH, remote, str(work)], check=True,
                        capture_output=True, text=True)
-    except subprocess.CalledProcessError:
+    except subprocess.CalledProcessError as e:
+        # Only start a fresh branch if the remote really has none. A failed clone of an existing
+        # branch (network cut, timeout) must never turn into a force-push of an empty branch.
+        heads = subprocess.run(["git", "ls-remote", "--heads", remote, BRANCH], capture_output=True, text=True)
+        if heads.returncode != 0 or heads.stdout.strip():
+            raise RuntimeError(f"could not clone the existing {BRANCH} branch; not touching it: {e.stderr.strip()[-300:]}")
         cloned = False
         work.mkdir(parents=True)
         _git(work, "init", "-q", "-b", BRANCH)
@@ -61,6 +66,8 @@ def publish(remote: str) -> dict:
     for name in removed:
         (work / name).unlink()
     (work / "README.md").write_text("Rendered videos served to Buffer. Rebuilt by VDOs on every run; do not edit.\n")
+    if not cloned and keep and len(missing) > len(keep) // 2:
+        raise RuntimeError(f"refusing to publish a new {BRANCH} branch with {len(missing)}/{len(keep)} videos missing")
     if cloned and not added and not removed:
         return {"added": [], "removed": [], "missing": missing, "pushed": False}
     _git(work, "checkout", "-q", "--orphan", "tmp-publish")

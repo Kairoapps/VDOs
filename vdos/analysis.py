@@ -176,7 +176,7 @@ def scored_slots(con, days: int = 30) -> list[dict]:
             "caption_text": r0["caption_text"] or "none", "title_style": r0["title_style"] or "none", "sfx": r0["sfx_ids"] or "none",
             "music_mood": r0["mood"] or "none", "track": r0["track_id"] or "none",
             "length_bucket": _length_bucket(r0["duration_s"]), "time_slot": r0["time_slot"], "hashtag_set": r0["hashtag_set"],
-            "hashtag_count": str(len(cfg["experiments"]["hashtag_set"]["arms"].get(r0["hashtag_set"] or "", []))) + " tags",
+            "hashtag_count": str(len({**cfg["experiments"]["hashtag_set"].get("retired_arms", {}), **cfg["experiments"]["hashtag_set"]["arms"]}.get(r0["hashtag_set"] or "", []))) + " tags",
             "angle": r0["angle"] or "challenge", "title_emoji": r0["title_emoji"] or "none",
             "cta_mode": r0["cta_mode"] or "none", "cta_text": r0["cta_text"] or "none",
             "sound": r0["sound_id"] or "none", "sound_type": r0["sound_type"] or labels.sound_type(r0["sound_id"]),
