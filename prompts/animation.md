@@ -1,4 +1,9 @@
-# Tonight's animation (part of the daily run)
+# Tonight's animations (part of the daily run)
+
+**Chika, 2026-11-29: "animations should NOT repeat at all."** Every animation is posted ONCE (`[animation] max_uses = 1`; `anim-add` sets it), never reused
+on a later day. The day still has 2 animation slots, so **make 2 brand-new animations every night** (`anim-status` `make_tonight`): two different
+scenarios, places, characters and hook shapes, each following every rule below and counted against each other for shared shots. If only one can be
+made right, the second animation slot becomes a clip: say so in the summary and the notification. Never fill a slot with an animation that has already aired.
 
 **Chika, 2026-11-28 ("all animations still look the exact same... the voice sounds too enthusiastic"). These override anything older below:**
 - **Length: 30-50 seconds** (Chika, later on 2026-11-28; was 45-60), 10-16 beats. Check `seconds` in the build output; add or trim beats until it is in range.

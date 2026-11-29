@@ -131,7 +131,8 @@ emojis = ["0", "1", "2-3"]
 min_per_day = 2
 max_per_day = 2
 two_share = 0.5            # unused while min_per_day = max_per_day = 2
-new_per_night = 1          # new animations the nightly run makes
+max_uses = 1               # Chika, 2026-11-29: "animations should NOT repeat at all": each animation is posted once, then retired
+new_per_night = 2          # new animations the nightly run makes (2 a day and no repeats = 2 new ones every night; was 1)
 # Styles Chika allowed (2026-11-25): low poly and zach-3d-films, leaning low poly. The weekly ranking of
 # title_style anim_low_poly / anim_zach_3d nudges this.
 styles = { low_poly = 1.0, zach_3d = 0.0 }   # zach_3d stays 0 until an Unsnooze version of that engine has been built and checked once

@@ -311,7 +311,7 @@ function setClock(s) { M.clockFace.map = clockFor(PARAM.clock || s); }
 function resetProps() {
   for (const m of [...ringsR, ...ringsO, ...zs, bang, ...drops]) m.visible = false;
   phone.position.set(-2.0, 0.565, -1.22); phone.rotation.set(0, 0.3, 0); phoneScr.material = M.screen; M.screen.color.set(0x333333); phoneGlow.intensity = 0;
-  handPhone.visible = false; pack.visible = false; pal.visible = false; mate.e.visible = false; mugH.visible = false; bZ.forEach((m) => { m.visible = false; }); apron.visible = false; dog.visible = false; leash.visible = false; quilt.position.set(0.33, 0.66, 0); quilt.rotation.set(0, 0, 0); quilt.scale.set(1, 1, 1); quilt.visible = true;
+  handPhone.visible = false; pack.visible = false; pal.visible = false; mate.e.visible = false; mugH.visible = false; buddy.e.visible = false; bZ.forEach((m) => { m.visible = false; }); apron.visible = false; dog.visible = false; leash.visible = false; quilt.position.set(0.33, 0.66, 0); quilt.rotation.set(0, 0, 0); quilt.scale.set(1, 1, 1); quilt.visible = true;
 }
 const LIE = { x: -1.55, y: 0.66, z: -2.2, yaw: 90, pitch: -90, shadow: false };
 const SIT = { x: -1.75, y: 0.7, z: -2.2, yaw: 90, shadow: false, lL: [-90, 0, 0], lR: [-90, 0, 0] };
@@ -901,10 +901,65 @@ S.building = (u, d, k, t) => {
     bZ.forEach((m, i) => { const ph = ((t * 0.55 + i / 3) % 1 + 1) % 1; m.visible = true; m.position.set(p.x + 0.2 + 0.7 * ph, p.y + 0.2 + 1.1 * ph, p.z + 0.2); m.scale.setScalar((0.5 + 0.9 * ph) * Math.min(1, ph / 0.15, (1 - ph) / 0.15)); m.lookAt(camera.position); }); }
   cam([GX + 0.5, 2.0, GZ + 11.2], [GX, 5.0, GZ], [GX + 0.3, 2.1, GZ + 10.4], [GX, 5.0, GZ], k, 52);
 };
+// ---------------------------------------------------------------- 2026-11-29 (second video): a gym with two treadmills, and a gym buddy
+const YX = 40, YZ = -40, gym = grp(scene, YX, 0, YZ), TMX = [-0.75, 0.75], TMZ = -0.7, belts = [];
+{ const g = gym, wallM = lam({ map: flatTex(0xe6e2da) }), dark = lam({ color: 0x2a2a30 }), steel = lam({ color: 0xb8bcc4 }), acc = lam({ color: LOOK.poster });
+  plane(g, 9, 9, lam({ map: flatTex(0x4a4e58, 0x3a3e48) }), 0, 0, 0, -Math.PI / 2, 0, 5, 5, 8, 8);
+  plane(g, 9, 3.4, wallM, 0, 1.7, -3, 0, 0, 4, 2, 8, 4); plane(g, 9, 3.4, wallM, -3.8, 1.7, 0, 0, Math.PI / 2, 4, 2, 8, 4); plane(g, 9, 3.4, wallM, 3.8, 1.7, 0, 0, -Math.PI / 2, 4, 2, 8, 4);
+  box(g, 9, 0.5, 0.05, acc, 0, 0.25, -2.97); box(g, 4.4, 1.7, 0.04, lam({ color: 0xbfe2f4 }), -0.6, 1.6, -2.97); box(g, 4.5, 0.06, 0.06, steel, -0.6, 2.47, -2.95); box(g, 4.5, 0.06, 0.06, steel, -0.6, 0.73, -2.95);
+  box(g, 0.56, 0.56, 0.05, lam({ color: 0xffffff }), 2.6, 2.6, -2.96); box(g, 0.04, 0.2, 0.06, dark, 2.6, 2.67, -2.94); box(g, 0.04, 0.16, 0.06, dark, 2.6, 2.53, -2.94);
+  box(g, 1.5, 0.06, 0.4, steel, 2.6, 0.5, -2.6); box(g, 1.5, 0.06, 0.4, steel, 2.6, 0.95, -2.6); for (const x of [1.9, 3.3]) box(g, 0.06, 1.0, 0.4, dark, x, 0.5, -2.6);
+  for (let k = 0; k < 4; k++) for (const y of [0.62, 1.07]) { const c = [0xe8556a, 0xf2d24a, 0x5a8af0, 0x3a9a6a][k]; box(g, 0.12, 0.14, 0.14, lam({ color: c }), 2.05 + k * 0.36, y, -2.6); box(g, 0.12, 0.14, 0.14, lam({ color: c }), 2.25 + k * 0.36, y, -2.6); box(g, 0.14, 0.05, 0.05, dark, 2.15 + k * 0.36, y, -2.6); }
+  box(g, 0.9, 0.5, 0.9, acc, -3.0, 0.25, -2.3); box(g, 0.5, 0.5, 0.5, lam({ color: 0xf4efe6 }), -3.0, 0.75, -2.3);
+  for (const x of TMX) { box(g, 0.8, 0.16, 1.9, dark, x, 0.09, TMZ); belts.push(box(g, 0.6, 0.02, 1.6, lam({ map: flatTex(0x5a5e68, 0x2a2a30) }), x, 0.18, TMZ));
+    for (const sx of [-0.36, 0.36]) box(g, 0.06, 1.1, 0.06, steel, x + sx, 0.7, TMZ + 0.85, 0.2, 0, 0); box(g, 0.78, 0.26, 0.08, dark, x, 1.22, TMZ + 0.97, -0.5, 0, 0); box(g, 0.3, 0.12, 0.02, basic({ color: 0x7fe0b4 }), x, 1.24, TMZ + 0.93, -0.5, 0, 0); }
+  for (const x of [-2.2, 1.0]) { box(g, 0.03, 0.5, 0.03, dark, x, 3.15, -0.6); box(g, 1.2, 0.06, 0.2, basic({ color: 0xfff4d8 }), x + 0.6, 2.9, -0.6); }
+}
+const buddy = mkExtra(scene, { skin: lightSkin ? 0x5a3520 : 0xe0ac84, top: 0xf2a03a, pants: 0x2e3a5a, hair: lightSkin ? 0x15100e : 0x3a2416 });
+box(buddy.hd, 0.46, 0.07, 0.42, lam({ color: 0xf4efe6 }), 0, 0.31, 0); buddy.ph = box(buddy.aR.b, 0.11, 0.2, 0.02, lam({ color: 0x18181a }), -0.1, -0.36, 0.06); buddy.e.visible = false;
+const jogX = (f, u, o = {}) => { const s = Math.sin(u * 13); f.e.position.y = 0.18 + 0.05 * Math.abs(Math.cos(u * 13)); xPose(f, { face: o.face || 'dead', head: o.head || [0, 0, 0], aL: [38 * s, -8, -80], aR: [-38 * s, 8, -80] }); };
+S.gym_wait = (u, d, k, t) => {       // PLACE: the gym at 6 a.m. Your gym buddy waits by the treadmills, looking at the door and the phone. p.mode 'text': texting you; 'reply': reads your late reply, shakes their head
+  mood('day', 0); setSky(0xd8dce4); pose({ x: 0, y: -5, z: 0, shadow: false });
+  const m = PARAM.mode, tp = Math.sin(u * 30), lookA = Math.sin(u * 2.4);
+  buddy.e.position.set(YX + 0.05, 0, YZ + 0.75); buddy.e.rotation.set(0, 6 * D, 0); buddy.ph.visible = true;
+  if (m === 'text') xPose(buddy, { face: 'angry', head: [20 - 14 * sm(d * 0.65, d * 0.8, u), 0, 0], aL: [-22, 20, -78 + 4 * tp], aR: [-22, -10, -78 - 4 * tp] });
+  else if (m === 'reply') xPose(buddy, { face: 'dead', head: [16, 14 * Math.sin(u * 5) * sm(0.5, 0.9, u), 0], aL: [0, -6, 0], aR: [-22, -10, -82] });
+  else xPose(buddy, { face: 'dead', head: [lookA > 0 ? 0 : 16, lookA > 0 ? 48 * sm(0, 0.5, lookA) : 0, 0], aL: [0, -6, 0], aR: [-22, -10, -80] });
+  cam([YX + 0.9, 1.5, YZ + 4.3], [YX + 0.0, 1.15, YZ + 0.2], [YX + 0.7, 1.48, YZ + 3.9], [YX + 0.0, 1.17, YZ + 0.2], k, 46);
+};
+S.gym_alone = (u, d, k, t) => {      // the gym buddy jogs on one treadmill, alone; the one beside it is empty
+  mood('day', 0); setSky(0xd8dce4); pose({ x: 0, y: -5, z: 0, shadow: false });
+  buddy.e.position.set(YX + TMX[0], 0.18, YZ + TMZ); buddy.e.rotation.set(0, 0, 0); buddy.ph.visible = false; jogX(buddy, u, { face: 'dead' });
+  cam([YX + 1.6, 1.55, YZ + 3.6], [YX + 0.0, 1.05, YZ - 0.7], [YX + 1.3, 1.5, YZ + 3.2], [YX + 0.0, 1.07, YZ - 0.7], k, 48);
+};
+S.gym_both = (u, d, k, t) => {       // both treadmills in use: you jog next to your gym buddy. p.mode 'look': the buddy does a double take; p.view 'close': close on you
+  mood('day', 0); setSky(0xd8dce4);
+  const look = PARAM.mode === 'look', dt = look ? sm(0.2, 0.45, u) * (1 - sm(0.8, 1.0, u)) + sm(1.2, 1.45, u) : 0;
+  buddy.e.position.set(YX + TMX[0], 0.18, YZ + TMZ); buddy.e.rotation.set(0, 0, 0); buddy.ph.visible = false; jogX(buddy, u, { face: look ? (u > 1.2 ? 'happy' : 'dead') : 'happy', head: [0, 62 * dt, 0] });
+  const ph = u * 13, sw = Math.sin(ph), co = Math.cos(ph);
+  pose({ x: YX + TMX[1], y: STAND_Y + 0.18 + 0.05 * Math.abs(co), z: YZ + TMZ, yaw: 0, face: blinkAt(u, 'happy', [0.8, 2.4]), torso: [6, 0, 5 * sw], head: [-4, 0, -3 * sw], aL: [42 * sw, -10, -78], aR: [-42 * sw, 10, -78],
+    lL: [-40 * sw, 0, 52 * Math.max(0, co)], lR: [40 * sw, 0, 52 * Math.max(0, -co)], shadow: false });
+  if (PARAM.view === 'close') cam([YX + 1.3, 1.95 * BS, YZ + 2.0], [YX + 0.75, 1.42 * BS, YZ - 0.7], [YX + 1.2, 1.95 * BS, YZ + 1.7], [YX + 0.75, 1.43 * BS, YZ - 0.7], k, 42);
+  else cam([YX + 0.5, 1.6, YZ + 4.0], [YX + 0.0, 1.1, YZ - 0.7], [YX + 0.4, 1.55, YZ + 3.6], [YX + 0.0, 1.12, YZ - 0.7], k, 48);
+};
+S.gym_talk = (u, d, k, t) => {       // you in the gym, in front of the treadmills, phone held up, talking to the camera
+  mood('day', 0); setSky(0xd8dce4);
+  const g = Math.sin(u * 5.2), g2 = Math.sin(u * 3.1 + 1);
+  pose({ x: YX + 0.1, z: YZ + 0.9, yaw: -6, face: blinkAt(u, g2 > 0.2 ? 'happy' : 'neutral', [0.7, 2.3, 3.9]), head: [-4 + 3 * g2, 6 * g, 2 * g], torso: [-2, 3 * g, 0], aR: [-70 + 3 * g, 4, -74], aL: [-46 + 12 * g2, -24, -92 - 14 * g2], lL: [0, -4, 0], lR: [0, 4, 0] });
+  handPhone.visible = true;
+  cam([YX + 0.6, 1.4 * BS, YZ + 3.9], [YX - 0.1, 1.15 * BS, YZ + 0.7], [YX + 0.45, 1.4 * BS, YZ + 3.5], [YX - 0.1, 1.17 * BS, YZ + 0.7], k, 46);
+};
+S.nightstand_ring = (u, d, k, t) => { // bedroom, low and close on the phone ringing on the nightstand; you asleep in the bed behind it, not moving
+  mood('dawn', 0); setClock('6:10');
+  const bz = Math.sin(u * 44);
+  phone.rotation.y = 0.3 + 0.14 * bz; M.screen.color.set(0xffffff); phoneGlow.position.set(-2.0, 0.8, -1.2); phoneGlow.intensity = 2.4; rings(ringsO, new THREE.Vector3(-2.0, 0.6, -1.22), t, 2.2, 0.1, 0.5);
+  pose({ ...LIE, face: 'sleep', head: [0, 0, 8], aL: [0, -20, 0], aR: [0, 30, 0] }); zzz(new THREE.Vector3(-2.15, 1.1, -2.3), t);
+  cam([-1.0, 1.2, 0.35], [-2.05, 0.75, -1.6], [-1.25, 1.08, 0.0], [-2.05, 0.74, -1.55], k, 46, 0.006, t);
+};
 // story-friendly names for the shots (specs use these)
 const ALIAS = { asleep_smoke_alarm: 's01', bolt_upright: 's02', smoke_alarm_swat: 's03', phone_buzz_asleep: 's04', snooze_slaps: 's05', late_sprint: 's06', set_alarm_in_bed: 's07',
   pushups: 's08', walk_steps: 's09', stretch_win: 's10', floor_ping: 's11', thinking: 's12a', shake_phone: 's12b', out_the_door: 's14', store_art: 'ways' };
-const TILTS = { s05: 5, s06: 11, s07: 12, s08: 10, s09: 13, s10: 14, s11: 12, s12a: 15, s12b: 13, s14: 14, squats: 12, talk: 15, facepalm: 15, alarm_slapped: 8, alarm_talk: -2, alarm_thrown: 8, alarm_held: 6, bus_stop: 12, class_late: 10, class_desk: 4, across_room_go: 10, back_to_bed: 8, cafe_late: 10, cafe_work: -1, cafe_talk: 15, dog_wake: 10, dog_up: 10, dog_door: 10, dog_walk: 12, dog_end: 2, roommate_wake: 9, kitchen_mate: 9, kitchen_you: 15, kitchen_walk: 13, neighbor: 6, building: 0 };
+const TILTS = { s05: 5, s06: 11, s07: 12, s08: 10, s09: 13, s10: 14, s11: 12, s12a: 15, s12b: 13, s14: 14, squats: 12, talk: 15, facepalm: 15, alarm_slapped: 8, alarm_talk: -2, alarm_thrown: 8, alarm_held: 6, bus_stop: 12, class_late: 10, class_desk: 4, across_room_go: 10, back_to_bed: 8, cafe_late: 10, cafe_work: -1, cafe_talk: 15, dog_wake: 10, dog_up: 10, dog_door: 10, dog_walk: 12, dog_end: 2, roommate_wake: 9, kitchen_mate: 9, kitchen_you: 15, kitchen_walk: 13, neighbor: 6, building: 0, gym_wait: 10, gym_alone: 8, gym_both: 8, gym_talk: 15, nightstand_ring: 10 };
 window.renderAt = (t) => {
   const sh = SPEC.shots.find((s) => t >= s.t0 && t < s.t1) || SPEC.shots[SPEC.shots.length - 1];
   resetProps();

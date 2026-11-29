@@ -1,0 +1,42 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261129-002_v1",
+   "scheduled_at": "2026-11-29T09:00:00-05:00",
+   "time_slot": "09:00",
+   "hashtag_set": "unsnooze-brand",
+   "post_caption_style": "question",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b0be825c7ca1e95efb9e461",
+     "caption": "Download the Unsnooze app\nyou set six alarms. you heard none ⏰🏋️\nhow many alarms do you set just to sleep through all of them?\n\n#unsnooze #alarmapp #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b0be8256c638cc069a28d22",
+     "caption": "Download the Unsnooze app\nhow many alarms do you set just to sleep through all of them? ⏰🏋️ #unsnooze #alarmapp #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b0be826247644ad4c40f932",
+     "caption": "Download the Unsnooze app\nwhat's the most alarms you've ever slept through in one morning? ⏰😴\n#unsnooze #alarmapp #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b0be8275d138ae0a850cb9b",
+     "caption": "Download the Unsnooze app\nyou set six alarms. you heard none ⏰🏋️\nhow many alarms do you set just to sleep through all of them?\n\n#unsnooze #alarmapp #alarm #morningroutine",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

@@ -81,6 +81,11 @@ Needs Node, ffmpeg, Pillow, numpy and Chrome (`/usr/bin/google-chrome`, or set `
 | `kitchen_walk` | the walking challenge: ringing phone in hand, you shuffle across the kitchen toward the camera | added 2026-11-29; `phone` `walk` |
 | `neighbor` | PLACE: the flat downstairs. The neighbour bangs the ceiling with a broom (0.3 s, then every 0.6 s). `p.mode` `asleep`: asleep on the sofa | added 2026-11-29; `thud` sfx on the hits |
 | `building` | PLACE: the building from the street at night; the windows light up one by one, yours stays dark and ringing. `p.mode` `quiet`: dawn, only yours lit | added 2026-11-29 |
+| `nightstand_ring` | bedroom, close on the phone ringing on the nightstand, you asleep behind it | added 2026-11-29; `"ring": true` |
+| `gym_wait` | PLACE: a gym with two treadmills. Your gym buddy waits, looking at the door and the phone. `p.mode` `text`: texting you; `reply`: reads your late reply, shakes their head | added 2026-11-29; good under `bubble` texts |
+| `gym_alone` | the gym buddy jogs on one treadmill, the other is empty | added 2026-11-29 |
+| `gym_both` | you jog next to the gym buddy. `p.mode` `look`: the buddy does a double take; `p.view` `close`: close on you | added 2026-11-29 |
+| `gym_talk` | you in the gym, phone held up, talking to the camera | added 2026-11-29 |
 | `store_art` | the real "15+ ways to wake up" App Store screenshot, full screen | no overlays |
 | `alarm_slapped` | the alarm itself (a phone with a face) rears up ringing on the nightstand and gets slapped flat at 0.75 / 1.5 / 2.25 s; he sleeps on | added 2026-11-28; needs >= 3 s; stamp at 0.75 |
 | `alarm_talk` | the alarm talks to the camera from the nightstand | added 2026-11-28; `p`: `face` annoyed/dead/determined/happy, `bg` asleep/gone/made, `view` 0 close / 1 wide with the bed / 2 low hero, plus `mood`, `clock` |

@@ -33,7 +33,7 @@ If the weekly review left `work/<clip>/more.json` (`{"n": 2}`), pull that clip's
 
 ## 1b. Tonight's animation
 
-Follow `prompts/animation.md`: write one new animated story, build it with `anim/build.py`, check the sheet, `vdos anim-add`.
+Follow `prompts/animation.md`: write TWO new animated stories (Chika, 2026-11-29: animations never repeat, so both of the day's animation slots need a new one), build each with `anim/build.py`, check the sheets, `vdos anim-add` each.
 (3 slots a day, 2 of them animations — Chika, 2026-11-28: back to 3 from 4.) If the build can't be made right, skip it and carry on.
 
 ## 2. Publish videos for Buffer

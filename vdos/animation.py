@@ -53,6 +53,8 @@ def register(mp4: Path, title: str, summary: str, style: str = "low_poly", conce
                        VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
                     (vid, cid, fname, "story", "animation", title, 1.0, 0.0, info.get("duration"), json.dumps(spec), db.now_iso(), 1,
                      title, f"anim_{style}", f"anim-voice-{voice}", "animation", "base", "none", "none"))
+        # Chika, 2026-11-29: "animations should NOT repeat at all" -> every animation posts once ([animation] max_uses)
+        con.execute("UPDATE clips SET reuse_cap=? WHERE id=?", (int((cfg.get("animation") or {}).get("max_uses", 1)), cid))
         db.log_event(con, "animation", {"clip": cid, "style": style, "concept": concept})
     wd = cfg.path("work") / cid
     wd.mkdir(parents=True, exist_ok=True)
