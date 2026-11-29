@@ -5,6 +5,32 @@ on a later day. The day still has 2 animation slots, so **make 2 brand-new anima
 scenarios, places, characters and hook shapes, each following every rule below and counted against each other for shared shots. If only one can be
 made right, the second animation slot becomes a clip: say so in the summary and the notification. Never fill a slot with an animation that has already aired.
 
+**Chika, 2026-11-29. These override anything older below:**
+- **"Capitalize Unsnooze."** The app name is always written "Unsnooze", also inside lowercase on-screen captions ("*Unsnooze* fixes that."), titles,
+  summaries and post captions. `build.py` capitalizes it in captions automatically; write it that way everywhere else.
+- **"You keep referencing the same 3 challenges... mix it up."** The app has 16 challenges (`references/unsnooze-site.md`; Chika said 20, the site
+  listed 16 on 2026-11-29: use only names that are on the site or that she gives). The three "how it works" lines of a video must NOT be the
+  walk / push-ups / squats / shake set again. For every video: read the challenge lines of the last 4 specs, then pick three challenges of which
+  at least two were not in any of them, mixing Body and Brain, in a new order, with different numbers (or no number at all: "solve the math",
+  "match every pair", "say it out loud"). Across the two videos of one night no challenge repeats. Shots and screens that exist:
+  | Challenge | Shot | `phone` screen |
+  |---|---|---|
+  | Push-ups / Squats | `pushups` / `squats` | `pushups` / `squats` |
+  | Walking | `walk_steps`, `kitchen_walk` | `walk` |
+  | Stair Climb | `stair_climb` (stairwell) | `stairs` |
+  | Shake | `shake_phone` | `shake` |
+  | 67 | `hands_67` | `67` |
+  | Barcode Scan / House Hunt | `kitchen_scan` | `barcode` / `house_hunt` |
+  | Math / Unscramble / Cup Shuffle | `thinking` or `phone_tap` | `math` / `unscramble` / `cups` |
+  | Memory / Tap Pattern / Matching / Typing | `phone_tap` (`p.place` `kitchen`) | `memory` / `tap_pattern` / `matching` / `typing` |
+  | Affirmation | `phone_tap` with `p.say` | `affirmation` |
+  Phone overlays for these: `"x": 540, "y": 350, "rot": 0, "scale": 0.58`, with `from` / `to` / `total` driving the progress. Stacking up to 4
+  challenges in a row, the streak and "lock the phone and it rings again" are also real features worth a story.
+- **Art style: "feel free to completely copy the art style from Renno"** (the video she uploaded is described in `anim/README.md`). Build every new
+  animation with `"render": "clay"` instead of `"soft"`: the soft look pushed to a matte clay-toy film look (rounder capsule shapes, small wide-set
+  dot eyes, filmic light with a warm rim, deep navy nights, soft bloom). Same captions (`serif` theme), same download card. It is the look and
+  mood that is copied: our own characters, places, props and stories, never Renno's character, shots, logo or wording.
+
 **Chika, 2026-11-28 ("all animations still look the exact same... the voice sounds too enthusiastic"). These override anything older below:**
 - **Length: 30-50 seconds** (Chika, later on 2026-11-28; was 45-60), 10-16 beats. Check `seconds` in the build output; add or trim beats until it is in range.
 - **Talk to the viewer (Chika, 2026-11-28, after studying a Renno video she likes).** Write to "you", not about "I" or "he": the viewer is the

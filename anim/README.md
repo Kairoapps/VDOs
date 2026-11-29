@@ -86,6 +86,10 @@ Needs Node, ffmpeg, Pillow, numpy and Chrome (`/usr/bin/google-chrome`, or set `
 | `gym_alone` | the gym buddy jogs on one treadmill, the other is empty | added 2026-11-29 |
 | `gym_both` | you jog next to the gym buddy. `p.mode` `look`: the buddy does a double take; `p.view` `close`: close on you | added 2026-11-29 |
 | `gym_talk` | you in the gym, phone held up, talking to the camera | added 2026-11-29 |
+| `phone_tap` | standing, both thumbs on the phone (typing, memory, matching, unscramble, tap pattern, cup shuffle). `p.place` `kitchen`; `p.say`: says it out loud (affirmation) | added 2026-11-29 |
+| `kitchen_scan` | kitchen: cereal box in one hand, phone pointed at it until it beeps (70% of the shot): Barcode Scan / House Hunt | added 2026-11-29 |
+| `hands_67` | the "67" challenge: hands bouncing up and down in turn | added 2026-11-29 |
+| `stair_climb` | PLACE: a stairwell. Phone in hand, you climb the flight one step at a time | added 2026-11-29 |
 | `store_art` | the real "15+ ways to wake up" App Store screenshot, full screen | no overlays |
 | `alarm_slapped` | the alarm itself (a phone with a face) rears up ringing on the nightstand and gets slapped flat at 0.75 / 1.5 / 2.25 s; he sleeps on | added 2026-11-28; needs >= 3 s; stamp at 0.75 |
 | `alarm_talk` | the alarm talks to the camera from the nightstand | added 2026-11-28; `p`: `face` annoyed/dead/determined/happy, `bg` asleep/gone/made, `view` 0 close / 1 wide with the bed / 2 low hero, plus `mood`, `clock` |
@@ -135,6 +139,16 @@ track is picked from the video's id, so it changes from video to video but repea
   `steps`, `scratch`, `sad`, `tick`, `flop`, `sparkle`, `thud` (all synthesised in `build.py`). Cuts get a whoosh and cards a pop automatically.
 - **Music level**: `music_gain` in `config.toml` `[animation]` (0.48; ducked to half under the voice).
 - **Voice**: `elevenlabs_stability` in `config.toml` (1.0 = steadiest, calmest).
+
+## Clay look (2026-11-29, the default for new videos) and more challenge screens
+
+- `"render": "clay"`: everything `soft` does, plus rounder capsule shapes, small wide-set dot eyes, lighter cheeks, ACES filmic tone mapping, a rim
+  light, deeper nights, and in `build.py` a soft bloom and a little contrast. Modelled on the Renno video Chika uploaded ("It all comes down to
+  willpower": matte toy-like figures, navy night bedroom with a warm glow, peach sunrise exteriors, small italic serif captions, app screens
+  floating centre-top, prop close-ups). Copy the look, not their character, shots or logo.
+- `phone` screens: `pushups` and `grid` are real screenshots; `walk`, `shake`, `squats`, `stairs`, `67` are counter rings; `math`, `typing`,
+  `unscramble`, `memory`, `tap_pattern`, `matching`, `cups`, `barcode`, `house_hunt`, `affirmation` are drawn in the app's style (`task_screen`).
+- Captions: "unsnooze" is capitalized automatically.
 
 ## Soft look and quiet captions (2026-11-28, modelled on a Renno video Chika likes; approved, now the default for new videos)
 

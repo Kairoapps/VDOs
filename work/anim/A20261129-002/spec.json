@@ -1,12 +1,12 @@
 {
  "id": "A20261129-002",
  "style": "low_poly",
- "render": "soft",
+ "render": "clay",
  "theme": "serif",
  "voice_sep": " ",
  "concept": "six-alarms-and-the-gym-buddy",
  "title": "you set six alarms. you heard none.",
- "summary": "You set six alarms and heard none, so your friend waits at the gym at six, texts you twice and gets an answer at nine forty. You don't need more alarms: Unsnooze rings until you walk 50 steps, do 20 squats or shake it 40 times, so at six you're actually there. You set one alarm, and you heard it.",
+ "summary": "You set six alarms and heard none, so your friend waits at the gym at six, texts you twice and gets an answer at nine forty. Unsnooze rings until you type a full sentence, scan the cereal box or climb your stairs, so at six you're actually there: you set one alarm, and you heard it.",
  "beats": [
   {
    "shot": "nightstand_ring",
@@ -150,68 +150,79 @@
    ]
   },
   {
-   "shot": "kitchen_walk",
+   "shot": "phone_tap",
    "ring": true,
-   "line": "It rings until you walk fifty steps.",
-   "caption": "it rings until you walk fifty steps.",
+   "line": "It rings until you type a full sentence.",
+   "caption": "it rings until you type a full sentence.",
    "overlay": [
     {
      "type": "phone",
-     "screen": "walk",
-     "from": 31,
-     "to": 50,
-     "total": 50,
+     "screen": "typing",
+     "from": 3,
+     "to": 10,
+     "total": 10,
      "at": 0.05,
-     "scale": 0.5,
      "x": 540,
-     "y": 330,
-     "rot": 0
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_scan",
+   "ring": true,
+   "min": 2.0,
+   "line": "Or until you scan the cereal box.",
+   "caption": "or until you scan the cereal box.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "barcode",
+     "from": 0,
+     "to": 10,
+     "total": 10,
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.5,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "stair_climb",
+   "ring": true,
+   "min": 2.0,
+   "line": "Or you climb your stairs, half asleep.",
+   "caption": "or you climb your stairs, half asleep.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "stairs",
+     "from": 8,
+     "to": 14,
+     "total": 14,
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58
     }
    ],
    "sfx": [
     {
      "name": "steps",
      "at": 0.1,
-     "dur": 1.4,
+     "dur": 1.6,
      "vol": 0.6
-    }
-   ]
-  },
-  {
-   "shot": "squats",
-   "line": "Or until you do twenty squats.",
-   "caption": "or until you do twenty squats.",
-   "overlay": [
-    {
-     "type": "phone",
-     "screen": "squats",
-     "from": 14,
-     "to": 20,
-     "total": 20,
-     "at": 0.05,
-     "scale": 0.5,
-     "x": 540,
-     "y": 330,
-     "rot": 0
-    }
-   ]
-  },
-  {
-   "shot": "shake_phone",
-   "line": "Or you shake it forty times.",
-   "caption": "or you shake it forty times.",
-   "overlay": [
-    {
-     "type": "phone",
-     "screen": "shake",
-     "from": 26,
-     "to": 40,
-     "total": 40,
-     "at": 0.05,
-     "scale": 0.5,
-     "x": 540,
-     "y": 330,
-     "rot": 0
     }
    ]
   },

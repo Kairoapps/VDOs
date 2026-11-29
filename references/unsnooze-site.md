@@ -38,6 +38,10 @@ something here looks out of date.
 - App Store link: https://apps.apple.com/app/id6758871228
 - Made by Kairo. Contact: /contact, privacy: /privacy.
 
+Checked again 2026-11-29: the page still says "16 ways to wake up" and lists these 16 (Chika mentioned 20; add the other names here when she gives them).
+One-line descriptions on the site: 67 "Bounce your hands up and down, 67 style." · Stair Climb "Walk up or down the stairs." · Barcode Scan "Find and scan a barcode." ·
+Unscramble "Unscramble words to wake up your brain." · Tap Pattern "Feel the vibration, then tap it back." · Cup Shuffle "Watch the ball, then find the right cup." · Affirmation "Say an affirmation out loud."
+
 ## Challenges the animations have not shown yet (good material for new stories)
 Stair Climb, Barcode Scan, 67, Unscramble, Typing, Tap Pattern, Cup Shuffle, Matching, House Hunt, Affirmation, stacking up to 4
 challenges in a row, the streak, recording your own alarm message, the alarm ringing again after you lock the phone mid-challenge.

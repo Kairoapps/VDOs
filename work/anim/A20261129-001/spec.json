@@ -1,12 +1,12 @@
 {
  "id": "A20261129-001",
  "style": "low_poly",
- "render": "soft",
+ "render": "clay",
  "theme": "serif",
  "voice_sep": " ",
  "concept": "your-alarm-woke-everyone-except-you",
  "title": "your alarm woke up everyone except you.",
- "summary": "Your alarm woke up everyone except you: your roommate, your neighbor downstairs, your whole building. You tapped it off without waking up, and now your roommate is texting you from the kitchen. Unsnooze rings until you walk 50 steps, do 10 push-ups or 20 squats, so by then you're actually awake and everyone else gets to sleep. Now your alarm only wakes up you.",
+ "summary": "Your alarm woke up everyone except you: your roommate, your neighbor downstairs, your whole building, while you tapped it off without waking up. Unsnooze rings until you solve the math, match every pair or walk it off, so now your alarm only wakes up you.",
  "beats": [
   {
    "shot": "roommate_wake",
@@ -148,22 +148,65 @@
    ]
   },
   {
+   "shot": "thinking",
+   "ring": true,
+   "line": "It rings until you solve the math.",
+   "caption": "it rings until you solve the math.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "math",
+     "from": 2,
+     "to": 8,
+     "total": 10,
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen"
+   },
+   "ring": true,
+   "line": "Or until you match every pair.",
+   "caption": "or until you match every pair.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "matching",
+     "from": 1,
+     "to": 6,
+     "total": 6,
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58
+    }
+   ]
+  },
+  {
    "shot": "kitchen_walk",
    "ring": true,
-   "line": "It rings until you walk fifty steps.",
-   "caption": "it rings until you walk fifty steps.",
+   "line": "Or you walk it off, thirty steps.",
+   "caption": "or you walk it off, thirty steps.",
    "overlay": [
     {
      "type": "phone",
      "screen": "walk",
-     "from": 31,
-     "to": 50,
-     "total": 50,
+     "from": 17,
+     "to": 30,
+     "total": 30,
      "at": 0.05,
      "x": 540,
-     "y": 330,
+     "y": 350,
      "rot": 0,
-     "scale": 0.5
+     "scale": 0.58
     }
    ],
    "sfx": [
@@ -172,44 +215,6 @@
      "at": 0.1,
      "dur": 1.4,
      "vol": 0.6
-    }
-   ]
-  },
-  {
-   "shot": "pushups",
-   "line": "Or until you do ten push-ups.",
-   "caption": "or until you do ten push-ups.",
-   "overlay": [
-    {
-     "type": "phone",
-     "screen": "pushups",
-     "from": 6,
-     "to": 10,
-     "total": 10,
-     "at": 0.05,
-     "x": 540,
-     "y": 370,
-     "rot": 0,
-     "scale": 0.58
-    }
-   ]
-  },
-  {
-   "shot": "squats",
-   "line": "Or you do twenty squats.",
-   "caption": "or you do twenty squats.",
-   "overlay": [
-    {
-     "type": "phone",
-     "screen": "squats",
-     "from": 14,
-     "to": 20,
-     "total": 20,
-     "at": 0.05,
-     "x": 540,
-     "y": 330,
-     "rot": 0,
-     "scale": 0.5
     }
    ]
   },

@@ -8,7 +8,7 @@ Steps: voice (ElevenLabs if a key is set, else captions only) -> timeline -> 3D 
 import base64, glob, json, math, os, re, subprocess, sys, urllib.request, wave
 from pathlib import Path
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import ImageChops, ImageFilter, Image, ImageDraw, ImageFont, ImageFilter
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -222,7 +222,7 @@ def pick_theme(spec, spec_path, name):
     import zlib, random
     if spec.get("theme") in THEMES:
         return spec["theme"]
-    if spec.get("render") == "soft":
+    if spec.get("render") in ("soft", "clay"):
         spec["theme"] = "serif"
         if spec_path.name == "spec.json":
             spec_path.write_text(json.dumps(spec, indent=1, ensure_ascii=False))
@@ -317,7 +317,9 @@ def phone_screen(kind, n, total):
         d.rounded_rectangle((164 - ox, 1289 - oy, 496 - ox, 1299 - oy), 5, fill=(84, 80, 76, 255))
         d.rounded_rectangle((164 - ox, 1289 - oy, 164 - ox + int(332 * n / max(1, total)), 1299 - oy), 5, fill=(*ORANGE, 255))
         return p
-    title, unit, foot = {"walk": (f"Walk {total} steps", "steps", "Keep walking to turn off your alarm"), "shake": ("Shake device", "", "Shake to turn off your alarm"),
+    if kind in TASKS:
+        return task_screen(p, kind, n, total, ox, oy)
+    title, unit, foot = {"stairs": ("Stair Climb", "steps", "Keep climbing to turn off your alarm"), "67": ("67", "bounces", "Keep going to turn off your alarm"), "walk": (f"Walk {total} steps", "steps", "Keep walking to turn off your alarm"), "shake": ("Shake device", "", "Shake to turn off your alarm"),
                          "squats": (f"Do {total} squats", "squats", "Keep going to turn off your alarm")}.get(kind, (kind, "", ""))
     d.rounded_rectangle((92 - ox, 404 - oy, 568 - ox, 1366 - oy), 40, fill=(*DARK, 255)); d.rectangle((92 - ox, 404 - oy, 568 - ox, 460 - oy), fill=(*DARK, 255))
     d.text((330 - ox, 470 - oy), title, font=F(MED, 34), fill=(255, 255, 255, 255), anchor="mm")
@@ -328,6 +330,81 @@ def phone_screen(kind, n, total):
     if unit:
         d.text((cx, cy + 62), unit, font=F(MED, 26), fill=(255, 255, 255, 140), anchor="mm")
     d.text((cx, 1160 - oy), foot, font=F(MED, 22), fill=(255, 255, 255, 130), anchor="mm")
+    return p
+
+
+TASKS = {"math": "Math", "typing": "Typing", "unscramble": "Unscramble", "memory": "Memory", "tap_pattern": "Tap Pattern", "matching": "Matching", "cups": "Cup Shuffle",
+         "barcode": "Barcode Scan", "house_hunt": "House Hunt", "affirmation": "Affirmation"}
+
+
+def task_screen(p, kind, n, total, ox, oy):
+    """Challenge screens drawn in the app's style (dark panel, orange accent) for the challenges that have no App Store screenshot. n / total = progress."""
+    d = ImageDraw.Draw(p); x0, y0, x1, y1 = 92 - ox, 404 - oy, 568 - ox, 1366 - oy; cx = (x0 + x1) // 2; fr = n / max(1, total)
+    WH, GR, PAN = (255, 255, 255, 255), (150, 150, 154, 255), (44, 44, 46, 255)
+    d.rounded_rectangle((x0, y0, x1, y1), 40, fill=(*DARK, 255)); d.rectangle((x0, y0, x1, y0 + 56), fill=(*DARK, 255))
+    d.text((cx, 470 - oy), TASKS[kind], font=F(MED, 34), fill=WH, anchor="mm")
+    d.rounded_rectangle((x0 + 60, y1 - 96, x1 - 60, y1 - 84), 6, fill=PAN); d.rounded_rectangle((x0 + 60, y1 - 96, x0 + 60 + int((x1 - x0 - 120) * fr), y1 - 84), 6, fill=(*ORANGE, 255))
+    top = 560 - oy
+    if kind == "math":
+        d.text((cx, top + 90), "27 + 48", font=F(BOLD, 92), fill=WH, anchor="mm"); d.rounded_rectangle((cx - 120, top + 190, cx + 120, top + 290), 22, fill=PAN, outline=(*ORANGE, 255), width=4)
+        d.text((cx, top + 240), "75" if fr > 0.6 else ("7" if fr > 0.3 else "?"), font=F(BOLD, 60), fill=(*ORANGE, 255), anchor="mm")
+        for i in range(12):
+            kx, ky = cx - 140 + (i % 3) * 140, top + 390 + (i // 3) * 92; d.rounded_rectangle((kx - 56, ky - 36, kx + 56, ky + 36), 18, fill=PAN); d.text((kx, ky), "123456789 0<"[i].strip(), font=F(MED, 34), fill=WH, anchor="mm")
+    elif kind in ("typing", "affirmation"):
+        text = ["I am awake and", "I am getting", "out of bed."] if kind == "typing" else ["I am awake.", "I am getting up.", "Today is mine."]
+        full = sum(len(t) for t in text); done = int(full * fr); d.rounded_rectangle((x0 + 36, top, x1 - 36, top + 300), 28, fill=PAN)
+        for i, ln in enumerate(text):
+            xx = x0 + 70
+            for ch in ln:
+                d.text((xx, top + 60 + i * 80), ch, font=F(MED, 40), fill=WH if done > 0 else GR); xx += d.textlength(ch, font=F(MED, 40)); done -= 1
+        if kind == "typing":
+            for r, row in enumerate(("qwertyuiop", "asdfghjkl", "zxcvbnm")):
+                for i, ch in enumerate(row):
+                    kx, ky = cx - (len(row) - 1) * 21 + i * 42, top + 400 + r * 62; d.rounded_rectangle((kx - 18, ky - 25, kx + 18, ky + 25), 8, fill=PAN); d.text((kx, ky), ch, font=F(MED, 22), fill=WH, anchor="mm")
+        else:
+            d.ellipse((cx - 62, top + 400, cx + 62, top + 524), fill=(*ORANGE, 255)); d.rounded_rectangle((cx - 16, top + 428, cx + 16, top + 480), 16, fill=WH); d.arc((cx - 30, top + 446, cx + 30, top + 500), 0, 180, fill=WH, width=6); d.line((cx, top + 500, cx, top + 512), fill=WH, width=6)
+            for i in range(-6, 7):
+                if abs(i) > 1:
+                    h = 12 + 34 * abs(math.sin(i * 1.7 + n)); d.rounded_rectangle((cx + i * 30 - 5, top + 462 - h, cx + i * 30 + 5, top + 462 + h), 5, fill=(*ORANGE, 255) if abs(i) < 5 else PAN)
+    elif kind == "unscramble":
+        word, mix = "AWAKE", "KAEWA"; k = int(round(len(word) * fr))
+        for i, ch in enumerate(mix):
+            kx = cx - 168 + i * 84; d.rounded_rectangle((kx - 36, top + 30, kx + 36, top + 110), 14, fill=PAN); d.text((kx, top + 70), ch, font=F(BOLD, 44), fill=WH, anchor="mm")
+        for i, ch in enumerate(word):
+            kx = cx - 168 + i * 84; d.rounded_rectangle((kx - 36, top + 220, kx + 36, top + 300), 14, fill=(*ORANGE, 255) if i < k else PAN, outline=(*ORANGE, 255), width=3)
+            if i < k:
+                d.text((kx, top + 260), ch, font=F(BOLD, 44), fill=WH, anchor="mm")
+        d.text((cx, top + 400), "Unscramble the word", font=F(MED, 24), fill=GR, anchor="mm")
+    elif kind in ("memory", "tap_pattern", "matching"):
+        cols, rows = (3, 3) if kind != "matching" else (3, 4); cw = 124
+        for i in range(cols * rows):
+            kx, ky = cx - (cols - 1) * cw // 2 + (i % cols) * cw, top + 60 + (i // cols) * cw
+            on = (i == (n * 5 + 2) % (cols * rows)) if kind != "matching" else (i in [0, 7, 3, 10, 5, 8, 1, 11, 2, 6, 4, 9][: 2 * int(round(6 * fr))])
+            d.rounded_rectangle((kx - 52, ky - 52, kx + 52, ky + 52), 20, fill=(*ORANGE, 255) if on else PAN)
+            if on and kind == "matching":
+                d.text((kx, ky), "★●▲■◆♥"[[0, 7, 3, 10, 5, 8, 1, 11, 2, 6, 4, 9].index(i) // 2], font=F(STARS, 44), fill=WH, anchor="mm")
+        d.text((cx, top + 60 + rows * cw + 10), {"memory": "Repeat the sequence", "tap_pattern": "Feel it, then tap it back", "matching": "Find the matching pairs"}[kind], font=F(MED, 24), fill=GR, anchor="mm")
+    elif kind == "cups":
+        for i in range(3):
+            kx = cx - 140 + i * 140 + int(26 * math.sin(n * 1.3 + i * 2.1) * (1 - fr)); up = 70 if (fr >= 0.95 and i == 1) else 0
+            d.polygon([(kx - 40, top + 150 - up), (kx + 40, top + 150 - up), (kx + 56, top + 290 - up), (kx - 56, top + 290 - up)], fill=(*ORANGE, 255)); d.rounded_rectangle((kx - 44, top + 140 - up, kx + 44, top + 162 - up), 8, fill=(255, 150, 110, 255))
+            if up:
+                d.ellipse((kx - 24, top + 250, kx + 24, top + 298), fill=WH)
+        d.text((cx, top + 400), "Watch the ball, find the cup", font=F(MED, 24), fill=GR, anchor="mm")
+    else:      # barcode / house_hunt: a camera viewfinder
+        d.rounded_rectangle((x0 + 40, top, x1 - 40, top + 470), 28, fill=(28, 28, 30, 255))
+        for sx, sy in ((1, 1), (-1, 1), (1, -1), (-1, -1)):
+            ax, ay = (x0 + 70 if sx > 0 else x1 - 70), (top + 30 if sy > 0 else top + 440); d.line((ax, ay, ax + 50 * sx, ay), fill=WH, width=6); d.line((ax, ay, ax, ay + 50 * sy), fill=WH, width=6)
+        if kind == "barcode":
+            xx = cx - 130; i = 0
+            while xx < cx + 130:
+                w = [4, 8, 3, 6, 10, 4, 5][i % 7]; d.rectangle((xx, top + 150, xx + w, top + 320), fill=WH); xx += w + [5, 3, 7, 4][i % 4]; i += 1
+            yy = top + 150 + int(170 * (0.5 + 0.5 * math.sin(n * 0.9))); d.line((cx - 150, yy, cx + 150, yy), fill=(*ORANGE, 255), width=5)
+        else:
+            d.rounded_rectangle((cx - 60, top + 170, cx + 40, top + 330), 16, outline=WH, width=8); d.arc((cx + 20, top + 200, cx + 100, top + 300), -90, 90, fill=WH, width=8)
+        d.text((cx, top + 530), "Find and scan a barcode" if kind == "barcode" else "Find the target object", font=F(MED, 24), fill=GR, anchor="mm")
+        if fr >= 0.95:
+            d.ellipse((cx - 44, top + 191, cx + 44, top + 279), fill=(*GREEN, 255)); d.line((cx - 20, top + 236, cx - 5, top + 252, cx + 22, top + 220), fill=WH, width=9)
     return p
 
 
@@ -763,6 +840,9 @@ def main():
     spec_path = Path(sys.argv[1]).resolve(); snap = "--snap" in sys.argv
     spec = json.loads(spec_path.read_text()); work = spec_path.parent; name = spec.get("id") or spec_path.stem
     beats = [dict(b, i=i) for i, b in enumerate(spec["beats"])]
+    for b in beats:      # Chika, 2026-11-29: "capitalize Unsnooze" -> the app name keeps its capital even in lowercase captions
+        if b.get("caption"):
+            b["caption"] = re.sub(r"\bunsnooze\b", "Unsnooze", b["caption"])
     global TRACK
     TRACK = pick_track(spec, name); print("music track:", TRACK)
     global LOOK
@@ -770,7 +850,7 @@ def main():
     global THEME
     th = pick_theme(spec, spec_path, name); THEME = THEMES[th]; print("theme:", th)
     global END, SOFTR
-    END = None; SOFTR = spec.get("render") == "soft"      # the ending is ALWAYS the original download card (Chika, 2026-11-28: "you changed the original CTA graphic at the end... please don't do that"); spec["end"] is ignored
+    END = None; SOFTR = spec.get("render") in ("soft", "clay")      # the ending is ALWAYS the original download card (Chika, 2026-11-28: "you changed the original CTA graphic at the end... please don't do that"); spec["end"] is ignored
     for b in beats:
         if b["shot"] not in SHOTS and not (HERE / "lowpoly" / "index.html").read_text().count(f"S.{b['shot']} ="):
             sys.exit(f"unknown shot '{b['shot']}'. Shots: {sorted(SHOTS)} (or add S.{b['shot']} to anim/lowpoly/index.html)")
@@ -853,6 +933,9 @@ def main():
         else:
             k = min(int(round(t * FPS)), nfr - 1)
             im = Image.open(rdir / "frames" / f"f_{k:05d}.png").convert("RGB").resize((W, H), Image.LANCZOS if SOFTR else Image.NEAREST).convert("RGBA")
+            if spec.get("render") == "clay":      # filmic finish: a soft bloom on the highlights and a touch more contrast
+                sm_ = im.convert("RGB").resize((W // 6, H // 6)); hl = sm_.point(lambda v: max(0, v - 150) * 255 // 105).filter(ImageFilter.GaussianBlur(7)).resize((W, H), Image.BILINEAR)
+                rgb = ImageChops.screen(im.convert("RGB"), hl.point(lambda v: v * 5 // 10)); rgb = rgb.point(lambda v: int(255 * min(1.0, max(0.0, ((v / 255) - 0.5) * 1.08 + 0.49)))); im = rgb.convert("RGBA")
             if SOFTR:      # gentle vignette
                 im.alpha_composite(C("vig", lambda: Image.fromarray(np.dstack([np.zeros((H, W, 3), "uint8"), (np.clip((np.hypot(*(np.mgrid[0:H, 0:W] - np.array([H / 2, W / 2])[:, None, None]) / np.array([H * 0.62, W * 0.62])[:, None, None]) - 0.55) / 0.75, 0, 1) ** 1.6 * 150).astype("uint8")]), "RGBA")))
             draw_overlays(im, b, t)

@@ -63,7 +63,7 @@ Captions in Chika's voice (`prompts/voice.md`, `references/style.md`), using the
 - Hashtags: use the slot's `hashtags` exactly (3–5 tags, already chosen) — don't add, drop or swap any, so the hashtag test stays clean.
 - Never ask people to comment "UNSNOOZE" (or any keyword) in a caption — dropped 2026-11-25. If a slot's `cta` is ever not `none` (an old version), say so in the summary.
 Per platform:
-- **Instagram:** "Download the Unsnooze app", then the caption in the slot's style, then the hashtags. `hook_cta` uses the soft CTA ("unsnooze makes you actually get up. link in bio").
+- **Instagram:** "Download the Unsnooze app", then the caption in the slot's style, then the hashtags. `hook_cta` uses the soft CTA ("Unsnooze makes you actually get up. link in bio").
 - **TikTok:** "Download the Unsnooze app", then one punchy line in the slot's style + hashtags. **Never set `metadata.tiktok.title`** (Chika, 2026-11-26: a TikTok title hides the "Download the Unsnooze app" line of the description). Only send `metadata.tiktok.isAiGenerated` (animation slots, see `prompts/animation.md`).
 - **YouTube Shorts:** no real title (Chika, 2026-11-26). Buffer requires one, so `metadata.youtube.title` is exactly "Download the Unsnooze app" on every Short; `categoryId` "22"; description starts with "Download the Unsnooze app", then a line in the slot's style (emoji count from `post_emoji`) + the hashtags.
 - **Facebook Page (Reel):** the same caption as Instagram ("Download the Unsnooze app" first, slot's style, line breaks, then the hashtags in the same text — Reels have one description field, no title). Buffer channel `facebook` in `config.toml`.

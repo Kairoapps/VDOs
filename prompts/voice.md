@@ -3,7 +3,7 @@
 Edit this file to tune how captions sound. The daily run reads it before writing captions.
 
 - **Every caption/description starts with "Download the Unsnooze app"** as its own first line, on every platform (TikTok, Instagram, Facebook, YouTube description), with the slot's caption after it. This line doesn't count toward the emoji count and the caption style applies to what comes after it.
-- First person, casual, like texting a friend. Lowercase is fine.
+- First person, casual, like texting a friend. Lowercase is fine, but the app name is always capitalized: "Unsnooze" (Chika, 2026-11-29).
 - Lead with the most interesting thing; no "Hey guys" or "In this video".
 - Short lines.
 - No engagement bait ("comment YES if…"); questions should be real. Never ask people to comment a keyword ("comment UNSNOOZE…"): it was dropped 2026-11-25 because TikTok and YouTube can't send the DM.
@@ -13,7 +13,7 @@ Edit this file to tune how captions sound. The daily run reads it before writing
 
 ## Caption styles (the daily plan assigns one per slot; the weekly review learns which wins)
 
-- `hook_cta`: a hook line, then a soft CTA ("unsnooze makes you actually get up. link in bio"). On YouTube say "link in description" only if the description has a link; otherwise "it's on the app store".
+- `hook_cta`: a hook line, then a soft CTA ("Unsnooze makes you actually get up. link in bio"). On YouTube say "link in description" only if the description has a link; otherwise "it's on the app store".
 - `relatable`: one relatable line about the moment, no CTA ("me pretending i'll get up after one more snooze").
 - `question`: one real question people want to answer ("what's the worst challenge you'd put on your alarm?").
 - (`comment_cta` was retired 2026-11-25 — no "comment UNSNOOZE" asks anywhere.)
