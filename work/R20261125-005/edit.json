@@ -56,6 +56,10 @@
       "style": "crashing_out",
       "text": "crashing out because my alarm made me go find a couch 🙄🛋️😮‍💨",
       "emoji_test": true
+    },
+    {
+      "style": "pov",
+      "text": "POV: your alarm won't stop until you find a couch 🛋️"
     }
   ],
   "hooks": [
@@ -67,6 +71,11 @@
       "type": "bold_claim",
       "start": 24.0,
       "text": "my alarm wants furniture"
+    },
+    {
+      "type": "question",
+      "start": 24.0,
+      "text": "Would you find a couch at 3am?"
     }
   ],
   "bed": {

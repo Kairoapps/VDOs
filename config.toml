@@ -113,8 +113,12 @@ arms = ["08:00", "09:00", "09:30", "11:00", "12:00", "13:00", "14:30", "16:00", 
 [experiments.hashtag_set]
 # Always 3-5 tags, all matching the content. 2026-11-22: swapped "student" and "discipline" for #alarmapp sets
 # 2026-11-25: added two sets with the branded #unsnooze tag.
+# 2026-11-29: replaced heavy-sleeper-5 (25.7, n=2) and alarm-app (46.8, n=3) with unsnooze-clock (#unsnooze #alarmclock #morningroutine: best 40-day combo, 94, n=3)
+#   and snooze-relatable (built on leader snooze-pov + #relatable 62 / #wakeupchallenge 61).
 # (#college/#pov/#5amclub were weakest or off-niche in 40 days of history; #alarmapp/#alarm/#morningroutine strongest). The same set goes to every platform in a slot.
-arms = { "alarm-core" = ["#alarm", "#snooze", "#morningroutine", "#alarmclock"], "wake-up" = ["#wakeup", "#morningroutine", "#heavysleeper", "#alarm"], "snooze-pov" = ["#pov", "#snooze", "#alarm", "#relatable"], "alarm-app" = ["#alarmapp", "#alarm", "#morningroutine", "#snooze"], "app-challenge" = ["#alarmapp", "#wakeupchallenge", "#alarm", "#morningroutine"], "minimal-3" = ["#alarm", "#snooze", "#wakeup"], "heavy-sleeper-5" = ["#heavysleeper", "#cantwakeup", "#alarmclock", "#snoozebutton", "#morningroutine"], "unsnooze-brand" = ["#unsnooze", "#alarmapp", "#alarm", "#morningroutine"], "unsnooze-wake" = ["#unsnooze", "#wakeup", "#heavysleeper", "#snooze"] }
+arms = { "alarm-core" = ["#alarm", "#snooze", "#morningroutine", "#alarmclock"], "wake-up" = ["#wakeup", "#morningroutine", "#heavysleeper", "#alarm"], "snooze-pov" = ["#pov", "#snooze", "#alarm", "#relatable"], "unsnooze-clock" = ["#unsnooze", "#alarmclock", "#morningroutine"], "app-challenge" = ["#alarmapp", "#wakeupchallenge", "#alarm", "#morningroutine"], "minimal-3" = ["#alarm", "#snooze", "#wakeup"], "snooze-relatable" = ["#snooze", "#relatable", "#wakeupchallenge", "#alarm"], "unsnooze-brand" = ["#unsnooze", "#alarmapp", "#alarm", "#morningroutine"], "unsnooze-wake" = ["#unsnooze", "#wakeup", "#heavysleeper", "#snooze"] }
+# Removed arms, kept so old posts still count their tags in the weekly report.
+retired_arms = { "heavy-sleeper-5" = ["#heavysleeper", "#cantwakeup", "#alarmclock", "#snoozebutton", "#morningroutine"], "alarm-app" = ["#alarmapp", "#alarm", "#morningroutine", "#snooze"] }
 default = "alarm-core"
 
 # Per-post caption tests (weighted by results, like the variant choices).

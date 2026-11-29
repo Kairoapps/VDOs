@@ -12,6 +12,11 @@
     {
       "type": "mid_action",
       "start": 26.1
+    },
+    {
+      "type": "question",
+      "start": 26.1,
+      "text": "Could you do this half asleep?"
     }
   ],
   "dismiss_at": 52.3,
@@ -57,6 +62,10 @@
       "style": "crashing_out",
       "text": "crashing out because I had to shake my phone 100 times at 2am 😤📱⏰",
       "emoji_test": true
+    },
+    {
+      "style": "pov",
+      "text": "POV: your alarm won't stop until you shake your phone like a maraca 💀"
     }
   ],
   "bed": {

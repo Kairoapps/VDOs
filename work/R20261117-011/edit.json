@@ -12,6 +12,11 @@
     {
       "type": "mid_action",
       "start": 44.3
+    },
+    {
+      "type": "question",
+      "start": 44.3,
+      "text": "How far would you walk to stop your alarm?"
     }
   ],
   "dismiss_at": 84.3,
@@ -57,6 +62,10 @@
       "style": "crashing_out",
       "text": "crashing out because I walked 1000 steps looking for a TV at 2am 🥲📺🫠",
       "emoji_test": true
+    },
+    {
+      "style": "pov",
+      "text": "POV: you have to find a TV before your alarm stops 📺"
     }
   ],
   "bed": {
