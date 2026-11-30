@@ -1,0 +1,361 @@
+{
+ "id": "A20261130-001",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "studied-until-four-slept-through-the-exam",
+ "title": "you studied until four, then slept through the exam.",
+ "summary": "You studied until four and knew every answer, then tapped your seven o'clock alarm off and your exam seat stayed empty all morning. Unsnooze rings until you say it out loud, bounce your hands or repeat the whole sequence, so this time you catch your bus and you're in your seat at nine: you studied until four, and you showed up.",
+ "beats": [
+  {
+   "shot": "exam_seat",
+   "min": 3.0,
+   "cap_pos": "top",
+   "line": "You studied until four, then slept through the exam.",
+   "caption": "you studied\nuntil *four,* then slept\nthrough the exam.",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "ABSENT",
+     "color": "red",
+     "at": 0.3,
+     "x": 600,
+     "y": 640
+    }
+   ]
+  },
+  {
+   "shot": "library_study",
+   "line": "You knew every answer.",
+   "caption": "you knew *every* answer.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "LAST NIGHT",
+     "big": "4:00 AM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170
+    }
+   ],
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0.3,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "shot": "set_alarm_in_bed",
+   "line": "You set your alarm for seven.",
+   "caption": "you set your alarm for seven.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM",
+     "big": "7:00 AM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170
+    }
+   ],
+   "p": {
+    "mood": "dawn"
+   }
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true,
+    "once": true
+   },
+   "min": 2.2,
+   "line": "And at seven, you tapped it off.",
+   "caption": "and at seven, you tapped it off.",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "SNOOZED",
+     "color": "red",
+     "at": 0.7,
+     "x": 600,
+     "y": 420
+    }
+   ]
+  },
+  {
+   "shot": "exam_seat",
+   "p": {
+    "view": "close"
+   },
+   "min": 2.2,
+   "line": "Your seat stayed empty all morning.",
+   "caption": "your seat stayed *empty* all morning.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "EXAM",
+     "big": "9:00 AM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170,
+     "accent": "red"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.1,
+     "dur": 2.0,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "class_late",
+   "min": 2.2,
+   "line": "You walked in as it ended.",
+   "caption": "you walked in as it ended.",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "dur": 1.4,
+     "vol": 0.6
+    },
+    {
+     "name": "sad",
+     "at": 0.7,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "library_study",
+   "p": {
+    "mode": "talk"
+   },
+   "line": "Studying was never your problem.",
+   "caption": "studying was never *your* problem."
+  },
+  {
+   "shot": "library_study",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 1.8,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "grid",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "say": true,
+    "place": "kitchen"
+   },
+   "ring": true,
+   "line": "It rings until you say it out loud.",
+   "caption": "it rings until you say it out loud.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "affirmation",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 2,
+     "to": 10,
+     "total": 10
+    }
+   ]
+  },
+  {
+   "shot": "hands_67",
+   "ring": true,
+   "min": 2.0,
+   "line": "Or until you bounce your hands.",
+   "caption": "or until you bounce your hands.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "67",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 41,
+     "to": 67,
+     "total": 67
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "ring": true,
+   "min": 2.0,
+   "line": "Or you repeat the whole sequence.",
+   "caption": "or you repeat the whole sequence.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "memory",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 3,
+     "to": 10,
+     "total": 10
+    }
+   ]
+  },
+  {
+   "shot": "bus_stop",
+   "p": {
+    "mode": "catch"
+   },
+   "min": 2.8,
+   "line": "So this time, you catch your bus.",
+   "caption": "so this time, you catch your bus.",
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.0,
+     "dur": 2.6,
+     "vol": 0.9
+    }
+   ]
+  },
+  {
+   "shot": "exam_seat",
+   "p": {
+    "mode": "there"
+   },
+   "min": 2.0,
+   "line": "At nine, you're in your seat.",
+   "caption": "at nine, you're in your seat.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "EXAM",
+     "big": "9:00 AM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170,
+     "accent": "green"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.1,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "exam_seat",
+   "p": {
+    "mode": "there",
+    "view": "close"
+   },
+   "min": 2.0,
+   "line": "And you still know every answer.",
+   "caption": "and you still know *every* answer.",
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0.3,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "shot": "exam_seat",
+   "p": {
+    "mode": "done",
+    "view": "close"
+   },
+   "min": 2.8,
+   "line": "You studied until four, and you showed up.",
+   "caption": "you studied until four,\nand you *showed up.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "gamer room / afro hair (orange hoodie, tall slim)",
+  "room": "gamer room",
+  "skin": "#5a3520",
+  "skinD": "#3e2414",
+  "cheek": "#7a3a26",
+  "hair": "#2a2a2a",
+  "hairStyle": "afro",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#f2a03a",
+  "top2": "#d08020",
+  "pants": "#4a5a8a",
+  "shoe": "#5a8af0",
+  "sole": "#f06a39",
+  "beardColor": "#2a2a2a",
+  "pack": "#3a5a9a",
+  "capColor": "#e8556a",
+  "wall": "#3a3a48",
+  "wallTex": "block",
+  "floorKind": "carpet",
+  "floor": [
+   "#2a2a32",
+   "#26262e"
+  ],
+  "floorLine": "#3a3a46",
+  "quilt": [
+   "#e8556a",
+   "#1a1a22",
+   "#5af08a",
+   "#1a1a22"
+  ],
+  "rug": "#1a1a22",
+  "rugTrim": "#5af08a",
+  "curtain": "#e8556a",
+  "poster": "#5af08a",
+  "wood": "#6a4a34",
+  "frame": "#2a2a32",
+  "sheet": "#c8c8d0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#e8556a",
+  "tall": 1.08,
+  "wide": 0.86,
+  "headS": 1.0,
+  "sleeves": "short",
+  "shorts": false,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

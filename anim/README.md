@@ -90,6 +90,10 @@ Needs Node, ffmpeg, Pillow, numpy and Chrome (`/usr/bin/google-chrome`, or set `
 | `kitchen_scan` | kitchen: cereal box in one hand, phone pointed at it until it beeps (70% of the shot): Barcode Scan / House Hunt | added 2026-11-29 |
 | `hands_67` | the "67" challenge: hands bouncing up and down in turn | added 2026-11-29 |
 | `stair_climb` | PLACE: a stairwell. Phone in hand, you climb the flight one step at a time | added 2026-11-29 |
+| `library_study` | PLACE: a library desk at night (lamp, open book, shelves, moon in the window). `p.mode` `study` (default): head down, writing; `crash`: asleep on the book, the phone ringing beside you; `talk`: sits up, talks to the camera; `phone`: holds the phone up. `p.view` `close` | added 2026-11-30 |
+| `exam_seat` | the classroom on exam day, every classmate head down, writing. `p.mode` `empty` (default): your desk, front and centre, is empty; `there`: you sit there writing; `done`: you look up, calm. `p.view` `close` | added 2026-11-30 |
+| `office_board` | PLACE: an office. Close on the whiteboard where two coworkers keep the "HOW LATE TODAY?" tally. `p.mode` `bet` (default): one points at the tally; `win`: one cheers, one shakes their head; `check`: both stare at the board, ON TIME circled | added 2026-11-30 |
+| `office_in` | the office, your desk in front. `p.mode` `empty` (default): empty chair, the coworker behind looks at it; `late`: you sneak in and every head turns (use `p.tilt` 17 to keep the caption off your face); `sit`: slumped at the desk; `phone`: phone held up, talking; `early`: at your desk with a coffee, nobody else in. `p.view` `close` | added 2026-11-30 |
 | `store_art` | the real "15+ ways to wake up" App Store screenshot, full screen | no overlays |
 | `alarm_slapped` | the alarm itself (a phone with a face) rears up ringing on the nightstand and gets slapped flat at 0.75 / 1.5 / 2.25 s; he sleeps on | added 2026-11-28; needs >= 3 s; stamp at 0.75 |
 | `alarm_talk` | the alarm talks to the camera from the nightstand | added 2026-11-28; `p`: `face` annoyed/dead/determined/happy, `bg` asleep/gone/made, `view` 0 close / 1 wide with the bed / 2 low hero, plus `mood`, `clock` |
@@ -134,6 +138,7 @@ track is picked from the video's id, so it changes from video to video but repea
 - **Places**: other sets stand far from the bedroom in the same scene (`BX` bus stop, `CX` classroom, `FZ` cafe); a shot poses him there, moves
   the camera and calls `setSky(...)`. Copy that pattern for a new place.
 - **More places (2026-11-29)**: kitchen (`KX`,`KZ`), the flat downstairs (`NX`,`NZ`), the building front (`GX`,`GZ`). Extras with posable arms and faces: `mkExtra(...)` + `xPose(...)` (the roommate `mate`, the neighbour `nb`).
+- **More places (2026-11-30)**: a library desk at night (`LX`,`LZ`, its own `deskLamp` light) and an office (`OX`,`OZ`; coworkers `cwA`/`cwB`/`cwC`, whiteboard texture `boardTex`).
 - **`"ring": true`** on a beat plays the phone alarm through it (for shots not in the built-in ringing list).
 - **Sound effects**: a beat's `"sfx": [{"name": "bus", "at": 0.0, "dur": 2.8, "vol": 1}]`. Names: `whoosh`, `pop`, `ding`, `bell`, `bus`,
   `steps`, `scratch`, `sad`, `tick`, `flop`, `sparkle`, `thud` (all synthesised in `build.py`). Cuts get a whoosh and cards a pop automatically.

@@ -1,0 +1,118 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261130-001_v1",
+   "scheduled_at": "2026-11-30T08:00:00-05:00",
+   "time_slot": "08:00",
+   "hashtag_set": "snooze-relatable",
+   "post_caption_style": "question",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b0d0a67f861a56d875cd59d",
+     "caption": "Download the Unsnooze app\nyou studied until four, then slept through the exam 📚\nwhat's the worst thing you've ever slept through?\n\n#snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b0d0a683e3c7401221ce9e8",
+     "caption": "Download the Unsnooze app\nwhat's the worst thing you've ever slept through? 📚 #snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b0d0a68f3fb6202569f0d1f",
+     "caption": "Download the Unsnooze app\nwhat have you slept through that you actually studied for? 📚\n#snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b0d0a69ccd8867028634390",
+     "caption": "Download the Unsnooze app\nyou studied until four, then slept through the exam 📚\nwhat's the worst thing you've ever slept through?\n\n#snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261130-002_v1",
+   "scheduled_at": "2026-11-30T11:00:00-05:00",
+   "time_slot": "11:00",
+   "hashtag_set": "unsnooze-clock",
+   "post_caption_style": "question",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b0d0a7ef861a56d875cdd68",
+     "caption": "Download the Unsnooze app\nyour coworkers bet on how late you'll be 📋😬\nwould your office bet on you being on time?\n\n#unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b0d0a7f3e3c7401221ceeb2",
+     "caption": "Download the Unsnooze app\nwould your coworkers bet on you being on time? 📋😬 #unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b0d0a7ff861a56d875cddc6",
+     "caption": "Download the Unsnooze app\nwhat time would your office guess you're walking in? 📋😬\n#unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b0d0a80fdca5b489437be8f",
+     "caption": "Download the Unsnooze app\nyour coworkers bet on how late you'll be 📋😬\nwould your office bet on you being on time?\n\n#unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "R20261117-011__v15",
+   "scheduled_at": "2026-11-30T18:30:00-05:00",
+   "time_slot": "18:30",
+   "hashtag_set": "unsnooze-clock",
+   "post_caption_style": "question",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b0d0a81f861a56d875cde6a",
+     "caption": "Download the Unsnooze app\nmy alarm had me hunting for a tv at 2am 📺💀\nwhat would take you the longest to find half asleep?\n\n#unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b0d0a81f3fb6202569f1572",
+     "caption": "Download the Unsnooze app\nwhat would take you the longest to find half asleep? 📺💀 #unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b0d0a823e3c7401221cf030",
+     "caption": "Download the Unsnooze app\nwhat's the hardest thing to find in your house at 2am? 📺🫠\n#unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b0d0a83fdca5b489437bed3",
+     "caption": "Download the Unsnooze app\nmy alarm had me hunting for a tv at 2am 📺💀\nwhat would take you the longest to find half asleep?\n\n#unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

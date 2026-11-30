@@ -1,0 +1,335 @@
+{
+ "id": "A20261130-002",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "coworkers-bet-on-how-late-you-are",
+ "title": "your coworkers bet on how late you'll be.",
+ "summary": "Your coworkers keep a tally on the whiteboard of how late you'll be, because you put your phone across the room, got up and went right back to bed. Unsnooze rings until you find the right cup, finish your squats or go find the cereal box, so you're in before everyone else and nobody bets on you being late.",
+ "beats": [
+  {
+   "shot": "office_board",
+   "min": 3.0,
+   "cap_pos": "top",
+   "line": "Your coworkers bet on how late you'll be.",
+   "caption": "your coworkers bet on\n*how late* you'll be.",
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0.4,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "office_in",
+   "min": 2.2,
+   "line": "Your chair is empty at nine.",
+   "caption": "your chair is *empty* at nine.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "RIGHT NOW",
+     "big": "9:00 AM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.1,
+     "dur": 2.0,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "across_room_go",
+   "ring": true,
+   "min": 3.2,
+   "line": "You put your phone across the room.",
+   "caption": "you put your phone across the room."
+  },
+  {
+   "shot": "back_to_bed",
+   "min": 3.2,
+   "line": "You got up, and went right back.",
+   "caption": "you got up, and went *right back.*",
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 1.9,
+     "vol": 0.9
+    }
+   ]
+  },
+  {
+   "shot": "office_in",
+   "p": {
+    "mode": "late",
+    "tilt": 17
+   },
+   "min": 2.6,
+   "line": "So you walk in at nine twenty.",
+   "caption": "so you walk in at nine twenty.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "RIGHT NOW",
+     "big": "9:20 AM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170,
+     "accent": "red"
+    },
+    {
+     "type": "stamp",
+     "text": "LATE",
+     "color": "red",
+     "at": 0.9,
+     "x": 760,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "dur": 1.8,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "office_board",
+   "p": {
+    "mode": "win"
+   },
+   "min": 2.0,
+   "line": "And somebody wins the bet.",
+   "caption": "and somebody wins the bet.",
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.2,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "office_in",
+   "p": {
+    "mode": "sit"
+   },
+   "line": "Your alarm was never too quiet.",
+   "caption": "your alarm was never too quiet."
+  },
+  {
+   "shot": "office_in",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 1.8,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "grid",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen"
+   },
+   "ring": true,
+   "line": "It rings until you find the right cup.",
+   "caption": "it rings until you find the right cup.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "cups",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 1,
+     "to": 10,
+     "total": 10
+    }
+   ]
+  },
+  {
+   "shot": "squats",
+   "min": 2.0,
+   "line": "Or until you finish your squats.",
+   "caption": "or until you finish your squats.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "squats",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 7,
+     "to": 12,
+     "total": 12
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_scan",
+   "ring": true,
+   "min": 2.0,
+   "line": "Or you go find the cereal box.",
+   "caption": "or you go find the cereal box.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "house_hunt",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 0,
+     "to": 10,
+     "total": 10
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.5,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "office_in",
+   "p": {
+    "mode": "early"
+   },
+   "min": 2.2,
+   "line": "So you're in before everyone else.",
+   "caption": "so you're in *before* everyone else.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "RIGHT NOW",
+     "big": "8:45 AM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170,
+     "accent": "green"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.1,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "office_board",
+   "p": {
+    "mode": "check"
+   },
+   "min": 2.2,
+   "line": "Your coworkers check the board twice.",
+   "caption": "your coworkers check the board twice.",
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0.3,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "office_in",
+   "p": {
+    "mode": "early",
+    "view": "close"
+   },
+   "min": 2.8,
+   "line": "Now nobody bets on you being late.",
+   "caption": "now *nobody* bets\non you being late."
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "sunny apartment / cap hair",
+  "room": "sunny apartment",
+  "skin": "#a5673f",
+  "skinD": "#7a4a2c",
+  "cheek": "#c0603f",
+  "hair": "#15100e",
+  "hairStyle": "cap",
+  "glasses": false,
+  "beard": true,
+  "freckles": false,
+  "top": "#7fe0b4",
+  "top2": "#5cc49a",
+  "pants": "#5a5d6a",
+  "shoe": "#5a8af0",
+  "sole": "#f2f0ea",
+  "beardColor": "#15100e",
+  "pack": "#f06a39",
+  "capColor": "#e8b23a",
+  "wall": "#fbe6b0",
+  "wallTex": "plain",
+  "floorKind": "tile",
+  "floor": [
+   "#e8d8c0",
+   "#dccab0"
+  ],
+  "floorLine": "#c0ac90",
+  "quilt": [
+   "#f2a03a",
+   "#ffffff",
+   "#5a8af0",
+   "#ffffff"
+  ],
+  "rug": "#5a8af0",
+  "rugTrim": "#fbe6b0",
+  "curtain": "#f2a03a",
+  "poster": "#5a8af0",
+  "wood": "#d8b080",
+  "frame": "#ffffff",
+  "sheet": "#ffffff",
+  "plant": true,
+  "lights": false,
+  "art": "#5a8af0",
+  "tall": 0.9,
+  "wide": 1.24,
+  "headS": 0.9,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "headphones"
+ },
+ "voice_dir": "vo"
+}

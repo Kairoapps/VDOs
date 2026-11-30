@@ -315,7 +315,7 @@ function setClock(s) { M.clockFace.map = clockFor(PARAM.clock || s); }
 function resetProps() {
   for (const m of [...ringsR, ...ringsO, ...zs, bang, ...drops]) m.visible = false;
   phone.position.set(-2.0, 0.565, -1.22); phone.rotation.set(0, 0.3, 0); phoneScr.material = M.screen; M.screen.color.set(0x333333); phoneGlow.intensity = 0;
-  handPhone.visible = false; pack.visible = false; pal.visible = false; mate.e.visible = false; mugH.visible = false; boxH.visible = false; buddy.e.visible = false; bZ.forEach((m) => { m.visible = false; }); apron.visible = false; dog.visible = false; leash.visible = false; quilt.position.set(0.33, 0.66, 0); quilt.rotation.set(0, 0, 0); quilt.scale.set(1, 1, 1); quilt.visible = true;
+  handPhone.visible = false; pack.visible = false; pal.visible = false; deskLamp.intensity = 0; examPaper.visible = false; papers.forEach((p) => { p.visible = false; }); classmates.forEach((c) => { c.hd.rotation.x = 0; }); [cwA, cwB, cwC].forEach((f) => { f.e.visible = false; }); mate.e.visible = false; mugH.visible = false; boxH.visible = false; buddy.e.visible = false; bZ.forEach((m) => { m.visible = false; }); apron.visible = false; dog.visible = false; leash.visible = false; quilt.position.set(0.33, 0.66, 0); quilt.rotation.set(0, 0, 0); quilt.scale.set(1, 1, 1); quilt.visible = true;
 }
 const LIE = { x: -1.55, y: 0.66, z: -2.2, yaw: 90, pitch: -90, shadow: false };
 const SIT = { x: -1.75, y: 0.7, z: -2.2, yaw: 90, shadow: false, lL: [-90, 0, 0], lR: [-90, 0, 0] };
@@ -1002,10 +1002,111 @@ S.stair_climb = (u, d, k, t) => {    // PLACE: the stairwell. Stair Climb challe
   handPhone.visible = true; rings(ringsO, new THREE.Vector3(x + 0.3, STAND_Y + y + 0.55, SZ - 0.1), t, 2.2, 0.08, 0.3, false);
   cam([SX + 0.3, 1.7, SZ + 4.3], [SX + 0.0, 1.6, SZ - 0.4], [SX + 0.5, 1.9, SZ + 4.0], [SX + 0.3, 1.85, SZ - 0.4], k, 48);
 };
+// ---------------------------------------------------------------- 2026-11-30 (first video): the exam you slept through. A library desk at night, and exam day in the classroom
+const LX = -80, LZ = 0, library = grp(scene, LX, 0, LZ), deskLamp = new THREE.PointLight(0xffc27a, 0, 0, 2); scene.add(deskLamp);
+{ const g = library, wallM = lam({ map: flatTex(0x4a5488) }), woodM = lam({ map: T.wood, color: 0xb08a60 }), dark = lam({ color: 0x2a2a34 }), paper = lam({ color: 0xf6f2e6 }), trim = lam({ color: 0xe8e2d4 });
+  plane(g, 9, 8, lam({ map: flatTex(0x5a4638, 0x47362a) }), 0, 0, 0, -Math.PI / 2, 0, 5, 4, 8, 8);
+  plane(g, 9, 3.4, wallM, 0, 1.7, -2.6, 0, 0, 4, 2, 8, 4); plane(g, 8, 3.4, wallM, -3.6, 1.7, 0, 0, Math.PI / 2, 4, 2, 8, 4); plane(g, 8, 3.4, wallM, 3.6, 1.7, 0, 0, -Math.PI / 2, 4, 2, 8, 4);
+  const bk = [0xe8556a, 0x5a8af0, 0xf2d24a, 0x3a9a6a, 0xb07ae8, 0xf2a03a, 0xf4f0e6];
+  for (const sx of [-1.75, 1.75]) { box(g, 1.5, 2.5, 0.34, woodM, sx, 1.25, -2.4);
+    for (let r = 0; r < 4; r++) { box(g, 1.36, 0.46, 0.05, dark, sx, 0.42 + r * 0.58, -2.215); for (let b = 0; b < 8; b++) box(g, 0.13, 0.3 + ((b * 5 + r * 3) % 4) * 0.035, 0.2, lam({ color: bk[(b * 3 + r * 2 + (sx > 0 ? 1 : 0)) % 7] }), sx - 0.56 + b * 0.16, 0.36 + r * 0.58, -2.2); } }
+  box(g, 1.3, 1.5, 0.06, trim, 0, 1.95, -2.57); box(g, 1.14, 1.34, 0.06, basic({ color: 0x131a3a }), 0, 1.95, -2.55); box(g, 0.05, 1.34, 0.07, trim, 0, 1.95, -2.53); box(g, 1.14, 0.05, 0.07, trim, 0, 1.95, -2.53);
+  box(g, 0.2, 0.2, 0.02, basic({ color: 0xfff2c8 }), 0.3, 2.3, -2.52);
+  box(g, 2.0, 0.07, 0.9, woodM, 0, 0.74, 0); for (const [x, z] of [[-0.92, -0.38], [0.92, -0.38], [-0.92, 0.38], [0.92, 0.38]]) box(g, 0.07, 0.72, 0.07, dark, x, 0.36, z);
+  box(g, 0.46, 0.05, 0.46, dark, 0, 0.45, -0.74); box(g, 0.46, 0.55, 0.05, dark, 0, 0.74, -0.98);
+  box(g, 0.2, 0.03, 0.2, dark, -0.74, 0.79, -0.1); box(g, 0.04, 0.5, 0.04, dark, -0.74, 1.03, -0.1); box(g, 0.3, 0.04, 0.04, dark, -0.62, 1.28, -0.1); box(g, 0.26, 0.14, 0.22, basic({ color: 0xffd9a0 }), -0.49, 1.22, -0.1);
+  [[0.34, 0xe8556a], [0.3, 0x5a8af0], [0.32, 0xf2d24a], [0.28, 0x3a9a6a]].forEach(([w, c], i) => box(g, w, 0.07, 0.24, lam({ color: c }), 0.7 + 0.02 * (i % 2), 0.81 + i * 0.075, -0.14, 0, 0.2 * (i % 2 ? 1 : -1), 0));
+  box(g, 0.3, 0.025, 0.4, paper, -0.16, 0.79, -0.02, 0, 0, 0.06); box(g, 0.3, 0.025, 0.4, paper, 0.16, 0.79, -0.02, 0, 0, -0.06);
+  box(g, 0.12, 0.13, 0.12, lam({ color: 0xf6f2ea }), -0.44, 0.84, 0.24);
+}
+const libPhone = grp(library, 0.5, 0.785, 0.24), libScrM = basic({ color: 0x333333 }); box(libPhone, 0.11, 0.015, 0.2, M.phone, 0, 0, 0); plane(libPhone, 0.095, 0.18, libScrM, 0, 0.009, 0, -Math.PI / 2); libPhone.rotation.y = -0.3;
+const SEAT = { lL: [-90, 0, 90], lR: [-90, 0, 90], shadow: false };
+S.library_study = (u, d, k, t) => {  // PLACE: a library desk at night (lamp, books, shelves). p.mode 'study' (default): head down, writing; 'crash': asleep face down on the book, phone lit beside you; 'talk': sits up, talks to the camera; 'phone': holds the phone up. p.view 'close'
+  mood('night', 0); setSky(0x0c1024);
+  const m = PARAM.mode || 'study', X = LX, Z = LZ - 0.8, wr = Math.sin(u * 16), nod = Math.sin(u * 2.2), g2 = Math.sin(u * 4.6);
+  deskLamp.position.set(LX - 0.35, 1.5, LZ + 0.45); deskLamp.intensity = 7;
+  libPhone.visible = m !== 'phone'; libScrM.color.set(m === 'crash' ? 0xffffff : 0x333333);
+  if (m === 'crash') { pose({ x: X, y: 0.58, z: Z, face: 'sleep', torso: [58 + 1.5 * nod, 0, 0], head: [-34, 0, 26], aL: [-96, -22, -14], aR: [-96, 22, -14], ...SEAT }); zzz(new THREE.Vector3(LX - 0.3, 1.3, LZ - 0.3), t); rings(ringsO, new THREE.Vector3(LX + 0.5, 0.82, LZ + 0.24), t, 2.2, 0.08, 0.34); }
+  else if (m === 'talk') pose({ x: X, y: 0.58, z: Z, face: blinkAt(u, 'neutral', [0.8, 2.2]), torso: [3, 0, 0], head: [-4, 4 * g2, 2 * g2], aL: [-56 + 8 * g2, -26, -72], aR: [-56 - 8 * g2, 26, -72], ...SEAT });
+  else if (m === 'phone') { pose({ x: X, y: 0.58, z: Z, face: blinkAt(u, 'happy', [0.9, 2.4]), torso: [2, 0, 0], head: [-4, 5 * g2, 0], aR: [-76 + 3 * g2, 4, -78], aL: [-60, -10, -58], ...SEAT }); handPhone.visible = true; }
+  else pose({ x: X, y: 0.58, z: Z, face: blinkAt(u, 'determined', [1.0, 2.4]), torso: [16, 0, 0], head: [20 + 2 * nod, -6, 0], aL: [-62, -10, -56], aR: [-64 + 2 * wr, 12 + 3 * wr, -62], ...SEAT });
+  if (PARAM.view === 'close') cam([LX + 0.6, 1.3, LZ + 1.5], [LX, 1.1, LZ - 0.6], [LX + 0.5, 1.28, LZ + 1.3], [LX, 1.1, LZ - 0.6], k, 42);
+  else cam([LX + 1.0, 1.5, LZ + 2.9], [LX, 1.02, LZ - 0.4], [LX + 0.8, 1.45, LZ + 2.6], [LX, 1.02, LZ - 0.4], k, 46);
+};
+const examPaper = grp(classroom, 0, 0.778, -0.2), paperM = lam({ color: 0xfbf8ee }); box(examPaper, 0.34, 0.012, 0.44, paperM, 0, 0, 0); box(examPaper, 0.03, 0.025, 0.2, lam({ color: 0xf2c14e }), 0.27, 0.008, 0.02, 0, 0.5, 0); examPaper.visible = false;
+const papers = classmates.map((c) => { const p = box(classroom, 0.3, 0.012, 0.4, paperM, c.x, 0.778, c.z + 0.56); p.visible = false; return p; });
+S.exam_seat = (u, d, k, t) => {      // the classroom on exam day: every classmate head down, writing. p.mode 'empty' (default): your desk, front and centre, is empty; 'there': you sit there writing; 'done': you look up at the camera, calm. p.view 'close'
+  mood('day', 0); setSky(0xd8d0c0);
+  const m = PARAM.mode || 'empty', wr = Math.sin(u * 15), g2 = Math.sin(u * 2.4), close = PARAM.view === 'close';
+  classmates.forEach((c, i) => { c.e.visible = true; c.hd.rotation.set(0.5 + 0.07 * Math.sin(u * 3 + i * 1.7), 0.14 * Math.sin(u * 1.3 + i * 2.1), 0); }); papers.forEach((p) => { p.visible = true; }); examPaper.visible = true;
+  if (m === 'empty') pose({ x: 0, y: -5, z: 0, shadow: false });
+  else if (m === 'there') pose({ x: CX, y: 0.58, z: -0.8, face: blinkAt(u, 'determined', [1.1, 2.7]), torso: [close ? 8 : 14, 0, 0], head: [close ? 8 : 20, -4, 0], aL: [-62, -10, -56], aR: [-64 + 2 * wr, 12 + 3 * wr, -62], ...SEAT });
+  else pose({ x: CX, y: 0.58, z: -0.8, face: blinkAt(u, 'happy', [0.9, 2.6]), torso: [4, 0, 0], head: [-4, 6 + 3 * g2, 2 * g2], aL: [-62, -10, -58], aR: [-62, 10, -58], ...SEAT });
+  if (close && m === 'empty') cam([CX + 0.9, 1.45, 1.3], [CX, 0.72, -0.55], [CX + 0.7, 1.35, 1.05], [CX, 0.72, -0.55], k, 44);
+  else if (close) cam([CX + 0.7, 1.25, 1.25], [CX, 1.05, -0.7], [CX + 0.6, 1.23, 1.05], [CX, 1.06, -0.7], k, 42);
+  else cam([CX + 1.5, 1.8, 2.5], [CX, 0.85, -1.1], [CX + 1.25, 1.7, 2.2], [CX, 0.85, -1.1], k, 50);
+};
+// ---------------------------------------------------------------- 2026-11-30 (second video): the office that bets on how late you'll be
+const OX = 80, OZ = 0, office = grp(scene, OX, 0, OZ);
+const boardTex = (on) => { const cv = document.createElement('canvas'); cv.width = 320; cv.height = 256; const g = cv.getContext('2d'); g.fillStyle = '#fbfaf5'; g.fillRect(0, 0, 320, 256);
+  g.fillStyle = '#1e2430'; g.font = 'bold 29px Arial, Helvetica, sans-serif'; g.textAlign = 'center'; g.fillText('HOW LATE TODAY?', 160, 40); g.fillRect(24, 54, 272, 4); g.textAlign = 'left'; g.font = 'bold 34px Arial, Helvetica, sans-serif'; g.lineCap = 'round';
+  [['9:10', 2], ['9:20', 4], ['9:30', 3], ['ON TIME', on ? 1 : 0]].forEach(([lab, n], i) => { const y = 100 + i * 46, hot = on && i === 3; g.fillStyle = hot ? '#1f9a55' : (on ? '#9a9fa8' : '#1e2430'); g.fillText(lab, 28, y);
+    g.strokeStyle = hot ? '#1f9a55' : (on ? '#d8b0a8' : '#d8452e'); g.lineWidth = 5; for (let j = 0; j < n; j++) { g.beginPath(); g.moveTo(206 + j * 22, y - 28); g.lineTo(202 + j * 22, y); g.stroke(); } });
+  if (on) { g.strokeStyle = '#1f9a55'; g.lineWidth = 5; g.beginPath(); g.ellipse(160, 226, 148, 25, 0, 0, TAU); g.stroke(); }
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t; };
+const boardBet = boardTex(false), boardOn = boardTex(true), obMat = basic({ map: boardBet }), BDX = 1.6, BDY = 2.42, ODX = -0.3;
+{ const g = office, wallM = lam({ map: flatTex(0xe9e6de) }), deskM = lam({ color: 0xf2efe8 }), dark = lam({ color: 0x2c2f38 }), steel = lam({ color: 0xb8bcc4 }), acc = lam({ color: LOOK.poster });
+  plane(g, 10, 9, lam({ map: flatTex(0x6a7488, 0x5a6478) }), 0, 0, 0, -Math.PI / 2, 0, 5, 5, 8, 8);
+  plane(g, 10, 3.4, wallM, 0, 1.7, -3, 0, 0, 4, 2, 8, 4); plane(g, 9, 3.4, wallM, -4.2, 1.7, 0, 0, Math.PI / 2, 4, 2, 8, 4); plane(g, 9, 3.4, wallM, 4.2, 1.7, 0, 0, -Math.PI / 2, 4, 2, 8, 4);
+  box(g, 10, 0.4, 0.05, acc, 0, 0.2, -2.97);
+  box(g, 3.0, 1.5, 0.04, lam({ color: 0xbfe2f4 }), -2.2, 1.85, -2.97); for (const x of [-3.7, -2.2, -0.7]) box(g, 0.07, 1.5, 0.07, steel, x, 1.85, -2.95); for (const y of [1.1, 2.6]) box(g, 3.07, 0.07, 0.07, steel, -2.2, y, -2.95);
+  box(g, 1.32, 1.22, 0.05, steel, BDX, BDY, -2.96); plane(g, 1.2, 1.1, obMat, BDX, BDY, -2.925); box(g, 0.9, 0.04, 0.1, steel, BDX, BDY - 0.63, -2.9); box(g, 0.14, 0.04, 0.05, lam({ color: 0xd8452e }), BDX - 0.2, BDY - 0.6, -2.88);
+  box(g, 0.5, 0.5, 0.05, lam({ color: 0xffffff }), 3.3, 2.6, -2.96); box(g, 0.04, 0.2, 0.06, dark, 3.3, 2.67, -2.94); box(g, 0.16, 0.04, 0.06, dark, 3.37, 2.6, -2.94);
+  for (const [x, z] of [[ODX, 0], [-1.6, -1.5]]) { box(g, 1.5, 0.06, 0.75, deskM, x, 0.74, z); box(g, 1.5, 0.66, 0.04, deskM, x, 0.4, z + 0.34); for (const sx of [-0.72, 0.72]) box(g, 0.05, 0.72, 0.7, deskM, x + sx, 0.36, z);
+    box(g, 0.5, 0.34, 0.04, dark, x - 0.46, 1.1, z - 0.14, 0, 0.3, 0); box(g, 0.06, 0.18, 0.06, dark, x - 0.46, 0.86, z - 0.16); box(g, 0.36, 0.02, 0.13, dark, x + 0.02, 0.78, z + 0.12);
+    box(g, 0.48, 0.06, 0.46, acc, x, 0.45, z - 0.72); box(g, 0.48, 0.6, 0.06, acc, x, 0.8, z - 0.95); box(g, 0.06, 0.42, 0.06, dark, x, 0.22, z - 0.72); }
+  box(g, 0.3, 0.3, 0.3, lam({ color: 0xf4efe6 }), 3.5, 0.15, -2.4); for (const [dx, y, r] of [[0, 0.75, 0.34], [0, 1.15, 0.26]]) { const c = new THREE.Mesh(new THREE.ConeGeometry(r, 0.7, 5), lam({ color: 0x3f9a5a })); c.position.set(3.5 + dx, y, -2.4); g.add(c); }
+  box(g, 0.05, 2.1, 1.0, lam({ map: T.wood, color: 0xd0b090 }), 4.17, 1.05, 1.3); box(g, 0.08, 0.08, 0.08, lam({ color: 0xe8c040 }), 4.12, 1.0, 0.95);
+  for (const x of [-2.4, 0.8]) box(g, 1.3, 0.06, 0.22, basic({ color: 0xfff4d8 }), x, 3.1, -0.8);
+}
+const cwA = mkExtra(office, { skin: 0xc68a5e, top: 0x3a9a6a, pants: 0x2e3a5a, hair: 0x15100e, long: true }), cwB = mkExtra(office, { skin: 0xf1c6a6, top: 0xe8556a, pants: 0x3a3e48, hair: 0xa8442a }), cwC = mkExtra(office, { skin: 0x5a3520, top: 0xf2d24a, pants: 0x4a4a6a, hair: 0x15100e });
+box(cwB.aR.b, 0.04, 0.16, 0.04, lam({ color: 0xd8452e }), 0, -0.4, 0.02); [cwA, cwB, cwC].forEach((f) => { f.e.visible = false; });
+const cwLook = (f, hx, hz, o = {}) => { const yw = Math.atan2(hx - f.e.position.x, hz - f.e.position.z) - f.e.rotation.y, w = Math.atan2(Math.sin(yw), Math.cos(yw)); xPose(f, Object.assign({ head: [o.pitch || 0, clamp(w / D, -80, 80), 0] }, o)); };
+const cwAtBoard = (u, m) => {        // the two coworkers flanking the whiteboard
+  const tp = Math.sin(u * 9), nod = Math.sin(u * 2.6);
+  cwB.e.position.set(BDX - 0.52, 0, -2.3); cwB.e.rotation.set(0, 24 * D, 0); cwC.e.position.set(BDX + 0.52, 0, -2.25); cwC.e.rotation.set(0, -24 * D, 0);
+  if (m === 'win') { xPose(cwB, { face: 'dead', head: [10, 16 * Math.sin(u * 6), 0], aL: [0, -6, 0], aR: [0, 6, 0] }); cwC.e.position.y = 0.06 * Math.abs(Math.sin(u * 8)); xPose(cwC, { face: 'happy', head: [-8, 0, 0], aL: [-165, -14 - 8 * tp, -20], aR: [-165, 14 + 8 * tp, -20] }); }
+  else if (m === 'check') { xPose(cwB, { face: 'dead', head: [-16, 58, 0], aL: [0, -6, 0], aR: [-150, 10, -128 + 8 * tp] }); xPose(cwC, { face: 'dead', head: [-16, -58, 6 * nod], aL: [-30, 30, -100], aR: [-30, -30, -100] }); }
+  else if (m === 'turn') { xPose(cwB, { face: 'happy', aL: [0, -6, 0], aR: [0, 6, 0] }); xPose(cwC, { face: 'happy', aL: [-30, 30, -100], aR: [-30, -30, -100] }); }
+  else { xPose(cwB, { face: 'happy', head: [-10, 40, 0], aL: [0, -6, 0], aR: [-10, 118 + 5 * tp, -10] }); xPose(cwC, { face: 'happy', head: [-8, -34 + 6 * nod, 0], aL: [-30, 30, -100], aR: [-30, -30, -100] }); }
+};
+S.office_board = (u, d, k, t) => {   // PLACE: an office. Close on the whiteboard where your coworkers keep the "how late today?" tally. p.mode 'bet' (default): one adds a tally, the other grins; 'win': one cheers, one shakes their head; 'check': both stare at the board, where ON TIME is circled
+  mood('day', 0); setSky(0xdfe6ee); pose({ x: 0, y: -5, z: 0, shadow: false });
+  const m = PARAM.mode || 'bet'; obMat.map = m === 'check' ? boardOn : boardBet; cwC.e.position.y = 0; cwAtBoard(u, m);
+  cam([OX + BDX - 0.25, 1.7, OZ + 1.5], [OX + BDX, 2.1, OZ - 2.9], [OX + BDX - 0.15, 1.7, OZ + 1.2], [OX + BDX, 2.1, OZ - 2.9], k, 45);
+};
+S.office_in = (u, d, k, t) => {      // the office, your desk in front. p.mode 'empty' (default): your chair is empty, the coworker at the next desk looks at it; 'late': you sneak in from the door and every head turns; 'sit': slumped at your desk; 'phone': at your desk, phone held up, talking to the camera; 'early': at your desk with a coffee before anyone else is in. p.view 'close'
+  mood('day', 0); setSky(0xdfe6ee);
+  const m = PARAM.mode || 'empty', early = m === 'early', close = PARAM.view === 'close', g2 = Math.sin(u * 3.1), nod = Math.sin(u * 2.2), X = OX + ODX, Z = OZ - 0.68;
+  obMat.map = early && close ? boardOn : boardBet; cwC.e.position.y = 0;
+  cwA.e.position.set(-1.6, -0.3, -2.24); cwA.e.rotation.set(0, 14 * D, 0);
+  let hx = ODX, hz = -0.68;
+  if (m === 'late') { const st = Math.sin(u * 7), x = lerp(2.7, 0.7, sm(0, d, u)); hx = x; hz = 1.1; pack.visible = true;
+    pose({ x: OX + x, y: STAND_Y - 0.06 + 0.03 * Math.abs(st), z: OZ + 1.1, yaw: -78, face: u > 0.5 ? 'shock' : 'groggy', torso: [14, 0, 3 * st], head: [-10, 40, 0], aL: [-30, -30, -100], aR: [-30, 30, -100], lL: [-40 * Math.max(0, st), 0, 60 * Math.max(0, st)], lR: [-40 * Math.max(0, -st), 0, 60 * Math.max(0, -st)], sq: 0.05 }); }
+  else if (m === 'sit') pose({ x: X, y: 0.58, z: Z, face: blinkAt(u, 'groggy', [1.2]), torso: [20 + 1.5 * nod, 0, 0], head: [8, 0, 8], aL: [-80, -16, -30], aR: [-150, 10, -128], ...SEAT });
+  else if (m === 'phone') { pose({ x: X, y: 0.58, z: Z, face: blinkAt(u, 'happy', [0.9, 2.4]), torso: [2, 0, 0], head: [-4, 5 * g2, 0], aR: [-76 + 3 * g2, 4, -78], aL: [-60, -10, -58], ...SEAT }); handPhone.visible = true; }
+  else if (early) { pose({ x: X, y: 0.58, z: Z, face: blinkAt(u, 'happy', [0.9, 2.6]), torso: [2, 0, 0], head: [-4, 5 + 3 * g2, 2 * g2], aL: [-64, -8, -92 - 4 * g2], aR: [-62, 10, -58], ...SEAT }); mugH.visible = true; }
+  else pose({ x: 0, y: -5, z: 0, shadow: false });
+  if (!early) { cwLook(cwA, hx, hz, { face: m === 'late' ? 'happy' : 'dead', pitch: m === 'empty' ? 6 + 6 * Math.sin(u * 2.4) : 0, aL: [-50, -8, -70], aR: [-50, 8, -70] }); cwAtBoard(u, m === 'late' ? 'turn' : 'bet'); if (m === 'late') { cwLook(cwB, hx, hz, { face: 'happy', aL: [0, -6, 0], aR: [-150, 10, -128] }); cwLook(cwC, hx, hz, { face: 'happy', aL: [-30, 30, -100], aR: [-30, -30, -100] }); } }
+  else if (close) { cwLook(cwA, ODX, -0.68, { face: 'dead', aL: [-50, -8, -70], aR: [-50, 8, -70] }); }
+  if (m === 'late') cam([OX + 1.5, 1.6, OZ + 4.9], [OX + 1.5, 1.05, OZ - 0.6], [OX + 1.4, 1.55, OZ + 4.5], [OX + 1.4, 1.05, OZ - 0.6], k, 54);
+  else if (close) cam([OX + 0.45, 1.3, OZ + 1.25], [X, 1.1, Z], [OX + 0.35, 1.28, OZ + 1.05], [X, 1.11, Z], k, 42);
+  else cam([OX + 0.9, 1.5, OZ + 3.1], [OX - 0.5, 1.0, OZ - 0.6], [OX + 0.7, 1.45, OZ + 2.8], [OX - 0.5, 1.0, OZ - 0.6], k, 48);
+};
 // story-friendly names for the shots (specs use these)
 const ALIAS = { asleep_smoke_alarm: 's01', bolt_upright: 's02', smoke_alarm_swat: 's03', phone_buzz_asleep: 's04', snooze_slaps: 's05', late_sprint: 's06', set_alarm_in_bed: 's07',
   pushups: 's08', walk_steps: 's09', stretch_win: 's10', floor_ping: 's11', thinking: 's12a', shake_phone: 's12b', out_the_door: 's14', store_art: 'ways' };
-const TILTS = { s05: 5, s06: 11, s07: 12, s08: 10, s09: 13, s10: 14, s11: 12, s12a: 15, s12b: 13, s14: 14, squats: 12, talk: 15, facepalm: 15, alarm_slapped: 8, alarm_talk: -2, alarm_thrown: 8, alarm_held: 6, bus_stop: 12, class_late: 10, class_desk: 4, across_room_go: 10, back_to_bed: 8, cafe_late: 10, cafe_work: -1, cafe_talk: 15, dog_wake: 10, dog_up: 10, dog_door: 10, dog_walk: 12, dog_end: 2, roommate_wake: 9, kitchen_mate: 9, kitchen_you: 15, kitchen_walk: 13, neighbor: 6, building: 0, gym_wait: 10, gym_alone: 8, gym_both: 8, gym_talk: 15, nightstand_ring: 10, phone_tap: 15, kitchen_scan: 15, hands_67: 13, stair_climb: 12 };
+const TILTS = { s05: 5, s06: 11, s07: 12, s08: 10, s09: 13, s10: 14, s11: 12, s12a: 15, s12b: 13, s14: 14, squats: 12, talk: 15, facepalm: 15, alarm_slapped: 8, alarm_talk: -2, alarm_thrown: 8, alarm_held: 6, bus_stop: 12, class_late: 10, class_desk: 4, across_room_go: 10, back_to_bed: 8, cafe_late: 10, cafe_work: -1, cafe_talk: 15, dog_wake: 10, dog_up: 10, dog_door: 10, dog_walk: 12, dog_end: 2, roommate_wake: 9, kitchen_mate: 9, kitchen_you: 15, kitchen_walk: 13, neighbor: 6, building: 0, gym_wait: 10, gym_alone: 8, gym_both: 8, gym_talk: 15, nightstand_ring: 10, phone_tap: 15, kitchen_scan: 15, hands_67: 13, stair_climb: 12, library_study: 9, exam_seat: 7, office_board: 0, office_in: 9 };
 window.renderAt = (t) => {
   const sh = SPEC.shots.find((s) => t >= s.t0 && t < s.t1) || SPEC.shots[SPEC.shots.length - 1];
   resetProps();
