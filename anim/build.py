@@ -794,6 +794,10 @@ def build_audio(path, beats, total, cta0, voice):
         s, t0, t1 = b["shot"], b["t0"], b["t1"]
         if s == "across_room_go":      # rings until he taps it at 78% of the shot
             ring_span(t0, t0 + 0.78 * (t1 - t0)); sfx("pop", t0 + 0.78 * (t1 - t0))
+        if s == "first_ring":          # rings until you tap it off at 1.0 s (2026-12-01)
+            ring_span(t0, min(t1, t0 + 1.0)); sfx("pop", t0 + 1.0)
+        if s == "sofa_nap" and (b.get("p") or {}).get("mode") == "tap":      # rings on the coffee table until the hand lands at 0.7 s
+            ring_span(t0, t0 + 0.7)
         if s == "back_to_bed":
             sfx("flop", t0 + 0.62 * (t1 - t0))
         if s in SMOKE:

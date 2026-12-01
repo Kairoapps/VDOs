@@ -1,0 +1,118 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261201-002_v1",
+   "scheduled_at": "2026-12-01T11:00:00-05:00",
+   "time_slot": "11:00",
+   "hashtag_set": "snooze-relatable",
+   "post_caption_style": "question",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b0e5bffcf30ce2bf0431f81",
+     "caption": "Download the Unsnooze app\nyour twenty minute nap has never taken twenty minutes 🛋️😴\nwhat's the longest a \"quick nap\" has ever taken you?\n\n#snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b0e5c0048bc0a8b6ee2a634",
+     "caption": "Download the Unsnooze app\nwhat's the longest your \"twenty minute nap\" has ever lasted? 🛋️😴 #snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b0e5c01cf30ce2bf04320d8",
+     "caption": "Download the Unsnooze app\nwhat did your last \"quick nap\" make you miss? 🛋️🌙\n#snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b0e5c0110c83b182a94bf38",
+     "caption": "Download the Unsnooze app\nyour twenty minute nap has never taken twenty minutes 🛋️😴\nwhat's the longest a \"quick nap\" has ever taken you?\n\n#snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261201-001_v1",
+   "scheduled_at": "2026-12-01T17:00:00-05:00",
+   "time_slot": "17:00",
+   "hashtag_set": "snooze-relatable",
+   "post_caption_style": "question",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b0e5c0d0da1630b29c80ef2",
+     "caption": "Download the Unsnooze app\nyou've never overslept for a flight ✈️⏰\nso why is a regular tuesday so much harder to wake up for?\n\n#snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b0e5c0ecf30ce2bf0432478",
+     "caption": "Download the Unsnooze app\nwhy can you wake up at 4am for a flight but not at 7 for work? ✈️⏰ #snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b0e5c0ed9c179bf3557ad46",
+     "caption": "Download the Unsnooze app\nwhat's the one thing you always wake up on time for? ✈️🧳\n#snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b0e5c0f0da1630b29c80f41",
+     "caption": "Download the Unsnooze app\nyou've never overslept for a flight ✈️⏰\nso why is a regular tuesday so much harder to wake up for?\n\n#snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "R20261125-004__v2",
+   "scheduled_at": "2026-12-01T20:30:00-05:00",
+   "time_slot": "20:30",
+   "hashtag_set": "unsnooze-clock",
+   "post_caption_style": "question",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b0e5c1a0da1630b29c811b8",
+     "caption": "Download the Unsnooze app\nmy alarm made me shake my phone 53 times like a soda bottle 🥤\nhow many shakes would it take to actually wake you up?\n\n#unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b0e5c1b0da1630b29c811ea",
+     "caption": "Download the Unsnooze app\nhow many shakes would it take to actually wake you up? 🥤 #unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b0e5c1bea667602cb8e5c14",
+     "caption": "Download the Unsnooze app\ncould you shake your phone 53 times before you're even awake? 🥤\n#unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b0e5c1c48bc0a8b6ee2afc7",
+     "caption": "Download the Unsnooze app\nmy alarm made me shake my phone 53 times like a soda bottle 🥤\nhow many shakes would it take to actually wake you up?\n\n#unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

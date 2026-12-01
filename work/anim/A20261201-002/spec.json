@@ -1,0 +1,386 @@
+{
+ "id": "A20261201-002",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "twenty-minute-nap-takes-three-hours",
+ "title": "why does your twenty minute nap take three hours?",
+ "summary": "Your twenty minute nap takes three hours: at six you set a timer, tap it off without looking, and wake up at nine in the dark while your friends order dinner next to your empty chair. Unsnooze rings until you tap the pattern back, shake it hard or solve the math, so at six twenty you're on your feet and you make it to dinner: now your twenty minute nap takes twenty minutes.",
+ "beats": [
+  {
+   "shot": "sofa_nap",
+   "min": 3.2,
+   "cap_pos": "top",
+   "line": "Why does your twenty minute nap take three hours?",
+   "caption": "why does your\n*twenty minute* nap\ntake three hours?",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "3 HOURS LATER",
+     "color": "red",
+     "at": 0.3,
+     "x": 560,
+     "y": 900
+    }
+   ]
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "set"
+   },
+   "min": 2.2,
+   "line": "At six, you set a timer and close your eyes.",
+   "caption": "at six, you set a timer\nand close your eyes.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "TIMER",
+     "big": "20:00",
+     "at": 0.05,
+     "x": 260,
+     "y": 170
+    }
+   ]
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "tap"
+   },
+   "min": 2.4,
+   "line": "It rings, and you tap it off without looking.",
+   "caption": "it rings, and you tap it off\nwithout looking.",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "OFF",
+     "color": "red",
+     "at": 0.7,
+     "x": 700,
+     "y": 380
+    }
+   ]
+  },
+  {
+   "shot": "dinner",
+   "min": 2.4,
+   "line": "Your friends are at dinner, next to your empty chair.",
+   "caption": "your friends are at dinner,\nnext to your *empty* chair.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "RIGHT NOW",
+     "big": "8:00 PM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.1,
+     "dur": 2.0,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "dinner",
+   "p": {
+    "mode": "text"
+   },
+   "min": 2.6,
+   "line": "They text you, then they order without you.",
+   "caption": "they text you, then they\norder without you.",
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "dinner",
+     "text": "are you close??",
+     "side": "left",
+     "at": 0.2,
+     "x": 400,
+     "y": 210
+    },
+    {
+     "type": "bubble",
+     "from": "dinner",
+     "text": "ok. we're ordering",
+     "side": "left",
+     "at": 1.1,
+     "x": 470,
+     "y": 390
+    }
+   ]
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "wake"
+   },
+   "min": 2.2,
+   "line": "You wake up at nine, in the dark.",
+   "caption": "you wake up at nine,\nin the *dark.*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "RIGHT NOW",
+     "big": "9:07 PM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170,
+     "accent": "red"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 0.5,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "late",
+    "view": "close"
+   },
+   "min": 2.2,
+   "line": "And tonight, you'll be up until three.",
+   "caption": "and tonight, you'll be up\nuntil three.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "STILL UP",
+     "big": "3:00 AM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170,
+     "accent": "red"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.1,
+     "dur": 2.0,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "late"
+   },
+   "min": 2.0,
+   "line": "Your timer is just too easy to turn off.",
+   "caption": "your timer is just\n*too easy* to turn off."
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "phone",
+    "tilt": 11
+   },
+   "lift": true,
+   "min": 1.8,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "grid",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen"
+   },
+   "ring": true,
+   "min": 2.0,
+   "line": "It rings until you tap the pattern back,",
+   "caption": "it rings until you tap\nthe pattern back,",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "tap_pattern",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 1,
+     "to": 6,
+     "total": 6
+    }
+   ]
+  },
+  {
+   "shot": "shake_phone",
+   "min": 2.0,
+   "line": "or until you shake it, hard,",
+   "caption": "or until you shake it, *hard,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "shake",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 22,
+     "to": 40,
+     "total": 40
+    }
+   ]
+  },
+  {
+   "shot": "thinking",
+   "ring": true,
+   "min": 2.0,
+   "line": "or you solve the math, eyes barely open.",
+   "caption": "or you solve the math,\neyes barely open.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "math",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 3,
+     "to": 9,
+     "total": 10
+    }
+   ]
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "up",
+    "tilt": 9
+   },
+   "min": 2.2,
+   "line": "So at six twenty, you're on your feet.",
+   "caption": "so at six twenty,\nyou're on your feet.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "RIGHT NOW",
+     "big": "6:20 PM",
+     "at": 0.9,
+     "x": 260,
+     "y": 170,
+     "accent": "green"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.9,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "dinner",
+   "p": {
+    "mode": "there"
+   },
+   "min": 2.2,
+   "line": "You make it to dinner, before the bread.",
+   "caption": "you make it to dinner,\nbefore the bread.",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "dinner",
+   "p": {
+    "mode": "there",
+    "view": "close"
+   },
+   "min": 2.8,
+   "line": "Now your twenty minute nap takes twenty minutes.",
+   "caption": "now your twenty minute nap\ntakes *twenty minutes.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "pastel room / buzz hair",
+  "room": "pastel room",
+  "skin": "#c68a5e",
+  "skinD": "#9a6440",
+  "cheek": "#c86a4a",
+  "hair": "#6a3e1e",
+  "hairStyle": "buzz",
+  "glasses": true,
+  "beard": false,
+  "freckles": false,
+  "top": "#2a2a30",
+  "top2": "#404048",
+  "pants": "#8a8a90",
+  "shoe": "#5a8af0",
+  "sole": "#2a2a30",
+  "beardColor": "#6a3e1e",
+  "pack": "#e8556a",
+  "capColor": "#2a2a30",
+  "wall": "#f8c8d8",
+  "wallTex": "dots",
+  "floorKind": "carpet",
+  "floor": [
+   "#f0e4dc",
+   "#e8dcd4"
+  ],
+  "floorLine": "#d8c4b8",
+  "quilt": [
+   "#ffb0c8",
+   "#b0e0f0",
+   "#fff0b0",
+   "#c8b0f0"
+  ],
+  "rug": "#b0e0f0",
+  "rugTrim": "#ffffff",
+  "curtain": "#ffffff",
+  "poster": "#9a7ae8",
+  "wood": "#e8d0b8",
+  "frame": "#ffffff",
+  "sheet": "#ffffff",
+  "plant": true,
+  "lights": true,
+  "lightsColor": "#ffb0d0",
+  "tall": 1.08,
+  "wide": 0.86,
+  "headS": 1.0,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "none"
+ },
+ "music": "late_night",
+ "voice_dir": "vo"
+}

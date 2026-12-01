@@ -1,0 +1,335 @@
+{
+ "id": "A20261201-001",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "you-never-oversleep-for-a-flight",
+ "title": "you've never overslept for a flight.",
+ "summary": "You've never overslept for a flight: at four a.m. you're up on the first ring and at the gate an hour early, because the plane doesn't wait. On a regular Tuesday your alarm does wait, nine minutes at a time, and the bus leaves without you. Unsnooze is the alarm that won't wait: it rings until you unscramble the word, finish your push-ups or climb the stairs, so you wake up like you've got a flight to catch.",
+ "beats": [
+  {
+   "shot": "airport_gate",
+   "min": 3.0,
+   "cap_pos": "top",
+   "line": "You've never overslept for a flight.",
+   "caption": "you've *never* overslept\nfor a flight.",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "ON TIME",
+     "color": "green",
+     "at": 0.3,
+     "x": 330,
+     "y": 640
+    }
+   ]
+  },
+  {
+   "shot": "first_ring",
+   "min": 2.4,
+   "line": "At four a.m., you're up on the first ring.",
+   "caption": "at four a.m., you're up\non the *first* ring.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM",
+     "big": "4:00 AM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170
+    }
+   ]
+  },
+  {
+   "shot": "airport_walk",
+   "min": 2.2,
+   "line": "You're at the gate an hour early,",
+   "caption": "you're at the gate an hour early,",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "BOARDING IN",
+     "big": "60 MIN",
+     "at": 0.05,
+     "x": 260,
+     "y": 170,
+     "accent": "green"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "dur": 1.8,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "airport_gate",
+   "p": {
+    "mode": "plane"
+   },
+   "min": 2.4,
+   "line": "because the plane doesn't wait for you.",
+   "caption": "because the plane\ndoesn't *wait* for you.",
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.0,
+     "dur": 2.3,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "phone_buzz_asleep",
+   "min": 2.2,
+   "line": "But on a regular Tuesday, your alarm does.",
+   "caption": "but on a regular tuesday,\nyour alarm *does.*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "TUESDAY",
+     "big": "6:00 AM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170
+    }
+   ]
+  },
+  {
+   "shot": "snooze_slaps",
+   "min": 2.6,
+   "line": "It gives you nine minutes, then nine more.",
+   "caption": "it gives you nine minutes,\nthen nine more.",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "SNOOZED",
+     "color": "red",
+     "at": 1.75,
+     "x": 650,
+     "y": 400
+    }
+   ]
+  },
+  {
+   "shot": "bus_stop",
+   "min": 2.8,
+   "line": "And the bus leaves without you.",
+   "caption": "and the bus leaves *without* you.",
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.0,
+     "dur": 2.6,
+     "vol": 0.9
+    },
+    {
+     "name": "sad",
+     "at": 1.7,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "line": "You can get up, when something won't wait.",
+   "caption": "you can get up,\nwhen something won't wait.",
+   "p": {
+    "tilt": 8
+   }
+  },
+  {
+   "shot": "airport_gate",
+   "p": {
+    "mode": "phone",
+    "tilt": 11
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze is the alarm that won't wait.",
+   "caption": "*unsnooze* is the alarm\nthat won't wait.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "grid",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "ring": true,
+   "min": 2.0,
+   "line": "It rings until you unscramble the word,",
+   "caption": "it rings until you unscramble the word,",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "unscramble",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 2,
+     "to": 8,
+     "total": 10
+    }
+   ]
+  },
+  {
+   "shot": "pushups",
+   "min": 2.0,
+   "line": "or until you finish your push-ups,",
+   "caption": "or until you finish your push-ups,",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "pushups",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 7,
+     "to": 10,
+     "total": 10
+    }
+   ]
+  },
+  {
+   "shot": "stair_climb",
+   "ring": true,
+   "min": 2.0,
+   "line": "or you climb the stairs, eyes half open.",
+   "caption": "or you climb the stairs,\neyes half open.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "stairs",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 9,
+     "to": 16,
+     "total": 16
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "dur": 1.6,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_you",
+   "p": {
+    "mug": true,
+    "tilt": 9
+   },
+   "min": 2.2,
+   "line": "So on a regular Tuesday, you're up at six.",
+   "caption": "so on a regular tuesday,\nyou're up at six.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "TUESDAY",
+     "big": "6:04 AM",
+     "at": 0.3,
+     "x": 260,
+     "y": 170,
+     "accent": "green"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.3,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "airport_gate",
+   "p": {
+    "view": "close",
+    "tilt": 9
+   },
+   "min": 2.8,
+   "line": "Wake up like you've got a flight to catch.",
+   "caption": "wake up like you've got\na *flight* to catch."
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "dorm room / bun hair",
+  "room": "dorm room",
+  "skin": "#e0ac84",
+  "skinD": "#b88260",
+  "cheek": "#d8826a",
+  "hair": "#a8442a",
+  "hairStyle": "bun",
+  "glasses": true,
+  "beard": false,
+  "freckles": false,
+  "top": "#b07ae8",
+  "top2": "#8a58c8",
+  "pants": "#2a2a30",
+  "shoe": "#2a2a30",
+  "sole": "#2a2a30",
+  "beardColor": "#a8442a",
+  "pack": "#3a5a9a",
+  "capColor": "#e8b23a",
+  "wall": "#d8dce0",
+  "wallTex": "block",
+  "floorKind": "tile",
+  "floor": [
+   "#c8c0b0",
+   "#bcb4a4"
+  ],
+  "floorLine": "#9a9284",
+  "quilt": [
+   "#3a5a9a",
+   "#f2f2f2",
+   "#3a5a9a",
+   "#e8b23a"
+  ],
+  "rug": "#3a5a9a",
+  "rugTrim": "#f2f2f2",
+  "curtain": "#8a9aa8",
+  "poster": "#e8556a",
+  "wood": "#b89a70",
+  "frame": "#9aa4ae",
+  "sheet": "#f4f4f4",
+  "plant": false,
+  "lights": false,
+  "art": "#3a5a9a",
+  "tall": 1.0,
+  "wide": 0.86,
+  "headS": 0.9,
+  "sleeves": "short",
+  "shorts": false,
+  "acc": "headphones"
+ },
+ "voice_dir": "vo"
+}

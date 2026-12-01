@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-01",
+ "slots": [
+  {
+   "variant_id": "A20261128-003_v1",
+   "clip_id": "A20261128-003",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261128-003_v1_58b912.mp4",
+   "file": "A20261128-003_v1_58b912.mp4",
+   "scheduled_at": "2026-12-01T11:00:00-05:00",
+   "time_slot": "11:00",
+   "hashtag_set": "snooze-relatable",
+   "hashtags": [
+    "#snooze",
+    "#relatable",
+    "#wakeupchallenge",
+    "#alarm"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "i'm your alarm. you hit me every single morning.",
+   "caption_text": "i'm your alarm. you hit me every single morning.",
+   "duration_s": 57.033333,
+   "summary": "Your alarm tells its side: you set five alarms, put the phone across the room, got up, turned it off and went straight back to bed. Five more minutes became forty, you missed the bus and walked into class late. You're not lazy, the alarm is just too easy to turn off, so now it won't stop until you do 20 squats, walk 60 steps or solve math.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 1,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "question",
+   "post_emoji": "2-3",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "A20261201-001_v1",
+   "clip_id": "A20261201-001",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261201-001_v1_5c55f2.mp4",
+   "file": "A20261201-001_v1_5c55f2.mp4",
+   "scheduled_at": "2026-12-01T17:00:00-05:00",
+   "time_slot": "17:00",
+   "hashtag_set": "snooze-relatable",
+   "hashtags": [
+    "#snooze",
+    "#relatable",
+    "#wakeupchallenge",
+    "#alarm"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "you've never overslept for a flight.",
+   "caption_text": "you've never overslept for a flight.",
+   "duration_s": 41.033333,
+   "summary": "You've never overslept for a flight: at four a.m. you're up on the first ring and at the gate an hour early, because the plane doesn't wait, but on a regular Tuesday your alarm waits nine minutes at a time and the bus leaves without you. Unsnooze is the alarm that won't wait: it rings until you unscramble the word, finish your push-ups or climb the stairs, so you wake up like you've got a flight to catch.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 1,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "question",
+   "post_emoji": "2-3",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "R20261125-004__v2",
+   "clip_id": "R20261125-004",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/R20261125-004__v2__5a6e6d.mp4",
+   "file": "R20261125-004__v2__5a6e6d.mp4",
+   "scheduled_at": "2026-12-01T20:30:00-05:00",
+   "time_slot": "20:30",
+   "hashtag_set": "unsnooze-clock",
+   "hashtags": [
+    "#unsnooze",
+    "#alarmclock",
+    "#morningroutine"
+   ],
+   "topic": "shake",
+   "format": "pov",
+   "hook_type": "mid_action",
+   "overlay_text": null,
+   "caption_text": "crashing out because my alarm turned me into a soda shaker \ud83d\ude24",
+   "duration_s": 20.609,
+   "summary": "3:30am alarm in the lounge; shakes the phone 53 times like a soda bottle until it's dismissed.",
+   "transcript": "",
+   "use_number": 2,
+   "cap": 3,
+   "angle": "challenge",
+   "kind": "clip",
+   "style": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "question",
+   "post_emoji": "1",
+   "cta": "none",
+   "cta_text": null
+  }
+ ],
+ "shortfall": 0,
+ "inventory": {
+  "days": 12,
+  "level": "healthy",
+  "remaining_uses": 38,
+  "active_clips": 20,
+  "clips_needed": 0,
+  "covered_through": "2026-12-12",
+  "first_gap": "2026-12-13",
+  "available_now": 0
+ },
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ],
+ "animations": {
+  "planned": 2,
+  "ready": 3,
+  "wanted": [
+   2,
+   2
+  ]
+ },
+ "limits": {}
+}
