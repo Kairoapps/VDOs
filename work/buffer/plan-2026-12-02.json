@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-02",
+ "slots": [
+  {
+   "variant_id": "A20261202-001_v1",
+   "clip_id": "A20261202-001",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261202-001_v1_cdf613.mp4",
+   "file": "A20261202-001_v1_cdf613.mp4",
+   "scheduled_at": "2026-12-02T08:00:00-05:00",
+   "time_slot": "08:00",
+   "hashtag_set": "unsnooze-wake",
+   "hashtags": [
+    "#unsnooze",
+    "#wakeup",
+    "#heavysleeper",
+    "#snooze"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "your running shoes have never seen a sunrise.",
+   "caption_text": "your running shoes have never seen a sunrise.",
+   "duration_s": 42.6,
+   "summary": "Your running shoes have never seen a sunrise: every night you promise them six a.m., then you negotiate with the alarm and they stay by the door with the tag still on. Unsnooze rings until you type the sentence, do your squats and walk out of your room, so by six ten you're at the door and your running shoes finally see a sunrise.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 1,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "relatable",
+   "post_emoji": "1",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "R20261117-011__v16",
+   "clip_id": "R20261117-011",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/R20261117-011__v16__4585f1.mp4",
+   "file": "R20261117-011__v16__4585f1.mp4",
+   "scheduled_at": "2026-12-02T14:30:00-05:00",
+   "time_slot": "14:30",
+   "hashtag_set": "snooze-relatable",
+   "hashtags": [
+    "#snooze",
+    "#relatable",
+    "#wakeupchallenge",
+    "#alarm"
+   ],
+   "topic": "photo",
+   "format": "pov",
+   "hook_type": "mid_action",
+   "overlay_text": null,
+   "caption_text": "crashing out because I walked 1000 steps looking for a TV at 2am",
+   "duration_s": 30.143,
+   "summary": "Alarm at 2:21; wanders the halls hunting for a TV to photograph so the alarm stops.",
+   "transcript": "",
+   "use_number": 3,
+   "cap": 3,
+   "angle": "challenge",
+   "kind": "clip",
+   "style": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "hook_cta",
+   "post_emoji": "2-3",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "A20261202-002_v1",
+   "clip_id": "A20261202-002",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261202-002_v1_a1993d.mp4",
+   "file": "A20261202-002_v1_a1993d.mp4",
+   "scheduled_at": "2026-12-02T18:30:00-05:00",
+   "time_slot": "18:30",
+   "hashtag_set": "alarm-core",
+   "hashtags": [
+    "#alarm",
+    "#snooze",
+    "#morningroutine",
+    "#alarmclock"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "three people are late because of you.",
+   "caption_text": "three people are late because of you.",
+   "duration_s": 45.266667,
+   "summary": "Three people are late because of you: your car pool has been outside for ten minutes, honking and texting, but at six you turned your alarm off in your sleep. Unsnooze rings until you match every pair, do your push-ups or go scan the cereal box, so at seven you're the one waiting at the curb and three people are early, because of you.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 1,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "hook_cta",
+   "post_emoji": "1",
+   "cta": "none",
+   "cta_text": null
+  }
+ ],
+ "shortfall": 0,
+ "inventory": {
+  "days": 12,
+  "level": "healthy",
+  "remaining_uses": 37,
+  "active_clips": 20,
+  "clips_needed": 0,
+  "covered_through": "2026-12-13",
+  "first_gap": "2026-12-14",
+  "available_now": 0
+ },
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ],
+ "animations": {
+  "planned": 2,
+  "ready": 3,
+  "wanted": [
+   2,
+   2
+  ]
+ },
+ "limits": {}
+}

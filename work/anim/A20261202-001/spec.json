@@ -1,0 +1,349 @@
+{
+ "id": "A20261202-001",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "running-shoes-never-saw-a-sunrise",
+ "title": "your running shoes have never seen a sunrise.",
+ "summary": "Your running shoes have never seen a sunrise: every night you promise them six a.m., then six a.m. comes, you negotiate, and by eight they're still by the door with the tag on. Unsnooze rings until you type the whole sentence, do your squats and walk out of your room, so by six ten you're at the door tying them, and you run while the sky turns orange: your running shoes finally saw a sunrise.",
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "beats": [
+  {
+   "shot": "shoes_door",
+   "min": 3.0,
+   "cap_pos": "top",
+   "line": "Your running shoes have never seen a sunrise.",
+   "caption": "your running shoes\nhave *never* seen\na sunrise.",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "TAG STILL ON",
+     "color": "red",
+     "at": 0.3,
+     "x": 640,
+     "y": 1100
+    }
+   ]
+  },
+  {
+   "shot": "shoes_door",
+   "p": {
+    "mode": "promise"
+   },
+   "min": 2.4,
+   "line": "Every night, you promise them six a.m.",
+   "caption": "every night, you promise them\n*six a.m.*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM",
+     "big": "6:00 AM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170
+    }
+   ]
+  },
+  {
+   "shot": "nightstand_ring",
+   "ring": true,
+   "min": 2.2,
+   "line": "Then six a.m. comes, and you negotiate.",
+   "caption": "then six a.m. comes,\nand you *negotiate.*"
+  },
+  {
+   "shot": "dog_up",
+   "p": {
+    "ring": true
+   },
+   "ring": true,
+   "min": 2.4,
+   "line": "You say five more minutes, then five more.",
+   "caption": "you say five more minutes,\nthen five more.",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "+5 MIN",
+     "color": "red",
+     "at": 0.5,
+     "x": 300,
+     "y": 330
+    },
+    {
+     "type": "stamp",
+     "text": "+5 MIN",
+     "color": "red",
+     "at": 1.5,
+     "x": 760,
+     "y": 420
+    }
+   ]
+  },
+  {
+   "shot": "park_run",
+   "min": 2.6,
+   "line": "By eight, the sun is up without you.",
+   "caption": "by eight, the sun is up\n*without* you.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SUNRISE",
+     "big": "MISSED",
+     "at": 0.1,
+     "x": 260,
+     "y": 170,
+     "accent": "red"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "dur": 2.0,
+     "vol": 0.35
+    }
+   ],
+   "p": {
+    "tilt": 1
+   }
+  },
+  {
+   "shot": "shoes_door",
+   "p": {
+    "mode": "day"
+   },
+   "min": 2.4,
+   "line": "And your shoes are still by the door.",
+   "caption": "and your shoes are still\n*by the door.*",
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 0.4,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "shoes_door",
+   "p": {
+    "mode": "talk",
+    "tilt": 7
+   },
+   "line": "The hard part, for you, is getting up.",
+   "caption": "the hard part, for you,\nis *getting up.*"
+  },
+  {
+   "shot": "shoes_door",
+   "p": {
+    "mode": "phone",
+    "tilt": 7
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "grid",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "ring": true,
+   "min": 2.0,
+   "line": "It rings until you type the whole sentence,",
+   "caption": "it rings until you type\nthe whole sentence,",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "typing",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 3,
+     "to": 9,
+     "total": 10
+    }
+   ]
+  },
+  {
+   "shot": "squats",
+   "min": 2.0,
+   "line": "then it makes you do your squats,",
+   "caption": "then it makes you\ndo your squats,",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "squats",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 8,
+     "to": 12,
+     "total": 12
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_walk",
+   "ring": true,
+   "min": 2.2,
+   "line": "then it walks you out of your room.",
+   "caption": "then it walks you\nout of your room.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "walk",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 24,
+     "to": 40,
+     "total": 40
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "dur": 1.8,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "shoes_door",
+   "p": {
+    "mode": "tie"
+   },
+   "min": 2.4,
+   "line": "So by six ten, you're already at the door.",
+   "caption": "so by six ten, you're\nalready at the door.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "TODAY",
+     "big": "6:10 AM",
+     "at": 0.3,
+     "x": 260,
+     "y": 170,
+     "accent": "green"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.3,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "park_run",
+   "p": {
+    "mode": "run",
+    "tilt": 5
+   },
+   "min": 2.6,
+   "line": "And you run, while the sky turns orange.",
+   "caption": "and you run, while\nthe sky turns *orange.*",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "dur": 2.4,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "park_run",
+   "p": {
+    "mode": "end"
+   },
+   "min": 2.8,
+   "line": "Your running shoes finally saw a sunrise.",
+   "caption": "your running shoes\nfinally saw a *sunrise.*",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.3,
+     "vol": 0.6
+    }
+   ]
+  }
+ ],
+ "look": {
+  "name": "brick loft / long hair",
+  "room": "brick loft",
+  "skin": "#f1c6a6",
+  "skinD": "#d49a7a",
+  "cheek": "#e89a8a",
+  "hair": "#c89a50",
+  "hairStyle": "long",
+  "glasses": false,
+  "beard": false,
+  "freckles": true,
+  "top": "#5a8af0",
+  "top2": "#3e6ad0",
+  "pants": "#d8c8a8",
+  "shoe": "#5a8af0",
+  "sole": "#f2f0ea",
+  "beardColor": "#c89a50",
+  "pack": "#e8556a",
+  "capColor": "#e8b23a",
+  "wall": "#e0a088",
+  "wallTex": "brick",
+  "floorKind": "wood",
+  "floor": [
+   "#5a3a28",
+   "#4e3222",
+   "#62402c"
+  ],
+  "floorLine": "#2e1c12",
+  "quilt": [
+   "#2e3a4a",
+   "#d8d0c0",
+   "#8a2e2a",
+   "#2e3a4a"
+  ],
+  "rug": "#3a4a5a",
+  "rugTrim": "#d8d0c0",
+  "curtain": "#2e2e34",
+  "poster": "#e8c04a",
+  "wood": "#3a2a20",
+  "frame": "#2a2a2e",
+  "sheet": "#d8d0c0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#ffd27a",
+  "tall": 1.0,
+  "wide": 0.86,
+  "headS": 1.2,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "headphones"
+ },
+ "voice_dir": "vo"
+}

@@ -315,7 +315,7 @@ function setClock(s) { M.clockFace.map = clockFor(PARAM.clock || s); }
 function resetProps() {
   for (const m of [...ringsR, ...ringsO, ...zs, bang, ...drops]) m.visible = false;
   phone.position.set(-2.0, 0.565, -1.22); phone.rotation.set(0, 0.3, 0); phoneScr.material = M.screen; M.screen.color.set(0x333333); phoneGlow.intensity = 0;
-  handPhone.visible = false; pack.visible = false; pal.visible = false; deskLamp.intensity = 0; examPaper.visible = false; papers.forEach((p) => { p.visible = false; }); classmates.forEach((c) => { c.hd.rotation.x = 0; }); [cwA, cwB, cwC].forEach((f) => { f.e.visible = false; }); mate.e.visible = false; mugH.visible = false; boxH.visible = false; buddy.e.visible = false; bZ.forEach((m) => { m.visible = false; }); apron.visible = false; suitcase.visible = false; frA.e.visible = false; frB.e.visible = false; livLamp.intensity = 0; dinLamp.intensity = 0; dog.visible = false; leash.visible = false; quilt.position.set(0.33, 0.66, 0); quilt.rotation.set(0, 0, 0); quilt.scale.set(1, 1, 1); quilt.visible = true;
+  handPhone.visible = false; pack.visible = false; pal.visible = false; deskLamp.intensity = 0; examPaper.visible = false; papers.forEach((p) => { p.visible = false; }); classmates.forEach((c) => { c.hd.rotation.x = 0; }); [cwA, cwB, cwC].forEach((f) => { f.e.visible = false; }); mate.e.visible = false; mugH.visible = false; boxH.visible = false; buddy.e.visible = false; bZ.forEach((m) => { m.visible = false; }); apron.visible = false; suitcase.visible = false; frA.e.visible = false; frB.e.visible = false; livLamp.intensity = 0; dinLamp.intensity = 0; dog.visible = false; leash.visible = false; car.visible = false; car.position.y = 0; [carA, carB, carC, jogger].forEach((f) => { f.e.visible = false; }); hallLamp.intensity = 0; stars.visible = true; quilt.position.set(0.33, 0.66, 0); quilt.rotation.set(0, 0, 0); quilt.scale.set(1, 1, 1); quilt.visible = true;
 }
 const LIE = { x: -1.55, y: 0.66, z: -2.2, yaw: 90, pitch: -90, shadow: false };
 const SIT = { x: -1.75, y: 0.7, z: -2.2, yaw: 90, shadow: false, lL: [-90, 0, 0], lR: [-90, 0, 0] };
@@ -1226,6 +1226,131 @@ S.dinner = (u, d, k, t) => {         // PLACE: a restaurant in the evening. Two 
     else { const lk = sm(0.3, 0.7, u % 2.4) * (1 - sm(1.6, 2.0, u % 2.4)); xPose(frA, { face: 'dead', head: [4, 46 * lk, 0], aL: [-30, 10, -70], aR: [-30, -10, -70] }); xPose(frB, { face: 'dead', head: [6, -40 * sm(0.8, 1.2, u), 0], aL: [-30, 10, -70], aR: [-30, -10, -70] }); } }
   if (close) cam([RX + 0.35, 1.3, RZ + 1.9], [RX, 1.08, RZ - 0.74], [RX + 0.3, 1.28, RZ + 1.6], [RX, 1.09, RZ - 0.74], k, 42);
   else cam([RX + 0.5, 1.65, RZ + 4.3], [RX, 1.0, RZ - 0.6], [RX + 0.4, 1.6, RZ + 3.9], [RX, 1.0, RZ - 0.6], k, 46);
+};
+// ---------------------------------------------------------------- 2026-12-02: a front hallway (running shoes by the door), a park at sunrise, the car pool (the van at the curb, and inside it)
+const HX = 0, HZ = 80, hall = grp(scene, HX, 0, HZ), hallGlass = basic({ color: 0x1a2a52 }), runShoes = grp(hall, -0.6, 0, -0.95), hallLamp = new THREE.PointLight(0xffc27a, 0, 0, 2); scene.add(hallLamp); hallLamp.position.set(HX + 0.2, 2.3, HZ + 0.2);
+{ const g = hall, wallM = lam({ map: flatTex(0xe6dccb) }), white = lam({ color: 0xf4f0e6 }), dark = lam({ color: 0x2a2a30 }), woodM = lam({ map: T.wood, color: 0xd8b890 }), doorM = lam({ color: LOOK.poster });
+  plane(g, 4.4, 6, lam({ map: flatTex(0xb98a5e, 0x9a6e44) }), 0, 0, 0.8, -Math.PI / 2, 0, 3, 4, 6, 8);
+  plane(g, 4.4, 3, wallM, 0, 1.5, -1.6, 0, 0, 3, 2, 6, 4); plane(g, 6, 3, wallM, -2.2, 1.5, 0.8, 0, Math.PI / 2, 4, 2, 8, 4); plane(g, 6, 3, wallM, 2.2, 1.5, 0.8, 0, -Math.PI / 2, 4, 2, 8, 4);
+  plane(g, 4.4, 6, white, 0, 3, 0.8, Math.PI / 2, 0, 1, 1, 4, 4); box(g, 4.4, 0.12, 0.05, white, 0, 0.06, -1.57);
+  box(g, 1.14, 2.22, 0.04, white, 0.75, 1.1, -1.59); box(g, 1.0, 2.1, 0.07, doorM, 0.75, 1.05, -1.57); plane(g, 0.5, 0.5, hallGlass, 0.75, 1.62, -1.53);
+  box(g, 0.58, 0.05, 0.03, white, 0.75, 1.62, -1.525); box(g, 0.05, 0.58, 0.03, white, 0.75, 1.62, -1.525); box(g, 0.07, 0.07, 0.09, lam({ color: 0xe8c040 }), 0.36, 1.0, -1.5);
+  box(g, 1.2, 0.03, 0.66, lam({ color: LOOK.rug }), -0.6, 0.015, -0.95); box(g, 1.3, 0.02, 0.76, lam({ color: LOOK.rugTrim || 0xf4f0e6 }), -0.6, 0.008, -0.95);
+  box(g, 1.1, 0.08, 0.05, woodM, -1.1, 1.78, -1.56); for (const x of [-1.5, -1.1, -0.7]) box(g, 0.05, 0.05, 0.1, dark, x, 1.76, -1.52);
+  box(g, 0.44, 0.74, 0.12, lam({ color: LOOK.curtain }), -1.5, 1.38, -1.49); box(g, 0.3, 0.16, 0.2, lam({ color: 0xe8b23a }), -0.7, 1.7, -1.47);
+  box(g, 0.24, 0.5, 0.24, dark, 1.75, 0.25, -1.3); box(g, 0.05, 0.85, 0.05, lam({ color: 0xe8556a }), 1.75, 0.62, -1.3, 0, 0, 0.12);
+  box(g, 0.4, 0.06, 1.1, woodM, -1.95, 0.45, -0.3); for (const z of [-0.75, 0.15]) box(g, 0.34, 0.44, 0.06, woodM, -1.95, 0.22, z);
+  box(g, 0.5, 0.4, 0.04, white, 1.7, 1.75, -1.58); box(g, 0.4, 0.3, 0.04, lam({ color: LOOK.poster }), 1.7, 1.75, -1.565);
+  const sm_ = lam({ color: LOOK.shoe }), so = lam({ color: LOOK.sole });
+  for (const sx of [-0.13, 0.13]) { const s = grp(runShoes, sx, 0, sx * 0.3); s.rotation.y = -sx * 1.4; box(s, 0.16, 0.11, 0.32, sm_, 0, 0.1, 0); box(s, 0.17, 0.04, 0.33, so, 0, 0.03, 0); box(s, 0.165, 0.035, 0.1, white, 0, 0.11, 0.03); box(s, 0.13, 0.08, 0.12, sm_, 0, 0.17, -0.09); }
+  box(runShoes, 0.1, 0.13, 0.012, white, 0.31, 0.075, 0.12, -0.5, 0.5, 0); box(runShoes, 0.07, 0.02, 0.014, lam({ color: 0xe8556a }), 0.31, 0.09, 0.126, -0.5, 0.5, 0);
+}
+S.shoes_door = (u, d, k, t) => {     // PLACE: the front hallway. Running shoes (tag still on) wait on the mat by the door. p.mode 'night' (default): close on the shoes in the dark; 'day': the same, daylight in the door glass; 'promise': at night you stand over them, pointing; 'talk' / 'phone': you in the hallway, talking (phone held up); 'tie': dawn, you kneel on the mat tying them
+  const m = PARAM.mode || 'night', nightM = m === 'night' || m === 'promise', SXw = HX - 0.6, SZw = HZ - 0.95, g = Math.sin(u * 5.2), g2 = Math.sin(u * 3.1 + 1);
+  mood(nightM ? 'night' : m === 'tie' ? 'dawn' : 'day', 0); setSky(nightM ? 0x0c1024 : 0xbfe2fa); hallGlass.color.set(nightM ? 0x1a2a52 : m === 'tie' ? 0xffc890 : 0xfff2c8); hallLamp.intensity = m === 'promise' ? 1.8 : m === 'night' ? 0.5 : 0;
+  runShoes.visible = m !== 'tie'; if (nightM) rim.intensity = 0.4;
+  if (m === 'night' || m === 'day') { TILT = PARAM.tilt !== undefined ? PARAM.tilt : -4; pose({ x: 0, y: -5, z: 0, shadow: false }); cam([SXw + 0.85, 0.5, SZw + 1.75], [SXw + 0.05, 0.16, SZw], [SXw + 0.65, 0.42, SZw + 1.4], [SXw + 0.05, 0.16, SZw], k, 40); return; }
+  if (m === 'promise') { TILT = PARAM.tilt !== undefined ? PARAM.tilt : 6; const pt = sm(0.2, 0.6, u), nod = Math.sin(u * 6) * pt;
+    pose({ x: SXw + 0.95, z: SZw + 0.3, yaw: -62, face: blinkAt(u, 'determined', [1.4]), head: [16 + 3 * nod, -6, 0], torso: [8, 0, 0], aR: [lerp(0, -58, pt) + 4 * nod, 6, -6], aL: [0, -8, 0], lL: [0, -4, 0], lR: [0, 4, 0] });
+    cam([HX + 0.9, 1.4, HZ + 3.5], [HX - 0.05, 0.9, HZ - 0.8], [HX + 0.8, 1.35, HZ + 3.2], [HX - 0.05, 0.9, HZ - 0.8], k, 46); return; }
+  if (m === 'tie') { TILT = PARAM.tilt !== undefined ? PARAM.tilt : 9; const up = sm(0.1, 0.55, u) * (1 - sm(1.2, 1.6, u)), done = sm(1.3, 1.7, u), b = Math.sin(u * 3);
+    pose({ x: HX + 0.3, y: STAND_Y + 0.04 * up, z: HZ - 0.75, yaw: -6, face: done > 0.5 ? blinkAt(u, 'happy', [2.2]) : 'determined', torso: [-8 * up, 0, 0], head: [-12 * up, 4 * b * done, 0], aL: [lerp(0, -8, up), lerp(-6, -166, up), 0], aR: [lerp(0, -8, up), lerp(6, 166, up), 0], lL: [0, -5, 0], lR: [0, 5, 0] });
+    cam([HX + 0.9, 1.25, HZ + 3.0], [HX + 0.2, 0.95 * BS, HZ - 0.8], [HX + 0.75, 1.2, HZ + 2.7], [HX + 0.2, 0.97 * BS, HZ - 0.8], k, 46); return; }
+  const ph = m === 'phone', X = HX + 0.45, Z = HZ - 0.2; TILT = PARAM.tilt !== undefined ? PARAM.tilt : 13;
+  pose({ x: X, z: Z, yaw: -8, face: blinkAt(u, g2 > 0.2 ? 'happy' : 'neutral', [0.7, 2.3, 3.9]), head: [-4 + 3 * g2, 6 * g, 2 * g], torso: [-2, 3 * g, 0], aR: ph ? [-70 + 3 * g, 4, -74] : [-52 - 14 * g, 22, -96 + 16 * g], aL: [-46 + 12 * g2, -24, -92 - 14 * g2], lL: [0, -4, 0], lR: [0, 4, 0] });
+  handPhone.visible = ph;
+  cam([X + 0.35, 1.4 * BS, Z + 3.3], [X - 0.25, 1.12 * BS, Z - 0.2], [X + 0.25, 1.4 * BS, Z + 2.9], [X - 0.25, 1.14 * BS, Z - 0.2], k, 46);
+};
+// --- park at sunrise: a path along x (z 0..1), trees, a bench, a lamp post, a pond, the low sun
+const PX = -80, PZ = -40, park = grp(scene, PX, 0, PZ), jogger = mkExtra(park, { skin: lightSkin ? 0x7a4a2e : 0xf1c6a6, top: 0xe8556a, pants: 0x2e3a5a, hair: lightSkin ? 0x15100e : 0xc89a50, long: true });
+jogger.e.visible = false;
+{ const g = park, dark = lam({ color: 0x2a2a30 }), woodM = lam({ map: T.wood, color: 0xc8a070 }), trunk = lam({ map: T.wood, color: 0x9a7a5a });
+  plane(g, 50, 36, lam({ map: flatTex(0x86bc6c) }), 0, 0, -8, -Math.PI / 2, 0, 25, 18, 8, 8);
+  plane(g, 50, 1.5, lam({ map: flatTex(0xe6d2a6, 0xd2be92) }), 0, 0.012, 0.45, -Math.PI / 2, 0, 25, 1, 25, 1);
+  plane(g, 50, 6, lam({ map: flatTex(0x78b060) }), 0, 0.006, 4.2, -Math.PI / 2, 0, 25, 3, 8, 2);
+  const greens = [0x3f9a5a, 0x4aa864, 0x358a50];
+  [[-5.6, -2.4, 1.2], [-2.7, -3.8, 1.0], [1.0, -3.0, 1.3], [4.2, -4.4, 1.1], [6.8, -2.6, 1.25], [-8.5, -4.8, 1.4], [9.5, -5.2, 1.3], [-1.0, -7.5, 1.5], [3.0, -8.5, 1.4]].forEach(([x, z, s], i) => {
+    box(g, 0.26 * s, 1.3 * s, 0.26 * s, trunk, x, 0.65 * s, z);
+    for (const [y, r] of [[1.75, 0.95], [2.45, 0.72], [3.05, 0.46]]) { const c = new THREE.Mesh(new THREE.ConeGeometry(r * s, 1.25 * s, 6), lam({ color: greens[i % 3] })); c.position.set(x, y * s, z); g.add(c); } });
+  box(g, 1.5, 0.07, 0.42, woodM, 2.3, 0.46, -0.85); box(g, 1.5, 0.4, 0.06, woodM, 2.3, 0.82, -1.05); for (const x of [1.7, 2.9]) box(g, 0.07, 0.46, 0.4, dark, x, 0.23, -0.9);
+  box(g, 0.07, 2.6, 0.07, dark, -1.7, 1.3, -0.8); box(g, 0.3, 0.14, 0.3, basic({ color: 0xffe2a0 }), -1.7, 2.66, -0.8);
+  plane(g, 5.5, 2.4, lam({ color: 0x9ad4ee }), -4.2, 0.014, -6.0, -Math.PI / 2, 0, 1, 1, 4, 2);
+  for (const [x, z, c] of [[-0.6, -0.7, 0xf2d24a], [0.2, -1.2, 0xe8556a], [3.6, -0.9, 0xf4f0e6], [-3.2, -1.1, 0xf2d24a], [5.2, -1.3, 0xe8556a]]) box(g, 0.1, 0.12, 0.1, lam({ color: c }), x, 0.06, z);
+  box(g, 22, 2.6, 1.5, lam({ color: 0x5a9a5a }), -7, 0.8, -14); box(g, 20, 3.6, 1.5, lam({ color: 0x4a8a50 }), 9, 1.2, -16);
+  box(g, 2.8, 2.8, 0.05, basic({ color: 0xfff2c8, fog: false }), 1.6, 3.0, -19);
+}
+S.park_run = (u, d, k, t) => {       // PLACE: a park at sunrise. p.mode 'empty' (default): the path without you, another runner jogs past; 'run': you jog along the path, wide awake; 'end': low and close, you stand on the path with the sun behind you, catching your breath
+  mood('dawn', 0); setSky(0xf7c6a0); const m = PARAM.mode || 'empty';
+  if (m === 'empty') { TILT = PARAM.tilt !== undefined ? PARAM.tilt : 8; pose({ x: 0, y: -5, z: 0, shadow: false });
+    jogger.e.position.set(lerp(-3.4, 2.6, k), 0.05 * Math.abs(Math.cos(u * 13)), 0.45); jogger.e.rotation.set(0, 80 * D, 0); const s = Math.sin(u * 13); xPose(jogger, { face: 'happy', head: [0, -30, 0], aL: [38 * s, -8, -80], aR: [-38 * s, 8, -80] });
+    cam([PX + 0.4, 1.5, PZ + 6.4], [PX + 0.6, 1.25, PZ - 1.5], [PX + 0.7, 1.45, PZ + 6.0], [PX + 0.8, 1.25, PZ - 1.5], k, 48); return; }
+  if (m === 'run') { TILT = PARAM.tilt !== undefined ? PARAM.tilt : 12; const ph = u * 2.9 * TAU, sw = Math.sin(ph), co = Math.cos(ph), x = PX + lerp(-2.0, 1.0, k), z = PZ + 0.45;
+    pose({ x, y: STAND_Y + 0.09 * Math.abs(co), z, yaw: 78, face: blinkAt(u, 'happy', [0.7]), torso: [10, 0, 7 * sw], head: [-8, -46, -3 * sw], aL: [52 * sw - 12, -10, -84], aR: [-52 * sw - 12, 10, -84],
+      lL: [-50 * sw, 0, 70 * Math.max(0, co)], lR: [50 * sw, 0, 70 * Math.max(0, -co)], sq: 0.04 * (1 - Math.abs(co)) });
+    cam([x + 0.7, 1.1, z + 4.8], [x + 0.5, 0.95, z], [x + 0.7, 1.1, z + 4.8], [x + 0.5, 0.95, z], 0, 46, 0.005, t); return; }
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : 2; const br = Math.sin(u * 3.2), X = PX + 1.1, Z = PZ + 0.5;
+  pose({ x: X, y: STAND_Y + 0.012 * br, z: Z, yaw: 14, face: blinkAt(u, 'happy', [1.0, 2.8]), torso: [-4 + 2 * br, 0, 0], head: [-10, -8, 2 * br], aL: [6, -22, -34], aR: [6, 22, -34], lL: [0, -7, 0], lR: [0, 7, 0] });
+  cam([X + 0.75, 0.42, Z + 2.5], [X + 0.05, 0.9 * BS, Z], [X + 0.6, 0.45, Z + 2.2], [X + 0.05, 0.92 * BS, Z], k, 46);
+};
+// --- the car pool: a small van parked at the curb in front of your building (the 'building' set), and its inside seen through the windscreen
+const car = grp(bldg, 0.9, 0, 2.75);
+{ const body = lam({ color: 0x3aa0a8 }), glassM = lam({ color: 0xcfeefa }), dark = lam({ color: 0x24262c });
+  box(car, 3.7, 0.66, 1.6, body, 0, 0.66, 0); box(car, 2.5, 0.72, 1.5, body, -0.4, 1.3, 0); box(car, 2.2, 0.46, 1.54, glassM, -0.42, 1.34, 0); box(car, 0.1, 0.62, 1.56, body, -0.3, 1.3, 0);
+  box(car, 0.08, 0.5, 1.3, glassM, 0.84, 1.3, 0); box(car, 0.08, 0.46, 1.3, glassM, -1.64, 1.32, 0); box(car, 3.8, 0.12, 1.64, dark, 0, 0.36, 0);
+  for (const x of [-1.15, 1.2]) for (const z of [-0.8, 0.8]) { const w = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.36, 0.26, 10), dark); w.rotation.x = Math.PI / 2; w.position.set(x, 0.36, z); car.add(w); }
+  for (const z of [-0.52, 0.52]) { box(car, 0.06, 0.16, 0.34, basic({ color: 0xfff2c0 }), 1.86, 0.74, z); box(car, 0.06, 0.16, 0.3, basic({ color: 0xff4030 }), -1.86, 0.78, z); }
+}
+car.visible = false;
+S.car_curb = (u, d, k, t) => {       // PLACE: the street in front of your building, the car-pool van at the curb. p.mode 'honk' (default): dawn, it waits and honks under your dark window; 'run': you burst out of the door and run for it; 'phone': daylight, no van, you on the pavement with the phone held up, talking; 'wait': you are at the curb first, waving as the van pulls in
+  const m = PARAM.mode || 'honk', dayM = m === 'phone';
+  mood(dayM ? 'day' : 'dawn', 0); setSky(dayM ? 0x8ec8f0 : 0xf7c6a0); stars.visible = false; car.visible = !dayM; car.position.set(0.9, 0, 2.75);
+  for (const w of wins) w.m.color.set(w.mine ? (m === 'honk' || m === 'run' ? 0x10162a : 0xffd98a) : (dayM ? 0x9ab8d8 : 0x6a7a9a));
+  if (m === 'honk') { TILT = PARAM.tilt !== undefined ? PARAM.tilt : 0; pose({ x: 0, y: -5, z: 0, shadow: false }); const hk = u > 0.2 && ((u - 0.2) % 1.2) < 0.5;
+    car.position.y = hk ? 0.012 * Math.sin(u * 70) : 0;
+    if (hk) { rings(ringsO, new THREE.Vector3(GX + 2.8, 0.95, GZ + 2.75), t, 3, 0.25, 1.1, false); bang.visible = true; bang.position.set(GX + 2.5, 2.3, GZ + 2.75); bang.scale.setScalar(2.2); bang.lookAt(camera.position); }
+    const p = new THREE.Vector3(GX, 4.4, GZ + 0.3); bZ.forEach((z, i) => { const ph = ((t * 0.55 + i / 3) % 1 + 1) % 1; z.visible = true; z.position.set(p.x + 0.2 + 0.7 * ph, p.y + 0.2 + 1.1 * ph, p.z + 0.2); z.scale.setScalar((0.5 + 0.9 * ph) * Math.min(1, ph / 0.15, (1 - ph) / 0.15)); z.lookAt(camera.position); });
+    cam([GX + 3.6, 1.5, GZ + 9.6], [GX + 0.5, 2.9, GZ + 0.5], [GX + 3.2, 1.5, GZ + 9.0], [GX + 0.5, 3.0, GZ + 0.5], k, 50); return; }
+  if (m === 'run') { TILT = PARAM.tilt !== undefined ? PARAM.tilt : 10; const v = clamp(u / Math.max(1.6, d * 0.8), 0, 1), stop = sm(0.85, 1, v), run = Math.sin(u * 22) * (1 - stop); pack.visible = true;
+    pose({ x: GX + lerp(0.0, 0.5, v), y: STAND_Y + 0.07 * Math.abs(run), z: GZ + lerp(0.2, 1.75, sm(0, 1, v)), yaw: 14, face: stop > 0.5 ? 'pant' : 'shock', torso: [16 * (1 - stop) + 6 * stop, 0, 0], head: [-8, 0, 0],
+      aL: [(-60 * run - 20) * (1 - stop), -30 * (1 - stop) - 8, -70 * (1 - stop)], aR: [(60 * run - 20) * (1 - stop), 30 * (1 - stop) + 8, -70 * (1 - stop)], lL: [-55 * run, 0, 60 * Math.max(0, run)], lR: [55 * run, 0, 60 * Math.max(0, -run)] });
+    car.position.x = -1.1; cam([GX + 3.5, 1.3, GZ + 3.4], [GX + 0.2, 1.0, GZ + 1.0], [GX + 3.3, 1.25, GZ + 3.2], [GX + 0.2, 1.0, GZ + 1.0], k, 50, 0.008, t); return; }
+  if (m === 'wait') { TILT = PARAM.tilt !== undefined ? PARAM.tilt : 10; const arr = sm(0.2, Math.min(2.4, d * 0.9), u); car.position.x = lerp(-11, -1.1, 1 - Math.pow(1 - arr, 2.4));
+    const w = Math.sin(u * 9) * sm(0.3, 0.7, u), b = Math.sin(u * 4); pack.visible = true;
+    pose({ x: GX + 1.1, y: STAND_Y + 0.015 * Math.abs(b), z: GZ + 1.25, yaw: 6, face: blinkAt(u, 'happy', [1.1]), head: [-4, -24, 3 * b], torso: [-2, 6, 0], aR: [-160 + 6 * w, 26 + 16 * w, -20], aL: [0, -8, 0], lL: [0, -4, 0], lR: [0, 4, 0] });
+    cam([GX + 2.3, 1.35, GZ + 4.9], [GX + 0.7, 1.05, GZ + 1.4], [GX + 2.15, 1.3, GZ + 4.6], [GX + 0.7, 1.05, GZ + 1.4], k, 50); return; }
+  const g = Math.sin(u * 5.2), g2 = Math.sin(u * 3.1 + 1), X = GX + 1.35, Z = GZ + 1.0; TILT = PARAM.tilt !== undefined ? PARAM.tilt : 13; handPhone.visible = true;
+  pose({ x: X, z: Z, yaw: -8, face: blinkAt(u, g2 > 0.2 ? 'happy' : 'neutral', [0.7, 2.3, 3.9]), head: [-4 + 3 * g2, 6 * g, 2 * g], torso: [-2, 3 * g, 0], aR: [-70 + 3 * g, 4, -74], aL: [-46 + 12 * g2, -24, -92 - 14 * g2], lL: [0, -4, 0], lR: [0, 4, 0] });
+  cam([X + 0.3, 1.4 * BS, Z + 3.1], [X + 0.05, 1.15 * BS, Z], [X + 0.25, 1.4 * BS, Z + 2.8], [X + 0.05, 1.17 * BS, Z], k, 46);
+};
+const WX = 40, WZ = 80, carIn = grp(scene, WX, 0, WZ), SEATF = 0.58, SEATB = 0.9;
+{ const g = carIn, seatM = lam({ color: 0x5a5e6c }), dark = lam({ color: 0x24262c }), body = lam({ color: 0x3aa0a8 }), trim = lam({ color: 0x3a3e4a });
+  plane(g, 3, 5, dark, 0, 0.2, -0.5, -Math.PI / 2, 0, 1, 1, 2, 2);
+  for (const x of [-0.36, 0.36]) { box(g, 0.5, 0.16, 0.5, seatM, x, SEATF - 0.08, 0); box(g, 0.5, 0.78, 0.14, seatM, x, 0.95, -0.3); box(g, 0.3, 0.2, 0.1, seatM, x, 1.46, -0.3); }
+  box(g, 1.4, 0.5, 0.56, trim, 0, SEATB - 0.25, -1.2); box(g, 1.4, 0.86, 0.14, seatM, 0, 1.3, -1.5); for (const x of [-0.36, 0.36]) box(g, 0.3, 0.2, 0.1, seatM, x, 1.82, -1.5);
+  box(g, 1.46, 0.42, 0.4, dark, 0, 0.8, 0.78); const wh = new THREE.Mesh(new THREE.TorusGeometry(0.17, 0.035, 6, 14), trim); wh.position.set(0.36, 1.04, 0.5); wh.rotation.x = -0.45; g.add(wh); box(g, 0.06, 0.06, 0.3, trim, 0.36, 0.98, 0.62);
+  for (const sx of [-1, 1]) { box(g, 0.12, 0.95, 3.1, body, sx * 0.78, 0.62, -0.5); box(g, 0.1, 1.1, 0.1, body, sx * 0.78, 1.62, 0.9); box(g, 0.1, 1.1, 0.12, body, sx * 0.78, 1.62, -0.62); box(g, 0.1, 1.1, 0.14, body, sx * 0.78, 1.62, -1.9); }
+  box(g, 1.68, 0.1, 3.0, body, 0, 2.2, -0.5); box(g, 1.5, 0.7, 0.1, body, 0, 0.75, -1.98); box(g, 0.3, 0.1, 0.04, dark, 0, 2.04, 0.6); box(g, 0.03, 0.14, 0.03, dark, 0, 2.12, 0.6);
+  box(g, 0.8, 9, 14, lam({ color: 0xc8785a }), -5.2, 4.5, -3); for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) box(g, 0.1, 1.0, 0.8, lam({ color: 0x6a7a9a }), -4.78, 1.6 + r * 1.75, -8 + c * 2.4);
+  box(g, 0.26, 1.3, 0.26, lam({ map: T.wood }), 3.4, 0.65, -4); for (const [y, r] of [[1.7, 0.9], [2.4, 0.65]]) { const c = new THREE.Mesh(new THREE.ConeGeometry(r, 1.3, 5), lam({ color: 0x3f9a5a })); c.position.set(3.4, y, -4); g.add(c); }
+  plane(g, 30, 30, lam({ color: 0x3a3c44 }), 0, 0.0, -6, -Math.PI / 2, 0, 1, 1, 4, 4);
+}
+const carA = mkExtra(carIn, { skin: lightSkin ? 0x7a4a2e : 0xf1c6a6, top: 0xf2a03a, pants: 0x3a3a44, hair: lightSkin ? 0x15100e : 0x6a3e1e }), carB = mkExtra(carIn, { skin: 0xc68a5e, top: 0x8a7ae0, pants: 0x3a3a44, hair: 0x2a2a2a, long: true }), carC = mkExtra(carIn, { skin: lightSkin ? 0x5a3520 : 0xe0ac84, top: 0xf4f0e6, pants: 0x3a3a44, hair: lightSkin ? 0x3a2416 : 0xa8442a });
+carB.ph = box(carB.aR.b, 0.11, 0.2, 0.02, lam({ color: 0x18181a }), -0.1, -0.36, 0.06); for (const f of [carA, carB, carC]) f.e.visible = false;
+S.car_inside = (u, d, k, t) => {     // inside the car-pool van, seen through the windscreen: driver, front passenger, one friend in the back, and your seat (back, behind the driver). p.mode 'wait' (default): three dead stares, your seat empty; 'text': the passenger texts you, the driver leans on the horn; 'you': you sit in the back, sheepish, nobody says a word; 'happy': everyone awake and talking, you with a coffee. p.view 'close' (on your seat)
+  mood('dawn', 0); setSky(0xf7c6a0); const m = PARAM.mode || 'wait', close = PARAM.view === 'close', b = Math.sin(u * 2.2), tp = Math.sin(u * 30), g2 = Math.sin(u * 3.1 + 1), hp = m === 'happy';
+  carA.e.position.set(0.36, SEATF - 0.71, -0.05); carB.e.position.set(-0.36, SEATF - 0.71, -0.05); carC.e.position.set(-0.36, SEATB - 0.71, -1.22); for (const f of [carA, carB, carC]) f.e.rotation.set(0, 0, 0); carB.ph.visible = m === 'text';
+  const drum = Math.max(0, Math.sin(u * 9)), honk = m === 'text' && u > 0.2 && ((u - 0.2) % 1.2) < 0.5;
+  if (hp) { xPose(carA, { face: 'happy', head: [0, -14 + 6 * b, 3 * b], aL: [-64, 10, -40], aR: [-64, -10, -40] }); xPose(carB, { face: 'happy', head: [0, 150 + 8 * b, 0], aL: [-30, 10, -70], aR: [-40 - 10 * Math.max(0, b), -10, -80] }); xPose(carC, { face: 'happy', head: [0, 34 + 6 * g2, 4 * b], aL: [-30, 10, -70], aR: [-30, -10, -70] }); }
+  else if (m === 'text') { xPose(carA, { face: 'angry', head: [0, 0, 0], aL: [-64, 10, -40], aR: [honk ? -78 : -64, -10, honk ? -14 : -40] }); xPose(carB, { face: 'angry', head: [24, 0, 0], aL: [-22, 20, -78 + 4 * tp], aR: [-22, -10, -78 - 4 * tp] }); xPose(carC, { face: 'sleep', head: [10, 0, 16], aL: [-30, 10, -70], aR: [-30, -10, -70] });
+    if (honk) { bang.visible = true; bang.position.set(WX + 0.36, 1.25, WZ + 0.95); bang.scale.setScalar(0.9); bang.lookAt(camera.position); } }
+  else { const lk = sm(0.5, 0.9, u % 2.6) * (1 - sm(1.7, 2.1, u % 2.6)), you = m === 'you';
+    xPose(carA, { face: 'dead', head: [0, 0, 0], aL: [-64, 10, -40 - (you ? 0 : 8 * drum)], aR: [-64, -10, -40] }); xPose(carB, { face: 'dead', head: [0, you ? 0 : 150 * lk, 0], aL: [-30, 10, -70], aR: [-30, -10, -70] }); xPose(carC, { face: 'dead', head: [2 * b, you ? 0 : 30 * sm(1.2, 1.6, u), 0], aL: [-30, 10, -70], aR: [-30, -10, -70] }); }
+  if (m === 'you' || hp) { const lk2 = Math.sin(u * 2.4) * sm(0.4, 0.8, u);
+    pose({ x: WX + 0.36, y: (SEATB + 0.1) / (Math.abs(BS) || 1), z: WZ - 1.2, face: hp ? blinkAt(u, 'happy', [0.9, 2.6]) : blinkAt(u, 'groggy', [1.5]), torso: [hp ? 2 : 10, 0, 0], head: hp ? [-4, -20 + 10 * g2, 3 * b] : [close ? 2 : 14, 22 * lk2, 0], aL: hp ? [-50, -8, -96] : [-30, -10, -70], aR: [-30, 10, -70], lL: [-90, 0, 90], lR: [-90, 0, 90], shadow: false }); mugH.visible = hp; }
+  else pose({ x: 0, y: -5, z: 0, shadow: false });
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : (close ? -2 : -5);
+  if (close) cam([WX - 0.1, 2.0, WZ + 0.42], [WX + 0.34, 1.74, WZ - 1.2], [WX - 0.08, 1.99, WZ + 0.32], [WX + 0.34, 1.75, WZ - 1.2], k, 50);
+  else cam([WX + 0.12, 1.85, WZ + 3.7], [WX, 1.4, WZ - 0.6], [WX + 0.08, 1.82, WZ + 3.4], [WX, 1.4, WZ - 0.6], k, 44);
 };
 // story-friendly names for the shots (specs use these)
 const ALIAS = { asleep_smoke_alarm: 's01', bolt_upright: 's02', smoke_alarm_swat: 's03', phone_buzz_asleep: 's04', snooze_slaps: 's05', late_sprint: 's06', set_alarm_in_bed: 's07',

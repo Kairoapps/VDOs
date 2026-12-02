@@ -777,6 +777,9 @@ def build_audio(path, beats, total, cta0, voice):
         elif name == "sparkle":
             for i, f in enumerate((1568, 1976, 2349, 3136, 3951)):
                 x = X(0.5); put(np.sin(TAU * f * x) * np.exp(-x * 9), t0 + i * 0.06, 0.06 * vol)
+        elif name == "honk":       # a car horn: two reedy tones (2026-12-02)
+            x = X(dur or 0.42); w = np.sign(np.sin(TAU * 392 * x)) * 0.5 + np.sign(np.sin(TAU * 494 * x)) * 0.5 + np.sin(TAU * 392 * x)
+            put(lp(w, 9) * np.minimum(1, x / 0.015) * np.minimum(1, (x[-1] - x) / 0.05), t0, 0.13 * vol)
         elif name == "thud":
             thud(t0)
     for i, b in enumerate(beats):          # a soft whoosh on every cut, a pop when a card / phone / tile / bubble appears, plus the beat's own "sfx"

@@ -1,0 +1,399 @@
+{
+ "id": "A20261202-002",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "three-people-are-late-because-of-you",
+ "title": "three people are late because of you.",
+ "summary": "Three people are late because of you: your car pool has been outside for ten minutes, honking and texting, but at six you turned your alarm off in your sleep, so you run out late and nobody in the car says a word. Unsnooze rings until you match every pair, do your push-ups or go scan the cereal box, so at seven you're the one waiting at the curb: three people are early, because of you.",
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "beats": [
+  {
+   "shot": "car_inside",
+   "min": 3.0,
+   "cap_pos": "top",
+   "line": "Three people are late because of you.",
+   "caption": "*three* people are late\nbecause of you.",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "LATE",
+     "color": "red",
+     "at": 0.3,
+     "x": 540,
+     "y": 1270
+    }
+   ]
+  },
+  {
+   "shot": "car_curb",
+   "min": 2.6,
+   "line": "Your ride has been outside for ten minutes.",
+   "caption": "your ride has been outside\nfor *ten minutes.*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "WAITING",
+     "big": "10 MIN",
+     "at": 0.05,
+     "x": 260,
+     "y": 170,
+     "accent": "red"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "honk",
+     "at": 0.2,
+     "dur": 0.5
+    },
+    {
+     "name": "honk",
+     "at": 1.4,
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "car_inside",
+   "p": {
+    "mode": "text"
+   },
+   "min": 2.6,
+   "line": "They honk, and they text you.",
+   "caption": "they honk, and they text you.",
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "car pool",
+     "text": "we're outside",
+     "side": "left",
+     "at": 0.5,
+     "x": 420,
+     "y": 300
+    },
+    {
+     "type": "bubble",
+     "from": "car pool",
+     "text": "HELLO??",
+     "side": "left",
+     "at": 1.4,
+     "x": 520,
+     "y": 440
+    }
+   ],
+   "sfx": [
+    {
+     "name": "honk",
+     "at": 0.2,
+     "dur": 0.5,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true,
+    "once": true
+   },
+   "min": 2.4,
+   "line": "But at six, you turned your alarm off in your sleep.",
+   "caption": "but at six, you turned your alarm off\nin your *sleep.*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM",
+     "big": "6:00 AM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170
+    }
+   ],
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.6,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "quiet": true
+   },
+   "min": 2.4,
+   "line": "So you sleep through the honk, and the texts.",
+   "caption": "so you sleep through the honk,\nand the texts.",
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "car pool",
+     "text": "leaving in 2",
+     "side": "left",
+     "at": 0.9,
+     "x": 440,
+     "y": 300
+    }
+   ],
+   "sfx": [
+    {
+     "name": "honk",
+     "at": 0.2,
+     "dur": 0.5,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "shot": "car_curb",
+   "p": {
+    "mode": "run"
+   },
+   "min": 2.4,
+   "line": "Then you run out, ten minutes late.",
+   "caption": "then you run out,\n*ten minutes* late.",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "dur": 1.6,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "car_inside",
+   "p": {
+    "mode": "you"
+   },
+   "min": 2.4,
+   "line": "And nobody in the car says a word.",
+   "caption": "and nobody in the car\nsays a word.",
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.2,
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "shot": "car_inside",
+   "p": {
+    "mode": "you",
+    "view": "close"
+   },
+   "line": "Your friends shouldn't be your backup alarm.",
+   "caption": "your friends shouldn't be\nyour *backup alarm.*"
+  },
+  {
+   "shot": "car_curb",
+   "p": {
+    "mode": "phone",
+    "tilt": 3
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "grid",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen"
+   },
+   "ring": true,
+   "min": 2.0,
+   "line": "It rings until you match every pair,",
+   "caption": "it rings until you\nmatch every pair,",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "matching",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 2,
+     "to": 6,
+     "total": 6
+    }
+   ]
+  },
+  {
+   "shot": "pushups",
+   "min": 2.0,
+   "line": "or you drop and do your push-ups,",
+   "caption": "or you drop and do\nyour push-ups,",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "pushups",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 11,
+     "to": 15,
+     "total": 15
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_scan",
+   "ring": true,
+   "min": 2.2,
+   "line": "or you go scan the cereal box.",
+   "caption": "or you go scan\nthe cereal box.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "barcode",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.5,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "car_curb",
+   "p": {
+    "mode": "wait"
+   },
+   "min": 2.8,
+   "line": "So at seven, you're the one outside.",
+   "caption": "so at seven, you're the one\n*outside.*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "PICKUP",
+     "big": "6:58 AM",
+     "at": 0.3,
+     "x": 260,
+     "y": 170,
+     "accent": "green"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.2,
+     "dur": 2.2,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "car_inside",
+   "p": {
+    "mode": "happy"
+   },
+   "min": 2.2,
+   "line": "Everyone's in, and everyone's talking.",
+   "caption": "everyone's in,\nand everyone's talking.",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "car_inside",
+   "p": {
+    "mode": "happy",
+    "view": "close"
+   },
+   "min": 2.8,
+   "line": "Three people are early, because of you.",
+   "caption": "three people are *early,*\nbecause of you."
+  }
+ ],
+ "look": {
+  "name": "cozy bedroom / cap hair",
+  "room": "cozy bedroom",
+  "skin": "#5a3520",
+  "skinD": "#3e2414",
+  "cheek": "#7a3a26",
+  "hair": "#c89a50",
+  "hairStyle": "cap",
+  "glasses": true,
+  "beard": false,
+  "freckles": false,
+  "top": "#f2a03a",
+  "top2": "#d0802a",
+  "pants": "#2e3a5a",
+  "shoe": "#e8556a",
+  "sole": "#2a2a30",
+  "beardColor": "#c89a50",
+  "pack": "#2a2a30",
+  "capColor": "#3a9a6a",
+  "wall": "#b9c8f0",
+  "wallTex": "plain",
+  "floorKind": "wood",
+  "floor": [
+   "#9a6a42",
+   "#8a5c38",
+   "#a37046",
+   "#91633c"
+  ],
+  "floorLine": "#5a3a22",
+  "quilt": [
+   "#d9534a",
+   "#3f6fb5",
+   "#e8b23a",
+   "#4fa07a",
+   "#9a5fb0",
+   "#f0e6d0"
+  ],
+  "rug": "#d9603a",
+  "rugTrim": "#f2dcae",
+  "curtain": "#5568c0",
+  "poster": "#f06a39",
+  "wood": "#7a4a28",
+  "frame": "#e8e2d4",
+  "sheet": "#eeeae0",
+  "plant": true,
+  "lights": false,
+  "tall": 0.9,
+  "wide": 1.0,
+  "headS": 1.0,
+  "sleeves": "long",
+  "shorts": true,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

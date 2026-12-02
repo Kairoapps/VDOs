@@ -1,0 +1,118 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261202-001_v1",
+   "scheduled_at": "2026-12-02T08:00:00-05:00",
+   "time_slot": "08:00",
+   "hashtag_set": "unsnooze-wake",
+   "post_caption_style": "relatable",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b0fb2f4667b9591ec1537db",
+     "caption": "Download the Unsnooze app\nme promising my running shoes 6am every single night 👟\nthe tag is still on.\n\n#unsnooze #wakeup #heavysleeper #snooze",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b0fb2f5a547c92df847173f",
+     "caption": "Download the Unsnooze app\nme promising my running shoes 6am every single night 👟 #unsnooze #wakeup #heavysleeper #snooze",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b0fb2f6c64318af5271254f",
+     "caption": "Download the Unsnooze app\nmy running shoes still have the tag on because 6am me keeps negotiating 👟\n\n#unsnooze #wakeup #heavysleeper #snooze",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b0fb2f65cc14d2c86ccf9ad",
+     "caption": "Download the Unsnooze app\nme promising my running shoes 6am every single night 👟\nthe tag is still on.\n\n#unsnooze #wakeup #heavysleeper #snooze",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "R20261117-011__v16",
+   "scheduled_at": "2026-12-02T14:30:00-05:00",
+   "time_slot": "14:30",
+   "hashtag_set": "snooze-relatable",
+   "post_caption_style": "hook_cta",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b0fb2f7f77e1a4f4ab632e1",
+     "caption": "Download the Unsnooze app\n2am and my alarm won't stop until i find a tv 📺😩\nwalked the whole building half asleep 🫠\nUnsnooze makes you actually get up. link in bio\n\n#snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b0fb2f84d8d8b8a736ac17e",
+     "caption": "Download the Unsnooze app\n1000 steps at 2am just to take a picture of a tv 📺😩 Unsnooze makes you actually get up. link in bio #snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b0fb2f84d8d8b8a736ac1a8",
+     "caption": "Download the Unsnooze app\nmy alarm sent me on a tv hunt at 2am 📺🫠 Unsnooze makes you actually get up. it's on the app store\n\n#snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b0fb2f9667b9591ec1538ed",
+     "caption": "Download the Unsnooze app\n2am and my alarm won't stop until i find a tv 📺😩\nwalked the whole building half asleep 🫠\nUnsnooze makes you actually get up. link in bio\n\n#snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261202-002_v1",
+   "scheduled_at": "2026-12-02T18:30:00-05:00",
+   "time_slot": "18:30",
+   "hashtag_set": "alarm-core",
+   "post_caption_style": "hook_cta",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b0fb2fac64318af5271262c",
+     "caption": "Download the Unsnooze app\nthe whole car pool is late and it's your alarm's fault 🚗\nyour friends shouldn't be your backup alarm.\nUnsnooze makes you actually get up. link in bio\n\n#alarm #snooze #morningroutine #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b0fb2fac64318af52712675",
+     "caption": "Download the Unsnooze app\nyour car pool shouldn't be your backup alarm 🚗 Unsnooze makes you actually get up. link in bio #alarm #snooze #morningroutine #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b0fb2fb667b9591ec153978",
+     "caption": "Download the Unsnooze app\nthe whole car is waiting on you again 🚗 Unsnooze makes you actually get up. it's on the app store\n\n#alarm #snooze #morningroutine #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b0fb2fbc64318af5271269d",
+     "caption": "Download the Unsnooze app\nthe whole car pool is late and it's your alarm's fault 🚗\nyour friends shouldn't be your backup alarm.\nUnsnooze makes you actually get up. link in bio\n\n#alarm #snooze #morningroutine #alarmclock",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}
