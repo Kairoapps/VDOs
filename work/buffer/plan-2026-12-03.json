@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-03",
+ "slots": [
+  {
+   "variant_id": "R20261125-008__v1",
+   "clip_id": "R20261125-008",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/R20261125-008__v1__b7791f.mp4",
+   "file": "R20261125-008__v1__b7791f.mp4",
+   "scheduled_at": "2026-12-03T09:00:00-05:00",
+   "time_slot": "09:00",
+   "hashtag_set": "unsnooze-clock",
+   "hashtags": [
+    "#unsnooze",
+    "#alarmclock",
+    "#morningroutine"
+   ],
+   "topic": "photo",
+   "format": "pov",
+   "hook_type": "mid_action",
+   "overlay_text": null,
+   "caption_text": "crashing out because my alarm sent me to the bathroom \ud83e\udd21",
+   "duration_s": 28.266667,
+   "summary": "Lying under a lamp, alarm goes off and House Hunt makes her walk the whole hallway to find and photograph a toilet.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 3,
+   "angle": "challenge",
+   "kind": "clip",
+   "style": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "question",
+   "post_emoji": "2-3",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "A20261128-003_v1",
+   "clip_id": "A20261128-003",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261128-003_v1_58b912.mp4",
+   "file": "A20261128-003_v1_58b912.mp4",
+   "scheduled_at": "2026-12-03T16:00:00-05:00",
+   "time_slot": "16:00",
+   "hashtag_set": "unsnooze-clock",
+   "hashtags": [
+    "#unsnooze",
+    "#alarmclock",
+    "#morningroutine"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "i'm your alarm. you hit me every single morning.",
+   "caption_text": "i'm your alarm. you hit me every single morning.",
+   "duration_s": 57.033333,
+   "summary": "Your alarm tells its side: you set five alarms, put the phone across the room, got up, turned it off and went straight back to bed. Five more minutes became forty, you missed the bus and walked into class late. You're not lazy, the alarm is just too easy to turn off, so now it won't stop until you do 20 squats, walk 60 steps or solve math.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 1,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "hook_cta",
+   "post_emoji": "0",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "A20261203-001_v1",
+   "clip_id": "A20261203-001",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261203-001_v1_722951.mp4",
+   "file": "A20261203-001_v1_722951.mp4",
+   "scheduled_at": "2026-12-03T19:30:00-05:00",
+   "time_slot": "19:30",
+   "hashtag_set": "unsnooze-wake",
+   "hashtags": [
+    "#unsnooze",
+    "#wakeup",
+    "#heavysleeper",
+    "#snooze"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "your mom is still your alarm clock.",
+   "caption_text": "your mom is still your alarm clock.",
+   "duration_s": 42.766667,
+   "summary": "Your mom is still your alarm clock: she calls you every morning at six thirty because your alarm rang and you slept right through it, and on the one day she forgets, you're late. Unsnooze rings until you find the right cup, bounce your hands or say it out loud, so at six thirty you're the one who calls and your mom finally retires as your alarm clock.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 1,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "hook_cta",
+   "post_emoji": "2-3",
+   "cta": "none",
+   "cta_text": null
+  }
+ ],
+ "shortfall": 0,
+ "inventory": {
+  "days": 12,
+  "level": "healthy",
+  "remaining_uses": 36,
+  "active_clips": 19,
+  "clips_needed": 0,
+  "covered_through": "2026-12-14",
+  "first_gap": "2026-12-15",
+  "available_now": 0
+ },
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ],
+ "animations": {
+  "planned": 2,
+  "ready": 3,
+  "wanted": [
+   2,
+   2
+  ]
+ },
+ "limits": {}
+}

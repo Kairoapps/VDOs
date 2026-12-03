@@ -1,0 +1,118 @@
+{
+ "slots": [
+  {
+   "variant_id": "R20261125-008__v1",
+   "scheduled_at": "2026-12-03T09:00:00-05:00",
+   "time_slot": "09:00",
+   "hashtag_set": "unsnooze-clock",
+   "post_caption_style": "question",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1101d929c7a3183cd2fe49",
+     "caption": "Download the Unsnooze app\nmy alarm wouldn't stop until i found a toilet and took its picture 🚽📸\nwhat's the worst thing your alarm could send you to find? 🫠\n\n#unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1101daf0f85dd52c5c2474",
+     "caption": "Download the Unsnooze app\nwhat would you rather hunt for half asleep, a toilet or a tv? 🚽📺 #unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1101dad3dcc50e951b3d19",
+     "caption": "Download the Unsnooze app\nmy alarm made me go find a toilet 🚽🤡 what would yours make you find?\n\n#unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1101db29c7a3183cd2ff75",
+     "caption": "Download the Unsnooze app\nmy alarm wouldn't stop until i found a toilet and took its picture 🚽📸\nwhat's the worst thing your alarm could send you to find? 🫠\n\n#unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261203-002_v1",
+   "scheduled_at": "2026-12-03T16:00:00-05:00",
+   "time_slot": "16:00",
+   "hashtag_set": "unsnooze-clock",
+   "post_caption_style": "hook_cta",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1101dbf0f85dd52c5c2512",
+     "caption": "Download the Unsnooze app\nyou got dressed in the elevator again.\none shoe in your hand, toast in your mouth, and your neighbor has stopped asking.\nUnsnooze makes you actually get up. link in bio\n\n#unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1101dc29c7a3183cd2ffc5",
+     "caption": "Download the Unsnooze app\nif your whole morning is four minutes long, this one is for you. Unsnooze makes you actually get up. link in bio #unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1101dc6393f7b525e37d9c",
+     "caption": "Download the Unsnooze app\nyour alarm rang at seven and you got up at seven fifty two. Unsnooze makes you actually get up. it's on the app store\n\n#unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1101ddf2ff418fa8b29eea",
+     "caption": "Download the Unsnooze app\nyou got dressed in the elevator again.\none shoe in your hand, toast in your mouth, and your neighbor has stopped asking.\nUnsnooze makes you actually get up. link in bio\n\n#unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261203-001_v1",
+   "scheduled_at": "2026-12-03T19:30:00-05:00",
+   "time_slot": "19:30",
+   "hashtag_set": "unsnooze-wake",
+   "post_caption_style": "hook_cta",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1101de29c7a3183cd3008c",
+     "caption": "Download the Unsnooze app\nyour mom is still your alarm clock 📞😴\nshe calls at 6:30 because you slept through your own alarm again 🫠\nUnsnooze makes you actually get up. link in bio\n\n#unsnooze #wakeup #heavysleeper #snooze",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1101df5b599d9ceab074c1",
+     "caption": "Download the Unsnooze app\nlet your mom retire as your alarm clock 📞⏰ Unsnooze makes you actually get up. link in bio #unsnooze #wakeup #heavysleeper #snooze",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1101e0d3dcc50e951b40fc",
+     "caption": "Download the Unsnooze app\nyour mom shouldn't have to call you three times every morning 📞🥲 Unsnooze makes you actually get up. it's on the app store\n\n#unsnooze #wakeup #heavysleeper #snooze",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1101e129c7a3183cd3040a",
+     "caption": "Download the Unsnooze app\nyour mom is still your alarm clock 📞😴\nshe calls at 6:30 because you slept through your own alarm again 🫠\nUnsnooze makes you actually get up. link in bio\n\n#unsnooze #wakeup #heavysleeper #snooze",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,388 @@
+{
+ "id": "A20261203-001",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "your-mom-is-still-your-alarm-clock",
+ "title": "your mom is still your alarm clock.",
+ "summary": "Your mom is still your alarm clock: she calls you every morning at six thirty because your alarm rang and you slept right through it, you tell her you're up and you're not, and on the one day she forgets, you're late. Unsnooze rings until you find the right cup, bounce your hands or say it out loud, so at six thirty you're the one who calls, and your mom finally retires as your alarm clock.",
+ "beats": [
+  {
+   "shot": "mom_call",
+   "min": 3.0,
+   "cap_pos": "top",
+   "line": "Your mom is still your alarm clock.",
+   "caption": "your mom is still\nyour *alarm clock.*",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "3RD CALL",
+     "color": "red",
+     "at": 0.3,
+     "x": 300,
+     "y": 1330
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.1,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "mom_call",
+   "p": {
+    "view": "close",
+    "tilt": 5
+   },
+   "min": 2.4,
+   "line": "She calls you every morning at six thirty,",
+   "caption": "she calls you every morning\nat *six thirty,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "WAKE-UP CALL",
+     "big": "6:30 AM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.2,
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "shot": "nightstand_ring",
+   "ring": true,
+   "min": 2.6,
+   "line": "because your alarm rang, and you slept right through it.",
+   "caption": "because your alarm rang, and you\n*slept* right through it.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM",
+     "big": "6:00 AM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170,
+     "accent": "red"
+    }
+   ]
+  },
+  {
+   "shot": "mom_call",
+   "p": {
+    "mode": "again"
+   },
+   "min": 2.8,
+   "line": "So she calls, and she calls, until you pick up.",
+   "caption": "so she calls, and she calls,\nuntil you *pick up.*",
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "missed call",
+     "text": "Mom (2)",
+     "side": "left",
+     "at": 0.3,
+     "x": 400,
+     "y": 210
+    },
+    {
+     "type": "bubble",
+     "from": "missed call",
+     "text": "Mom (3)",
+     "side": "left",
+     "at": 1.2,
+     "x": 480,
+     "y": 350
+    }
+   ]
+  },
+  {
+   "shot": "phone_ear",
+   "min": 3.0,
+   "line": "You tell her you're up, and you're not.",
+   "caption": "you tell her you're up,\nand you're *not.*",
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "you",
+     "text": "i'm up i'm up",
+     "side": "right",
+     "at": 0.4,
+     "x": 640,
+     "y": 230
+    }
+   ],
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 2.1,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "office_in",
+   "p": {
+    "mode": "late",
+    "tilt": 17
+   },
+   "min": 2.6,
+   "line": "And on the one day she forgets, you're late.",
+   "caption": "and on the one day she forgets,\nyou're *late.*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "YOU, ARRIVING",
+     "big": "9:20 AM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170,
+     "accent": "red"
+    },
+    {
+     "type": "stamp",
+     "text": "LATE",
+     "color": "red",
+     "at": 1.3,
+     "x": 760,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "dur": 1.6,
+     "vol": 0.7
+    },
+    {
+     "name": "sad",
+     "at": 1.5,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_you",
+   "p": {
+    "view": "close",
+    "tilt": 9
+   },
+   "line": "You shouldn't need your mom to get out of bed.",
+   "caption": "you shouldn't need your mom\nto get out of bed."
+  },
+  {
+   "shot": "kitchen_you",
+   "p": {
+    "phone": true
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "grid",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen"
+   },
+   "ring": true,
+   "min": 2.0,
+   "line": "It rings until you find the right cup,",
+   "caption": "it rings until you\nfind the right cup,",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "cups",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 1,
+     "to": 10,
+     "total": 10
+    }
+   ]
+  },
+  {
+   "shot": "hands_67",
+   "ring": true,
+   "min": 2.0,
+   "line": "or until you bounce your hands,",
+   "caption": "or until you\nbounce your hands,",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "67",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 38,
+     "to": 67,
+     "total": 67
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "say": true
+   },
+   "ring": true,
+   "min": 2.0,
+   "line": "or you say it out loud, like you mean it.",
+   "caption": "or you say it out loud,\nlike you mean it.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "affirmation",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 2,
+     "to": 10,
+     "total": 10
+    }
+   ]
+  },
+  {
+   "shot": "phone_ear",
+   "p": {
+    "mode": "kitchen"
+   },
+   "min": 2.6,
+   "line": "So at six thirty, you're the one who calls.",
+   "caption": "so at six thirty,\n*you're* the one who calls.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "CALLING MOM",
+     "big": "6:30 AM",
+     "at": 0.3,
+     "x": 260,
+     "y": 170,
+     "accent": "green"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.3,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "mom_call",
+   "p": {
+    "mode": "happy"
+   },
+   "min": 2.4,
+   "line": "Your mom picks up, a little suspicious.",
+   "caption": "your mom picks up,\na little suspicious.",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "mom_call",
+   "p": {
+    "mode": "happy",
+    "view": "close"
+   },
+   "min": 2.8,
+   "line": "So your mom finally retires, as your alarm clock.",
+   "caption": "so your mom finally retires,\nas your *alarm clock.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "green studio / curly hair",
+  "room": "green studio",
+  "skin": "#c68a5e",
+  "skinD": "#9a6440",
+  "cheek": "#c86a4a",
+  "hair": "#3a2416",
+  "hairStyle": "curly",
+  "glasses": false,
+  "beard": false,
+  "freckles": true,
+  "top": "#ff8ab0",
+  "top2": "#e06a92",
+  "pants": "#f4f0e6",
+  "shoe": "#f2f0ea",
+  "sole": "#2a2a30",
+  "beardColor": "#3a2416",
+  "pack": "#e8b23a",
+  "capColor": "#3a5a9a",
+  "wall": "#a8d8b0",
+  "wallTex": "stripes",
+  "floorKind": "wood",
+  "floor": [
+   "#c89a60",
+   "#b88a54",
+   "#d0a468"
+  ],
+  "floorLine": "#8a6238",
+  "quilt": [
+   "#f2e2b0",
+   "#3a7a5a",
+   "#e07a3a",
+   "#f2e2b0"
+  ],
+  "rug": "#e8b23a",
+  "rugTrim": "#3a7a5a",
+  "curtain": "#f2e2b0",
+  "poster": "#3a7a5a",
+  "wood": "#a07040",
+  "frame": "#f2e2b0",
+  "sheet": "#fbf6e8",
+  "plant": true,
+  "lights": false,
+  "art": "#e07a3a",
+  "tall": 1.0,
+  "wide": 1.24,
+  "headS": 0.9,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

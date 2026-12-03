@@ -1,0 +1,359 @@
+{
+ "id": "A20261203-002",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "you-got-dressed-in-the-elevator-again",
+ "title": "you got dressed in the elevator again.",
+ "summary": "You got dressed in the elevator again: one shoe in your hand, toast in your mouth, and your neighbor has stopped asking. Your alarm rang at seven but you got up at seven fifty two, so your whole morning is four minutes long. Unsnooze rings until you remember the sequence, hunt down the cereal box or climb a flight of stairs, so you leave home with both shoes on and in the elevator you just stand there, because this time you got dressed at home.",
+ "beats": [
+  {
+   "shot": "elevator",
+   "min": 3.0,
+   "cap_pos": "top",
+   "line": "You got dressed in the elevator again.",
+   "caption": "you got dressed in\nthe *elevator* again.",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "AGAIN",
+     "color": "red",
+     "at": 0.3,
+     "x": 800,
+     "y": 700
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.05,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "elevator",
+   "p": {
+    "view": "close"
+   },
+   "min": 2.6,
+   "line": "One shoe in your hand, toast in your mouth,",
+   "caption": "one shoe in your hand,\n*toast* in your mouth,"
+  },
+  {
+   "shot": "elevator",
+   "p": {
+    "mode": "stare"
+   },
+   "min": 2.6,
+   "line": "and your neighbor has stopped asking.",
+   "caption": "and your neighbor\nhas stopped asking.",
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.3,
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "shot": "elevator",
+   "p": {
+    "mode": "stare",
+    "view": "close"
+   },
+   "min": 2.4,
+   "line": "That's three times this week, and you both know it.",
+   "caption": "that's *three times* this week,\nand you both know it."
+  },
+  {
+   "shot": "nightstand_ring",
+   "ring": true,
+   "min": 2.4,
+   "line": "Your alarm rang at seven, like you told it to.",
+   "caption": "your alarm rang at seven,\nlike you told it to.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM",
+     "big": "7:00 AM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170
+    }
+   ]
+  },
+  {
+   "shot": "late_sprint",
+   "p": {
+    "clock": "7:52"
+   },
+   "min": 2.4,
+   "line": "But you got up at seven fifty two.",
+   "caption": "but you got up at\n*seven fifty two.*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "YOU, UP",
+     "big": "7:52 AM",
+     "at": 0.5,
+     "x": 260,
+     "y": 170,
+     "accent": "red"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0.1,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "door_dash",
+   "min": 2.6,
+   "line": "So your whole morning is four minutes long.",
+   "caption": "so your whole morning is\n*four minutes* long.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "YOUR MORNING",
+     "big": "4 MIN",
+     "at": 0.05,
+     "x": 260,
+     "y": 170,
+     "accent": "red"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "dur": 1.6,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "elevator",
+   "p": {
+    "mode": "talk"
+   },
+   "line": "You don't need to move faster, just sooner.",
+   "caption": "you don't need to move faster,\njust *sooner.*"
+  },
+  {
+   "shot": "elevator",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "grid",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "ring": true,
+   "min": 2.0,
+   "line": "It rings until you remember the sequence,",
+   "caption": "it rings until you\nremember the sequence,",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "memory",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 3,
+     "to": 10,
+     "total": 10
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_scan",
+   "ring": true,
+   "min": 2.2,
+   "line": "or you hunt down the cereal box,",
+   "caption": "or you hunt down\nthe cereal box,",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "house_hunt",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 0,
+     "to": 10,
+     "total": 10
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.5,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "stair_climb",
+   "ring": true,
+   "min": 2.2,
+   "line": "or until you climb a flight of stairs.",
+   "caption": "or until you climb\na flight of stairs.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "stairs",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 8,
+     "to": 14,
+     "total": 14
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "dur": 1.8,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "door_dash",
+   "p": {
+    "mode": "calm"
+   },
+   "min": 2.4,
+   "line": "So you leave home with both shoes on.",
+   "caption": "so you leave home\nwith *both shoes* on.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "LEAVING HOME",
+     "big": "7:40 AM",
+     "at": 0.3,
+     "x": 260,
+     "y": 170,
+     "accent": "green"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.3,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "elevator",
+   "p": {
+    "mode": "calm"
+   },
+   "min": 2.8,
+   "line": "And in the elevator, you just stand there,",
+   "caption": "and in the elevator,\nyou just *stand there,*",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 1.6,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "elevator",
+   "p": {
+    "mode": "calm",
+    "view": "close"
+   },
+   "min": 2.8,
+   "line": "because this time, you got dressed at home.",
+   "caption": "because this time,\nyou got dressed *at home.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "night owl den / buzz hair",
+  "room": "night owl den",
+  "skin": "#7a4a2e",
+  "skinD": "#5a321c",
+  "cheek": "#9a4a32",
+  "hair": "#2a2a2a",
+  "hairStyle": "buzz",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#f4f0e6",
+  "top2": "#d8d2c4",
+  "pants": "#4a6a9a",
+  "shoe": "#2a2a30",
+  "sole": "#f06a39",
+  "beardColor": "#2a2a2a",
+  "pack": "#f06a39",
+  "capColor": "#e8556a",
+  "wall": "#7a6ad0",
+  "wallTex": "plain",
+  "floorKind": "carpet",
+  "floor": [
+   "#3a3450",
+   "#342e48"
+  ],
+  "floorLine": "#4a4466",
+  "quilt": [
+   "#2a2a40",
+   "#e8556a",
+   "#2a2a40",
+   "#5ac8e8"
+  ],
+  "rug": "#5ac8e8",
+  "rugTrim": "#2a2a40",
+  "curtain": "#2a2a40",
+  "poster": "#5ac8e8",
+  "wood": "#2a2a34",
+  "frame": "#1a1a22",
+  "sheet": "#d8d4f0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#5ac8e8",
+  "tall": 1.0,
+  "wide": 1.0,
+  "headS": 0.9,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "headphones"
+ },
+ "voice_dir": "vo"
+}
