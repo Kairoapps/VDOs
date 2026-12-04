@@ -1,0 +1,118 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261204-002_v1",
+   "scheduled_at": "2026-12-04T09:30:00-05:00",
+   "time_slot": "09:30",
+   "hashtag_set": "app-challenge",
+   "post_caption_style": "hook_cta",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1251682fdb99400be3ea0f",
+     "caption": "Download the Unsnooze app\nyou didn't miss your train at the station. you missed it in bed, at your first alarm 🚆⏰\n\nUnsnooze makes you actually get up. link in bio\n\n#alarmapp #wakeupchallenge #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b125169f33bf60cfdb096ce",
+     "caption": "Download the Unsnooze app\nyou missed your train in bed, not at the station 🚆⏰ Unsnooze makes you actually get up. link in bio #alarmapp #wakeupchallenge #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b125169f33bf60cfdb096fe",
+     "caption": "Download the Unsnooze app\nyou didn't miss your train at the station, you missed it at your first alarm 🚆⏰ Unsnooze makes you actually get up. it's on the app store\n\n#alarmapp #wakeupchallenge #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b12516a7081b199b50824bd",
+     "caption": "Download the Unsnooze app\nyou didn't miss your train at the station. you missed it in bed, at your first alarm 🚆⏰\n\nUnsnooze makes you actually get up. link in bio\n\n#alarmapp #wakeupchallenge #alarm #morningroutine",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "R20261125-011__v1",
+   "scheduled_at": "2026-12-04T14:30:00-05:00",
+   "time_slot": "14:30",
+   "hashtag_set": "alarm-core",
+   "post_caption_style": "hook_cta",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b12516a55e39afb9a4b7fa9",
+     "caption": "Download the Unsnooze app\nmy alarm wouldn't shut up until i shook a whole snow globe at 3:32am\n\nUnsnooze makes you actually get up. link in bio\n\n#alarm #snooze #morningroutine #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b12516ba18c5738a01a293f",
+     "caption": "Download the Unsnooze app\ncrashing out because my alarm wants a snow day at 3:32am. Unsnooze makes you actually get up. link in bio #alarm #snooze #morningroutine #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b12516c50a418a6463750ce",
+     "caption": "Download the Unsnooze app\nmy alarm made me shake a snow globe at 3:32am before it would stop. Unsnooze makes you actually get up. it's on the app store\n\n#alarm #snooze #morningroutine #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b12516c55e39afb9a4b800e",
+     "caption": "Download the Unsnooze app\nmy alarm wouldn't shut up until i shook a whole snow globe at 3:32am\n\nUnsnooze makes you actually get up. link in bio\n\n#alarm #snooze #morningroutine #alarmclock",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261204-001_v1",
+   "scheduled_at": "2026-12-04T20:30:00-05:00",
+   "time_slot": "20:30",
+   "hashtag_set": "snooze-relatable",
+   "post_caption_style": "relatable",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b12516d2fdb99400be3eafb",
+     "caption": "Download the Unsnooze app\nme saying \"my alarm didn't go off\" knowing it would never hold up in court ⚖️📱💀\n\n#snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b12516d7081b199b5082581",
+     "caption": "Download the Unsnooze app\n\"my alarm didn't go off\" would not survive a courtroom ⚖️💀 #snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b12516ea18c5738a01a29bd",
+     "caption": "Download the Unsnooze app\nme telling my boss \"my alarm didn't go off\" when my phone has the receipts ⚖️📱\n\n#snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b12516e2fdb99400be3ed5b",
+     "caption": "Download the Unsnooze app\nme saying \"my alarm didn't go off\" knowing it would never hold up in court ⚖️📱💀\n\n#snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

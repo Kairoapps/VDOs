@@ -315,7 +315,7 @@ function setClock(s) { M.clockFace.map = clockFor(PARAM.clock || s); }
 function resetProps() {
   for (const m of [...ringsR, ...ringsO, ...zs, bang, ...drops]) m.visible = false;
   phone.position.set(-2.0, 0.565, -1.22); phone.rotation.set(0, 0.3, 0); phoneScr.material = M.screen; M.screen.color.set(0x333333); phoneGlow.intensity = 0;
-  handPhone.visible = false; pack.visible = false; pal.visible = false; deskLamp.intensity = 0; examPaper.visible = false; papers.forEach((p) => { p.visible = false; }); classmates.forEach((c) => { c.hd.rotation.x = 0; }); [cwA, cwB, cwC].forEach((f) => { f.e.visible = false; }); mate.e.visible = false; mugH.visible = false; boxH.visible = false; buddy.e.visible = false; bZ.forEach((m) => { m.visible = false; }); apron.visible = false; suitcase.visible = false; frA.e.visible = false; frB.e.visible = false; livLamp.intensity = 0; dinLamp.intensity = 0; dog.visible = false; leash.visible = false; car.visible = false; car.position.y = 0; [carA, carB, carC, jogger].forEach((f) => { f.e.visible = false; }); hallLamp.intensity = 0; stars.visible = true; shoeOff(false); toastM.visible = false; mum.e.visible = false; nbr.e.visible = false; mumLamp.intensity = 0; elevLamp.intensity = 0; runShoes.visible = true; quilt.position.set(0.33, 0.66, 0); quilt.rotation.set(0, 0, 0); quilt.scale.set(1, 1, 1); quilt.visible = true;
+  handPhone.visible = false; pack.visible = false; pal.visible = false; deskLamp.intensity = 0; examPaper.visible = false; papers.forEach((p) => { p.visible = false; }); classmates.forEach((c) => { c.hd.rotation.x = 0; }); [cwA, cwB, cwC].forEach((f) => { f.e.visible = false; }); mate.e.visible = false; mugH.visible = false; boxH.visible = false; buddy.e.visible = false; bZ.forEach((m) => { m.visible = false; }); apron.visible = false; suitcase.visible = false; frA.e.visible = false; frB.e.visible = false; livLamp.intensity = 0; dinLamp.intensity = 0; dog.visible = false; leash.visible = false; car.visible = false; car.position.y = 0; [carA, carB, carC, jogger].forEach((f) => { f.e.visible = false; }); hallLamp.intensity = 0; stars.visible = true; shoeOff(false); toastM.visible = false; mum.e.visible = false; nbr.e.visible = false; mumLamp.intensity = 0; elevLamp.intensity = 0; runShoes.visible = true; train.position.x = 400; setDoors(0); keysH.visible = false; pax.e.visible = false; judge.e.visible = false; tinLamp.intensity = 0; courtLamp.intensity = 0; runShoes.visible = true; quilt.position.set(0.33, 0.66, 0); quilt.rotation.set(0, 0, 0); quilt.scale.set(1, 1, 1); quilt.visible = true;
 }
 const LIE = { x: -1.55, y: 0.66, z: -2.2, yaw: 90, pitch: -90, shadow: false };
 const SIT = { x: -1.75, y: 0.7, z: -2.2, yaw: 90, shadow: false, lL: [-90, 0, 0], lR: [-90, 0, 0] };
@@ -1443,10 +1443,151 @@ S.door_dash = (u, d, k, t) => {      // the front hallway (the 'shoes_door' set)
   pose({ x: X, z: Z, yaw: -8, face: blinkAt(u, 'happy', [0.9, 2.6]), head: [-4 + 2 * g2, 5 * g2, 0], torso: [-2, 0, 0], aL: [-36 + 2 * g2, -10, -96], aR: [0, 8, -6], lL: [0, -4, 0], lR: [0, 4, 0] });
   cam([X + 0.35, 1.4 * BS, Z + 3.3], [X - 0.25, 1.12 * BS, Z - 0.2], [X + 0.25, 1.4 * BS, Z + 2.9], [X - 0.25, 1.14 * BS, Z - 0.2], k, 46);
 };
+// ---------------------------------------------------------------- 2026-12-04: a train platform (the 8:15 leaves without you), the inside of the train, the hunt for your keys in the hallway, and a courtroom (your "my alarm didn't go off" excuse on trial)
+const TX = 0, TZ = -80, plat = grp(scene, TX, 0, TZ), train = grp(plat, 0, 0, -2.5), trainDoors = [], TRX0 = -1.5;
+const depTex = [signTex([['8:15  CITY', 46, 40], ['DEPARTED', 40, 94, '#ff5a4a']], '#16181c', '#ffd24a'), signTex([['8:15  CITY', 46, 40], ['ON TIME', 40, 94, '#5af08a']], '#16181c', '#ffd24a')], depMat = basic({ map: depTex[0] });
+{ const g = plat, conc = lam({ map: flatTex(0xc8c4bc, 0xa8a49c) }), metal = lam({ color: 0x5a6068 }), dark = lam({ color: 0x24262c }), white = lam({ color: 0xf4f0e6 }), woodM = lam({ map: T.wood, color: 0xc89a68 });
+  plane(g, 34, 5.4, conc, 0, 0, 1.5, -Math.PI / 2, 0, 17, 3, 17, 3);
+  box(g, 34, 0.02, 0.22, basic({ color: 0xf2c83a }), 0, 0.012, -0.85); box(g, 34, 0.7, 0.2, lam({ color: 0x9a968e }), 0, -0.35, -1.28);
+  plane(g, 34, 4, lam({ color: 0x4a443e }), 0, -0.7, -3.2, -Math.PI / 2, 0, 1, 1, 8, 2);
+  for (const z of [-1.95, -3.05]) box(g, 34, 0.1, 0.08, metal, 0, -0.62, z);
+  for (let k = -16; k <= 16; k++) box(g, 0.26, 0.06, 1.7, lam({ color: 0x6a4a32 }), k * 1.0, -0.68, -2.5);
+  box(g, 34, 3.6, 0.2, lam({ map: flatTex(0xb88a6e, 0x9a7058) }), 0, 1.1, -4.7);
+  const bc = [0xd8a888, 0x9ab0c8, 0xe8d8a8, 0xb8c8a0, 0xc89ab0];
+  for (let k = 0; k < 8; k++) { const h = 5 + ((k * 7) % 3) * 1.4; box(g, 3.2, h, 1, lam({ map: tex(16, 16, (c) => { noise(c, 0, 0, 16, 16, bc[k % 5], .04); for (let y = 2; y < 16; y += 5) for (let x = 2; x < 16; x += 5) px(c, x, y, col(0x4a5a7a), 3, 3); }) }), -13 + k * 3.7, h / 2, -7.5); }
+  for (const x of [-6.5, 6.5]) { box(g, 0.12, 3.4, 0.12, metal, x, 1.7, 1.6); box(g, 0.5, 0.16, 0.3, white, x, 3.4, 1.6); }
+  box(g, 1.5, 0.8, 0.08, dark, 1.75, 2.25, -4.56); plane(g, 1.4, 0.7, depMat, 1.75, 2.25, -4.51);
+  box(g, 1.3, 0.42, 0.06, lam({ color: 0x2a6ad0 }), -0.75, 2.3, -4.56); plane(g, 1.2, 0.34, basic({ map: signTex([['PLATFORM 2', 40, 50]], '#2a6ad0', '#ffffff', 256, 96) }), -0.75, 2.3, -4.52);
+  box(g, 1.7, 0.08, 0.44, woodM, 2.4, 0.5, 0.35); box(g, 1.7, 0.44, 0.07, woodM, 2.4, 0.86, 0.13); for (const x of [1.7, 3.1]) box(g, 0.08, 0.5, 0.4, metal, x, 0.25, 0.35);
+  box(g, 0.36, 0.7, 0.36, lam({ color: 0x3f8f6a }), 4.0, 0.35, 0.3);
+  const body = lam({ color: 0xe8eaee }), stripe = lam({ color: 0x2a6ad0 }), glassM = lam({ color: 0xbfe6fa }), leafM = lam({ color: 0xc8ccd6 }), lit = basic({ color: 0xffe2a8 });
+  for (const cx of [0, -9, -18]) { const c = grp(train, cx, 0, 0);
+    box(c, 8.6, 2.6, 2.3, body, 0, 0.98, 0); box(c, 8.64, 0.18, 2.34, stripe, 0, 0.62, 0); box(c, 8.64, 0.1, 2.34, stripe, 0, 2.2, 0);
+    for (const wx of [-3.55, 0, 3.55]) box(c, 1.25, 0.85, 2.34, glassM, wx, 1.5, 0);
+    for (const dx of [-1.95, 1.95]) { box(c, 1.3, 2.0, 0.06, lit, dx, 1.02, 1.14);
+      for (const s of [-1, 1]) { const m = box(c, 0.66, 2.0, 0.05, leafM, dx + s * 0.33, 1.02, 1.19); box(m, 0.36, 0.6, 0.02, glassM, 0, 0.42, 0.03); trainDoors.push({ m, x0: dx, s }); } }
+    box(c, 0.3, 0.5, 1.2, dark, 4.4, 0.3, 0); }
+  box(train, 0.1, 1.0, 1.7, glassM, 4.31, 1.5, 0); for (const z of [-0.7, 0.7]) box(train, 0.08, 0.2, 0.3, basic({ color: 0xfff2c8 }), 4.32, 0.55, z);
+}
+const setDoors = (open) => trainDoors.forEach((q) => { q.m.position.x = q.x0 + q.s * (0.33 + 0.62 * open); });
+const keysH = grp(aR.h, 0, -0.14, 0.04); { const gold = lam({ color: 0xe8c040 }); box(keysH, 0.09, 0.09, 0.02, gold, 0, 0.02, 0); box(keysH, 0.035, 0.14, 0.02, gold, -0.03, -0.08, 0, 0, 0, 0.3); box(keysH, 0.035, 0.12, 0.02, lam({ color: 0xc8ccd6 }), 0.035, -0.07, 0, 0, 0, -0.3); box(keysH, 0.06, 0.06, 0.03, lam({ color: 0xe8556a }), 0.0, -0.15, 0.01); } keysH.visible = false;
+S.train_platform = (u, d, k, t) => { // PLACE: a train platform (canopy, yellow line, tracks, the 8:15 departure board). p.mode 'miss' (default): you sprint down the platform as the doors shut and the train pulls out, then turn back and sag; 'gone': close on you, bent over, catching your breath by the empty track (board: DEPARTED); 'bench': slumped on the platform bench, then you look up; 'talk' / 'phone': standing, talking to the camera (phone held up); 'wait': early, coffee in hand, backpack on, the train pulls in and the doors open (board: ON TIME)
+  const m = PARAM.mode || 'miss', g = Math.sin(u * 5.2), g2 = Math.sin(u * 3.1 + 1); mood('day', 0); setSky(m === 'wait' ? 0xbfe2fa : 0x8ec8f0); depMat.map = depTex[m === 'wait' ? 1 : 0];
+  if (m === 'miss') { setDoors(1 - sm(0.05, 0.55, u)); train.position.x = TRX0 + 34 * Math.pow(clamp((u - 0.5) / Math.max(2.6, d), 0, 1), 1.7); pack.visible = true;
+    const v = clamp(u / 1.2, 0, 1), stop = sm(0.8, 1, v), run = Math.sin(u * 22) * (1 - stop), turn = sm(1.5, 1.9, u), slump = sm(1.8, 2.3, u), x = lerp(-2.8, 0.3, sm(0, 1, v));
+    pose({ x: TX + x, y: STAND_Y + 0.07 * Math.abs(run), z: TZ - 0.35, yaw: 90 - 165 * turn, face: slump > 0.5 ? 'pant' : 'shock', torso: [16 * (1 - stop) + 8 * slump, 0, 0], head: [-10, 0, 6 * slump],
+      aL: [(-60 * run - 20) * (1 - stop), -30 * (1 - stop) - 8, -70 * (1 - stop)], aR: [lerp(60 * run - 20, -160, stop) * (1 - turn), 14, lerp(-70, -8, stop) * (1 - turn)],
+      lL: [-55 * run, 0, 60 * Math.max(0, run)], lR: [55 * run, 0, 60 * Math.max(0, -run)], sq: 0.04 * slump });
+    TILT = PARAM.tilt !== undefined ? PARAM.tilt : 12;
+    cam([TX - 4.4, 1.5, TZ + 2.5], [TX + 3, 1.2, TZ - 1.3], [TX - 2.8, 1.35, TZ + 1.8], [TX + 2, 1.1, TZ - 0.9], sm(1.2, 2.2, u), 56, 0.01, t); return; }
+  if (m === 'wait') { const arr = sm(0, Math.min(2.0, d * 0.75), u); train.position.x = TRX0 - 30 * Math.pow(1 - arr, 2.4); setDoors(sm(0.92, 1, arr) * sm(0, 0.5, u - Math.min(2.0, d * 0.75)));
+    const b = Math.sin(u * 4); pack.visible = true; mugH.visible = true;
+    pose({ x: TX + 0.3, y: STAND_Y + 0.012 * Math.abs(b), z: TZ - 0.1, yaw: -62, face: blinkAt(u, 'happy', [1.1, 2.7]), head: [-4, -10 + 30 * sm(0.3, 0.7, u) * (1 - sm(1.5, 1.9, u)), 3 * b], torso: [-2, 6, 0], aL: [-36 + 2 * g2, -10, -96], aR: [0, 8, -6], lL: [0, -4, 0], lR: [0, 4, 0] });
+    TILT = PARAM.tilt !== undefined ? PARAM.tilt : 12;
+    cam([TX - 3.6, 1.45, TZ + 2.4], [TX + 3, 1.15, TZ - 1.2], [TX - 3.0, 1.4, TZ + 2.1], [TX + 3, 1.15, TZ - 1.2], k, 54); return; }
+  train.position.x = 400;
+  if (m === 'bench') { const up = sm(d * 0.35, d * 0.55, u), X = TX + 2.4, Z = TZ + 0.42; pack.visible = true;
+    pose({ x: X, y: 0.62 / BS, z: Z, face: up > 0.5 ? blinkAt(u, 'groggy', [d * 0.8]) : 'pant', torso: [16 - 8 * up, 0, 0], head: [24 - 22 * up, 4 * g2 * up, 0], aL: [-36, -6, -40], aR: [-36, 6, -40], lL: [-90, -4, 90], lR: [-90, 4, 90], shadow: false });
+    TILT = PARAM.tilt !== undefined ? PARAM.tilt : 10;
+    cam([X + 0.6, 1.25, Z + 3.2], [X, 0.95, Z], [X + 0.5, 1.22, Z + 2.8], [X, 0.97, Z], k, 44); return; }
+  const X = TX + 0.5, Z = TZ + 0.3;
+  if (m === 'gone') { const br = Math.sin(u * 7), lk = sm(d * 0.45, d * 0.65, u); pack.visible = true;
+    pose({ x: X, y: STAND_Y - 0.03, z: Z, yaw: -4, face: 'pant', torso: [30 - 10 * lk + 2 * br, 0, 0], head: [-6 - 16 * lk, 0, 0], aL: [-34, -10, -8], aR: [-34, 10, -8], lL: [-8, -6, 14], lR: [-8, 6, 14], sq: 0.03 });
+    TILT = PARAM.tilt !== undefined ? PARAM.tilt : 9;
+    cam([X + 0.6, 1.35 * BS, Z + 2.9], [X + 0.27, 1.12 * BS, Z], [X + 0.55, 1.35 * BS, Z + 2.6], [X + 0.27, 1.13 * BS, Z], k, 44); return; }
+  const ph = m === 'phone'; TILT = PARAM.tilt !== undefined ? PARAM.tilt : 13;
+  pose({ x: X, z: Z, yaw: -6, face: blinkAt(u, g2 > 0.2 ? 'happy' : 'neutral', [0.7, 2.3, 3.9]), head: [-4 + 3 * g2, 6 * g, 2 * g], torso: [-2, 3 * g, 0], aR: ph ? [-70 + 3 * g, 4, -74] : [-52 - 14 * g, 22, -96 + 16 * g], aL: [-46 + 12 * g2, -24, -92 - 14 * g2], lL: [0, -4, 0], lR: [0, 4, 0] });
+  handPhone.visible = ph; pack.visible = true;
+  cam([X + 0.35, 1.4 * BS, Z + 3.3], [X - 0.2, 1.12 * BS, Z - 0.2], [X + 0.25, 1.4 * BS, Z + 2.9], [X - 0.2, 1.14 * BS, Z - 0.2], k, 46);
+};
+// --- inside the train: a bench along the window wall, the town sliding past outside, grab bar and handles, one sleepy passenger
+const IX = 80, IZ = -80, tin = grp(scene, IX, 0, IZ), tinScn = [], tinHandles = [], tinLamp = new THREE.PointLight(0xfff0d8, 0, 0, 2); scene.add(tinLamp); tinLamp.position.set(IX, 2.2, IZ + 0.8);
+{ const g = tin, wallM = lam({ color: 0xe8eaee }), seatM = lam({ color: 0x3e6ad0 }), metal = lam({ color: 0xc8ccd6 }), dark = lam({ color: 0x3a3e48 }), yel = lam({ color: 0xf2c83a });
+  plane(g, 6, 3.4, lam({ map: flatTex(0x6a6e7a, 0x5a5e6a) }), 0, 0, 0.5, -Math.PI / 2, 0, 4, 2, 6, 4);
+  box(g, 6, 1.05, 0.12, wallM, 0, 0.52, -1.05); box(g, 6, 0.6, 0.12, wallM, 0, 2.3, -1.05); for (const x of [-2.6, -0.95, 0.95, 2.6]) box(g, 0.3, 1.0, 0.12, wallM, x, 1.5, -1.05);
+  box(g, 6, 0.08, 0.14, dark, 0, 1.04, -1.03); box(g, 6, 0.12, 2.6, basic({ color: 0xdcd8ce }), 0, 2.62, 0.2); box(g, 3.6, 0.03, 0.3, basic({ color: 0xfff6e0 }), 0, 2.55, 0.2);
+  box(g, 4.6, 0.5, 0.52, dark, 0, 0.25, -0.72); box(g, 4.6, 0.1, 0.54, seatM, 0, 0.53, -0.72); box(g, 4.6, 0.44, 0.1, seatM, 0, 0.8, -0.95);
+  box(g, 0.05, 2.6, 0.05, yel, -1.75, 1.3, -0.4); box(g, 0.05, 2.6, 0.05, yel, 1.75, 1.3, -0.4); box(g, 4.4, 0.04, 0.04, metal, 0, 2.2, 0.0);
+  for (const x of [-1.2, -0.6, 0, 0.6, 1.2]) { const h = grp(g, x, 2.2, 0.0); box(h, 0.03, 0.22, 0.03, dark, 0, -0.11, 0); box(h, 0.12, 0.1, 0.03, yel, 0, -0.26, 0); tinHandles.push(h); }
+  plane(g, 40, 10, lam({ color: 0x7ab86a }), 0, 0.3, -9, -Math.PI / 2, 0, 1, 1, 4, 2);
+  const bc = [0xd8a888, 0x9ab0c8, 0xe8d8a8, 0xc89ab0, 0xb8c8a0];
+  for (let k = 0; k < 9; k++) { const tree = k % 3 === 2, h = tree ? 1.5 : 1.8 + ((k * 5) % 3) * 0.7, w = tree ? 0.8 : 1.5, m = box(g, w, h, 0.8, lam({ color: tree ? 0x3f9a5a : bc[k % 5] }), 0, 0.3 + h / 2, -4.2); m.userData.x0 = k * 2.7; tinScn.push(m); }
+}
+const pax = mkExtra(tin, { skin: lightSkin ? 0x7a4a2e : 0xf1c6a6, top: 0xe8b23a, pants: 0x3a3a44, hair: lightSkin ? 0x15100e : 0x6a3e1e, long: true });
+{ const pm = lam({ color: 0x3a3a44 }); for (const sx of [-0.12, 0.12]) { box(pax.e, 0.17, 0.15, 0.42, pm, sx, 0.74, 0.3); box(pax.e, 0.16, 0.5, 0.16, pm, sx, 0.44, 0.44); box(pax.e, 0.17, 0.09, 0.26, lam({ color: 0xf4f0e6 }), sx, 0.16, 0.48); } } pax.e.visible = false;
+S.train_inside = (u, d, k, t) => {   // PLACE: inside the train, on the bench under the windows, the town sliding past outside; a sleepy passenger further along. You ride with a coffee, calm, the doors already shut. p.view 'close'
+  const close = PARAM.view === 'close', b = Math.sin(u * 2.2), g2 = Math.sin(u * 3.1 + 1), sw = Math.sin(t * 1.7) * 0.012;
+  mood('day', 0); setSky(0xbfe2fa); tinLamp.intensity = 0.9;
+  tinScn.forEach((m) => { m.position.x = 12 - ((m.userData.x0 + t * 5.5) % 24.3); }); tinHandles.forEach((h, i) => { h.rotation.z = 0.12 * Math.sin(t * 2.6 + i); });
+  pax.e.position.set(-1.05, -0.13, -0.72); pax.e.rotation.set(0, 0, 0); xPose(pax, { face: 'sleep', head: [12, 0, 14 + 3 * b], aL: [-20, 8, -60], aR: [-20, -8, -60] });
+  const X = IX + 0.3 + sw, Z = IZ - 0.64, sip = sm(0.5, 0.9, u) * (1 - sm(1.5, 1.9, u)) * (close ? 0 : 1); mugH.visible = true; pack.visible = false;
+  pose({ x: X, y: 0.64 / BS, z: Z, face: sip > 0.5 ? 'blink' : blinkAt(u, 'happy', [0.4, 2.6]), torso: [2, 0, 2 * b], head: [-4 - 8 * sip, close ? 4 * g2 : 8 * g2, 3 * b], aL: [-50 - 34 * sip, -8, -96 - 24 * sip], aR: [-30, 10, -70], lL: [-90, -4, 90], lR: [-90, 4, 90], shadow: false });
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : (close ? 7 : 9);
+  if (close) cam([X + 0.35, 1.32, Z + 2.1], [X, 1.12, Z], [X + 0.3, 1.31, Z + 1.85], [X, 1.13, Z], k, 42);
+  else cam([IX + 0.5, 1.5, IZ + 3.5], [IX + 0.0, 1.1, IZ - 0.7], [IX + 0.4, 1.47, IZ + 3.2], [IX + 0.0, 1.12, IZ - 0.7], k, 46);
+};
+S.keys_hunt = (u, d, k, t) => {      // the front hallway (the 'shoes_door' set) in the morning. p.mode 'hunt' (default): backpack on, you pat every pocket and spin around looking for your keys; 'found': you lift them straight off the hook by the door and jingle them, unhurried
+  const m = PARAM.mode || 'hunt', X = HX + 0.35, Z = HZ - 0.3; mood('day', 0); setSky(0xbfe2fa); hallGlass.color.set(0xfff2c8); runShoes.visible = false; pack.visible = true;
+  if (m === 'hunt') { const pt = Math.sin(u * 11), sp = Math.sin(u * 2.6), lk = Math.sin(u * 4.3 + 1);
+    pose({ x: X + 0.12 * sp, y: STAND_Y + 0.02 * Math.abs(pt), z: Z, yaw: 40 * sp, face: 'shock', torso: [10, 14 * lk, 0], head: [10 + 10 * lk, 44 * lk, 0], aL: [-24 - 16 * Math.max(0, pt), -4, -100 + 30 * Math.max(0, pt)], aR: [-24 - 16 * Math.max(0, -pt), 4, -100 + 30 * Math.max(0, -pt)], lL: [6 * pt, -5, 0], lR: [-6 * pt, 5, 0] }); }
+  else { const up = sm(0.2, 0.7, u), j = Math.sin(u * 16) * up; keysH.visible = true;
+    pose({ x: X, z: Z, yaw: -8, face: blinkAt(u, 'happy', [1.2, 2.8]), head: [-4, 10 * up, 4 * Math.sin(u * 3)], torso: [-2, 0, 0], aR: [lerp(0, -100, up) + 4 * j, 16, lerp(-6, -70, up) + 6 * j], aL: [0, -8, -6], lL: [0, -4, 0], lR: [0, 4, 0] }); }
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : 11;
+  cam([X + 0.45, 1.4 * BS, Z + 3.3], [X - 0.15, 1.1 * BS, Z - 0.2], [X + 0.35, 1.4 * BS, Z + 2.9], [X - 0.15, 1.12 * BS, Z - 0.2], k, 46);
+};
+// --- a courtroom: the judge's bench high at the back under the seal and two flags, the dock with its rail in front. You stand in the dock; the judge has the gavel, and your phone as evidence
+const JX = 80, JZ = 80, court = grp(scene, JX, 0, JZ), courtLamp = new THREE.PointLight(0xffe2b8, 0, 0, 2); scene.add(courtLamp); courtLamp.position.set(JX, 3.2, JZ + 0.6);
+{ const g = court, wallM = lam({ map: flatTex(0xe8dcc8) }), woodM = lam({ map: T.wood, color: 0xa87850 }), woodD = lam({ map: T.wood, color: 0x7a4e30 }), gold = lam({ color: 0xe8c040 }), dark = lam({ color: 0x2a2a30 });
+  plane(g, 9, 9, lam({ map: flatTex(0x8a5a4a, 0x744a3c) }), 0, 0, 0.5, -Math.PI / 2, 0, 5, 5, 8, 8);
+  plane(g, 9, 4.6, wallM, 0, 2.3, -3.0, 0, 0, 4, 2, 8, 4); box(g, 9, 1.7, 0.08, woodM, 0, 0.85, -2.96); box(g, 9, 0.08, 0.12, woodD, 0, 1.72, -2.94);
+  plane(g, 9, 4.6, wallM, -3.4, 2.3, 0, 0, Math.PI / 2, 4, 2, 8, 4); plane(g, 9, 4.6, wallM, 3.4, 2.3, 0, 0, -Math.PI / 2, 4, 2, 8, 4);
+  for (const [r, mat, z] of [[0.46, gold, -2.93], [0.34, woodD, -2.9], [0.2, gold, -2.87]]) { const c = new THREE.Mesh(new THREE.CylinderGeometry(r, r, 0.05, 20), mat); c.rotation.x = Math.PI / 2; c.position.set(-0.5, 3.25, z); g.add(c); }
+  for (const [x, c] of [[-1.75, 0x3a5a9a], [0.75, 0xc8443a]]) { box(g, 0.05, 2.9, 0.05, gold, x, 1.45, -2.7); box(g, 0.46, 0.9, 0.05, lam({ color: c }), x + 0.24, 2.4, -2.7, 0, 0, -0.06); box(g, 0.09, 0.09, 0.09, gold, x, 2.94, -2.7); }
+  box(g, 3.0, 1.6, 0.8, woodD, -0.5, 0.8, -1.9); box(g, 3.2, 0.08, 0.96, woodM, -0.5, 1.64, -1.9); box(g, 2.3, 0.95, 0.04, woodM, -0.5, 0.82, -1.49); box(g, 0.6, 0.12, 0.03, gold, -0.5, 1.42, -1.47);
+  box(g, 3.4, 0.62, 1.3, woodD, -0.5, 0.31, -2.5); box(g, 0.24, 0.05, 0.24, woodD, -0.05, 1.7, -1.72);
+  box(g, 1.15, 0.9, 0.1, woodM, 0.5, 0.45, 0.78); box(g, 1.25, 0.08, 0.18, woodD, 0.5, 0.94, 0.78); for (const sx of [-0.56, 0.56]) { box(g, 0.1, 0.9, 0.8, woodM, 0.5 + sx, 0.45, 0.4); box(g, 0.14, 0.08, 0.9, woodD, 0.5 + sx, 0.94, 0.4); }
+  for (const x of [-2.4, 1.9]) { box(g, 0.05, 0.6, 0.05, dark, x, 3.7, -1.0); frustum(g, 0.2, 0.44, 0.3, 1, basic({ color: 0xffe2a8 }), x, 3.3, -1.0); }
+}
+const judge = mkExtra(court, { skin: lightSkin ? 0x7a4a2e : 0xf1c6a6, top: 0x1e1e26, pants: 0x1e1e26, hair: 0xd8d4d0 });
+{ box(judge.e, 0.2, 0.2, 0.03, lam({ color: 0xf4f0e6 }), 0, 1.24, 0.165); const gl = lam({ color: 0x2a2a30 }); box(judge.hd, 0.44, 0.03, 0.02, gl, 0, 0.215, 0.19); for (const sx of [-0.1, 0.1]) { box(judge.hd, 0.15, 0.1, 0.015, gl, sx, 0.2, 0.183); box(judge.hd, 0.11, 0.065, 0.02, lam({ color: 0xdfeeff }), sx, 0.2, 0.186); }
+  judge.gav = grp(judge.aR.b, 0, -0.32, 0.04); const wd = lam({ map: T.wood, color: 0x8a5a34 }); box(judge.gav, 0.045, 0.045, 0.34, wd, 0, 0, 0.14); box(judge.gav, 0.2, 0.12, 0.12, wd, 0, 0, 0.32);
+  judge.ph = grp(judge.aL.b, 0, -0.36, 0.06); box(judge.ph, 0.13, 0.24, 0.02, lam({ color: 0x18181a }), 0, 0, 0); plane(judge.ph, 0.11, 0.21, basic({ color: 0xffb030 }), 0, 0, 0.012); judge.e.visible = false; }
+const judgeAt = (o) => { judge.e.position.set(-0.5, 0.62, -2.4); judge.e.rotation.set(0, 0, 0); judge.gav.visible = o.gav !== false; judge.ph.visible = !!o.ph; xPose(judge, o); };
+S.court_dock = (u, d, k, t) => {     // PLACE: a courtroom. You stand in the dock, the judge looks down from the bench behind you. p.mode 'swear' (default): right hand raised, eyes darting, the judge stares; 'guilty': you sag, the judge glares; 'talk' / 'phone': you talk to the camera (phone held up); 'free': relaxed and smiling, the judge smiles too. p.view 'close'
+  const m = PARAM.mode || 'swear', close = PARAM.view === 'close', g = Math.sin(u * 5.2), g2 = Math.sin(u * 3.1 + 1), b = Math.sin(u * 2.2), X = JX + 0.5, Z = JZ + 0.4;
+  mood('day', 0); setSky(0x3a2e2a); courtLamp.intensity = 1.6;
+  if (m === 'swear') { const dart = Math.sin(u * 3.4), up = sm(0.0, 0.35, u);
+    pose({ x: X, z: Z, yaw: -4, face: blinkAt(u, Math.sin(u * 1.9) > 0.3 ? 'shock' : 'neutral', [1.3, 2.9]), head: [-2, 16 * dart, 0], torso: [-2, 0, 0], aR: [-150 * up, 14, -36 * up], aL: [0, -8, -6], lL: [0, -4, 0], lR: [0, 4, 0] });
+    judgeAt({ face: 'dead', head: [12, -16, 0], aL: [-52, 10, -62], aR: [-52, -10, -62] }); }
+  else if (m === 'guilty') { const s = sm(0.2, 0.8, u);
+    pose({ x: X, z: Z, yaw: -4, face: s > 0.5 ? 'groggy' : 'shock', head: [26 * s, 0, 4 * s], torso: [14 * s, 0, 0], aR: [0, 8, -4], aL: [0, -8, -4], lL: [0, -4, 0], lR: [0, 4, 0], sq: 0.04 * s });
+    judgeAt({ face: 'angry', head: [14, -16, 0], aL: [-52, 10, -62], aR: [-52, -10, -62] }); }
+  else if (m === 'free') { mugH.visible = true;
+    pose({ x: X, z: Z, yaw: -4, face: blinkAt(u, 'happy', [1.1, 2.9]), head: [-4 + 2 * g2, 5 * g2, 3 * b], torso: [-2, 0, 0], aL: [-36 + 2 * g2, -10, -96], aR: [0, 8, -6], lL: [0, -4, 0], lR: [0, 4, 0] });
+    judgeAt({ face: 'happy', head: [8 + 3 * Math.sin(u * 4), -16, 0], aL: [-52, 10, -62], aR: [-52, -10, -62] }); }
+  else { const ph = m === 'phone';
+    pose({ x: X, z: Z, yaw: -6, face: blinkAt(u, g2 > 0.2 ? 'happy' : 'neutral', [0.7, 2.3, 3.9]), head: [-4 + 3 * g2, 6 * g, 2 * g], torso: [-2, 3 * g, 0], aR: ph ? [-70 + 3 * g, 4, -74] : [-52 - 14 * g, 22, -96 + 16 * g], aL: [-46 + 12 * g2, -24, -92 - 14 * g2], lL: [0, -4, 0], lR: [0, 4, 0] }); handPhone.visible = ph;
+    judgeAt({ face: 'dead', head: [12, -16 + 4 * b, ph ? 8 : 0], aL: [-52, 10, -62], aR: [-52, -10, -62] }); }
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : (close ? 8 : 6);
+  if (close) cam([X + 0.3, 1.42 * BS, Z + 2.5], [X, 1.24 * BS, Z], [X + 0.25, 1.42 * BS, Z + 2.2], [X, 1.25 * BS, Z], k, 42);
+  else cam([JX + 0.45, 1.65, JZ + 4.6], [JX + 0.05, 1.45, JZ - 1.0], [JX + 0.4, 1.62, JZ + 4.2], [JX + 0.05, 1.47, JZ - 1.0], k, 46);
+};
+S.court_judge = (u, d, k, t) => {    // the courtroom, close on the judge at the bench. p.mode 'stare' (default): leaning on the bench, a slow shake of the head; 'evidence': holds up your phone (screen lit), reads it, then looks at you over the glasses; 'gavel': bangs the gavel (0.5 s, then every 0.7 s); 'smile': gavel down, a nod and a smile
+  const m = PARAM.mode || 'stare', b = Math.sin(u * 2.2); mood('day', 0); setSky(0x3a2e2a); courtLamp.intensity = 1.6; pose({ x: 0, y: -5, z: 0, shadow: false });
+  if (m === 'gavel') { const ph = ((u - 0.5) % 0.7 + 0.7) % 0.7, hit = u < 0.2 ? 0 : (ph < 0.12 ? 1 : sm(0.7, 0.3, ph)), dn = u >= 0.5 && ph < 0.1;
+    judgeAt({ face: 'angry', head: [10, 0, 0], aL: [-52, 10, -62], aR: [lerp(-128, -62, hit), -8, lerp(-70, -24, hit)] });
+    if (dn) { bang.visible = true; bang.position.set(JX - 0.1, 1.95, JZ - 1.6); bang.scale.setScalar(0.7); bang.lookAt(camera.position); } }
+  else if (m === 'evidence') { const lk = sm(d * 0.55, d * 0.7, u);
+    judgeAt({ ph: true, face: 'dead', head: [lerp(8, 14, lk), lerp(-30, 0, lk), 0], aL: [-96, 16, -62], aR: [-52, -10, -62] }); }
+  else if (m === 'smile') judgeAt({ gav: false, face: 'happy', head: [6 + 5 * Math.sin(u * 4.5) * sm(0.2, 0.6, u), 0, 2 * b], aL: [-52, 10, -62], aR: [-52, -10, -62] });
+  else judgeAt({ face: 'dead', head: [12, 10 * Math.sin(u * 2.4) * sm(0.6, 1.0, u), 0], aL: [-52, 10, -62], aR: [-52, -10, -62] });
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : 0;
+  cam([JX - 0.2, 2.0, JZ + 1.5], [JX - 0.5, 1.72, JZ - 2.4], [JX - 0.22, 1.99, JZ + 1.2], [JX - 0.5, 1.73, JZ - 2.4], k, 40);
+};
 // story-friendly names for the shots (specs use these)
 const ALIAS = { asleep_smoke_alarm: 's01', bolt_upright: 's02', smoke_alarm_swat: 's03', phone_buzz_asleep: 's04', snooze_slaps: 's05', late_sprint: 's06', set_alarm_in_bed: 's07',
   pushups: 's08', walk_steps: 's09', stretch_win: 's10', floor_ping: 's11', thinking: 's12a', shake_phone: 's12b', out_the_door: 's14', store_art: 'ways' };
-const TILTS = { s05: 5, s06: 11, s07: 12, s08: 10, s09: 13, s10: 14, s11: 12, s12a: 15, s12b: 13, s14: 14, squats: 12, talk: 15, facepalm: 15, alarm_slapped: 8, alarm_talk: -2, alarm_thrown: 8, alarm_held: 6, bus_stop: 12, class_late: 10, class_desk: 4, across_room_go: 10, back_to_bed: 8, cafe_late: 10, cafe_work: -1, cafe_talk: 15, dog_wake: 10, dog_up: 10, dog_door: 10, dog_walk: 12, dog_end: 2, roommate_wake: 9, kitchen_mate: 9, kitchen_you: 15, kitchen_walk: 13, neighbor: 6, building: 0, gym_wait: 10, gym_alone: 8, gym_both: 8, gym_talk: 15, nightstand_ring: 10, phone_tap: 15, kitchen_scan: 15, hands_67: 13, stair_climb: 12, library_study: 9, exam_seat: 7, office_board: 0, office_in: 9, airport_gate: 15, airport_walk: 12, first_ring: 9, sofa_nap: 8, dinner: 9, mom_call: 9, phone_ear: 9, elevator: 9, door_dash: 9 };
+const TILTS = { s05: 5, s06: 11, s07: 12, s08: 10, s09: 13, s10: 14, s11: 12, s12a: 15, s12b: 13, s14: 14, squats: 12, talk: 15, facepalm: 15, alarm_slapped: 8, alarm_talk: -2, alarm_thrown: 8, alarm_held: 6, bus_stop: 12, class_late: 10, class_desk: 4, across_room_go: 10, back_to_bed: 8, cafe_late: 10, cafe_work: -1, cafe_talk: 15, dog_wake: 10, dog_up: 10, dog_door: 10, dog_walk: 12, dog_end: 2, roommate_wake: 9, kitchen_mate: 9, kitchen_you: 15, kitchen_walk: 13, neighbor: 6, building: 0, gym_wait: 10, gym_alone: 8, gym_both: 8, gym_talk: 15, nightstand_ring: 10, phone_tap: 15, kitchen_scan: 15, hands_67: 13, stair_climb: 12, library_study: 9, exam_seat: 7, office_board: 0, office_in: 9, airport_gate: 15, airport_walk: 12, first_ring: 9, sofa_nap: 8, dinner: 9, mom_call: 9, phone_ear: 9, elevator: 9, door_dash: 9, train_platform: 12, train_inside: 9, keys_hunt: 11, court_dock: 6, court_judge: 0 };
 window.renderAt = (t) => {
   const sh = SPEC.shots.find((s) => t >= s.t0 && t < s.t1) || SPEC.shots[SPEC.shots.length - 1];
   resetProps();

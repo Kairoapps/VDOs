@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-04",
+ "slots": [
+  {
+   "variant_id": "A20261204-002_v1",
+   "clip_id": "A20261204-002",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261204-002_v1_d6ad8f.mp4",
+   "file": "A20261204-002_v1_d6ad8f.mp4",
+   "scheduled_at": "2026-12-04T09:30:00-05:00",
+   "time_slot": "09:30",
+   "hashtag_set": "app-challenge",
+   "hashtags": [
+    "#alarmapp",
+    "#wakeupchallenge",
+    "#alarm",
+    "#morningroutine"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "you didn't miss your train at the station.",
+   "caption_text": "you didn't miss your train at the station.",
+   "duration_s": 44.4,
+   "summary": "You got to the platform ten seconds late, but rewind past the hunt for your keys and the five more minutes to your first alarm: that's where you missed your train. Unsnooze rings until you unscramble the word, tap its pattern back and finish your squats, so you reach the platform early and the doors close with you inside.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 1,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "hook_cta",
+   "post_emoji": "2-3",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "R20261125-011__v1",
+   "clip_id": "R20261125-011",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/R20261125-011__v1__61fc79.mp4",
+   "file": "R20261125-011__v1__61fc79.mp4",
+   "scheduled_at": "2026-12-04T14:30:00-05:00",
+   "time_slot": "14:30",
+   "hashtag_set": "alarm-core",
+   "hashtags": [
+    "#alarm",
+    "#snooze",
+    "#morningroutine",
+    "#alarmclock"
+   ],
+   "topic": "shake",
+   "format": "pov",
+   "hook_type": "mid_action",
+   "overlay_text": null,
+   "caption_text": "crashing out because my alarm wants a snow day",
+   "duration_s": 14.24,
+   "summary": "3:32am alarm; shakes the snow globe on screen until it's dismissed.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 3,
+   "angle": "challenge",
+   "kind": "clip",
+   "style": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "hook_cta",
+   "post_emoji": "0",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "A20261204-001_v1",
+   "clip_id": "A20261204-001",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261204-001_v1_bceded.mp4",
+   "file": "A20261204-001_v1_bceded.mp4",
+   "scheduled_at": "2026-12-04T20:30:00-05:00",
+   "time_slot": "20:30",
+   "hashtag_set": "snooze-relatable",
+   "hashtags": [
+    "#snooze",
+    "#relatable",
+    "#wakeupchallenge",
+    "#alarm"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "you say your alarm didn't go off. it did.",
+   "caption_text": "you say your alarm didn't go off. it did.",
+   "duration_s": 41.766667,
+   "summary": "Your 'my alarm didn't go off' excuse goes on trial: the judge holds up your phone, and it shows the alarm rang at six right next to your head and you turned it off without waking up. Unsnooze rings until you solve the math, shake it and climb the stairs, so you're at your desk before your boss, because your alarm went off and this time you got up.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 1,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "relatable",
+   "post_emoji": "2-3",
+   "cta": "none",
+   "cta_text": null
+  }
+ ],
+ "shortfall": 0,
+ "inventory": {
+  "days": 11,
+  "level": "healthy",
+  "remaining_uses": 35,
+  "active_clips": 19,
+  "clips_needed": 0,
+  "covered_through": "2026-12-14",
+  "first_gap": "2026-12-15",
+  "available_now": 0
+ },
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ],
+ "animations": {
+  "planned": 2,
+  "ready": 3,
+  "wanted": [
+   2,
+   2
+  ]
+ },
+ "limits": {}
+}

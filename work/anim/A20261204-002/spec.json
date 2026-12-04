@@ -1,0 +1,380 @@
+{
+ "id": "A20261204-002",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "you-missed-your-train-in-bed-rewind",
+ "title": "you didn't miss your train at the station.",
+ "summary": "You didn't miss your train at the station: you got there ten seconds late, but rewind past the hunt for your keys and the five more minutes, all the way back to your first alarm, because that's where you missed it. Unsnooze rings until you unscramble the word, tap its pattern back and finish your squats, so you find your keys on the first try, reach the platform with minutes to spare and the doors close with you inside: you caught your train the moment you got up.",
+ "beats": [
+  {
+   "shot": "train_platform",
+   "min": 3.2,
+   "cap_pos": "top",
+   "line": "You didn't miss your train at the station.",
+   "caption": "you didn't miss\nyour train\n*at the station.*",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "MISSED",
+     "color": "red",
+     "at": 0.3,
+     "x": 760,
+     "y": 760
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "dur": 1.2,
+     "vol": 0.8
+    },
+    {
+     "name": "bus",
+     "at": 0.5,
+     "dur": 2.6,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "train_platform",
+   "p": {
+    "mode": "gone"
+   },
+   "min": 2.6,
+   "line": "Sure, you got there ten seconds late,",
+   "caption": "sure, you got there\n*ten seconds* late,",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "YOU, ARRIVING",
+     "big": "8:15:10",
+     "at": 0.05,
+     "x": 260,
+     "y": 170,
+     "accent": "red"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 0.5,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "keys_hunt",
+   "min": 2.6,
+   "line": "but rewind, to you hunting for your keys,",
+   "caption": "but *rewind,* to you\nhunting for your keys,",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "REWIND",
+     "color": "red",
+     "at": 0.15,
+     "x": 300,
+     "y": 300
+    }
+   ],
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0.0,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true
+   },
+   "min": 2.6,
+   "line": "then back to you saying, five more minutes,",
+   "caption": "then back to you saying,\n*five more minutes,*",
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "you, to your alarm",
+     "text": "five more minutes",
+     "side": "right",
+     "at": 0.5,
+     "x": 620,
+     "y": 230
+    }
+   ],
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0.0,
+     "vol": 0.8
+    },
+    {
+     "name": "flop",
+     "at": 0.7,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_buzz_asleep",
+   "p": {
+    "clock": "6:45"
+   },
+   "min": 2.4,
+   "line": "and all the way back to your first alarm,",
+   "caption": "and all the way back\nto your *first alarm,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM",
+     "big": "6:45 AM",
+     "at": 0.3,
+     "x": 260,
+     "y": 170
+    }
+   ],
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0.0,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "quiet": true
+   },
+   "min": 2.4,
+   "line": "because that's where you missed your train.",
+   "caption": "because *that's* where\nyou missed your train."
+  },
+  {
+   "shot": "train_platform",
+   "p": {
+    "mode": "bench"
+   },
+   "min": 2.6,
+   "line": "You can't outrun a morning you slept through.",
+   "caption": "you can't outrun a morning\nyou *slept through.*"
+  },
+  {
+   "shot": "train_platform",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "grid",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "ring": true,
+   "min": 2.0,
+   "line": "It rings until you unscramble the word,",
+   "caption": "it rings until you\nunscramble the word,",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "unscramble",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 1,
+     "to": 3,
+     "total": 3
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen"
+   },
+   "ring": true,
+   "min": 2.0,
+   "line": "then you tap its pattern back,",
+   "caption": "then you tap\nits pattern back,",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "tap_pattern",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 2,
+     "to": 5,
+     "total": 5
+    }
+   ]
+  },
+  {
+   "shot": "squats",
+   "min": 2.0,
+   "line": "and you finish every one of your squats.",
+   "caption": "and you finish every one\nof your squats.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "squats",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 11,
+     "to": 15,
+     "total": 15
+    }
+   ]
+  },
+  {
+   "shot": "keys_hunt",
+   "p": {
+    "mode": "found"
+   },
+   "min": 2.4,
+   "line": "So you find your keys on the first try,",
+   "caption": "so you find your keys\non the *first try,*",
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.6,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "train_platform",
+   "p": {
+    "mode": "wait"
+   },
+   "min": 3.0,
+   "line": "you reach the platform with minutes to spare,",
+   "caption": "you reach the platform\nwith *minutes* to spare,",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "8:15 TO CITY",
+     "big": "8:07 AM",
+     "at": 0.3,
+     "x": 260,
+     "y": 170,
+     "accent": "green"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.1,
+     "dur": 2.2,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "train_inside",
+   "min": 2.4,
+   "line": "and the doors close, with you inside,",
+   "caption": "and the doors close,\nwith you *inside,*",
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.1,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "train_inside",
+   "p": {
+    "view": "close"
+   },
+   "min": 2.8,
+   "line": "because you caught your train the moment you got up.",
+   "caption": "because you caught your train\nthe moment you *got up.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "gamer room / long hair",
+  "room": "gamer room",
+  "skin": "#e0ac84",
+  "skinD": "#b88260",
+  "cheek": "#d8826a",
+  "hair": "#15100e",
+  "hairStyle": "long",
+  "glasses": true,
+  "beard": false,
+  "freckles": false,
+  "top": "#e8556a",
+  "top2": "#c03a50",
+  "pants": "#3a3a40",
+  "shoe": "#f2f0ea",
+  "sole": "#2a2a30",
+  "beardColor": "#15100e",
+  "pack": "#3a5a9a",
+  "capColor": "#3a5a9a",
+  "wall": "#3a3a48",
+  "wallTex": "block",
+  "floorKind": "carpet",
+  "floor": [
+   "#2a2a32",
+   "#26262e"
+  ],
+  "floorLine": "#3a3a46",
+  "quilt": [
+   "#e8556a",
+   "#1a1a22",
+   "#5af08a",
+   "#1a1a22"
+  ],
+  "rug": "#1a1a22",
+  "rugTrim": "#5af08a",
+  "curtain": "#e8556a",
+  "poster": "#5af08a",
+  "wood": "#1a1a22",
+  "frame": "#2a2a32",
+  "sheet": "#c8c8d0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#e8556a",
+  "tall": 1.08,
+  "wide": 0.86,
+  "headS": 1.0,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

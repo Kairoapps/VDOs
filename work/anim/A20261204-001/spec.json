@@ -1,0 +1,368 @@
+{
+ "id": "A20261204-001",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "my-alarm-didnt-go-off-on-trial",
+ "title": "you say your alarm didn't go off. it did.",
+ "summary": "You say your alarm didn't go off, and it did: your excuse goes on trial, the judge holds up your phone as evidence, and it shows the alarm rang at six right next to your head and you turned it off without waking up. Unsnooze rings until you solve the math, shake it and climb the stairs, so you're at your desk before your boss and there's nothing left to charge you with, because your alarm went off and this time you got up.",
+ "beats": [
+  {
+   "shot": "court_dock",
+   "min": 3.0,
+   "cap_pos": "top",
+   "line": "You say your alarm didn't go off. It did.",
+   "caption": "you say your alarm\ndidn't go off. *it did.*",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "OBJECTION",
+     "color": "red",
+     "at": 0.3,
+     "x": 330,
+     "y": 1010
+    }
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 0.3,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "court_judge",
+   "min": 2.6,
+   "line": "You've used that excuse four times this month,",
+   "caption": "you've used that excuse\n*four times* this month,",
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "you, to your boss",
+     "text": "sorry!! alarm didn't go off",
+     "side": "right",
+     "at": 0.3,
+     "x": 600,
+     "y": 230
+    }
+   ]
+  },
+  {
+   "shot": "court_judge",
+   "p": {
+    "mode": "evidence"
+   },
+   "min": 2.6,
+   "line": "but your phone keeps the receipts.",
+   "caption": "but your phone\nkeeps the *receipts.*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "EXHIBIT A",
+     "big": "RANG 6:00",
+     "at": 0.3,
+     "x": 780,
+     "y": 190,
+     "accent": "red"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.3,
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "shot": "nightstand_ring",
+   "ring": true,
+   "min": 2.4,
+   "line": "It rang at six, right next to your head,",
+   "caption": "it rang at six,\nright next to *your head,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM",
+     "big": "6:00 AM",
+     "at": 0.05,
+     "x": 260,
+     "y": 170
+    }
+   ]
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true,
+    "once": true
+   },
+   "min": 2.6,
+   "line": "and you turned it off, without even waking up.",
+   "caption": "and you turned it off,\nwithout even *waking up.*",
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.6,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "court_judge",
+   "p": {
+    "mode": "gavel"
+   },
+   "min": 2.6,
+   "line": "So your alarm did its job, and you didn't.",
+   "caption": "so your alarm did its job,\nand you *didn't.*",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "OVERRULED",
+     "color": "red",
+     "at": 0.5,
+     "x": 560,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 1.2,
+     "vol": 0.9
+    },
+    {
+     "name": "thud",
+     "at": 1.9,
+     "vol": 0.9
+    }
+   ]
+  },
+  {
+   "shot": "court_dock",
+   "p": {
+    "mode": "talk",
+    "view": "close"
+   },
+   "line": "Half asleep, you'll turn off anything.",
+   "caption": "half asleep, you'll\nturn off *anything.*"
+  },
+  {
+   "shot": "court_dock",
+   "p": {
+    "mode": "phone",
+    "view": "close"
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "grid",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "thinking",
+   "ring": true,
+   "min": 2.0,
+   "line": "It rings until you solve the math,",
+   "caption": "it rings until you\nsolve the math,",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "math",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 1,
+     "to": 3,
+     "total": 3
+    }
+   ]
+  },
+  {
+   "shot": "shake_phone",
+   "min": 2.0,
+   "line": "then until you shake it, forty times,",
+   "caption": "then until you shake it,\nforty times,",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "shake",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 26,
+     "to": 40,
+     "total": 40
+    }
+   ]
+  },
+  {
+   "shot": "stair_climb",
+   "ring": true,
+   "min": 2.2,
+   "line": "and then it sends you up the stairs.",
+   "caption": "and then it sends you\nup the stairs.",
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "stairs",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "from": 6,
+     "to": 12,
+     "total": 12
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "dur": 1.8,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "office_in",
+   "p": {
+    "mode": "early"
+   },
+   "min": 2.6,
+   "line": "So you're at your desk before your boss,",
+   "caption": "so you're at your desk\n*before* your boss,",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "YOU, ARRIVING",
+     "big": "8:45 AM",
+     "at": 0.3,
+     "x": 260,
+     "y": 170,
+     "accent": "green"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.3,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "court_judge",
+   "p": {
+    "mode": "smile"
+   },
+   "min": 2.4,
+   "line": "and there's nothing left to charge you with,",
+   "caption": "and there's nothing left\nto charge you with,",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "CASE DISMISSED",
+     "color": "green",
+     "at": 0.5,
+     "x": 560,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "court_dock",
+   "p": {
+    "mode": "free",
+    "view": "close"
+   },
+   "min": 2.8,
+   "line": "because your alarm went off, and this time, you got up.",
+   "caption": "because your alarm went off,\nand this time, *you got up.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "sunny apartment / spiky hair",
+  "room": "sunny apartment",
+  "skin": "#f1c6a6",
+  "skinD": "#d49a7a",
+  "cheek": "#e89a8a",
+  "hair": "#e8e0d0",
+  "hairStyle": "spiky",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#b07ae8",
+  "top2": "#8a58c8",
+  "pants": "#2a2a30",
+  "shoe": "#5a8af0",
+  "sole": "#f2f0ea",
+  "beardColor": "#2a1a12",
+  "pack": "#3a5a9a",
+  "capColor": "#2a2a30",
+  "wall": "#fbe6b0",
+  "wallTex": "plain",
+  "floorKind": "tile",
+  "floor": [
+   "#e8d8c0",
+   "#dccab0"
+  ],
+  "floorLine": "#c0ac90",
+  "quilt": [
+   "#f2a03a",
+   "#ffffff",
+   "#5a8af0",
+   "#ffffff"
+  ],
+  "rug": "#5a8af0",
+  "rugTrim": "#fbe6b0",
+  "curtain": "#f2a03a",
+  "poster": "#5a8af0",
+  "wood": "#d8b080",
+  "frame": "#ffffff",
+  "sheet": "#ffffff",
+  "plant": true,
+  "lights": false,
+  "art": "#5a8af0",
+  "tall": 1.0,
+  "wide": 1.0,
+  "headS": 1.2,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "headphones"
+ },
+ "voice_dir": "vo"
+}
