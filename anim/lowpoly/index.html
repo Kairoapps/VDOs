@@ -315,7 +315,7 @@ function setClock(s) { M.clockFace.map = clockFor(PARAM.clock || s); }
 function resetProps() {
   for (const m of [...ringsR, ...ringsO, ...zs, bang, ...drops]) m.visible = false;
   phone.position.set(-2.0, 0.565, -1.22); phone.rotation.set(0, 0.3, 0); phoneScr.material = M.screen; M.screen.color.set(0x333333); phoneGlow.intensity = 0;
-  handPhone.visible = false; pack.visible = false; pal.visible = false; deskLamp.intensity = 0; examPaper.visible = false; papers.forEach((p) => { p.visible = false; }); classmates.forEach((c) => { c.hd.rotation.x = 0; }); [cwA, cwB, cwC].forEach((f) => { f.e.visible = false; }); mate.e.visible = false; mugH.visible = false; boxH.visible = false; buddy.e.visible = false; bZ.forEach((m) => { m.visible = false; }); apron.visible = false; suitcase.visible = false; frA.e.visible = false; frB.e.visible = false; livLamp.intensity = 0; dinLamp.intensity = 0; dog.visible = false; leash.visible = false; car.visible = false; car.position.y = 0; [carA, carB, carC, jogger].forEach((f) => { f.e.visible = false; }); hallLamp.intensity = 0; stars.visible = true; shoeOff(false); toastM.visible = false; mum.e.visible = false; nbr.e.visible = false; mumLamp.intensity = 0; elevLamp.intensity = 0; runShoes.visible = true; train.position.x = 400; setDoors(0); keysH.visible = false; pax.e.visible = false; judge.e.visible = false; tinLamp.intensity = 0; courtLamp.intensity = 0; runShoes.visible = true; quilt.position.set(0.33, 0.66, 0); quilt.rotation.set(0, 0, 0); quilt.scale.set(1, 1, 1); quilt.visible = true;
+  handPhone.visible = false; pack.visible = false; pal.visible = false; deskLamp.intensity = 0; examPaper.visible = false; papers.forEach((p) => { p.visible = false; }); classmates.forEach((c) => { c.hd.rotation.x = 0; }); [cwA, cwB, cwC].forEach((f) => { f.e.visible = false; }); mate.e.visible = false; mugH.visible = false; boxH.visible = false; buddy.e.visible = false; bZ.forEach((m) => { m.visible = false; }); apron.visible = false; suitcase.visible = false; frA.e.visible = false; frB.e.visible = false; livLamp.intensity = 0; dinLamp.intensity = 0; dog.visible = false; leash.visible = false; car.visible = false; car.position.y = 0; [carA, carB, carC, jogger].forEach((f) => { f.e.visible = false; }); hallLamp.intensity = 0; stars.visible = true; shoeOff(false); toastM.visible = false; mum.e.visible = false; nbr.e.visible = false; mumLamp.intensity = 0; elevLamp.intensity = 0; runShoes.visible = true; train.position.x = 400; setDoors(0); keysH.visible = false; pax.e.visible = false; judge.e.visible = false; tinLamp.intensity = 0; courtLamp.intensity = 0; runShoes.visible = true; meetLamp.intensity = 0; [mtA, mtB, vend, hkA, hkB].forEach((f) => { f.e.visible = false; }); cafeCups.visible = false; breadH.visible = false; mkGoods.visible = true; quilt.position.set(0.33, 0.66, 0); quilt.rotation.set(0, 0, 0); quilt.scale.set(1, 1, 1); quilt.visible = true;
 }
 const LIE = { x: -1.55, y: 0.66, z: -2.2, yaw: 90, pitch: -90, shadow: false };
 const SIT = { x: -1.75, y: 0.7, z: -2.2, yaw: 90, shadow: false, lL: [-90, 0, 0], lR: [-90, 0, 0] };
@@ -1584,10 +1584,139 @@ S.court_judge = (u, d, k, t) => {    // the courtroom, close on the judge at the
   TILT = PARAM.tilt !== undefined ? PARAM.tilt : 0;
   cam([JX - 0.2, 2.0, JZ + 1.5], [JX - 0.5, 1.72, JZ - 2.4], [JX - 0.22, 1.99, JZ + 1.2], [JX - 0.5, 1.73, JZ - 2.4], k, 40);
 };
+// ---------------------------------------------------------------- 2026-12-05: a meeting room (asleep in the two o'clock meeting), the customer side of the cafe (your third coffee), a Saturday market (sold out by the time you get there) and a hilltop (the hike your friends did without you)
+// --- a meeting room, seen from the screen everyone is watching: a long table, you in the middle chair between two coworkers, a window behind
+const MRX = -40, MRZ = -80, meet = grp(scene, MRX, 0, MRZ), meetLamp = new THREE.PointLight(0xfff0d8, 0, 0, 2), meetCups = []; scene.add(meetLamp); meetLamp.position.set(MRX, 2.6, MRZ + 1.0);
+{ const g = meet, wallM = lam({ map: flatTex(0xe4e8ee) }), dark = lam({ color: 0x2a2a30 }), woodM = lam({ map: T.wood, color: 0xc8a070 }), white = lam({ color: 0xf6f2ea }), steel = lam({ color: 0xb8bcc4 });
+  plane(g, 10, 8, lam({ map: flatTex(0x4a5a7a, 0x3e4e6c) }), 0, 0, 0, -Math.PI / 2, 0, 5, 4, 8, 8);
+  plane(g, 10, 3.4, wallM, 0, 1.7, -2.4, 0, 0, 5, 2, 8, 4); plane(g, 8, 3.4, wallM, -4.4, 1.7, 0, 0, Math.PI / 2, 4, 2, 8, 4); plane(g, 8, 3.4, wallM, 4.4, 1.7, 0, 0, -Math.PI / 2, 4, 2, 8, 4);
+  box(g, 10, 0.5, 0.06, lam({ color: 0x5a8af0 }), 0, 0.25, -2.37);
+  box(g, 2.5, 1.3, 0.05, white, 0, 2.05, -2.39); plane(g, 2.34, 1.14, basic({ color: 0xbfe2fa }), 0, 2.05, -2.36); box(g, 0.05, 1.14, 0.03, white, 0, 2.05, -2.34); box(g, 2.34, 0.05, 0.03, white, 0, 2.05, -2.34);
+  for (const [x, h, c] of [[-0.85, 0.5, 0x9ab0c8], [-0.42, 0.75, 0xd8a888], [0.5, 0.6, 0xe8d8a8], [0.9, 0.38, 0x9ab0c8]]) box(g, 0.36, h, 0.012, basic({ color: c }), x, 1.48 + h / 2, -2.352);
+  box(g, 3.5, 0.07, 1.15, woodM, 0, 0.8, 0); box(g, 2.9, 0.76, 0.5, dark, 0, 0.38, 0);
+  for (const x of [-0.78, 0, 0.78]) { box(g, 0.5, 0.06, 0.46, dark, x, 0.46, -0.78); box(g, 0.5, 0.7, 0.07, dark, x, 0.98, -1.03); }
+  for (const x of [-0.78, 0.78]) { box(g, 0.36, 0.02, 0.25, steel, x, 0.85, -0.2); box(g, 0.36, 0.24, 0.02, steel, x, 0.96, -0.04, 0.3, 0, 0); }
+  box(g, 0.3, 0.015, 0.22, white, -0.12, 0.845, -0.16);
+  [0.24, 0.38, 0.3].forEach((x, i) => { const c = grp(g, x, 0.9, [-0.1, -0.16, 0.06][i]); box(c, 0.09, 0.13, 0.09, lam({ color: 0xe8d8b8 }), 0, 0, 0); box(c, 0.1, 0.025, 0.1, lam({ color: 0x6a4a32 }), 0, 0.075, 0); meetCups.push(c); });
+  box(g, 0.3, 0.3, 0.3, lam({ color: 0xd8805a }), 1.55, 0.15, -2.0); for (const [dx, dy] of [[0, .5], [-.14, .36], [.14, .4]]) { const c = new THREE.Mesh(new THREE.ConeGeometry(0.14, 0.6, 4), M.leaf); c.position.set(1.55 + dx, 0.4 + dy, -2.0); g.add(c); }
+}
+const mtA = mkExtra(meet, { skin: lightSkin ? 0x7a4a2e : 0xf1c6a6, top: 0x3a9a6a, pants: 0x2e3a5a, hair: lightSkin ? 0x15100e : 0xa8442a, long: true }), mtB = mkExtra(meet, { skin: 0xc68a5e, top: 0xf2f0ea, pants: 0x3a3e48, hair: 0x2a2a2a });
+box(mtB.e, 0.08, 0.36, 0.03, lam({ color: 0xe8556a }), 0, 1.1, 0.165); mtA.e.visible = false; mtB.e.visible = false;
+S.meeting_nod = (u, d, k, t) => {    // PLACE: a meeting room at two in the afternoon, seen from the screen. You sit between two coworkers, three coffee cups in front of you. p.mode 'nod' (default): your head sinks, jerks up, sinks again; 'caught': face down on the table, asleep, both coworkers staring, then you jolt awake (at 50% of the shot); 'awake': sitting up, one cup, you raise your hand and they turn to you. p.view 'close'
+  const m = PARAM.mode || 'nod', close = PARAM.view === 'close', b = Math.sin(u * 2.2), g2 = Math.sin(u * 3.1 + 1), ty = Math.sin(u * 18), X = MRX, Z = MRZ - 0.78;
+  mood('day', 0); setSky(0xdfe6ee); meetLamp.intensity = 1.0;
+  mtA.e.position.set(-0.78, -0.27, -0.78); mtB.e.position.set(0.78, -0.27, -0.78); mtA.e.rotation.set(0, 0, 0); mtB.e.rotation.set(0, 0, 0);
+  meetCups.forEach((c, i) => { c.visible = m !== 'awake' || i === 0; });
+  const seat = { x: X, y: 0.58, z: Z, ...SEAT };
+  if (m === 'caught') { const j = sm(d * 0.5, d * 0.58, u), dart = Math.sin(u * 9) * j, tn = sm(0.1, 0.5, u);
+    pose({ ...seat, face: j > 0.5 ? 'shock' : 'sleep', torso: [40 * (1 - j), 0, 0], head: [28 * (1 - j) - 4 * j, 16 * dart, 18 * (1 - j)], aL: [-70, -14, -50], aR: [-70, 14, -50] });
+    if (j < 0.3) zzz(new THREE.Vector3(X + 0.3, 1.4, Z + 0.3), t);
+    xPose(mtA, { face: 'dead', head: [6, 52 * tn, 0], aL: [-30, 10, -70], aR: [-30, -10, -70] }); xPose(mtB, { face: 'angry', head: [6, -52 * tn, 0], aL: [-30, 10, -70], aR: [-30, -10, -70] }); }
+  else if (m === 'awake') { const up = sm(0.5, 0.8, u) * (1 - sm(1.7, 2.0, u)), tn = sm(0.7, 1.1, u);
+    pose({ ...seat, face: blinkAt(u, 'happy', [0.9, 2.6]), torso: [2, 0, 0], head: [-4, 6 * g2, 2 * b], aL: [-50, -8, -80], aR: [lerp(-50, -165, up), lerp(8, 14, up), lerp(-80, -20, up)] });
+    xPose(mtA, { face: 'happy', head: [0, 44 * tn, 0], aL: [-30, 10, -70], aR: [-30, -10, -70] }); xPose(mtB, { face: 'happy', head: [0, -44 * tn, 0], aL: [-30, 10, -70], aR: [-30, -10, -70] }); }
+  else { const c = u % 2.6, nod = sm(0.2, 1.3, c) * (1 - sm(1.45, 1.6, c));
+    pose({ ...seat, face: nod > 0.55 ? 'sleep' : 'groggy', torso: [4 + 12 * nod, 0, 2 * b], head: [4 + 26 * nod, 0, 8 * nod], aL: [-50, -8, -80], aR: [-50, 8, -80] });
+    if (nod > 0.55) zzz(new THREE.Vector3(X + 0.3, 1.75, Z + 0.1), t);
+    xPose(mtA, { face: 'dead', head: [3 * b, 0, 0], aL: [-30, 10, -70 + 4 * ty], aR: [-30, -10, -70 - 4 * ty] }); xPose(mtB, { face: 'dead', head: [2, -44 * sm(1.0, 1.4, u), 0], aL: [-30, 10, -70], aR: [-30, -10, -70] }); }
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : (close ? 7 : 9);
+  if (close) cam([X + 0.35, 1.3, Z + 2.65], [X, 1.08, Z], [X + 0.3, 1.28, Z + 2.35], [X, 1.09, Z], k, 42);
+  else cam([MRX + 0.5, 1.65, MRZ + 4.3], [MRX, 1.0, MRZ - 0.6], [MRX + 0.4, 1.6, MRZ + 3.9], [MRX, 1.0, MRZ - 0.6], k, 46);
+};
+// --- the cafe from the customer's side: you lean on the counter with a coffee, the empties next to you, the barista watching
+const cafeCups = grp(cafe, 0, 0, 0); { const pc = lam({ color: 0xe8d8b8 }), lid = lam({ color: 0x6a4a32 }); for (const [x, z, rz] of [[0.74, -0.74, 0], [0.92, -0.68, 1.5]]) { const c = grp(cafeCups, x, rz ? 1.115 : 1.135, z); c.rotation.z = rz; box(c, 0.09, 0.13, 0.09, pc, 0, 0, 0); box(c, 0.1, 0.025, 0.1, lid, 0, 0.075, 0); } } cafeCups.visible = false;
+S.cafe_order = (u, d, k, t) => {     // the cafe (the 'cafe_late' set) as a customer, no apron. p.mode 'third' (default): slumped against the counter on your third coffee, sipping and yawning, two empty cups beside you, the barista staring; 'talk' / 'phone': the same spot, talking to the camera (phone held up); 'one': wide awake, one coffee, no empties. p.view 'close'
+  const m = PARAM.mode || 'third', close = PARAM.view === 'close', one = m === 'one', g = Math.sin(u * 5.2), g2 = Math.sin(u * 3.1 + 1), b = Math.sin(u * 2.2), X = 0.3, Z = FZ - 0.2;
+  mood('day', 0); setSky(0xe8dcc8); cafeCups.visible = !one; if (one) boss.visible = false; else bossLook(X, -0.2, true, -0.7); mugH.visible = true;
+  if (m === 'talk' || m === 'phone') { const ph = m === 'phone';
+    pose({ x: X, z: Z, yaw: -6, face: blinkAt(u, ph ? (g2 > 0.2 ? 'happy' : 'neutral') : (g2 > 0.2 ? 'neutral' : 'groggy'), [0.7, 2.3, 3.9]), head: [-4 + 3 * g2, 6 * g, 2 * g], torso: [-2, 3 * g, 0],
+      aR: ph ? [-70 + 3 * g, 4, -74] : [-52 - 14 * g, 22, -96 + 16 * g], aL: [-36 + 2 * g2, -10, -96], lL: [0, -4, 0], lR: [0, 4, 0] }); handPhone.visible = ph; }
+  else { const c = u % 2.8, sip = sm(0.5, 0.9, c) * (1 - sm(1.5, 1.9, c)), yawn = !one && c > 2.05;
+    pose({ x: X, z: Z, yaw: -6, face: sip > 0.5 ? 'blink' : one ? blinkAt(u, 'happy', [0.3, 2.4]) : yawn ? 'yawn' : 'groggy', torso: [one ? -2 : 8, 0, one ? 0 : 3 * b], head: [(one ? -4 : 10) - 10 * sip, one ? 5 * g2 : 0, one ? 0 : 6 * b],
+      aL: [-50 - 34 * sip, -8, -96 - 24 * sip], aR: [0, 8, -6], lL: [0, -4, 0], lR: [0, 4, 0], sq: one ? 0 : 0.03 }); }
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : (close ? 8 : 13);
+  if (close) cam([0.55, 1.4 * BS, FZ + 2.0], [0.32, 1.25 * BS, FZ - 0.2], [0.5, 1.4 * BS, FZ + 1.75], [0.32, 1.26 * BS, FZ - 0.2], k, 42);
+  else cam([0.75, 1.4, FZ + 3.1], [0.1, 1.15, FZ - 0.2], [0.6, 1.4, FZ + 2.7], [0.1, 1.17, FZ - 0.2], k, 46);
+};
+// --- a Saturday market: three stalls under striped awnings on a cobbled square, the bread stall in the middle, an A-board out front (SOLD OUT / FRESH BREAD)
+const MKX = 40, MKZ = -80, market = grp(scene, MKX, 0, MKZ), mkGoods = grp(market, 0, 0, 0);
+const mkTex = [signTex([['SOLD', 84, 80, '#e8443a'], ['OUT', 84, 176, '#e8443a']], '#f6f2ea', '#2a2a30', 256, 256), signTex([['FRESH', 62, 66], ['BREAD', 62, 138], ['from 8 am', 34, 212, '#3f8f6a']], '#f6f2ea', '#2a2a30', 256, 256)], mkSignMat = basic({ map: mkTex[0] });
+{ const g = market, dark = lam({ color: 0x2a2a30 }), woodM = lam({ map: T.wood, color: 0xc8a070 }), crateM = lam({ map: T.wood, color: 0xb88a5e });
+  plane(g, 34, 16, lam({ map: flatTex(0xd0c4b0, 0xb0a490) }), 0, 0, 0, -Math.PI / 2, 0, 17, 8, 17, 8);
+  const bc = [0xd8a888, 0x9ab0c8, 0xe8d8a8, 0xb8c8a0, 0xc89ab0];
+  for (let i = 0; i < 8; i++) { const h = 4.5 + ((i * 7) % 3) * 1.3; box(g, 3.2, h, 1, lam({ map: tex(16, 16, (c) => { noise(c, 0, 0, 16, 16, bc[i % 5], .04); for (let y = 2; y < 16; y += 5) for (let x = 2; x < 16; x += 5) px(c, x, y, col(0x4a5a7a), 3, 3); }) }), -13 + i * 3.7, h / 2, -7.5); }
+  for (const [c, x] of [[0xe8556a, -2.6], [0x3f8f6a, 0], [0x5a8af0, 2.6]]) { const s = grp(g, x, 0, -1.6);
+    box(s, 1.8, 0.86, 0.8, lam({ color: 0xf2e8d0 }), 0, 0.43, 0); box(s, 1.9, 0.05, 0.9, woodM, 0, 0.88, 0);
+    for (const ax of [-0.88, 0.88]) for (const az of [-0.4, 0.4]) box(s, 0.06, 2.5, 0.06, woodM, ax, 1.25, az);
+    for (let i = 0; i < 6; i++) { const sm2 = lam({ color: i % 2 ? 0xf6f2ea : c }); box(s, 0.34, 0.06, 1.5, sm2, -0.85 + i * 0.34, 2.52, 0.15, 0.22, 0, 0); box(s, 0.34, 0.2, 0.04, sm2, -0.85 + i * 0.34, 2.26, 0.88); } }
+  for (let i = 0; i < 5; i++) box(mkGoods, 0.26, 0.12, 0.16, lam({ color: i % 2 ? 0xd8a05a : 0xc8883e }), -0.66 + i * 0.3, 0.97, -1.42, 0, 0.3, 0);
+  box(g, 0.46, 0.2, 0.3, crateM, 0.5, 1.0, -1.8); for (let i = 0; i < 4; i++) box(mkGoods, 0.07, 0.5, 0.07, lam({ color: 0xe0b06a }), 0.36 + i * 0.1, 1.24, -1.8, 0.12, 0, 0.1 * (i - 1.5));
+  for (const [x, cs] of [[-2.6, [0xe8443a, 0xf2a03a, 0xe8443a]], [2.6, [0x4aa864, 0xf2d24a, 0x4aa864]]]) cs.forEach((c, i) => { const cx = x - 0.56 + i * 0.56; box(g, 0.48, 0.16, 0.5, crateM, cx, 0.99, -1.55); for (let j = 0; j < 4; j++) box(mkGoods, 0.15, 0.15, 0.15, lam({ color: c }), cx + (j % 2 ? 0.11 : -0.11), 1.1, -1.55 + (j < 2 ? 0.11 : -0.11)); });
+  const ab = grp(g, -0.62, 0, -0.5); ab.rotation.y = 0.16; box(ab, 0.74, 1.0, 0.05, dark, 0, 0.5, 0, -0.14, 0, 0); plane(ab, 0.64, 0.64, mkSignMat, 0, 0.6, 0.05, -0.14, 0);
+  for (const [x, y] of [[1.55, 0.15], [1.6, 0.45], [2.15, 0.15]]) box(g, 0.5, 0.3, 0.4, crateM, x, y, -0.75, 0, 0.2 * (y > 0.3 ? 1 : 0), 0);
+  box(g, 0.3, 1.4, 0.3, lam({ map: T.wood, color: 0x9a7a5a }), -2.3, 0.7, -4.2); for (const [y, r] of [[1.9, 1.0], [2.65, 0.76], [3.3, 0.5]]) { const c = new THREE.Mesh(new THREE.ConeGeometry(r, 1.3, 6), lam({ color: 0x3f9a5a })); c.position.set(-2.3, y, -4.2); g.add(c); }
+}
+const vend = mkExtra(market, { skin: lightSkin ? 0x7a4a2e : 0xf1c6a6, top: 0xf4f0e6, pants: 0x3a3a44, hair: 0x8a8a90 });
+box(vend.e, 0.42, 0.5, 0.03, lam({ color: 0x3f8f6a }), 0, 0.98, 0.17); vend.crate = box(vend.e, 0.5, 0.26, 0.36, lam({ map: T.wood, color: 0xb88a5e }), 0, 0.98, 0.4); vend.e.visible = false;
+const breadH = grp(aR.h, 0, -0.12, 0.05); box(breadH, 0.1, 0.6, 0.1, lam({ color: 0xc8883e }), 0, -0.2, 0.02); box(breadH, 0.14, 0.28, 0.14, lam({ color: 0xf6f2ea }), 0, -0.04, 0.02); breadH.visible = false;
+S.market = (u, d, k, t) => {         // PLACE: a Saturday market. p.mode 'sold' (default): past noon, the stalls are bare, the vendor is packing a crate and you stand in front of the SOLD OUT board, then sag; 'late': you jog in, stop at the board and sag; 'talk' / 'phone': the same spot, talking to the camera (phone held up); 'early': morning, the stalls are full, the board says FRESH BREAD, the vendor waves and you are first in line; 'bread': you hold up a warm baguette. p.view 'close'
+  const m = PARAM.mode || 'sold', close = PARAM.view === 'close', early = m === 'early' || m === 'bread', g = Math.sin(u * 5.2), g2 = Math.sin(u * 3.1 + 1), b = Math.sin(u * 2.2), X = MKX + 0.45, Z = MKZ - 0.15;
+  mood('day', 0); setSky(early ? 0xf7dcb8 : 0x8ec8f0); mkGoods.visible = early; mkSignMat.map = mkTex[early ? 1 : 0];
+  if (early) { const w = Math.sin(u * 8) * sm(0.3, 0.6, u) * (1 - sm(1.7, 2.0, u)), up = sm(0.2, 0.5, u) * (1 - sm(1.8, 2.1, u)); vend.e.position.set(-0.15, 0, -2.3); vend.e.rotation.set(0, 0.2, 0); vend.crate.visible = false;
+    xPose(vend, { face: 'happy', head: [0, 8, 3 * b], aL: [0, -6, 0], aR: [-150 * up, 14 + 14 * w, -30 * up] }); }
+  else { vend.e.position.set(-0.1, 0.02 * Math.abs(Math.sin(u * 5)), -2.3); vend.e.rotation.set(0, 1.1, 0); vend.crate.visible = true; xPose(vend, { face: 'dead', head: [4, -56 * sm(0.5, 0.9, u), 0], aL: [-58, 4, -34], aR: [-58, -4, -34] }); }
+  if (m === 'late') { const v = clamp(u / 1.3, 0, 1), stop = sm(0.8, 1, v), run = Math.sin(u * 20) * (1 - stop), sag = sm(1.6, 2.2, u), x = lerp(2.3, 0.45, sm(0, 1, v));
+    pose({ x: MKX + x, y: STAND_Y + 0.06 * Math.abs(run), z: Z, yaw: -80 + 72 * stop, face: sag > 0.5 ? 'groggy' : stop > 0.5 ? 'shock' : 'pant', torso: [14 * (1 - stop) + 10 * sag, 0, 0], head: [-6 + 18 * sag, -34 * stop * (1 - sag), 0],
+      aL: [(-50 * run - 20) * (1 - stop), -20 * (1 - stop) - 8, -70 * (1 - stop)], aR: [(50 * run - 20) * (1 - stop), 20 * (1 - stop) + 8, -70 * (1 - stop)], lL: [-50 * run, 0, 55 * Math.max(0, run)], lR: [50 * run, 0, 55 * Math.max(0, -run)], sq: 0.04 * sag }); }
+  else if (m === 'sold') { const lk = sm(0.2, 0.6, u) * (1 - sm(d * 0.55, d * 0.7, u)), sag = sm(d * 0.55, d * 0.8, u), sh = Math.sin(u * 6) * sag;
+    pose({ x: X, z: Z, yaw: -8, face: sag > 0.5 ? 'groggy' : 'shock', torso: [6 + 8 * sag, 0, 0], head: [8 * lk + 14 * sag, -40 * lk + 6 * sh, 0], aL: [0, -10, -6], aR: [0, 10, -6], lL: [0, -4, 0], lR: [0, 4, 0], sq: 0.04 * sag }); }
+  else if (m === 'early') { const hop = Math.abs(Math.sin(u * 4)) * 0.03, pt = sm(0.9, 1.3, u); pack.visible = true;
+    pose({ x: X, y: STAND_Y + hop, z: Z, yaw: -8, face: blinkAt(u, 'happy', [0.9, 2.6]), head: [-4, 5 * g2, 3 * b], torso: [-2, 0, 0], aL: [0, -10, -6], aR: [-150 * pt, 14, -30 * pt], lL: [0, -4, 0], lR: [0, 4, 0] }); }
+  else if (m === 'bread') { const sn = sm(0.5, 0.9, u) * (1 - sm(1.5, 1.9, u)); breadH.visible = true; pack.visible = true;
+    pose({ x: X, z: Z, yaw: -8, face: sn > 0.5 ? 'blink' : blinkAt(u, 'happy', [0.3, 2.6]), head: [-4 + 8 * sn, 8 * sn + 4 * g2, 3 * b], torso: [-2, 0, 0], aR: [-64 - 14 * sn, 2, -84 - 12 * sn], aL: [0, -8, -6], lL: [0, -4, 0], lR: [0, 4, 0] }); }
+  else { const ph = m === 'phone';
+    pose({ x: X, z: Z, yaw: -6, face: blinkAt(u, ph ? (g2 > 0.2 ? 'happy' : 'neutral') : (g2 > 0.2 ? 'neutral' : 'groggy'), [0.7, 2.3, 3.9]), head: [-4 + 3 * g2, 6 * g, 2 * g], torso: [-2, 3 * g, 0], aR: ph ? [-70 + 3 * g, 4, -74] : [-52 - 14 * g, 22, -96 + 16 * g], aL: [-46 + 12 * g2, -24, -92 - 14 * g2], lL: [0, -4, 0], lR: [0, 4, 0] }); handPhone.visible = ph; }
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : (close ? 8 : 11);
+  if (close) cam([X + 0.35, 1.42 * BS, Z + 2.5], [X, 1.24 * BS, Z], [X + 0.3, 1.42 * BS, Z + 2.2], [X, 1.25 * BS, Z], k, 42);
+  else cam([MKX + 0.75, 1.5, MKZ + 4.7], [MKX - 0.05, 1.1, MKZ - 1.2], [MKX + 0.6, 1.46, MKZ + 4.3], [MKX - 0.05, 1.12, MKZ - 1.2], k, 48);
+};
+// --- a hilltop: a flat grassy summit with a signpost and a cairn, the world dropping away behind it to blue mountains. Two friends with backpacks are already up there
+const HLX = -80, HLZ = -80, hill = grp(scene, HLX, 0, HLZ);
+{ const g = hill, rock = lam({ color: 0x9a9a9e }), rockD = lam({ color: 0x7a7a82 }), woodM = lam({ map: T.wood, color: 0xb88a5e });
+  box(g, 16, 1.2, 9, lam({ map: flatTex(0x86bc6c) }), 0, -0.6, 1.2); box(g, 10, 0.5, 1.4, lam({ color: 0x78b060 }), 0, -0.34, -3.6);
+  for (const [x, z, r, h, c] of [[-4.6, -9, 4, 4.8, 0x7a9ac8], [1.6, -11, 5.5, 6.4, 0x8aa8d4], [7, -9.5, 4, 4.4, 0x6f90c0], [-10, -11, 5, 5.6, 0x8aa8d4], [12, -11.5, 5, 5.8, 0x7a9ac8]]) {
+    const cn = new THREE.Mesh(new THREE.ConeGeometry(r, h, 6), lam({ color: c })); cn.position.set(x, h / 2 - 2.6, z); g.add(cn);
+    const sn = new THREE.Mesh(new THREE.ConeGeometry(r * 0.32, h * 0.3, 6), lam({ color: 0xf6f6fa })); sn.position.set(x, h * 0.85 - 2.58, z); g.add(sn); }
+  box(g, 2.2, 2.2, 0.05, basic({ color: 0xfff2c8, fog: false }), 2.6, 4.9, -22);
+  for (const [x, y, w] of [[-2.8, 3.7, 2.6], [3.4, 3.1, 1.8]]) { box(g, w, 0.46, 0.3, basic({ color: 0xffffff, fog: false }), x, y, -17); box(g, w * 0.55, 0.4, 0.3, basic({ color: 0xffffff, fog: false }), x + 0.3, y + 0.3, -17); }
+  box(g, 0.09, 1.75, 0.09, woodM, -1.12, 0.87, -1.2); box(g, 0.92, 0.34, 0.05, woodM, -1.12, 1.56, -1.17); plane(g, 0.84, 0.27, basic({ map: signTex([['SUMMIT', 44, 34, '#f6f2ea']], '#7a5a3a', '#f6f2ea', 256, 72) }), -1.12, 1.56, -1.14);
+  [[0.5, 0.26, 0], [0.4, 0.22, 0.4], [0.3, 0.18, 0.9], [0.2, 0.15, 0.3]].reduce((y, [w, h, ry], i) => { box(g, w, h, w * 0.85, i % 2 ? rockD : rock, 1.4, y + h / 2, -1.25, 0, ry, 0); return y + h; }, 0);
+  for (const [x, z, s] of [[-2.2, -2.2, 0.5], [2.4, -2.6, 0.7], [-0.4, -2.9, 0.4], [2.6, 0.4, 0.3]]) box(g, s, s * 0.6, s * 0.8, rockD, x, s * 0.25, z, 0, x, 0);
+  for (const [x, z, c] of [[-0.9, 0.5, 0xf2d24a], [0.9, 0.8, 0xe8556a], [1.9, -0.6, 0xf4f0e6], [-1.9, -0.4, 0xf2d24a], [0.2, 1.3, 0xf4f0e6]]) box(g, 0.1, 0.12, 0.1, lam({ color: c }), x, 0.06, z);
+}
+const hkA = mkExtra(hill, { skin: lightSkin ? 0x7a4a2e : 0xf1c6a6, top: 0xf2a03a, pants: 0x3a4a3a, hair: lightSkin ? 0x15100e : 0x6a3e1e, long: true }), hkB = mkExtra(hill, { skin: 0xc68a5e, top: 0x5a8af0, pants: 0x4a4a52, hair: 0x2a2a2a });
+box(hkA.e, 0.38, 0.46, 0.2, lam({ color: 0x3f8f6a }), 0, 1.02, -0.25); box(hkB.e, 0.38, 0.46, 0.2, lam({ color: 0xe8556a }), 0, 1.02, -0.25); box(hkB.hd, 0.46, 0.1, 0.44, lam({ color: 0xe8556a }), 0, 0.44, 0.02);
+hkA.ph = box(hkA.aR.b, 0.11, 0.2, 0.02, lam({ color: 0x18181a }), 0, -0.4, 0.06); hkA.e.visible = false; hkB.e.visible = false;
+S.hilltop = (u, d, k, t) => {        // PLACE: a hilltop in the morning. p.mode 'friends' (default): your two friends take a summit selfie without you; 'with': you walk up and join them, they turn and wave; 'end': you stand at the top between them, hands on your hips, calm. p.view 'close' (low and close on you)
+  const m = PARAM.mode || 'friends', close = PARAM.view === 'close', b = Math.sin(u * 2.2), g2 = Math.sin(u * 3.1 + 1), w = Math.sin(u * 9);
+  mood('day', 0); setSky(0x9ad0f4);
+  hkA.e.position.set(-0.66, 0, -0.6); hkB.e.position.set(0.74, 0, -0.65); hkA.e.rotation.set(0, 0.15, 0); hkB.e.rotation.set(0, -0.15, 0); hkA.ph.visible = false;
+  if (m === 'friends') { pose({ x: 0, y: -5, z: 0, shadow: false }); hkA.e.position.x = -0.36; hkB.e.position.x = 0.4; hkA.ph.visible = true;
+    xPose(hkA, { face: 'happy', head: [-6, 8, 6 + 2 * b], aR: [-128, 24, -36], aL: [0, -6, 0] }); xPose(hkB, { face: 'happy', head: [-4, -8, -6 + 3 * b], aL: [-150, -16 - 10 * w * sm(0.4, 0.8, u), -30], aR: [0, 6, 0] }); }
+  else if (m === 'with') { const v = clamp(u / 1.5, 0, 1), stop = sm(0.8, 1, v), st = Math.sin(u * 9) * (1 - stop), x = lerp(2.2, 0.05, sm(0, 1, v)), hi = sm(1.6, 1.9, u), tn = 1 - sm(1.3, 1.7, u); pack.visible = true;
+    pose({ x: HLX + x, y: STAND_Y + 0.04 * Math.abs(st), z: HLZ - 0.05, yaw: -80 + 74 * stop, face: blinkAt(u, 'happy', [2.4]), torso: [8 * (1 - stop), 0, 0], head: [-4, 0, 0], aL: [-36 * st, -8, -30 * (1 - stop)], aR: [lerp(36 * st, -160, hi), 8 + 12 * hi, -30 * (1 - stop) - 20 * hi], lL: [-34 * st, 0, 40 * Math.max(0, st)], lR: [34 * st, 0, 40 * Math.max(0, -st)] });
+    xPose(hkA, { face: 'happy', head: [0, 46 * tn, 0], aL: [0, -6, 0], aR: [-150, 14 + 12 * w, -30] }); xPose(hkB, { face: 'happy', head: [0, 50 * tn, 0], aL: [-150 * sm(0.5, 0.8, u), -14, -30], aR: [0, 6, 0] }); }
+  else { pack.visible = true;
+    pose({ x: HLX + 0.05, y: STAND_Y + 0.012 * b, z: HLZ - 0.05, yaw: -6, face: blinkAt(u, 'happy', [1.0, 2.8]), torso: [-4 + 2 * b, 0, 0], head: [-6, 5 * g2, 2 * b], aL: [6, -22, -34], aR: [6, 22, -34], lL: [0, -6, 0], lR: [0, 6, 0] });
+    xPose(hkA, { face: 'happy', head: [-4, 16, 2 * b], aL: [0, -6, 0], aR: [0, 6, 0] }); xPose(hkB, { face: 'happy', head: [-4, -16, -2 * b], aL: [0, -6, 0], aR: [0, 6, 0] }); }
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : (close ? 5 : 10);
+  if (close) cam([HLX + 0.5, 1.0, HLZ + 2.4], [HLX + 0.05, 1.18 * BS, HLZ - 0.05], [HLX + 0.42, 1.02, HLZ + 2.15], [HLX + 0.05, 1.19 * BS, HLZ - 0.05], k, 42);
+  else cam([HLX + 0.6, 1.5, HLZ + 4.7], [HLX, 1.12, HLZ - 0.6], [HLX + 0.45, 1.46, HLZ + 4.3], [HLX, 1.14, HLZ - 0.6], k, 48);
+};
 // story-friendly names for the shots (specs use these)
 const ALIAS = { asleep_smoke_alarm: 's01', bolt_upright: 's02', smoke_alarm_swat: 's03', phone_buzz_asleep: 's04', snooze_slaps: 's05', late_sprint: 's06', set_alarm_in_bed: 's07',
   pushups: 's08', walk_steps: 's09', stretch_win: 's10', floor_ping: 's11', thinking: 's12a', shake_phone: 's12b', out_the_door: 's14', store_art: 'ways' };
-const TILTS = { s05: 5, s06: 11, s07: 12, s08: 10, s09: 13, s10: 14, s11: 12, s12a: 15, s12b: 13, s14: 14, squats: 12, talk: 15, facepalm: 15, alarm_slapped: 8, alarm_talk: -2, alarm_thrown: 8, alarm_held: 6, bus_stop: 12, class_late: 10, class_desk: 4, across_room_go: 10, back_to_bed: 8, cafe_late: 10, cafe_work: -1, cafe_talk: 15, dog_wake: 10, dog_up: 10, dog_door: 10, dog_walk: 12, dog_end: 2, roommate_wake: 9, kitchen_mate: 9, kitchen_you: 15, kitchen_walk: 13, neighbor: 6, building: 0, gym_wait: 10, gym_alone: 8, gym_both: 8, gym_talk: 15, nightstand_ring: 10, phone_tap: 15, kitchen_scan: 15, hands_67: 13, stair_climb: 12, library_study: 9, exam_seat: 7, office_board: 0, office_in: 9, airport_gate: 15, airport_walk: 12, first_ring: 9, sofa_nap: 8, dinner: 9, mom_call: 9, phone_ear: 9, elevator: 9, door_dash: 9, train_platform: 12, train_inside: 9, keys_hunt: 11, court_dock: 6, court_judge: 0 };
+const TILTS = { s05: 5, s06: 11, s07: 12, s08: 10, s09: 13, s10: 14, s11: 12, s12a: 15, s12b: 13, s14: 14, squats: 12, talk: 15, facepalm: 15, alarm_slapped: 8, alarm_talk: -2, alarm_thrown: 8, alarm_held: 6, bus_stop: 12, class_late: 10, class_desk: 4, across_room_go: 10, back_to_bed: 8, cafe_late: 10, cafe_work: -1, cafe_talk: 15, dog_wake: 10, dog_up: 10, dog_door: 10, dog_walk: 12, dog_end: 2, roommate_wake: 9, kitchen_mate: 9, kitchen_you: 15, kitchen_walk: 13, neighbor: 6, building: 0, gym_wait: 10, gym_alone: 8, gym_both: 8, gym_talk: 15, nightstand_ring: 10, phone_tap: 15, kitchen_scan: 15, hands_67: 13, stair_climb: 12, library_study: 9, exam_seat: 7, office_board: 0, office_in: 9, airport_gate: 15, airport_walk: 12, first_ring: 9, sofa_nap: 8, dinner: 9, mom_call: 9, phone_ear: 9, elevator: 9, door_dash: 9, train_platform: 12, train_inside: 9, keys_hunt: 11, court_dock: 6, court_judge: 0, meeting_nod: 9, cafe_order: 13, market: 11, hilltop: 10 };
 window.renderAt = (t) => {
   const sh = SPEC.shots.find((s) => t >= s.t0 && t < s.t1) || SPEC.shots[SPEC.shots.length - 1];
   resetProps();

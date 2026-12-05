@@ -1,0 +1,353 @@
+{
+ "id": "A20261205-002",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "your-weekend-is-one-day-long",
+ "title": "your weekend is one day long.",
+ "summary": "Your weekend is one day long: you sleep until one on Saturday, the market is sold out when you get there, your friends hiked up without you, and you spend Sunday dreading Monday. Unsnooze fixes that: it rings until you match every pair, do your push-ups and find the ball under the right cup, so by eight you're first in line for warm bread, by ten you're at the top with everyone, and your weekend is two days long.",
+ "beats": [
+  {
+   "shot": "market",
+   "min": 3.2,
+   "cap_pos": "top",
+   "line": "Your weekend is one day long.",
+   "caption": "your weekend\nis *one day* long.",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "SATURDAY: GONE",
+     "color": "red",
+     "at": 0.3,
+     "x": 540,
+     "y": 770
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 1.7,
+     "vol": 0.6
+    }
+   ],
+   "p": {
+    "tilt": 6
+   }
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "quiet": true,
+    "mood": "day"
+   },
+   "min": 2.6,
+   "line": "You sleep until one on Saturday,",
+   "caption": "you sleep until *one*\non saturday,",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SATURDAY",
+     "big": "1:04 PM",
+     "accent": "red",
+     "at": 0.1,
+     "x": 290,
+     "y": 200
+    }
+   ]
+  },
+  {
+   "shot": "market",
+   "p": {
+    "mode": "late",
+    "tilt": 6
+   },
+   "min": 3.0,
+   "line": "so the market is sold out when you get there,",
+   "caption": "so the market is *sold out*\nwhen you get there,",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "dur": 1.2,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "hilltop",
+   "min": 2.8,
+   "line": "and your friends hiked up without you.",
+   "caption": "and your friends hiked up\n*without you.*",
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "group chat",
+     "text": "made it to the top! where are you??",
+     "side": "left",
+     "at": 0.5,
+     "x": 520,
+     "y": 230
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.5,
+     "vol": 0.7
+    }
+   ],
+   "p": {
+    "tilt": 5
+   }
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "late",
+    "view": "close"
+   },
+   "min": 2.6,
+   "line": "Then you spend Sunday, dreading Monday,",
+   "caption": "then you spend sunday,\ndreading *monday,*",
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.3,
+     "vol": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 1.3,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "market",
+   "p": {
+    "mode": "talk",
+    "tilt": 6
+   },
+   "min": 2.4,
+   "line": "so your two days off turn into one.",
+   "caption": "so your *two* days off\nturn into *one.*"
+  },
+  {
+   "shot": "market",
+   "p": {
+    "mode": "phone",
+    "tilt": 6
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62,
+     "screen": "grid"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "ring": true,
+   "min": 2.0,
+   "line": "It rings until you match every pair,",
+   "caption": "it rings until you\nmatch every pair,",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "matching",
+     "from": 3,
+     "to": 6,
+     "total": 6
+    }
+   ]
+  },
+  {
+   "shot": "pushups",
+   "min": 2.0,
+   "line": "then you drop for your push-ups,",
+   "caption": "then you drop\nfor your push-ups,",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "pushups",
+     "from": 8,
+     "to": 12,
+     "total": 12
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen"
+   },
+   "ring": true,
+   "min": 2.2,
+   "line": "and you find the ball, under the right cup.",
+   "caption": "and you find the ball,\nunder the right cup.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "cups"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.6,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "market",
+   "p": {
+    "mode": "early",
+    "tilt": 6
+   },
+   "min": 2.8,
+   "line": "So by eight, you're first in line at the market,",
+   "caption": "so by eight, you're\n*first in line* at the market,",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SATURDAY",
+     "big": "8:00 AM",
+     "accent": "green",
+     "at": 0.1,
+     "x": 290,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "market",
+   "p": {
+    "mode": "bread",
+    "view": "close"
+   },
+   "min": 2.4,
+   "line": "you get the bread while it's warm,",
+   "caption": "you get the bread\nwhile it's *warm,*"
+  },
+  {
+   "shot": "hilltop",
+   "p": {
+    "mode": "with",
+    "tilt": 5
+   },
+   "min": 3.0,
+   "line": "and by ten, you're at the top with everyone.",
+   "caption": "and by ten, you're at the top\n*with everyone.*",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "dur": 1.4,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "hilltop",
+   "p": {
+    "mode": "end",
+    "view": "close"
+   },
+   "min": 2.8,
+   "line": "Now your weekend is two days long.",
+   "caption": "now your weekend\nis *two days* long."
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "dorm room / buzz hair",
+  "room": "dorm room",
+  "skin": "#5a3520",
+  "skinD": "#3e2414",
+  "cheek": "#7a3a26",
+  "hair": "#6a3e1e",
+  "hairStyle": "buzz",
+  "glasses": false,
+  "beard": true,
+  "freckles": false,
+  "top": "#2a2a30",
+  "top2": "#404048",
+  "pants": "#8a8a90",
+  "shoe": "#2a2a30",
+  "sole": "#f06a39",
+  "beardColor": "#6a3e1e",
+  "pack": "#f06a39",
+  "capColor": "#f06a39",
+  "wall": "#d8dce0",
+  "wallTex": "block",
+  "floorKind": "tile",
+  "floor": [
+   "#c8c0b0",
+   "#bcb4a4"
+  ],
+  "floorLine": "#9a9284",
+  "quilt": [
+   "#3a5a9a",
+   "#f2f2f2",
+   "#3a5a9a",
+   "#e8b23a"
+  ],
+  "rug": "#3a5a9a",
+  "rugTrim": "#f2f2f2",
+  "curtain": "#8a9aa8",
+  "poster": "#e8556a",
+  "wood": "#b89a70",
+  "frame": "#9aa4ae",
+  "sheet": "#f4f4f4",
+  "plant": false,
+  "lights": false,
+  "art": "#3a5a9a",
+  "tall": 1.0,
+  "wide": 1.0,
+  "headS": 0.9,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

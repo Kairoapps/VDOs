@@ -1,0 +1,416 @@
+{
+ "id": "A20261205-001",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "you-wake-up-at-six-to-get-up-at-seven",
+ "title": "you wake up at six, to get up at seven.",
+ "summary": "You wake up at six to get up at seven: every nine minutes you send your alarm away, so your last hour of sleep comes in tiny pieces, and by ten you're on your third coffee and by two you're asleep in a meeting. Unsnooze fixes that: you set one alarm for seven and it rings until you type the sentence, scan a box in the kitchen and walk it off, so you're the one awake in the meeting, one coffee is all you need, and you wake up at seven, to get up at seven.",
+ "beats": [
+  {
+   "shot": "set_alarm_in_bed",
+   "min": 3.2,
+   "cap_pos": "top",
+   "line": "You wake up at six, to get up at seven.",
+   "caption": "you wake up *at six,*\nto get up\n*at seven.*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM",
+     "big": "6:00 AM",
+     "at": 0.1,
+     "x": 290,
+     "y": 760
+    },
+    {
+     "type": "card",
+     "label": "ACTUALLY UP",
+     "big": "7:00 AM",
+     "accent": "red",
+     "at": 0.9,
+     "x": 790,
+     "y": 760
+    }
+   ]
+  },
+  {
+   "shot": "alarm_slapped",
+   "min": 3.0,
+   "line": "Then every nine minutes, you send your alarm away,",
+   "caption": "then every *nine minutes,*\nyou send your alarm away,",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "SNOOZE",
+     "color": "red",
+     "at": 0.75,
+     "x": 300,
+     "y": 300
+    }
+   ],
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.75,
+     "vol": 0.7
+    },
+    {
+     "name": "flop",
+     "at": 1.5,
+     "vol": 0.7
+    },
+    {
+     "name": "flop",
+     "at": 2.25,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true
+   },
+   "min": 2.8,
+   "line": "so your last hour of sleep comes in tiny pieces.",
+   "caption": "so your last hour of sleep\ncomes in *tiny pieces.*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SNOOZE",
+     "big": "6:09",
+     "at": 0.1,
+     "x": 230,
+     "y": 200
+    },
+    {
+     "type": "card",
+     "label": "SNOOZE",
+     "big": "6:18",
+     "at": 0.7,
+     "x": 540,
+     "y": 200
+    },
+    {
+     "type": "card",
+     "label": "SNOOZE",
+     "big": "6:27",
+     "at": 1.3,
+     "x": 850,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.1,
+     "vol": 0.7
+    },
+    {
+     "name": "tick",
+     "at": 0.7,
+     "vol": 0.7
+    },
+    {
+     "name": "tick",
+     "at": 1.3,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "cafe_order",
+   "min": 2.8,
+   "line": "By ten, you're on your third coffee,",
+   "caption": "by ten, you're on\nyour *third* coffee,",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "10:00 AM",
+     "big": "COFFEE #3",
+     "accent": "orange",
+     "at": 0.1,
+     "x": 300,
+     "y": 190
+    }
+   ],
+   "p": {
+    "tilt": 8
+   }
+  },
+  {
+   "shot": "meeting_nod",
+   "min": 2.8,
+   "line": "and by two, you're asleep in a meeting,",
+   "caption": "and by two, you're\n*asleep* in a meeting,",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "WEEKLY SYNC",
+     "big": "2:04 PM",
+     "at": 0.1,
+     "x": 300,
+     "y": 190
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 0.9,
+     "vol": 0.6
+    }
+   ],
+   "p": {
+    "tilt": 7
+   }
+  },
+  {
+   "shot": "meeting_nod",
+   "p": {
+    "mode": "caught",
+    "tilt": 7
+   },
+   "min": 2.8,
+   "line": "while everyone watches you do it.",
+   "caption": "while *everyone* watches\nyou do it.",
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 1.45,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "cafe_order",
+   "p": {
+    "mode": "talk",
+    "tilt": 8
+   },
+   "min": 2.6,
+   "line": "You didn't get more sleep, just worse sleep.",
+   "caption": "you didn't get *more* sleep,\njust *worse* sleep."
+  },
+  {
+   "shot": "cafe_order",
+   "p": {
+    "mode": "phone",
+    "tilt": 8
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62,
+     "screen": "grid"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "set_alarm_in_bed",
+   "min": 2.2,
+   "line": "You set one alarm, for seven,",
+   "caption": "you set *one* alarm,\nfor seven,",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM",
+     "big": "7:00 AM",
+     "accent": "green",
+     "at": 0.1,
+     "x": 290,
+     "y": 200
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 11
+   },
+   "ring": true,
+   "min": 2.0,
+   "line": "and it rings until you type the sentence,",
+   "caption": "and it rings until you\ntype the sentence,",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "typing",
+     "from": 1,
+     "to": 3,
+     "total": 3
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_scan",
+   "ring": true,
+   "min": 2.2,
+   "line": "then you scan a box in the kitchen,",
+   "caption": "then you scan a box\nin the kitchen,",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "barcode"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.5,
+     "vol": 0.8
+    }
+   ],
+   "p": {
+    "tilt": 11
+   }
+  },
+  {
+   "shot": "kitchen_walk",
+   "min": 2.0,
+   "line": "and then you walk it off.",
+   "caption": "and then you\nwalk it off.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "walk",
+     "from": 22,
+     "to": 30,
+     "total": 30
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "dur": 1.8,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "meeting_nod",
+   "p": {
+    "mode": "awake",
+    "tilt": 7
+   },
+   "min": 2.6,
+   "line": "So at two, you're the one awake in the meeting,",
+   "caption": "so at two, you're the one\n*awake* in the meeting,"
+  },
+  {
+   "shot": "cafe_order",
+   "p": {
+    "mode": "one",
+    "tilt": 8
+   },
+   "min": 2.4,
+   "line": "one coffee is all you need,",
+   "caption": "one coffee is\nall you need,",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "TODAY",
+     "big": "COFFEE #1",
+     "accent": "green",
+     "at": 0.2,
+     "x": 300,
+     "y": 190
+    }
+   ]
+  },
+  {
+   "shot": "cafe_order",
+   "p": {
+    "mode": "one",
+    "view": "close"
+   },
+   "min": 2.8,
+   "line": "because you woke up at seven, to get up at seven.",
+   "caption": "because you woke up *at seven,*\nto get up *at seven.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "pastel room / cap hair",
+  "room": "pastel room",
+  "skin": "#7a4a2e",
+  "skinD": "#5a321c",
+  "cheek": "#9a4a32",
+  "hair": "#3a2416",
+  "hairStyle": "cap",
+  "glasses": true,
+  "beard": false,
+  "freckles": false,
+  "top": "#3a9a6a",
+  "top2": "#2a7a52",
+  "pants": "#c8b89a",
+  "shoe": "#5a8af0",
+  "sole": "#f06a39",
+  "beardColor": "#3a2416",
+  "pack": "#3a5a9a",
+  "capColor": "#2a2a30",
+  "wall": "#f8c8d8",
+  "wallTex": "dots",
+  "floorKind": "carpet",
+  "floor": [
+   "#f0e4dc",
+   "#e8dcd4"
+  ],
+  "floorLine": "#d8c4b8",
+  "quilt": [
+   "#ffb0c8",
+   "#b0e0f0",
+   "#fff0b0",
+   "#c8b0f0"
+  ],
+  "rug": "#b0e0f0",
+  "rugTrim": "#ffffff",
+  "curtain": "#ffffff",
+  "poster": "#9a7ae8",
+  "wood": "#e8d0b8",
+  "frame": "#ffffff",
+  "sheet": "#ffffff",
+  "plant": true,
+  "lights": true,
+  "lightsColor": "#ffb0d0",
+  "tall": 1.0,
+  "wide": 1.24,
+  "headS": 1.2,
+  "sleeves": "long",
+  "shorts": true,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

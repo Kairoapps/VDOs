@@ -1,0 +1,118 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261205-002_v1",
+   "scheduled_at": "2026-12-05T08:00:00-05:00",
+   "time_slot": "08:00",
+   "hashtag_set": "minimal-3",
+   "post_caption_style": "relatable",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b13a677553e4aa09cf0eee1",
+     "caption": "Download the Unsnooze app\nme waking up at 1pm on saturday and wondering where the weekend went 🫠\n\n#alarm #snooze #wakeup",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b13a6777dfe7571aa316df3",
+     "caption": "Download the Unsnooze app\nyour weekend is one day long when saturday starts at 1pm 🫠 #alarm #snooze #wakeup",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b13a678440ea314296540fc",
+     "caption": "Download the Unsnooze app\nsleeping until one and calling it a weekend 🫠\n\n#alarm #snooze #wakeup",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b13a678440ea31429654124",
+     "caption": "Download the Unsnooze app\nme waking up at 1pm on saturday and wondering where the weekend went 🫠\n\n#alarm #snooze #wakeup",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261205-001_v1",
+   "scheduled_at": "2026-12-05T13:00:00-05:00",
+   "time_slot": "13:00",
+   "hashtag_set": "minimal-3",
+   "post_caption_style": "relatable",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b13a679a9e9f3efc0064d7e",
+     "caption": "Download the Unsnooze app\nme setting my alarm an hour early just so i can snooze it six times ⏰\n\n#alarm #snooze #wakeup",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b13a679553e4aa09cf0ef3d",
+     "caption": "Download the Unsnooze app\nwaking up at six just to get up at seven is not a plan ⏰ #alarm #snooze #wakeup",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b13a67a7dfe7571aa316e5f",
+     "caption": "Download the Unsnooze app\nan hour of snoozing and somehow more tired than before ⏰\n\n#alarm #snooze #wakeup",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b13a67b553e4aa09cf0ef7e",
+     "caption": "Download the Unsnooze app\nme setting my alarm an hour early just so i can snooze it six times ⏰\n\n#alarm #snooze #wakeup",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "R20261125-005__v3",
+   "scheduled_at": "2026-12-05T17:00:00-05:00",
+   "time_slot": "17:00",
+   "hashtag_set": "alarm-core",
+   "post_caption_style": "hook_cta",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b13a67b440ea314296541bf",
+     "caption": "Download the Unsnooze app\nmy alarm won't turn off until i go find a couch and take its picture 🛋️📸🙄\n\nUnsnooze makes you actually get up. link in bio\n\n#alarm #snooze #morningroutine #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b13a67ceaa13026b642968a",
+     "caption": "Download the Unsnooze app\nmy alarm sent me on a couch hunt before it would shut up 🛋️📸🙄 Unsnooze makes you actually get up. link in bio #alarm #snooze #morningroutine #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b13a67ca9e9f3efc0064e0d",
+     "caption": "Download the Unsnooze app\nmy alarm makes me hunt down a couch before it stops 🛋️📸🙄 Unsnooze makes you actually get up. it's on the app store\n\n#alarm #snooze #morningroutine #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b13a67d7dfe7571aa316ef0",
+     "caption": "Download the Unsnooze app\nmy alarm won't turn off until i go find a couch and take its picture 🛋️📸🙄\n\nUnsnooze makes you actually get up. link in bio\n\n#alarm #snooze #morningroutine #alarmclock",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}
