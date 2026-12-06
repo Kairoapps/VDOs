@@ -1,0 +1,3288 @@
+{
+ "generated_at": "2026-12-06T05:07:10+00:00",
+ "n_scored_slots": 52,
+ "ranking": {
+  "topic_format": [
+   {
+    "value": "photo|pov",
+    "n": 10,
+    "median": 58.0,
+    "enough": true
+   },
+   {
+    "value": "shake|pov",
+    "n": 7,
+    "median": 56.2,
+    "enough": true
+   },
+   {
+    "value": "animation|animation",
+    "n": 14,
+    "median": 37.9,
+    "enough": true
+   },
+   {
+    "value": "tap|pov",
+    "n": 4,
+    "median": 64.9,
+    "enough": false
+   },
+   {
+    "value": "type|pov",
+    "n": 3,
+    "median": 62.9,
+    "enough": false
+   },
+   {
+    "value": "scan|pov",
+    "n": 1,
+    "median": 53.0,
+    "enough": false
+   },
+   {
+    "value": "pushup|pov",
+    "n": 4,
+    "median": 47.9,
+    "enough": false
+   },
+   {
+    "value": "walk|pov",
+    "n": 5,
+    "median": 43.3,
+    "enough": false
+   },
+   {
+    "value": "memory|pov",
+    "n": 4,
+    "median": 41.3,
+    "enough": false
+   }
+  ],
+  "topic": [
+   {
+    "value": "photo",
+    "n": 10,
+    "median": 58.0,
+    "enough": true
+   },
+   {
+    "value": "shake",
+    "n": 7,
+    "median": 56.2,
+    "enough": true
+   },
+   {
+    "value": "animation",
+    "n": 14,
+    "median": 37.9,
+    "enough": true
+   },
+   {
+    "value": "tap",
+    "n": 4,
+    "median": 64.9,
+    "enough": false
+   },
+   {
+    "value": "type",
+    "n": 3,
+    "median": 62.9,
+    "enough": false
+   },
+   {
+    "value": "scan",
+    "n": 1,
+    "median": 53.0,
+    "enough": false
+   },
+   {
+    "value": "pushup",
+    "n": 4,
+    "median": 47.9,
+    "enough": false
+   },
+   {
+    "value": "walk",
+    "n": 5,
+    "median": 43.3,
+    "enough": false
+   },
+   {
+    "value": "memory",
+    "n": 4,
+    "median": 41.3,
+    "enough": false
+   }
+  ],
+  "format": [
+   {
+    "value": "pov",
+    "n": 38,
+    "median": 53.6,
+    "enough": true
+   },
+   {
+    "value": "animation",
+    "n": 14,
+    "median": 37.9,
+    "enough": true
+   }
+  ],
+  "angle": [
+   {
+    "value": "challenge",
+    "n": 38,
+    "median": 53.6,
+    "enough": true
+   },
+   {
+    "value": "animation",
+    "n": 14,
+    "median": 37.9,
+    "enough": true
+   }
+  ],
+  "hook_type": [
+   {
+    "value": "mid_action",
+    "n": 33,
+    "median": 54.1,
+    "enough": true
+   },
+   {
+    "value": "story",
+    "n": 14,
+    "median": 37.9,
+    "enough": true
+   },
+   {
+    "value": "text_overlay",
+    "n": 1,
+    "median": 68.3,
+    "enough": false
+   },
+   {
+    "value": "question",
+    "n": 2,
+    "median": 55.1,
+    "enough": false
+   },
+   {
+    "value": "bold_claim",
+    "n": 2,
+    "median": 49.3,
+    "enough": false
+   }
+  ],
+  "caption_style": [
+   {
+    "value": "premise",
+    "n": 38,
+    "median": 53.6,
+    "enough": true
+   },
+   {
+    "value": "animation",
+    "n": 14,
+    "median": 37.9,
+    "enough": true
+   }
+  ],
+  "title_style": [
+   {
+    "value": "gotta",
+    "n": 10,
+    "median": 60.5,
+    "enough": true
+   },
+   {
+    "value": "pov",
+    "n": 10,
+    "median": 58.0,
+    "enough": true
+   },
+   {
+    "value": "crashing_out",
+    "n": 18,
+    "median": 52.0,
+    "enough": true
+   },
+   {
+    "value": "anim_low_poly",
+    "n": 14,
+    "median": 37.9,
+    "enough": true
+   }
+  ],
+  "title_emoji": [
+   {
+    "value": "0",
+    "n": 8,
+    "median": 57.9,
+    "enough": true
+   },
+   {
+    "value": "1",
+    "n": 27,
+    "median": 53.1,
+    "enough": true
+   },
+   {
+    "value": "none",
+    "n": 14,
+    "median": 37.9,
+    "enough": true
+   },
+   {
+    "value": "3+",
+    "n": 3,
+    "median": 45.6,
+    "enough": false
+   }
+  ],
+  "caption_text": [
+   {
+    "value": "crashing out because I have to shake my phone 50 times at 3am \ud83d\ude2d",
+    "n": 1,
+    "median": 80.0,
+    "enough": false
+   },
+   {
+    "value": "Gotta tap 60 times to turn off my alarm \ud83d\ude2d",
+    "n": 1,
+    "median": 73.1,
+    "enough": false
+   },
+   {
+    "value": "crashing out because I have to shake my phone 50 times at 3am",
+    "n": 1,
+    "median": 71.1,
+    "enough": false
+   },
+   {
+    "value": "POV: your alarm sends you on a TV hunt at 2am \ud83d\udc80",
+    "n": 1,
+    "median": 71.1,
+    "enough": false
+   },
+   {
+    "value": "Gotta find a mirror to turn off my alarm \ud83d\ude2d",
+    "n": 1,
+    "median": 69.6,
+    "enough": false
+   },
+   {
+    "value": "POV: your alarm won't stop until you photograph a sink \ud83d\udc80",
+    "n": 1,
+    "median": 69.5,
+    "enough": false
+   },
+   {
+    "value": "Gotta tap 70 times to blow up a balloon to turn off my alarm",
+    "n": 1,
+    "median": 68.3,
+    "enough": false
+   },
+   {
+    "value": "Gotta type a whole sentence to turn off my alarm \ud83d\ude2d",
+    "n": 1,
+    "median": 65.0,
+    "enough": false
+   },
+   {
+    "value": "POV: your alarm gives you a typing test at 2am \ud83d\udc80",
+    "n": 1,
+    "median": 62.9,
+    "enough": false
+   },
+   {
+    "value": "crashing out because my alarm sent me to the bathroom \ud83e\udd21",
+    "n": 1,
+    "median": 62.1,
+    "enough": false
+   },
+   {
+    "value": "POV: your alarm makes you pump a balloon until it pops \ud83c\udf88",
+    "n": 1,
+    "median": 61.4,
+    "enough": false
+   },
+   {
+    "value": "POV: your alarm only stops if you shake it like crazy \ud83d\udc80",
+    "n": 1,
+    "median": 61.2,
+    "enough": false
+   },
+   {
+    "value": "Gotta tap 60 times to turn off my alarm",
+    "n": 1,
+    "median": 61.2,
+    "enough": false
+   },
+   {
+    "value": "You've never snoozed a fire alarm",
+    "n": 1,
+    "median": 61.0,
+    "enough": false
+   },
+   {
+    "value": "Gotta find the sink to turn off my alarm",
+    "n": 1,
+    "median": 59.7,
+    "enough": false
+   },
+   {
+    "value": "ten alarms. slept through all ten.",
+    "n": 1,
+    "median": 57.3,
+    "enough": false
+   },
+   {
+    "value": "crashing out because my alarm made me go find a couch \ud83d\ude44",
+    "n": 1,
+    "median": 56.3,
+    "enough": false
+   },
+   {
+    "value": "crashing out because my alarm wants me to season breakfast",
+    "n": 1,
+    "median": 56.2,
+    "enough": false
+   },
+   {
+    "value": "crashing out because my alarm made me walk 500 steps to a sink \ud83d\ude44",
+    "n": 1,
+    "median": 54.8,
+    "enough": false
+   },
+   {
+    "value": "POV: your alarm only stops if you shake it 50 times \ud83d\udc80",
+    "n": 1,
+    "median": 54.7,
+    "enough": false
+   },
+   {
+    "value": "crashing out because I walked 1000 steps looking for a TV at 2am",
+    "n": 1,
+    "median": 54.1,
+    "enough": false
+   },
+   {
+    "value": "crashing out because my alarm turned me into a soda shaker \ud83d\ude24",
+    "n": 1,
+    "median": 53.1,
+    "enough": false
+   },
+   {
+    "value": "Gotta shake my phone to turn off my alarm \ud83d\ude2d",
+    "n": 1,
+    "median": 53.0,
+    "enough": false
+   },
+   {
+    "value": "crashing out because my alarm lives in the trash can now \ud83e\udd72",
+    "n": 1,
+    "median": 53.0,
+    "enough": false
+   },
+   {
+    "value": "Gotta do pushups to turn off my alarm \ud83d\ude2d",
+    "n": 1,
+    "median": 50.9,
+    "enough": false
+   },
+   {
+    "value": "crashing out because my alarm made me search the whole building for a TV \ud83d\ude2d",
+    "n": 1,
+    "median": 50.9,
+    "enough": false
+   },
+   {
+    "value": "POV: your alarm makes you do pushups \ud83d\udc80",
+    "n": 1,
+    "median": 50.2,
+    "enough": false
+   },
+   {
+    "value": "crashing out because my alarm won't stop until I walk",
+    "n": 1,
+    "median": 49.9,
+    "enough": false
+   },
+   {
+    "value": "crashing out because my alarm is quizzing me at 3am \ud83d\ude2d\ud83d\ude2d\ud83d\ude2d",
+    "n": 1,
+    "median": 49.9,
+    "enough": false
+   },
+   {
+    "value": "crashing out because my alarm won't stop until I walk 200 steps \ud83d\ude2d",
+    "n": 1,
+    "median": 47.7,
+    "enough": false
+   },
+   {
+    "value": "three people are late because of you.",
+    "n": 1,
+    "median": 46.6,
+    "enough": false
+   },
+   {
+    "value": "crashing out because my alarm is my personal trainer now \ud83d\ude2e\u200d\ud83d\udca8\ud83d\udcaa\ud83d\ude44",
+    "n": 1,
+    "median": 45.6,
+    "enough": false
+   },
+   {
+    "value": "POV: your alarm makes you walk 200 steps \ud83d\udc80",
+    "n": 1,
+    "median": 43.3,
+    "enough": false
+   },
+   {
+    "value": "POV: your alarm won't stop until you beat a memory game \ud83e\udde0",
+    "n": 1,
+    "median": 42.2,
+    "enough": false
+   },
+   {
+    "value": "your running shoes have never seen a sunrise.",
+    "n": 1,
+    "median": 42.1,
+    "enough": false
+   },
+   {
+    "value": "you set six alarms. you heard none.",
+    "n": 1,
+    "median": 42.0,
+    "enough": false
+   },
+   {
+    "value": "Gotta remember the pattern to turn off my alarm \ud83d\ude2d",
+    "n": 1,
+    "median": 40.5,
+    "enough": false
+   },
+   {
+    "value": "crashing out because my alarm is quizzing me at 3am \ud83d\ude2d",
+    "n": 1,
+    "median": 39.5,
+    "enough": false
+   },
+   {
+    "value": "POV: your alarm makes you walk 200 steps \ud83d\udc80\ud83d\udc80\ud83d\udc80",
+    "n": 1,
+    "median": 39.0,
+    "enough": false
+   },
+   {
+    "value": "you studied until four, then slept through the exam.",
+    "n": 1,
+    "median": 38.9,
+    "enough": false
+   },
+   {
+    "value": "late so often my boss stopped asking why.",
+    "n": 1,
+    "median": 37.9,
+    "enough": false
+   },
+   {
+    "value": "your coworkers bet on how late you'll be.",
+    "n": 1,
+    "median": 37.9,
+    "enough": false
+   },
+   {
+    "value": "crashing out because my alarm is making me do pushups at 3am \ud83d\ude2d",
+    "n": 1,
+    "median": 37.6,
+    "enough": false
+   },
+   {
+    "value": "your alarm woke up everyone except you.",
+    "n": 1,
+    "median": 36.9,
+    "enough": false
+   },
+   {
+    "value": "night me and morning me are not the same person.",
+    "n": 1,
+    "median": 36.7,
+    "enough": false
+   },
+   {
+    "value": "6 AM. the negotiations begin.",
+    "n": 1,
+    "median": 35.2,
+    "enough": false
+   },
+   {
+    "value": "why does your twenty minute nap take three hours?",
+    "n": 1,
+    "median": 35.2,
+    "enough": false
+   },
+   {
+    "value": "you've never overslept for a flight.",
+    "n": 1,
+    "median": 35.1,
+    "enough": false
+   },
+   {
+    "value": "Gotta find a mirror to turn off my alarm",
+    "n": 1,
+    "median": 32.7,
+    "enough": false
+   },
+   {
+    "value": "your dog has never let you snooze.",
+    "n": 1,
+    "median": 30.9,
+    "enough": false
+   },
+   {
+    "value": "crashing out because my alarm wants perfect spelling at 2am \ud83d\ude2d",
+    "n": 1,
+    "median": 25.7,
+    "enough": false
+   },
+   {
+    "value": "crashing out because my alarm won't stop until I walk \ud83d\ude2d",
+    "n": 1,
+    "median": 21.7,
+    "enough": false
+   }
+  ],
+  "cta_mode": [
+   {
+    "value": "end",
+    "n": 8,
+    "median": 60.5,
+    "enough": true
+   },
+   {
+    "value": "none",
+    "n": 40,
+    "median": 49.0,
+    "enough": true
+   },
+   {
+    "value": "always",
+    "n": 4,
+    "median": 35.9,
+    "enough": false
+   }
+  ],
+  "cta_text": [
+   {
+    "value": "comment \"UNSNOOZE\" and I'll send it",
+    "n": 7,
+    "median": 49.9,
+    "enough": true
+   },
+   {
+    "value": "none",
+    "n": 40,
+    "median": 49.0,
+    "enough": true
+   },
+   {
+    "value": "comment UNSNOOZE for the link \ud83d\udd17",
+    "n": 1,
+    "median": 71.1,
+    "enough": false
+   },
+   {
+    "value": "comment UNSNOOZE for the app \ud83d\udc47",
+    "n": 4,
+    "median": 60.5,
+    "enough": false
+   }
+  ],
+  "cta_color": [
+   {
+    "value": "#2BFF4F",
+    "n": 12,
+    "median": 52.0,
+    "enough": true
+   },
+   {
+    "value": "none",
+    "n": 40,
+    "median": 49.0,
+    "enough": true
+   }
+  ],
+  "music_mood": [
+   {
+    "value": "none",
+    "n": 52,
+    "median": 50.6,
+    "enough": true
+   }
+  ],
+  "track": [
+   {
+    "value": "none",
+    "n": 52,
+    "median": 50.6,
+    "enough": true
+   }
+  ],
+  "sound": [
+   {
+    "value": "alarm/firefighter-siren-deep__epidemic.mp3",
+    "n": 7,
+    "median": 53.0,
+    "enough": true
+   },
+   {
+    "value": "alarm/alarm-loop-01__epidemic.mp3",
+    "n": 6,
+    "median": 44.1,
+    "enough": true
+   },
+   {
+    "value": "anim-voice-elevenlabs",
+    "n": 14,
+    "median": 37.9,
+    "enough": true
+   },
+   {
+    "value": "alarm/digital-beeping-04__epidemic.mp3",
+    "n": 1,
+    "median": 71.1,
+    "enough": false
+   },
+   {
+    "value": "alarm/ringtone__voicemod.mp3",
+    "n": 1,
+    "median": 69.6,
+    "enough": false
+   },
+   {
+    "value": "alarm/super-loud-ahh-alarm-165805__pixabay.mp3",
+    "n": 3,
+    "median": 68.3,
+    "enough": false
+   },
+   {
+    "value": "alarm/samsung-homecoming__unknown.mp3",
+    "n": 1,
+    "median": 62.9,
+    "enough": false
+   },
+   {
+    "value": "alarm/scifi-alert-loop-danger-error-03__epidemic.mp3",
+    "n": 1,
+    "median": 62.1,
+    "enough": false
+   },
+   {
+    "value": "alarm/attention-alarm-clock-loop__epidemic.mp3",
+    "n": 1,
+    "median": 61.2,
+    "enough": false
+   },
+   {
+    "value": "alarm/scifi-alarm-03__epidemic.mp3",
+    "n": 4,
+    "median": 60.5,
+    "enough": false
+   },
+   {
+    "value": "alarm/alarm-clock-ringing-355772__pixabay.mp3",
+    "n": 1,
+    "median": 56.2,
+    "enough": false
+   },
+   {
+    "value": "alarm/night-owl-ringtone__voicemod.mp3",
+    "n": 1,
+    "median": 53.1,
+    "enough": false
+   },
+   {
+    "value": "alarm/tea-alarm-uk-315339__pixabay.mp3",
+    "n": 4,
+    "median": 52.5,
+    "enough": false
+   },
+   {
+    "value": "alarm/scifi-alarm-02__epidemic.mp3",
+    "n": 2,
+    "median": 52.0,
+    "enough": false
+   },
+   {
+    "value": "alarm/dream-memory-alarm-clock-109567__pixabay.mp3",
+    "n": 1,
+    "median": 49.9,
+    "enough": false
+   },
+   {
+    "value": "alarm/digital-beeping-02__epidemic.mp3",
+    "n": 2,
+    "median": 41.3,
+    "enough": false
+   },
+   {
+    "value": "alarm/samsung-over-the-horizon-2019__voicemod.mp3",
+    "n": 1,
+    "median": 25.7,
+    "enough": false
+   },
+   {
+    "value": "alarm/clock-alarm-8761__pixabay.mp3",
+    "n": 1,
+    "median": 21.7,
+    "enough": false
+   }
+  ],
+  "sound_type": [
+   {
+    "value": "sci-fi",
+    "n": 7,
+    "median": 61.2,
+    "enough": true
+   },
+   {
+    "value": "siren",
+    "n": 7,
+    "median": 53.0,
+    "enough": true
+   },
+   {
+    "value": "alarm-clock",
+    "n": 7,
+    "median": 50.9,
+    "enough": true
+   },
+   {
+    "value": "alarm-loop",
+    "n": 7,
+    "median": 47.7,
+    "enough": true
+   },
+   {
+    "value": "animation",
+    "n": 14,
+    "median": 37.9,
+    "enough": true
+   },
+   {
+    "value": "loud-alarm",
+    "n": 3,
+    "median": 68.3,
+    "enough": false
+   },
+   {
+    "value": "ringtone",
+    "n": 4,
+    "median": 58.0,
+    "enough": false
+   },
+   {
+    "value": "beeping",
+    "n": 3,
+    "median": 49.9,
+    "enough": false
+   }
+  ],
+  "speed_level": [
+   {
+    "value": "faster",
+    "n": 10,
+    "median": 57.3,
+    "enough": true
+   },
+   {
+    "value": "fastest",
+    "n": 8,
+    "median": 54.6,
+    "enough": true
+   },
+   {
+    "value": "legacy",
+    "n": 12,
+    "median": 50.6,
+    "enough": true
+   },
+   {
+    "value": "base",
+    "n": 22,
+    "median": 40.4,
+    "enough": true
+   }
+  ],
+  "speed": [
+   {
+    "value": "1.3x",
+    "n": 8,
+    "median": 56.1,
+    "enough": true
+   },
+   {
+    "value": "1.2x",
+    "n": 10,
+    "median": 55.5,
+    "enough": true
+   },
+   {
+    "value": "1.4x",
+    "n": 6,
+    "median": 53.6,
+    "enough": true
+   },
+   {
+    "value": "1.0x",
+    "n": 25,
+    "median": 42.1,
+    "enough": true
+   },
+   {
+    "value": "1.5x",
+    "n": 3,
+    "median": 53.0,
+    "enough": false
+   }
+  ],
+  "length_bucket": [
+   {
+    "value": "15-25s",
+    "n": 17,
+    "median": 54.8,
+    "enough": true
+   },
+   {
+    "value": "25-35s",
+    "n": 20,
+    "median": 50.4,
+    "enough": true
+   },
+   {
+    "value": "35s+",
+    "n": 13,
+    "median": 39.5,
+    "enough": true
+   },
+   {
+    "value": "<15s",
+    "n": 2,
+    "median": 69.6,
+    "enough": false
+   }
+  ],
+  "time_slot": [
+   {
+    "value": "19:00",
+    "n": 1,
+    "median": 61.4,
+    "enough": false
+   },
+   {
+    "value": "13:00",
+    "n": 4,
+    "median": 61.3,
+    "enough": false
+   },
+   {
+    "value": "16:00",
+    "n": 3,
+    "median": 61.2,
+    "enough": false
+   },
+   {
+    "value": "19:30",
+    "n": 3,
+    "median": 59.7,
+    "enough": false
+   },
+   {
+    "value": "09:00",
+    "n": 3,
+    "median": 56.2,
+    "enough": false
+   },
+   {
+    "value": "17:00",
+    "n": 3,
+    "median": 54.7,
+    "enough": false
+   },
+   {
+    "value": "18:30",
+    "n": 4,
+    "median": 53.8,
+    "enough": false
+   },
+   {
+    "value": "09:30",
+    "n": 4,
+    "median": 49.9,
+    "enough": false
+   },
+   {
+    "value": "08:30",
+    "n": 4,
+    "median": 48.9,
+    "enough": false
+   },
+   {
+    "value": "14:30",
+    "n": 4,
+    "median": 48.1,
+    "enough": false
+   },
+   {
+    "value": "11:00",
+    "n": 4,
+    "median": 47.1,
+    "enough": false
+   },
+   {
+    "value": "20:30",
+    "n": 4,
+    "median": 45.2,
+    "enough": false
+   },
+   {
+    "value": "08:00",
+    "n": 4,
+    "median": 43.8,
+    "enough": false
+   },
+   {
+    "value": "12:30",
+    "n": 1,
+    "median": 43.3,
+    "enough": false
+   },
+   {
+    "value": "16:30",
+    "n": 1,
+    "median": 37.6,
+    "enough": false
+   },
+   {
+    "value": "21:00",
+    "n": 2,
+    "median": 37.3,
+    "enough": false
+   },
+   {
+    "value": "12:00",
+    "n": 3,
+    "median": 30.9,
+    "enough": false
+   }
+  ],
+  "hashtag_set": [
+   {
+    "value": "tags-1",
+    "n": 12,
+    "median": 50.6,
+    "enough": true
+   },
+   {
+    "value": "student",
+    "n": 1,
+    "median": 65.0,
+    "enough": false
+   },
+   {
+    "value": "snooze-pov",
+    "n": 3,
+    "median": 61.2,
+    "enough": false
+   },
+   {
+    "value": "unsnooze-clock",
+    "n": 4,
+    "median": 57.6,
+    "enough": false
+   },
+   {
+    "value": "alarm-core",
+    "n": 4,
+    "median": 56.4,
+    "enough": false
+   },
+   {
+    "value": "unsnooze-wake",
+    "n": 3,
+    "median": 56.3,
+    "enough": false
+   },
+   {
+    "value": "alarm-app",
+    "n": 3,
+    "median": 54.8,
+    "enough": false
+   },
+   {
+    "value": "minimal-3",
+    "n": 4,
+    "median": 50.4,
+    "enough": false
+   },
+   {
+    "value": "app-challenge",
+    "n": 4,
+    "median": 47.7,
+    "enough": false
+   },
+   {
+    "value": "unsnooze-brand",
+    "n": 4,
+    "median": 47.5,
+    "enough": false
+   },
+   {
+    "value": "wake-up",
+    "n": 3,
+    "median": 40.5,
+    "enough": false
+   },
+   {
+    "value": "snooze-relatable",
+    "n": 4,
+    "median": 37.1,
+    "enough": false
+   },
+   {
+    "value": "heavy-sleeper-5",
+    "n": 3,
+    "median": 32.7,
+    "enough": false
+   }
+  ],
+  "hashtag_count": [
+   {
+    "value": "3 tags",
+    "n": 8,
+    "median": 52.0,
+    "enough": true
+   },
+   {
+    "value": "4 tags",
+    "n": 28,
+    "median": 51.4,
+    "enough": true
+   },
+   {
+    "value": "0 tags",
+    "n": 13,
+    "median": 50.9,
+    "enough": true
+   },
+   {
+    "value": "5 tags",
+    "n": 3,
+    "median": 32.7,
+    "enough": false
+   }
+  ],
+  "post_caption_style": [
+   {
+    "value": "hook_cta",
+    "n": 11,
+    "median": 54.1,
+    "enough": true
+   },
+   {
+    "value": "relatable",
+    "n": 7,
+    "median": 53.0,
+    "enough": true
+   },
+   {
+    "value": "legacy",
+    "n": 12,
+    "median": 50.6,
+    "enough": true
+   },
+   {
+    "value": "question",
+    "n": 19,
+    "median": 42.0,
+    "enough": true
+   },
+   {
+    "value": "comment_cta",
+    "n": 3,
+    "median": 49.9,
+    "enough": false
+   }
+  ],
+  "post_emoji": [
+   {
+    "value": "1",
+    "n": 12,
+    "median": 51.5,
+    "enough": true
+   },
+   {
+    "value": "legacy",
+    "n": 12,
+    "median": 50.6,
+    "enough": true
+   },
+   {
+    "value": "2-3",
+    "n": 23,
+    "median": 49.9,
+    "enough": true
+   },
+   {
+    "value": "0",
+    "n": 5,
+    "median": 56.2,
+    "enough": false
+   }
+  ]
+ },
+ "experiment": [
+  {
+   "active": "time_slot",
+   "arms": [
+    {
+     "arm": "08:00",
+     "n": 4,
+     "median": 43.8
+    },
+    {
+     "arm": "09:00",
+     "n": 3,
+     "median": 56.2
+    },
+    {
+     "arm": "09:30",
+     "n": 4,
+     "median": 49.9
+    },
+    {
+     "arm": "11:00",
+     "n": 4,
+     "median": 47.1
+    },
+    {
+     "arm": "12:00",
+     "n": 3,
+     "median": 30.9
+    },
+    {
+     "arm": "13:00",
+     "n": 4,
+     "median": 61.3
+    },
+    {
+     "arm": "14:30",
+     "n": 4,
+     "median": 48.1
+    },
+    {
+     "arm": "16:00",
+     "n": 3,
+     "median": 61.2
+    },
+    {
+     "arm": "17:00",
+     "n": 3,
+     "median": 54.7
+    },
+    {
+     "arm": "18:30",
+     "n": 4,
+     "median": 53.8
+    },
+    {
+     "arm": "19:30",
+     "n": 3,
+     "median": 59.7
+    },
+    {
+     "arm": "20:30",
+     "n": 4,
+     "median": 45.2
+    },
+    {
+     "arm": "21:00",
+     "n": 2,
+     "median": 37.3
+    }
+   ],
+   "ready": false,
+   "leader": "13:00",
+   "recommendation": "Keep rotating; not every arm has enough posts yet."
+  },
+  {
+   "active": "hashtag_set",
+   "arms": [
+    {
+     "arm": "alarm-core",
+     "n": 4,
+     "median": 56.4
+    },
+    {
+     "arm": "wake-up",
+     "n": 3,
+     "median": 40.5
+    },
+    {
+     "arm": "snooze-pov",
+     "n": 3,
+     "median": 61.2
+    },
+    {
+     "arm": "unsnooze-clock",
+     "n": 4,
+     "median": 57.6
+    },
+    {
+     "arm": "app-challenge",
+     "n": 4,
+     "median": 47.7
+    },
+    {
+     "arm": "minimal-3",
+     "n": 4,
+     "median": 50.4
+    },
+    {
+     "arm": "snooze-relatable",
+     "n": 4,
+     "median": 37.1
+    },
+    {
+     "arm": "unsnooze-brand",
+     "n": 4,
+     "median": 47.5
+    },
+    {
+     "arm": "unsnooze-wake",
+     "n": 3,
+     "median": 56.3
+    }
+   ],
+   "ready": false,
+   "leader": "snooze-pov",
+   "recommendation": "Keep rotating; not every arm has enough posts yet."
+  }
+ ],
+ "evergreen_new": [],
+ "retired_now": [
+  "A20261205-001",
+  "A20261205-002"
+ ],
+ "retired_this_week": [
+  {
+   "clip": "A20261128-005",
+   "topic": "animation",
+   "format": "animation"
+  },
+  {
+   "clip": "A20261128-006",
+   "topic": "animation",
+   "format": "animation"
+  },
+  {
+   "clip": "A20261129-001",
+   "topic": "animation",
+   "format": "animation"
+  },
+  {
+   "clip": "A20261129-002",
+   "topic": "animation",
+   "format": "animation"
+  },
+  {
+   "clip": "A20261130-001",
+   "topic": "animation",
+   "format": "animation"
+  },
+  {
+   "clip": "A20261130-002",
+   "topic": "animation",
+   "format": "animation"
+  },
+  {
+   "clip": "A20261201-001",
+   "topic": "animation",
+   "format": "animation"
+  },
+  {
+   "clip": "A20261201-002",
+   "topic": "animation",
+   "format": "animation"
+  },
+  {
+   "clip": "A20261202-001",
+   "topic": "animation",
+   "format": "animation"
+  },
+  {
+   "clip": "A20261202-002",
+   "topic": "animation",
+   "format": "animation"
+  },
+  {
+   "clip": "R20261117-011",
+   "topic": "photo",
+   "format": "pov"
+  },
+  {
+   "clip": "A20261203-001",
+   "topic": "animation",
+   "format": "animation"
+  },
+  {
+   "clip": "A20261203-002",
+   "topic": "animation",
+   "format": "animation"
+  },
+  {
+   "clip": "A20261204-001",
+   "topic": "animation",
+   "format": "animation"
+  },
+  {
+   "clip": "A20261204-002",
+   "topic": "animation",
+   "format": "animation"
+  },
+  {
+   "clip": "A20261205-001",
+   "topic": "animation",
+   "format": "animation"
+  },
+  {
+   "clip": "A20261205-002",
+   "topic": "animation",
+   "format": "animation"
+  }
+ ],
+ "inventory": {
+  "days": 10,
+  "level": "healthy",
+  "remaining_uses": 31,
+  "active_clips": 17,
+  "clips_needed": 0,
+  "covered_through": "2026-12-15",
+  "first_gap": "2026-12-16",
+  "available_now": 0
+ },
+ "clips": [
+  {
+   "id": "A20261126-001",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-11-26",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261126-002",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-11-26",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261127-001",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-11-27",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261127-002",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-11-27",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261128-001",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 0,
+   "committed": 0,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": null,
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261128-002",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 0,
+   "committed": 0,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": null,
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261128-003",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 0,
+   "committed": 0,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": null,
+   "next_eligible": "2026-12-06",
+   "status": "available",
+   "variants": 1,
+   "db_status": "edited"
+  },
+  {
+   "id": "A20261128-004",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 0,
+   "committed": 0,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": null,
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261128-005",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-11-28",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261128-006",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-11-28",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261129-001",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-11-29",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261129-002",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-11-29",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261130-001",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-11-30",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261130-002",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-11-30",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261201-001",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-12-01",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261201-002",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-12-01",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261202-001",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-12-02",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261202-002",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-12-02",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261203-001",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-12-03",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261203-002",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-12-03",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261204-001",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-12-04",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261204-002",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-12-04",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261205-001",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-12-05",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "A20261205-002",
+   "topic": "animation",
+   "format": "animation",
+   "angle": "animation",
+   "uses": 1,
+   "committed": 1,
+   "cap": 1,
+   "evergreen": false,
+   "last_used": "2026-12-05",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "R20261117-001",
+   "topic": "memory",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 2,
+   "committed": 2,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-11-25",
+   "next_eligible": "2026-11-26",
+   "status": "available",
+   "variants": 3,
+   "db_status": "edited"
+  },
+  {
+   "id": "R20261117-002",
+   "topic": "memory",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 2,
+   "committed": 2,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-11-29",
+   "next_eligible": "2026-11-30",
+   "status": "available",
+   "variants": 3,
+   "db_status": "edited"
+  },
+  {
+   "id": "R20261117-003",
+   "topic": "pushup",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 3,
+   "committed": 3,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-11-21",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "R20261117-004",
+   "topic": "shake",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 3,
+   "committed": 3,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-11-23",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "R20261117-005",
+   "topic": "tap",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 3,
+   "committed": 3,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-11-25",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "R20261117-006",
+   "topic": "walk",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 3,
+   "committed": 3,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-11-24",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "R20261117-007",
+   "topic": "photo",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 3,
+   "committed": 3,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-11-25",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "R20261117-008",
+   "topic": "type",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 3,
+   "committed": 3,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-11-22",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "R20261117-009",
+   "topic": "photo",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 2,
+   "committed": 2,
+   "cap": 5,
+   "evergreen": true,
+   "last_used": "2026-11-24",
+   "next_eligible": "2026-11-25",
+   "status": "available",
+   "variants": 3,
+   "db_status": "edited"
+  },
+  {
+   "id": "R20261117-010",
+   "topic": "shake",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 2,
+   "committed": 2,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-11-25",
+   "next_eligible": "2026-11-26",
+   "status": "available",
+   "variants": 3,
+   "db_status": "edited"
+  },
+  {
+   "id": "R20261117-011",
+   "topic": "photo",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 3,
+   "committed": 3,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-12-02",
+   "next_eligible": null,
+   "status": "retired",
+   "variants": 0,
+   "db_status": "retired"
+  },
+  {
+   "id": "R20261117-012",
+   "topic": "misc",
+   "format": null,
+   "angle": "challenge",
+   "uses": 0,
+   "committed": 0,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": null,
+   "next_eligible": null,
+   "status": "unusable",
+   "variants": 0,
+   "db_status": "unusable"
+  },
+  {
+   "id": "R20261117-013",
+   "topic": "walk",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 2,
+   "committed": 2,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-11-23",
+   "next_eligible": "2026-11-24",
+   "status": "available",
+   "variants": 3,
+   "db_status": "edited"
+  },
+  {
+   "id": "R20261117-014",
+   "topic": "misc",
+   "format": null,
+   "angle": "challenge",
+   "uses": 0,
+   "committed": 0,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": null,
+   "next_eligible": null,
+   "status": "unusable",
+   "variants": 0,
+   "db_status": "unusable"
+  },
+  {
+   "id": "R20261125-001",
+   "topic": "tap",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 0,
+   "committed": 0,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": null,
+   "next_eligible": "2026-12-06",
+   "status": "available",
+   "variants": 3,
+   "db_status": "edited"
+  },
+  {
+   "id": "R20261125-002",
+   "topic": "scan",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 1,
+   "committed": 1,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-11-26",
+   "next_eligible": "2026-11-27",
+   "status": "available",
+   "variants": 3,
+   "db_status": "edited"
+  },
+  {
+   "id": "R20261125-003",
+   "topic": "tap",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 1,
+   "committed": 1,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-11-27",
+   "next_eligible": "2026-11-28",
+   "status": "available",
+   "variants": 3,
+   "db_status": "edited"
+  },
+  {
+   "id": "R20261125-004",
+   "topic": "shake",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 1,
+   "committed": 2,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-12-01",
+   "next_eligible": "2026-12-02",
+   "status": "available",
+   "variants": 3,
+   "db_status": "edited"
+  },
+  {
+   "id": "R20261125-005",
+   "topic": "photo",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 2,
+   "committed": 2,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-12-05",
+   "next_eligible": "2026-12-06",
+   "status": "available",
+   "variants": 3,
+   "db_status": "edited"
+  },
+  {
+   "id": "R20261125-006",
+   "topic": "shake",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 1,
+   "committed": 1,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-11-28",
+   "next_eligible": "2026-11-29",
+   "status": "available",
+   "variants": 3,
+   "db_status": "edited"
+  },
+  {
+   "id": "R20261125-007",
+   "topic": "tap",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 0,
+   "committed": 0,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": null,
+   "next_eligible": "2026-12-06",
+   "status": "available",
+   "variants": 3,
+   "db_status": "edited"
+  },
+  {
+   "id": "R20261125-008",
+   "topic": "photo",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 1,
+   "committed": 1,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-12-03",
+   "next_eligible": "2026-12-04",
+   "status": "available",
+   "variants": 3,
+   "db_status": "edited"
+  },
+  {
+   "id": "R20261125-009",
+   "topic": "memory",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 0,
+   "committed": 0,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": null,
+   "next_eligible": "2026-12-06",
+   "status": "available",
+   "variants": 3,
+   "db_status": "edited"
+  },
+  {
+   "id": "R20261125-010",
+   "topic": "pushup",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 1,
+   "committed": 1,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-11-27",
+   "next_eligible": "2026-11-28",
+   "status": "available",
+   "variants": 3,
+   "db_status": "edited"
+  },
+  {
+   "id": "R20261125-011",
+   "topic": "shake",
+   "format": "pov",
+   "angle": "challenge",
+   "uses": 1,
+   "committed": 1,
+   "cap": 3,
+   "evergreen": false,
+   "last_used": "2026-12-04",
+   "next_eligible": "2026-12-05",
+   "status": "available",
+   "variants": 3,
+   "db_status": "edited"
+  }
+ ],
+ "top5": [
+  {
+   "slot_id": 54,
+   "variant_id": "R20261117-011__v15",
+   "clip_id": "R20261117-011",
+   "scheduled_at": "2026-11-30T18:30:00-05:00",
+   "score": 71.1036204866562,
+   "platform_scores": {
+    "instagram": 81.0,
+    "tiktok": 61.5,
+    "youtube": 78.7,
+    "facebook": 63.3
+   },
+   "views": {
+    "instagram": 1898.0,
+    "tiktok": 129.0,
+    "youtube": 2103.0,
+    "facebook": 223.0
+   },
+   "total_views": 4353.0,
+   "comments": 1.0,
+   "likes": 31.0,
+   "shares": 2.0,
+   "watch": 38.0,
+   "urls": {},
+   "cta_color": "none",
+   "topic": "photo",
+   "format": "pov",
+   "topic_format": "photo|pov",
+   "hook_type": "mid_action",
+   "caption_style": "premise",
+   "caption_text": "POV: your alarm sends you on a TV hunt at 2am \ud83d\udc80",
+   "title_style": "pov",
+   "sfx": "alarm/super-loud-ahh-alarm-165805__pixabay.mp3",
+   "music_mood": "none",
+   "track": "none",
+   "length_bucket": "25-35s",
+   "time_slot": "18:30",
+   "hashtag_set": "unsnooze-clock",
+   "hashtag_count": "3 tags",
+   "angle": "challenge",
+   "title_emoji": "1",
+   "cta_mode": "none",
+   "cta_text": "none",
+   "sound": "alarm/super-loud-ahh-alarm-165805__pixabay.mp3",
+   "sound_type": "loud-alarm",
+   "speed_level": "fastest",
+   "speed": "1.5x",
+   "post_caption_style": "question",
+   "post_emoji": "2-3"
+  },
+  {
+   "slot_id": 61,
+   "variant_id": "R20261125-008__v1",
+   "clip_id": "R20261125-008",
+   "scheduled_at": "2026-12-03T09:00:00-05:00",
+   "score": 62.083624411302985,
+   "platform_scores": {
+    "instagram": 63.1,
+    "tiktok": 69.7,
+    "youtube": 42.1,
+    "facebook": 73.5
+   },
+   "views": {
+    "instagram": 1668.0,
+    "tiktok": 247.0,
+    "youtube": 1108.0,
+    "facebook": 269.0
+   },
+   "total_views": 3292.0,
+   "comments": 0,
+   "likes": 26.0,
+   "shares": 1.0,
+   "watch": 29.0,
+   "urls": {},
+   "cta_color": "none",
+   "topic": "photo",
+   "format": "pov",
+   "topic_format": "photo|pov",
+   "hook_type": "mid_action",
+   "caption_style": "premise",
+   "caption_text": "crashing out because my alarm sent me to the bathroom \ud83e\udd21",
+   "title_style": "crashing_out",
+   "sfx": "alarm/scifi-alert-loop-danger-error-03__epidemic.mp3",
+   "music_mood": "none",
+   "track": "none",
+   "length_bucket": "25-35s",
+   "time_slot": "09:00",
+   "hashtag_set": "unsnooze-clock",
+   "hashtag_count": "3 tags",
+   "angle": "challenge",
+   "title_emoji": "1",
+   "cta_mode": "none",
+   "cta_text": "none",
+   "sound": "alarm/scifi-alert-loop-danger-error-03__epidemic.mp3",
+   "sound_type": "sci-fi",
+   "speed_level": "base",
+   "speed": "1.2x",
+   "post_caption_style": "question",
+   "post_emoji": "2-3"
+  },
+  {
+   "slot_id": 59,
+   "variant_id": "R20261117-011__v16",
+   "clip_id": "R20261117-011",
+   "scheduled_at": "2026-12-02T14:30:00-05:00",
+   "score": 54.10911499215071,
+   "platform_scores": {
+    "instagram": 68.7,
+    "tiktok": 53.8,
+    "youtube": 59.2,
+    "facebook": 34.7
+   },
+   "views": {
+    "instagram": 1943.0,
+    "tiktok": 136.0,
+    "youtube": 1546.0,
+    "facebook": 201.0
+   },
+   "total_views": 3826.0,
+   "comments": 0,
+   "likes": 18.0,
+   "shares": 2.0,
+   "watch": 30.0,
+   "urls": {},
+   "cta_color": "none",
+   "topic": "photo",
+   "format": "pov",
+   "topic_format": "photo|pov",
+   "hook_type": "mid_action",
+   "caption_style": "premise",
+   "caption_text": "crashing out because I walked 1000 steps looking for a TV at 2am",
+   "title_style": "crashing_out",
+   "sfx": "alarm/tea-alarm-uk-315339__pixabay.mp3",
+   "music_mood": "none",
+   "track": "none",
+   "length_bucket": "25-35s",
+   "time_slot": "14:30",
+   "hashtag_set": "snooze-relatable",
+   "hashtag_count": "4 tags",
+   "angle": "challenge",
+   "title_emoji": "0",
+   "cta_mode": "none",
+   "cta_text": "none",
+   "sound": "alarm/tea-alarm-uk-315339__pixabay.mp3",
+   "sound_type": "alarm-clock",
+   "speed_level": "faster",
+   "speed": "1.4x",
+   "post_caption_style": "hook_cta",
+   "post_emoji": "2-3"
+  },
+  {
+   "slot_id": 57,
+   "variant_id": "R20261125-004__v2",
+   "clip_id": "R20261125-004",
+   "scheduled_at": "2026-12-01T20:30:00-05:00",
+   "score": 53.129209183673474,
+   "platform_scores": {
+    "instagram": 62.3,
+    "tiktok": 60.0,
+    "youtube": 46.3,
+    "facebook": 43.9
+   },
+   "views": {
+    "instagram": 752.0,
+    "tiktok": 150.0,
+    "youtube": 976.0,
+    "facebook": 209.0
+   },
+   "total_views": 2087.0,
+   "comments": 3.0,
+   "likes": 6.0,
+   "shares": 1.0,
+   "watch": 33.0,
+   "urls": {},
+   "cta_color": "none",
+   "topic": "shake",
+   "format": "pov",
+   "topic_format": "shake|pov",
+   "hook_type": "mid_action",
+   "caption_style": "premise",
+   "caption_text": "crashing out because my alarm turned me into a soda shaker \ud83d\ude24",
+   "title_style": "crashing_out",
+   "sfx": "alarm/night-owl-ringtone__voicemod.mp3",
+   "music_mood": "none",
+   "track": "none",
+   "length_bucket": "15-25s",
+   "time_slot": "20:30",
+   "hashtag_set": "unsnooze-clock",
+   "hashtag_count": "3 tags",
+   "angle": "challenge",
+   "title_emoji": "1",
+   "cta_mode": "none",
+   "cta_text": "none",
+   "sound": "alarm/night-owl-ringtone__voicemod.mp3",
+   "sound_type": "ringtone",
+   "speed_level": "faster",
+   "speed": "1.2x",
+   "post_caption_style": "question",
+   "post_emoji": "1"
+  },
+  {
+   "slot_id": 60,
+   "variant_id": "A20261202-002_v1",
+   "clip_id": "A20261202-002",
+   "scheduled_at": "2026-12-02T18:30:00-05:00",
+   "score": 46.56060635792778,
+   "platform_scores": {
+    "instagram": 35.9,
+    "tiktok": 74.6,
+    "youtube": 20.6,
+    "facebook": 55.1
+   },
+   "views": {
+    "instagram": 545.0,
+    "tiktok": 178.0,
+    "youtube": 139.0,
+    "facebook": 214.0
+   },
+   "total_views": 1076.0,
+   "comments": 0,
+   "likes": 5.0,
+   "shares": 0,
+   "watch": 47.0,
+   "urls": {},
+   "cta_color": "none",
+   "topic": "animation",
+   "format": "animation",
+   "topic_format": "animation|animation",
+   "hook_type": "story",
+   "caption_style": "animation",
+   "caption_text": "three people are late because of you.",
+   "title_style": "anim_low_poly",
+   "sfx": "none",
+   "music_mood": "none",
+   "track": "none",
+   "length_bucket": "35s+",
+   "time_slot": "18:30",
+   "hashtag_set": "alarm-core",
+   "hashtag_count": "4 tags",
+   "angle": "animation",
+   "title_emoji": "none",
+   "cta_mode": "none",
+   "cta_text": "none",
+   "sound": "anim-voice-elevenlabs",
+   "sound_type": "animation",
+   "speed_level": "base",
+   "speed": "1.0x",
+   "post_caption_style": "hook_cta",
+   "post_emoji": "1"
+  }
+ ],
+ "top_week": [
+  {
+   "slot_id": 54,
+   "variant_id": "R20261117-011__v15",
+   "clip_id": "R20261117-011",
+   "scheduled_at": "2026-11-30T18:30:00-05:00",
+   "score": 71.1036204866562,
+   "platform_scores": {
+    "instagram": 81.0,
+    "tiktok": 61.5,
+    "youtube": 78.7,
+    "facebook": 63.3
+   },
+   "views": {
+    "instagram": 1898.0,
+    "tiktok": 129.0,
+    "youtube": 2103.0,
+    "facebook": 223.0
+   },
+   "total_views": 4353.0,
+   "comments": 1.0,
+   "likes": 31.0,
+   "shares": 2.0,
+   "watch": 38.0,
+   "urls": {},
+   "cta_color": "none",
+   "topic": "photo",
+   "format": "pov",
+   "topic_format": "photo|pov",
+   "hook_type": "mid_action",
+   "caption_style": "premise",
+   "caption_text": "POV: your alarm sends you on a TV hunt at 2am \ud83d\udc80",
+   "title_style": "pov",
+   "sfx": "alarm/super-loud-ahh-alarm-165805__pixabay.mp3",
+   "music_mood": "none",
+   "track": "none",
+   "length_bucket": "25-35s",
+   "time_slot": "18:30",
+   "hashtag_set": "unsnooze-clock",
+   "hashtag_count": "3 tags",
+   "angle": "challenge",
+   "title_emoji": "1",
+   "cta_mode": "none",
+   "cta_text": "none",
+   "sound": "alarm/super-loud-ahh-alarm-165805__pixabay.mp3",
+   "sound_type": "loud-alarm",
+   "speed_level": "fastest",
+   "speed": "1.5x",
+   "post_caption_style": "question",
+   "post_emoji": "2-3"
+  },
+  {
+   "slot_id": 61,
+   "variant_id": "R20261125-008__v1",
+   "clip_id": "R20261125-008",
+   "scheduled_at": "2026-12-03T09:00:00-05:00",
+   "score": 62.083624411302985,
+   "platform_scores": {
+    "instagram": 63.1,
+    "tiktok": 69.7,
+    "youtube": 42.1,
+    "facebook": 73.5
+   },
+   "views": {
+    "instagram": 1668.0,
+    "tiktok": 247.0,
+    "youtube": 1108.0,
+    "facebook": 269.0
+   },
+   "total_views": 3292.0,
+   "comments": 0,
+   "likes": 26.0,
+   "shares": 1.0,
+   "watch": 29.0,
+   "urls": {},
+   "cta_color": "none",
+   "topic": "photo",
+   "format": "pov",
+   "topic_format": "photo|pov",
+   "hook_type": "mid_action",
+   "caption_style": "premise",
+   "caption_text": "crashing out because my alarm sent me to the bathroom \ud83e\udd21",
+   "title_style": "crashing_out",
+   "sfx": "alarm/scifi-alert-loop-danger-error-03__epidemic.mp3",
+   "music_mood": "none",
+   "track": "none",
+   "length_bucket": "25-35s",
+   "time_slot": "09:00",
+   "hashtag_set": "unsnooze-clock",
+   "hashtag_count": "3 tags",
+   "angle": "challenge",
+   "title_emoji": "1",
+   "cta_mode": "none",
+   "cta_text": "none",
+   "sound": "alarm/scifi-alert-loop-danger-error-03__epidemic.mp3",
+   "sound_type": "sci-fi",
+   "speed_level": "base",
+   "speed": "1.2x",
+   "post_caption_style": "question",
+   "post_emoji": "2-3"
+  },
+  {
+   "slot_id": 59,
+   "variant_id": "R20261117-011__v16",
+   "clip_id": "R20261117-011",
+   "scheduled_at": "2026-12-02T14:30:00-05:00",
+   "score": 54.10911499215071,
+   "platform_scores": {
+    "instagram": 68.7,
+    "tiktok": 53.8,
+    "youtube": 59.2,
+    "facebook": 34.7
+   },
+   "views": {
+    "instagram": 1943.0,
+    "tiktok": 136.0,
+    "youtube": 1546.0,
+    "facebook": 201.0
+   },
+   "total_views": 3826.0,
+   "comments": 0,
+   "likes": 18.0,
+   "shares": 2.0,
+   "watch": 30.0,
+   "urls": {},
+   "cta_color": "none",
+   "topic": "photo",
+   "format": "pov",
+   "topic_format": "photo|pov",
+   "hook_type": "mid_action",
+   "caption_style": "premise",
+   "caption_text": "crashing out because I walked 1000 steps looking for a TV at 2am",
+   "title_style": "crashing_out",
+   "sfx": "alarm/tea-alarm-uk-315339__pixabay.mp3",
+   "music_mood": "none",
+   "track": "none",
+   "length_bucket": "25-35s",
+   "time_slot": "14:30",
+   "hashtag_set": "snooze-relatable",
+   "hashtag_count": "4 tags",
+   "angle": "challenge",
+   "title_emoji": "0",
+   "cta_mode": "none",
+   "cta_text": "none",
+   "sound": "alarm/tea-alarm-uk-315339__pixabay.mp3",
+   "sound_type": "alarm-clock",
+   "speed_level": "faster",
+   "speed": "1.4x",
+   "post_caption_style": "hook_cta",
+   "post_emoji": "2-3"
+  },
+  {
+   "slot_id": 57,
+   "variant_id": "R20261125-004__v2",
+   "clip_id": "R20261125-004",
+   "scheduled_at": "2026-12-01T20:30:00-05:00",
+   "score": 53.129209183673474,
+   "platform_scores": {
+    "instagram": 62.3,
+    "tiktok": 60.0,
+    "youtube": 46.3,
+    "facebook": 43.9
+   },
+   "views": {
+    "instagram": 752.0,
+    "tiktok": 150.0,
+    "youtube": 976.0,
+    "facebook": 209.0
+   },
+   "total_views": 2087.0,
+   "comments": 3.0,
+   "likes": 6.0,
+   "shares": 1.0,
+   "watch": 33.0,
+   "urls": {},
+   "cta_color": "none",
+   "topic": "shake",
+   "format": "pov",
+   "topic_format": "shake|pov",
+   "hook_type": "mid_action",
+   "caption_style": "premise",
+   "caption_text": "crashing out because my alarm turned me into a soda shaker \ud83d\ude24",
+   "title_style": "crashing_out",
+   "sfx": "alarm/night-owl-ringtone__voicemod.mp3",
+   "music_mood": "none",
+   "track": "none",
+   "length_bucket": "15-25s",
+   "time_slot": "20:30",
+   "hashtag_set": "unsnooze-clock",
+   "hashtag_count": "3 tags",
+   "angle": "challenge",
+   "title_emoji": "1",
+   "cta_mode": "none",
+   "cta_text": "none",
+   "sound": "alarm/night-owl-ringtone__voicemod.mp3",
+   "sound_type": "ringtone",
+   "speed_level": "faster",
+   "speed": "1.2x",
+   "post_caption_style": "question",
+   "post_emoji": "1"
+  },
+  {
+   "slot_id": 60,
+   "variant_id": "A20261202-002_v1",
+   "clip_id": "A20261202-002",
+   "scheduled_at": "2026-12-02T18:30:00-05:00",
+   "score": 46.56060635792778,
+   "platform_scores": {
+    "instagram": 35.9,
+    "tiktok": 74.6,
+    "youtube": 20.6,
+    "facebook": 55.1
+   },
+   "views": {
+    "instagram": 545.0,
+    "tiktok": 178.0,
+    "youtube": 139.0,
+    "facebook": 214.0
+   },
+   "total_views": 1076.0,
+   "comments": 0,
+   "likes": 5.0,
+   "shares": 0,
+   "watch": 47.0,
+   "urls": {},
+   "cta_color": "none",
+   "topic": "animation",
+   "format": "animation",
+   "topic_format": "animation|animation",
+   "hook_type": "story",
+   "caption_style": "animation",
+   "caption_text": "three people are late because of you.",
+   "title_style": "anim_low_poly",
+   "sfx": "none",
+   "music_mood": "none",
+   "track": "none",
+   "length_bucket": "35s+",
+   "time_slot": "18:30",
+   "hashtag_set": "alarm-core",
+   "hashtag_count": "4 tags",
+   "angle": "animation",
+   "title_emoji": "none",
+   "cta_mode": "none",
+   "cta_text": "none",
+   "sound": "anim-voice-elevenlabs",
+   "sound_type": "animation",
+   "speed_level": "base",
+   "speed": "1.0x",
+   "post_caption_style": "hook_cta",
+   "post_emoji": "1"
+  },
+  {
+   "slot_id": 49,
+   "variant_id": "R20261117-002__v15",
+   "clip_id": "R20261117-002",
+   "scheduled_at": "2026-11-29T14:30:00-05:00",
+   "score": 42.18515502354788,
+   "platform_scores": {
+    "instagram": 67.0,
+    "tiktok": 41.0,
+    "youtube": 36.3,
+    "facebook": 24.5
+   },
+   "views": {
+    "instagram": 1233.0,
+    "tiktok": 108.0,
+    "youtube": 1018.0,
+    "facebook": 0
+   },
+   "total_views": 2359.0,
+   "comments": 0,
+   "likes": 25.0,
+   "shares": 3.0,
+   "watch": 32.0,
+   "urls": {},
+   "cta_color": "none",
+   "topic": "memory",
+   "format": "pov",
+   "topic_format": "memory|pov",
+   "hook_type": "mid_action",
+   "caption_style": "premise",
+   "caption_text": "POV: your alarm won't stop until you beat a memory game \ud83e\udde0",
+   "title_style": "pov",
+   "sfx": "alarm/tea-alarm-uk-315339__pixabay.mp3",
+   "music_mood": "none",
+   "track": "none",
+   "length_bucket": "25-35s",
+   "time_slot": "14:30",
+   "hashtag_set": "app-challenge",
+   "hashtag_count": "4 tags",
+   "angle": "challenge",
+   "title_emoji": "1",
+   "cta_mode": "none",
+   "cta_text": "none",
+   "sound": "alarm/tea-alarm-uk-315339__pixabay.mp3",
+   "sound_type": "alarm-clock",
+   "speed_level": "base",
+   "speed": "1.2x",
+   "post_caption_style": "relatable",
+   "post_emoji": "2-3"
+  }
+ ],
+ "bottom5": [
+  {
+   "slot_id": 56,
+   "variant_id": "A20261201-001_v1",
+   "clip_id": "A20261201-001",
+   "scheduled_at": "2026-12-01T17:00:00-05:00",
+   "score": 35.10475863422292,
+   "platform_scores": {
+    "instagram": 34.9,
+    "tiktok": 36.7,
+    "youtube": 24.9,
+    "facebook": 43.9
+   },
+   "views": {
+    "instagram": 299.0,
+    "tiktok": 104.0,
+    "youtube": 356.0,
+    "facebook": 209.0
+   },
+   "total_views": 968.0,
+   "comments": 0,
+   "likes": 13.0,
+   "shares": 0,
+   "watch": 28.0,
+   "urls": {},
+   "cta_color": "none",
+   "topic": "animation",
+   "format": "animation",
+   "topic_format": "animation|animation",
+   "hook_type": "story",
+   "caption_style": "animation",
+   "caption_text": "you've never overslept for a flight.",
+   "title_style": "anim_low_poly",
+   "sfx": "none",
+   "music_mood": "none",
+   "track": "none",
+   "length_bucket": "35s+",
+   "time_slot": "17:00",
+   "hashtag_set": "snooze-relatable",
+   "hashtag_count": "4 tags",
+   "angle": "animation",
+   "title_emoji": "none",
+   "cta_mode": "none",
+   "cta_text": "none",
+   "sound": "anim-voice-elevenlabs",
+   "sound_type": "animation",
+   "speed_level": "base",
+   "speed": "1.0x",
+   "post_caption_style": "question",
+   "post_emoji": "2-3"
+  },
+  {
+   "slot_id": 55,
+   "variant_id": "A20261201-002_v1",
+   "clip_id": "A20261201-002",
+   "scheduled_at": "2026-12-01T11:00:00-05:00",
+   "score": 35.23048469387755,
+   "platform_scores": {
+    "instagram": 38.0,
+    "tiktok": 55.0,
+    "youtube": 23.5,
+    "facebook": 24.5
+   },
+   "views": {
+    "instagram": 363.0,
+    "tiktok": 153.0,
+    "youtube": 236.0,
+    "facebook": 0
+   },
+   "total_views": 752.0,
+   "comments": 0,
+   "likes": 5.0,
+   "shares": 1.0,
+   "watch": 27.0,
+   "urls": {},
+   "cta_color": "none",
+   "topic": "animation",
+   "format": "animation",
+   "topic_format": "animation|animation",
+   "hook_type": "story",
+   "caption_style": "animation",
+   "caption_text": "why does your twenty minute nap take three hours?",
+   "title_style": "anim_low_poly",
+   "sfx": "none",
+   "music_mood": "none",
+   "track": "none",
+   "length_bucket": "35s+",
+   "time_slot": "11:00",
+   "hashtag_set": "snooze-relatable",
+   "hashtag_count": "4 tags",
+   "angle": "animation",
+   "title_emoji": "none",
+   "cta_mode": "none",
+   "cta_text": "none",
+   "sound": "anim-voice-elevenlabs",
+   "sound_type": "animation",
+   "speed_level": "base",
+   "speed": "1.0x",
+   "post_caption_style": "question",
+   "post_emoji": "2-3"
+  },
+  {
+   "slot_id": 50,
+   "variant_id": "A20261129-001_v1",
+   "clip_id": "A20261129-001",
+   "scheduled_at": "2026-11-29T18:30:00-05:00",
+   "score": 36.92705062794349,
+   "platform_scores": {
+    "instagram": 33.5,
+    "tiktok": 54.8,
+    "youtube": 34.9,
+    "facebook": 24.5
+   },
+   "views": {
+    "instagram": 252.0,
+    "tiktok": 170.0,
+    "youtube": 1010.0,
+    "facebook": 0
+   },
+   "total_views": 1432.0,
+   "comments": 0,
+   "likes": 10.0,
+   "shares": 0,
+   "watch": 27.0,
+   "urls": {},
+   "cta_color": "none",
+   "topic": "animation",
+   "format": "animation",
+   "topic_format": "animation|animation",
+   "hook_type": "story",
+   "caption_style": "animation",
+   "caption_text": "your alarm woke up everyone except you.",
+   "title_style": "anim_low_poly",
+   "sfx": "none",
+   "music_mood": "none",
+   "track": "none",
+   "length_bucket": "35s+",
+   "time_slot": "18:30",
+   "hashtag_set": "minimal-3",
+   "hashtag_count": "3 tags",
+   "angle": "animation",
+   "title_emoji": "none",
+   "cta_mode": "none",
+   "cta_text": "none",
+   "sound": "anim-voice-elevenlabs",
+   "sound_type": "animation",
+   "speed_level": "base",
+   "speed": "1.0x",
+   "post_caption_style": "question",
+   "post_emoji": "2-3"
+  },
+  {
+   "slot_id": 53,
+   "variant_id": "A20261130-002_v1",
+   "clip_id": "A20261130-002",
+   "scheduled_at": "2026-11-30T11:00:00-05:00",
+   "score": 37.8735773155416,
+   "platform_scores": {
+    "instagram": 36.2,
+    "tiktok": 37.9,
+    "youtube": 26.3,
+    "facebook": 51.0
+   },
+   "views": {
+    "instagram": 144.0,
+    "tiktok": 126.0,
+    "youtube": 376.0,
+    "facebook": 211.0
+   },
+   "total_views": 857.0,
+   "comments": 0,
+   "likes": 5.0,
+   "shares": 1.0,
+   "watch": 26.0,
+   "urls": {},
+   "cta_color": "none",
+   "topic": "animation",
+   "format": "animation",
+   "topic_format": "animation|animation",
+   "hook_type": "story",
+   "caption_style": "animation",
+   "caption_text": "your coworkers bet on how late you'll be.",
+   "title_style": "anim_low_poly",
+   "sfx": "none",
+   "music_mood": "none",
+   "track": "none",
+   "length_bucket": "35s+",
+   "time_slot": "11:00",
+   "hashtag_set": "unsnooze-clock",
+   "hashtag_count": "3 tags",
+   "angle": "animation",
+   "title_emoji": "none",
+   "cta_mode": "none",
+   "cta_text": "none",
+   "sound": "anim-voice-elevenlabs",
+   "sound_type": "animation",
+   "speed_level": "base",
+   "speed": "1.0x",
+   "post_caption_style": "question",
+   "post_emoji": "2-3"
+  },
+  {
+   "slot_id": 52,
+   "variant_id": "A20261130-001_v1",
+   "clip_id": "A20261130-001",
+   "scheduled_at": "2026-11-30T08:00:00-05:00",
+   "score": 38.880484693877555,
+   "platform_scores": {
+    "instagram": 50.1,
+    "tiktok": 37.5,
+    "youtube": 29.2,
+    "facebook": 38.8
+   },
+   "views": {
+    "instagram": 686.0,
+    "tiktok": 123.0,
+    "youtube": 502.0,
+    "facebook": 207.0
+   },
+   "total_views": 1518.0,
+   "comments": 0,
+   "likes": 15.0,
+   "shares": 3.0,
+   "watch": 25.0,
+   "urls": {},
+   "cta_color": "none",
+   "topic": "animation",
+   "format": "animation",
+   "topic_format": "animation|animation",
+   "hook_type": "story",
+   "caption_style": "animation",
+   "caption_text": "you studied until four, then slept through the exam.",
+   "title_style": "anim_low_poly",
+   "sfx": "none",
+   "music_mood": "none",
+   "track": "none",
+   "length_bucket": "35s+",
+   "time_slot": "08:00",
+   "hashtag_set": "snooze-relatable",
+   "hashtag_count": "4 tags",
+   "angle": "animation",
+   "title_emoji": "none",
+   "cta_mode": "none",
+   "cta_text": "none",
+   "sound": "anim-voice-elevenlabs",
+   "sound_type": "animation",
+   "speed_level": "base",
+   "speed": "1.0x",
+   "post_caption_style": "question",
+   "post_emoji": "1"
+  }
+ ],
+ "week_posts": [
+  {
+   "platform": "facebook",
+   "status": "deleted",
+   "n": 1
+  },
+  {
+   "platform": "facebook",
+   "status": "sent",
+   "n": 21
+  },
+  {
+   "platform": "instagram",
+   "status": "deleted",
+   "n": 1
+  },
+  {
+   "platform": "instagram",
+   "status": "sent",
+   "n": 21
+  },
+  {
+   "platform": "tiktok",
+   "status": "deleted",
+   "n": 1
+  },
+  {
+   "platform": "tiktok",
+   "status": "sent",
+   "n": 21
+  },
+  {
+   "platform": "youtube",
+   "status": "deleted",
+   "n": 1
+  },
+  {
+   "platform": "youtube",
+   "status": "sent",
+   "n": 21
+  }
+ ],
+ "shot_list": [
+  "photo \u00d7 pov",
+  "shake \u00d7 pov",
+  "animation \u00d7 animation"
+ ],
+ "cta_comments": [
+  {
+   "dim": "cta_color",
+   "value": "#2BFF4F",
+   "posts": 33,
+   "comments": 26,
+   "per_post": 0.79,
+   "per_1k_views": 1.13
+  },
+  {
+   "dim": "cta_color",
+   "value": "none",
+   "posts": 170,
+   "comments": 33,
+   "per_post": 0.19,
+   "per_1k_views": 0.36
+  },
+  {
+   "dim": "cta_mode",
+   "value": "always",
+   "posts": 10,
+   "comments": 8,
+   "per_post": 0.8,
+   "per_1k_views": 2.25
+  },
+  {
+   "dim": "cta_mode",
+   "value": "end",
+   "posts": 23,
+   "comments": 18,
+   "per_post": 0.78,
+   "per_1k_views": 0.92
+  },
+  {
+   "dim": "cta_mode",
+   "value": "none",
+   "posts": 170,
+   "comments": 33,
+   "per_post": 0.19,
+   "per_1k_views": 0.36
+  },
+  {
+   "dim": "cta_text",
+   "value": "comment \"UNSNOOZE\" and I'll send it",
+   "posts": 19,
+   "comments": 22,
+   "per_post": 1.16,
+   "per_1k_views": 1.96
+  },
+  {
+   "dim": "cta_text",
+   "value": "comment UNSNOOZE for the link \ud83d\udd17",
+   "posts": 3,
+   "comments": 4,
+   "per_post": 1.33,
+   "per_1k_views": 1.24
+  },
+  {
+   "dim": "cta_text",
+   "value": "none",
+   "posts": 170,
+   "comments": 33,
+   "per_post": 0.19,
+   "per_1k_views": 0.36
+  },
+  {
+   "dim": "cta_text",
+   "value": "comment UNSNOOZE for the app \ud83d\udc47",
+   "posts": 11,
+   "comments": 0,
+   "per_post": 0.0,
+   "per_1k_views": 0.0
+  }
+ ],
+ "hashtags": {
+  "posts": 163,
+  "tags": [
+   {
+    "value": "#dayinthelife",
+    "n": 32,
+    "median": 66.7,
+    "avg_views": 709,
+    "enough": true
+   },
+   {
+    "value": "#college",
+    "n": 35,
+    "median": 65.8,
+    "avg_views": 736,
+    "enough": true
+   },
+   {
+    "value": "#pov",
+    "n": 40,
+    "median": 65.5,
+    "avg_views": 732,
+    "enough": true
+   },
+   {
+    "value": "#studentlife",
+    "n": 3,
+    "median": 64.8,
+    "avg_views": 1032,
+    "enough": false
+   },
+   {
+    "value": "#shorts",
+    "n": 5,
+    "median": 60.2,
+    "avg_views": 1093,
+    "enough": false
+   },
+   {
+    "value": "#alarmclock",
+    "n": 40,
+    "median": 51.2,
+    "avg_views": 740,
+    "enough": true
+   },
+   {
+    "value": "#wakeupchallenge",
+    "n": 24,
+    "median": 50.3,
+    "avg_views": 743,
+    "enough": true
+   },
+   {
+    "value": "#snooze",
+    "n": 63,
+    "median": 50.0,
+    "avg_views": 719,
+    "enough": true
+   },
+   {
+    "value": "#alarm",
+    "n": 84,
+    "median": 48.6,
+    "avg_views": 717,
+    "enough": true
+   },
+   {
+    "value": "#relatable",
+    "n": 20,
+    "median": 48.3,
+    "avg_views": 653,
+    "enough": true
+   },
+   {
+    "value": "#morningroutine",
+    "n": 80,
+    "median": 46.6,
+    "avg_views": 749,
+    "enough": true
+   },
+   {
+    "value": "#unsnooze",
+    "n": 46,
+    "median": 45.4,
+    "avg_views": 727,
+    "enough": true
+   },
+   {
+    "value": "#alarmapp",
+    "n": 32,
+    "median": 44.1,
+    "avg_views": 799,
+    "enough": true
+   },
+   {
+    "value": "#wakeup",
+    "n": 30,
+    "median": 37.5,
+    "avg_views": 617,
+    "enough": true
+   },
+   {
+    "value": "#heavysleeper",
+    "n": 28,
+    "median": 26.2,
+    "avg_views": 539,
+    "enough": true
+   },
+   {
+    "value": "#cantwakeup",
+    "n": 8,
+    "median": 17.6,
+    "avg_views": 342,
+    "enough": true
+   },
+   {
+    "value": "#snoozebutton",
+    "n": 8,
+    "median": 17.6,
+    "avg_views": 342,
+    "enough": true
+   }
+  ],
+  "sets": [
+   {
+    "value": "#college #dayinthelife #pov",
+    "n": 27,
+    "median": 72.0,
+    "avg_views": 638,
+    "enough": true
+   },
+   {
+    "value": "#alarmclock #snooze #unsnooze",
+    "n": 3,
+    "median": 69.3,
+    "avg_views": 985,
+    "enough": false
+   },
+   {
+    "value": "#alarm #alarmapp #morningroutine #wakeupchallenge",
+    "n": 12,
+    "median": 68.7,
+    "avg_views": 948,
+    "enough": true
+   },
+   {
+    "value": "#alarm #college #morningroutine #studentlife",
+    "n": 3,
+    "median": 64.8,
+    "avg_views": 1032,
+    "enough": false
+   },
+   {
+    "value": "#alarm #alarmclock #morningroutine #snooze",
+    "n": 11,
+    "median": 61.9,
+    "avg_views": 710,
+    "enough": true
+   },
+   {
+    "value": "#college #dayinthelife #pov #shorts",
+    "n": 5,
+    "median": 60.2,
+    "avg_views": 1093,
+    "enough": false
+   },
+   {
+    "value": "#alarm #pov #relatable #snooze",
+    "n": 8,
+    "median": 54.2,
+    "avg_views": 826,
+    "enough": true
+   },
+   {
+    "value": "#alarmclock #morningroutine #unsnooze",
+    "n": 18,
+    "median": 53.8,
+    "avg_views": 895,
+    "enough": true
+   },
+   {
+    "value": "#alarm #snooze #wakeup",
+    "n": 10,
+    "median": 42.9,
+    "avg_views": 615,
+    "enough": true
+   },
+   {
+    "value": "#alarm #alarmapp #morningroutine #snooze",
+    "n": 7,
+    "median": 41.5,
+    "avg_views": 1083,
+    "enough": true
+   },
+   {
+    "value": "#alarm #relatable #snooze #wakeupchallenge",
+    "n": 12,
+    "median": 40.4,
+    "avg_views": 537,
+    "enough": true
+   },
+   {
+    "value": "#alarm #heavysleeper #morningroutine #wakeup",
+    "n": 8,
+    "median": 36.5,
+    "avg_views": 572,
+    "enough": true
+   },
+   {
+    "value": "#alarm #alarmapp #morningroutine #unsnooze",
+    "n": 13,
+    "median": 35.2,
+    "avg_views": 508,
+    "enough": true
+   },
+   {
+    "value": "#heavysleeper #snooze #unsnooze #wakeup",
+    "n": 12,
+    "median": 33.3,
+    "avg_views": 647,
+    "enough": true
+   },
+   {
+    "value": "#alarmclock #cantwakeup #heavysleeper #morningroutine #snoozebutton",
+    "n": 8,
+    "median": 17.6,
+    "avg_views": 342,
+    "enough": true
+   },
+   {
+    "value": "(no hashtags)",
+    "n": 6,
+    "median": 6.3,
+    "avg_views": 24,
+    "enough": true
+   }
+  ]
+ },
+ "score_weights": {
+  "views": 0.4,
+  "watch": 0.3,
+  "shares_saves": 0.15,
+  "comments": 0.15
+ },
+ "week_totals": {
+  "views": 33920.0,
+  "comments": 7.0
+ }
+}

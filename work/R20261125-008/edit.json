@@ -60,6 +60,10 @@
       "style": "crashing_out",
       "text": "crashing out because my alarm sent me to the bathroom 🤡🚽😮‍💨",
       "emoji_test": true
+    },
+    {
+      "style": "gotta",
+      "text": "Gotta walk the whole hallway and snap a toilet pic before my alarm stops"
     }
   ],
   "hooks": [
@@ -71,6 +75,11 @@
       "type": "bold_claim",
       "start": 37.6,
       "text": "my alarm needs a toilet pic"
+    },
+    {
+      "type": "question",
+      "start": 37.6,
+      "text": "Would you get up to photograph a toilet?"
     }
   ],
   "bed": {

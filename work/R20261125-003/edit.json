@@ -52,6 +52,10 @@
       "style": "crashing_out",
       "text": "crashing out because my alarm wants a balloon inflated 😵🎈😩",
       "emoji_test": true
+    },
+    {
+      "style": "gotta",
+      "text": "Gotta pump a balloon with 70 taps before my alarm lets me sleep"
     }
   ],
   "hooks": [
@@ -63,6 +67,11 @@
       "type": "text_overlay",
       "start": 9.8,
       "text": "3:30am balloon pumping"
+    },
+    {
+      "type": "question",
+      "start": 9.8,
+      "text": "Could you tap 70 times at 3am?"
     }
   ],
   "bed": {
