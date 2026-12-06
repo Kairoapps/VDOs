@@ -315,7 +315,7 @@ function setClock(s) { M.clockFace.map = clockFor(PARAM.clock || s); }
 function resetProps() {
   for (const m of [...ringsR, ...ringsO, ...zs, bang, ...drops]) m.visible = false;
   phone.position.set(-2.0, 0.565, -1.22); phone.rotation.set(0, 0.3, 0); phoneScr.material = M.screen; M.screen.color.set(0x333333); phoneGlow.intensity = 0;
-  handPhone.visible = false; pack.visible = false; pal.visible = false; deskLamp.intensity = 0; examPaper.visible = false; papers.forEach((p) => { p.visible = false; }); classmates.forEach((c) => { c.hd.rotation.x = 0; }); [cwA, cwB, cwC].forEach((f) => { f.e.visible = false; }); mate.e.visible = false; mugH.visible = false; boxH.visible = false; buddy.e.visible = false; bZ.forEach((m) => { m.visible = false; }); apron.visible = false; suitcase.visible = false; frA.e.visible = false; frB.e.visible = false; livLamp.intensity = 0; dinLamp.intensity = 0; dog.visible = false; leash.visible = false; car.visible = false; car.position.y = 0; [carA, carB, carC, jogger].forEach((f) => { f.e.visible = false; }); hallLamp.intensity = 0; stars.visible = true; shoeOff(false); toastM.visible = false; mum.e.visible = false; nbr.e.visible = false; mumLamp.intensity = 0; elevLamp.intensity = 0; runShoes.visible = true; train.position.x = 400; setDoors(0); keysH.visible = false; pax.e.visible = false; judge.e.visible = false; tinLamp.intensity = 0; courtLamp.intensity = 0; runShoes.visible = true; meetLamp.intensity = 0; [mtA, mtB, vend, hkA, hkB].forEach((f) => { f.e.visible = false; }); cafeCups.visible = false; breadH.visible = false; mkGoods.visible = true; quilt.position.set(0.33, 0.66, 0); quilt.rotation.set(0, 0, 0); quilt.scale.set(1, 1, 1); quilt.visible = true;
+  handPhone.visible = false; pack.visible = false; pal.visible = false; deskLamp.intensity = 0; examPaper.visible = false; papers.forEach((p) => { p.visible = false; }); classmates.forEach((c) => { c.hd.rotation.x = 0; }); [cwA, cwB, cwC].forEach((f) => { f.e.visible = false; }); mate.e.visible = false; mugH.visible = false; boxH.visible = false; buddy.e.visible = false; bZ.forEach((m) => { m.visible = false; }); apron.visible = false; suitcase.visible = false; frA.e.visible = false; frB.e.visible = false; livLamp.intensity = 0; dinLamp.intensity = 0; dog.visible = false; leash.visible = false; car.visible = false; car.position.y = 0; [carA, carB, carC, jogger].forEach((f) => { f.e.visible = false; }); hallLamp.intensity = 0; stars.visible = true; shoeOff(false); toastM.visible = false; mum.e.visible = false; nbr.e.visible = false; mumLamp.intensity = 0; elevLamp.intensity = 0; runShoes.visible = true; train.position.x = 400; setDoors(0); keysH.visible = false; pax.e.visible = false; judge.e.visible = false; tinLamp.intensity = 0; courtLamp.intensity = 0; runShoes.visible = true; meetLamp.intensity = 0; [mtA, mtB, vend, hkA, hkB].forEach((f) => { f.e.visible = false; }); cafeCups.visible = false; breadH.visible = false; mkGoods.visible = true; [cab, recep, kid, sk1, sk2, secy].forEach((f) => { f.e.visible = false; }); kid.slip.visible = false; billH.visible = false; dentLamp.intensity = 0; soLamp.intensity = 0; quilt.position.set(0.33, 0.66, 0); quilt.rotation.set(0, 0, 0); quilt.scale.set(1, 1, 1); quilt.visible = true;
 }
 const LIE = { x: -1.55, y: 0.66, z: -2.2, yaw: 90, pitch: -90, shadow: false };
 const SIT = { x: -1.75, y: 0.7, z: -2.2, yaw: 90, shadow: false, lL: [-90, 0, 0], lR: [-90, 0, 0] };
@@ -1713,10 +1713,149 @@ S.hilltop = (u, d, k, t) => {        // PLACE: a hilltop in the morning. p.mode 
   if (close) cam([HLX + 0.5, 1.0, HLZ + 2.4], [HLX + 0.05, 1.18 * BS, HLZ - 0.05], [HLX + 0.42, 1.02, HLZ + 2.15], [HLX + 0.05, 1.19 * BS, HLZ - 0.05], k, 42);
   else cam([HLX + 0.6, 1.5, HLZ + 4.7], [HLX, 1.12, HLZ - 0.6], [HLX + 0.45, 1.46, HLZ + 4.3], [HLX, 1.14, HLZ - 0.6], k, 48);
 };
+// ---------------------------------------------------------------- 2026-12-06: a taxi (the ride you pay for because you missed the bus), a dentist's reception (the no-show fee), a school gate and the school office's late desk (your kid gets the late slip), and your kid waiting by your bed
+// --- a taxi, seen through the windscreen: the driver in front, you on the back seat, the fare meter under the roof, the street sliding away behind
+const TKX = 120, TKZ = 0, taxi = grp(scene, TKX, 0, TKZ), taxiScn = grp(taxi, 0, 0, 0);
+const fareTex = ['4.20', '9.80', '15.40', '21.60', '27.80', '34.00'].map((s) => signTex([['FARE', 28, 24, '#f6f2ea'], [s, 64, 80]], '#18181c', '#ff5a3a', 256, 128)), fareMat = basic({ map: fareTex[0] });
+{ const g = taxi, seatM = lam({ color: 0x4a4e5c }), dark = lam({ color: 0x24262c }), body = lam({ color: 0xf2c230 }), trim = lam({ color: 0x2a2a30 });
+  plane(g, 3, 5, dark, 0, 0.2, -0.5, -Math.PI / 2, 0, 1, 1, 2, 2);
+  for (const x of [-0.36, 0.36]) { box(g, 0.5, 0.16, 0.5, seatM, x, SEATF - 0.08, 0); box(g, 0.5, 0.78, 0.14, seatM, x, 0.95, -0.3); box(g, 0.3, 0.2, 0.1, seatM, x, 1.46, -0.3); }
+  box(g, 1.4, 0.5, 0.56, trim, 0, SEATB - 0.25, -1.2); box(g, 1.4, 0.86, 0.14, seatM, 0, 1.3, -1.5);
+  box(g, 1.46, 0.42, 0.4, dark, 0, 0.8, 0.78); const wh = new THREE.Mesh(new THREE.TorusGeometry(0.17, 0.035, 6, 14), trim); wh.position.set(0.36, 1.04, 0.5); wh.rotation.x = -0.45; g.add(wh); box(g, 0.06, 0.06, 0.3, trim, 0.36, 0.98, 0.62);
+  for (const sx of [-1, 1]) { box(g, 0.12, 0.95, 3.1, body, sx * 0.78, 0.62, -0.5); box(g, 0.1, 1.1, 0.1, body, sx * 0.78, 1.62, 0.9); box(g, 0.1, 1.1, 0.12, body, sx * 0.78, 1.62, -0.62); box(g, 0.1, 1.1, 0.14, body, sx * 0.78, 1.62, -1.9); }
+  box(g, 1.68, 0.1, 3.0, body, 0, 2.2, -0.5); box(g, 1.5, 0.7, 0.1, body, 0, 0.75, -1.98); box(g, 1.68, 0.5, 0.5, body, 0, 0.5, 1.2);
+  box(g, 0.74, 0.26, 0.22, lam({ color: 0xf6f2ea }), 0, 2.38, 0.5); plane(g, 0.68, 0.2, basic({ map: signTex([['TAXI', 52, 38]], '#f6f2ea', '#18181c', 256, 72) }), 0, 2.38, 0.615);
+  box(g, 0.5, 0.27, 0.06, dark, 0, 1.99, 0.6); plane(g, 0.46, 0.23, fareMat, 0, 1.99, 0.635);
+  plane(g, 30, 90, lam({ color: 0x3a3c44 }), 0, 0.0, 0, -Math.PI / 2, 0, 1, 1, 4, 4);
+  const bc = [0xd8a888, 0x9ab0c8, 0xe8d8a8, 0xb8c8a0, 0xc89ab0];
+  for (let i = 0; i < 14; i++) for (const sx of [-1, 1]) { const h = 4 + ((i * 7 + (sx > 0 ? 3 : 0)) % 4) * 1.2; box(taxiScn, 2.4, h, 3.6, lam({ color: bc[(i + (sx > 0 ? 2 : 0)) % 5] }), sx * 5, h / 2, 34 - i * 4.5); }
+}
+const cab = mkExtra(taxi, { skin: 0xc68a5e, top: 0x3a5a9a, pants: 0x3a3a44, hair: 0x2a2a2a }); box(cab.hd, 0.46, 0.1, 0.44, lam({ color: 0x24262c }), 0, 0.44, 0.02); box(cab.hd, 0.4, 0.04, 0.16, lam({ color: 0x24262c }), 0, 0.4, 0.26); cab.e.visible = false;
+S.taxi_ride = (u, d, k, t) => {      // PLACE: the back seat of a taxi, seen through the windscreen. p.mode 'meter' (default): you slump on the back seat and keep glancing at the fare meter as it climbs; 'talk' / 'phone': you talk to the camera from the back seat (phone held up). p.view 'close' (on your seat; the meter is out of shot)
+  const m = PARAM.mode || 'meter', close = PARAM.view === 'close', ph = m === 'phone', b = Math.sin(u * 2.2), g = Math.sin(u * 5.2), g2 = Math.sin(u * 3.1 + 1);
+  mood('day', 0); setSky(0xbfd8ee); taxiScn.position.z = -u * 5; fareMat.map = fareTex[Math.min(5, Math.floor(u * 1.7))];
+  cab.e.position.set(0.36, SEATF - 0.71, -0.05); cab.e.rotation.set(0, 0, 0); xPose(cab, { face: 'dead', head: [0, 5 * b, 0], aL: [-64, 10, -40], aR: [-64, -10, -40] });
+  const seat = { x: TKX - 0.36, y: (SEATB + 0.1) / (Math.abs(BS) || 1) + 0.006 * Math.sin(u * 13), z: TKZ - 1.2, lL: [-90, 0, 90], lR: [-90, 0, 90], shadow: false };
+  if (m === 'talk' || ph) { pose({ ...seat, face: blinkAt(u, ph ? (g2 > 0.2 ? 'happy' : 'neutral') : (g2 > 0.2 ? 'neutral' : 'groggy'), [0.7, 2.3, 3.9]), head: [-4 + 3 * g2, 6 * g, 2 * g], torso: [-2, 3 * g, 0], aR: ph ? [-70 + 3 * g, 4, -74] : [-52 - 14 * g, 22, -96 + 16 * g], aL: [-30, -10, -70] }); handPhone.visible = ph; }
+  else { const c = u % 2.4, lk = sm(0.3, 0.6, c) * (1 - sm(1.5, 1.9, c)); pose({ ...seat, face: lk > 0.5 ? 'shock' : 'groggy', torso: [10 - 6 * lk, 0, 0], head: [10 - 20 * lk, 16 * lk, 4 * b * (1 - lk)], aL: [-30, -10, -70], aR: [-30, 10, -70] }); }
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : (close ? -2 : -5);
+  if (close) cam([TKX + 0.1, 2.0, TKZ + 0.42], [TKX - 0.34, 1.74, TKZ - 1.2], [TKX + 0.08, 1.99, TKZ + 0.32], [TKX - 0.34, 1.75, TKZ - 1.2], k, 50);
+  else cam([TKX - 0.12, 1.85, TKZ + 3.9], [TKX, 1.45, TKZ - 0.6], [TKX - 0.08, 1.82, TKZ + 3.6], [TKX, 1.45, TKZ - 0.6], k, 44);
+};
+// --- a dentist's reception: the front desk with the receptionist behind it, the DENTIST sign and a clock on the wall, waiting chairs
+const DNX = 120, DNZ = 40, dental = grp(scene, DNX, 0, DNZ), dentLamp = new THREE.PointLight(0xfff4e0, 0, 0, 2); scene.add(dentLamp); dentLamp.position.set(DNX, 2.6, DNZ + 1.0);
+const dentClk = ['9:40', '8:55'].map((s) => signTex([[s, 70, 68]], '#18181c', '#6af0a0', 256, 128)), dentClkMat = basic({ map: dentClk[0] });
+{ const g = dental, wallM = lam({ map: flatTex(0xd8ece8) }), white = lam({ color: 0xf6f2ea }), dark = lam({ color: 0x2a2a30 }), teal = lam({ color: 0x3aa0a8 }), woodM = lam({ map: T.wood, color: 0xd8b888 });
+  plane(g, 10, 8, lam({ map: flatTex(0xe8e4dc, 0xd0ccc4) }), 0, 0, 0, -Math.PI / 2, 0, 5, 4, 8, 8);
+  plane(g, 10, 3.6, wallM, 0, 1.8, -2.6, 0, 0, 5, 2, 8, 4); plane(g, 8, 3.6, wallM, -4.4, 1.8, 0, 0, Math.PI / 2, 4, 2, 8, 4); plane(g, 8, 3.6, wallM, 4.4, 1.8, 0, 0, -Math.PI / 2, 4, 2, 8, 4);
+  box(g, 10, 0.5, 0.06, teal, 0, 0.25, -2.57);
+  box(g, 2.4, 1.0, 0.6, white, -0.6, 0.5, -1.5); box(g, 2.5, 0.06, 0.7, woodM, -0.6, 1.03, -1.5); box(g, 2.4, 0.16, 0.02, teal, -0.6, 0.78, -1.19);
+  box(g, 0.42, 0.3, 0.04, dark, -1.45, 1.3, -1.55); box(g, 0.06, 0.12, 0.06, dark, -1.45, 1.1, -1.55);
+  plane(g, 1.9, 0.48, basic({ map: signTex([['DENTIST', 84, 68]], '#f6f2ea', '#3aa0a8', 512, 128) }), -0.75, 2.62, -2.57);
+  box(g, 0.56, 0.56, 0.03, teal, 0.7, 2.62, -2.57); box(g, 0.3, 0.22, 0.03, white, 0.7, 2.68, -2.55); box(g, 0.1, 0.18, 0.03, white, 0.6, 2.5, -2.55); box(g, 0.1, 0.18, 0.03, white, 0.8, 2.5, -2.55);
+  box(g, 0.62, 0.34, 0.05, dark, 1.75, 2.6, -2.56); plane(g, 0.56, 0.28, dentClkMat, 1.75, 2.6, -2.53);
+  for (const x of [1.9, 2.5, 3.1]) { box(g, 0.5, 0.06, 0.46, teal, x, 0.46, -2.2); box(g, 0.5, 0.56, 0.06, teal, x, 0.8, -2.42); box(g, 0.44, 0.44, 0.4, dark, x, 0.22, -2.2); }
+  box(g, 0.3, 0.3, 0.3, lam({ color: 0xd8805a }), -2.6, 0.15, -2.1); for (const [dx, dy] of [[0, .5], [-.14, .36], [.14, .4]]) { const c = new THREE.Mesh(new THREE.ConeGeometry(0.14, 0.6, 4), M.leaf); c.position.set(-2.6 + dx, 0.4 + dy, -2.1); g.add(c); }
+}
+const recep = mkExtra(dental, { skin: lightSkin ? 0x7a4a2e : 0xf1c6a6, top: 0x7ac8c0, pants: 0x3a3a44, hair: lightSkin ? 0x15100e : 0x6a3e1e, long: true }); recep.e.visible = false;
+const billH = grp(aR.h, 0, -0.14, 0.06); box(billH, 0.2, 0.28, 0.012, lam({ color: 0xf6f2ea }), 0, 0, 0); box(billH, 0.15, 0.05, 0.014, lam({ color: 0xe8443a }), 0, 0.07, 0.002); for (const y of [-0.01, -0.05, -0.09]) box(billH, 0.14, 0.012, 0.014, lam({ color: 0x8a8a90 }), 0, y, 0.002); billH.visible = false;
+S.reception = (u, d, k, t) => {      // PLACE: a dentist's reception. p.mode 'fee' (default): you stand at the front desk reading the bill in your hand, then sag, the receptionist watching; 'talk' / 'phone': the same spot, talking to the camera (phone held up); 'ontime': the clock says 8:55, you are there, smiling, and the receptionist waves you in. p.view 'close'
+  const m = PARAM.mode || 'fee', close = PARAM.view === 'close', ok = m === 'ontime', g = Math.sin(u * 5.2), g2 = Math.sin(u * 3.1 + 1), b = Math.sin(u * 2.2), X = DNX + 0.6, Z = DNZ - 0.5;
+  mood('day', 0); setSky(0xdfe6ee); dentLamp.intensity = 1.0; dentClkMat.map = dentClk[ok ? 1 : 0];
+  recep.e.position.set(-0.7, 0, -2.1); recep.e.rotation.set(0, 0.2, 0);
+  if (ok) { const w = Math.sin(u * 8) * sm(0.3, 0.6, u) * (1 - sm(1.7, 2.0, u)), up = sm(0.2, 0.5, u) * (1 - sm(1.8, 2.1, u));
+    xPose(recep, { face: 'happy', head: [0, 14, 3 * b], aL: [0, -6, 0], aR: [-150 * up, 14 + 14 * w, -30 * up] });
+    pose({ x: X, z: Z, yaw: -8, face: blinkAt(u, 'happy', [0.9, 2.6]), head: [-4, 5 * g2, 3 * b], torso: [-2, 0, 0], aL: [0, -10, -6], aR: [0, 10, -6], lL: [0, -4, 0], lR: [0, 4, 0] }); }
+  else if (m === 'fee') { const sag = sm(d * 0.5, d * 0.75, u), sh = Math.sin(u * 6) * sag; billH.visible = true;
+    xPose(recep, { face: 'dead', head: [2, 20, 0], aL: [-30, 10, -70], aR: [-30, -10, -70] });
+    pose({ x: X, z: Z, yaw: -8, face: sag > 0.5 ? 'groggy' : 'shock', torso: [4 + 8 * sag, 0, 0], head: [10 + 8 * sag, 8 + 6 * sh, 0], aR: [-62 + 22 * sag, 2, -92 + 30 * sag], aL: [0, -10, -6], lL: [0, -4, 0], lR: [0, 4, 0], sq: 0.04 * sag }); }
+  else { const ph = m === 'phone'; xPose(recep, { face: 'dead', head: [2, 20, 0], aL: [-30, 10, -70], aR: [-30, -10, -70] });
+    pose({ x: X, z: Z, yaw: -6, face: blinkAt(u, ph ? (g2 > 0.2 ? 'happy' : 'neutral') : (g2 > 0.2 ? 'neutral' : 'groggy'), [0.7, 2.3, 3.9]), head: [-4 + 3 * g2, 6 * g, 2 * g], torso: [-2, 3 * g, 0], aR: ph ? [-70 + 3 * g, 4, -74] : [-52 - 14 * g, 22, -96 + 16 * g], aL: [-46 + 12 * g2, -24, -92 - 14 * g2], lL: [0, -4, 0], lR: [0, 4, 0] }); handPhone.visible = ph; }
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : (close ? 8 : 11);
+  if (close) cam([X + 0.35, 1.42 * BS, Z + 2.5], [X, 1.24 * BS, Z], [X + 0.3, 1.42 * BS, Z + 2.2], [X, 1.25 * BS, Z], k, 42);
+  else cam([DNX + 0.75, 1.5, DNZ + 4.4], [DNX - 0.05, 1.15, DNZ - 1.2], [DNX + 0.6, 1.46, DNZ + 4.0], [DNX - 0.05, 1.17, DNZ - 1.2], k, 48);
+};
+// --- your kid: a small second character with a school backpack (and a pink late slip for the right hand)
+const kid = mkExtra(scene, { skin: new THREE.Color(LOOK.skin).getHex(), top: 0xe8443a, pants: 0x2e3a5a, hair: new THREE.Color(LOOK.hair).getHex(), long: LOOK.hairStyle !== 'long' });
+box(kid.e, 0.4, 0.48, 0.2, lam({ color: 0x5a8af0 }), 0, 1.0, -0.26); box(kid.e, 0.26, 0.16, 0.05, lam({ color: 0xf2c230 }), 0, 0.92, -0.37);
+kid.slip = box(kid.aR.b, 0.2, 0.26, 0.012, lam({ color: 0xffa0c0 }), 0, -0.42, 0.07); kid.slip.visible = false; kid.e.scale.setScalar(0.62); kid.e.visible = false;
+S.kid_wake = (u, d, k, t) => {       // your bedroom in the morning: the phone rings on the nightstand, you sleep on, and your kid stands by the bed, dressed, backpack on, arms crossed, then turns and stares at the camera (at 55% of the shot)
+  mood('dawn', 0); setClock(PARAM.clock || '7:00');
+  const bz = Math.sin(u * 44), tn = sm(d * 0.5, d * 0.62, u), tap = Math.abs(Math.sin(u * 7)) * 0.012;
+  phone.rotation.y = 0.3 + 0.12 * bz; M.screen.color.set(0xffffff); phoneGlow.position.set(-2.0, 0.8, -1.2); phoneGlow.intensity = 2; rings(ringsO, new THREE.Vector3(-2.0, 0.6, -1.22), t, 2.2, 0.1, 0.42);
+  pose({ ...LIE, face: 'sleep', head: [0, 0, 10], aL: [0, -128, 0], aR: [0, 62, 0], lL: [0, -16, 0], lR: [0, 22, 0] }); zzz(new THREE.Vector3(-2.2, 1.1, -2.3), t);
+  quilt.position.set(0.6, 0.62, 0.15); quilt.rotation.set(0, 0.25, 0.08);
+  kid.e.position.set(-0.55, tap, -0.9); kid.e.rotation.set(0, -30 * D, 0);
+  xPose(kid, { face: 'dead', head: [4 - 4 * tn, -34 + 62 * tn, 0], aL: [-34, 26, -96], aR: [-34, -26, -96] });
+  cam([-0.35, 1.6, 2.5], [-1.0, 0.9, -1.8], [-0.42, 1.55, 2.2], [-1.0, 0.9, -1.8], k, 56, 0.006, t);
+};
+// --- the school gate: a brick school with a bell tower behind a railing fence, the gate in the middle (shut after the bell, open before it)
+const SGX = -120, SGZ = 0, school = grp(scene, SGX, 0, SGZ), gateL = grp(school, -1.0, 0, -1.6), gateR = grp(school, 1.0, 0, -1.6);
+{ const g = school, brick = lam({ map: tex(16, 16, (c) => { noise(c, 0, 0, 16, 16, 0xc8785a, .05); for (let y = 0; y < 16; y += 4) px(c, 0, y, col(0xa85e44), 16, 1); }) }), white = lam({ color: 0xf6f2ea }), rail = lam({ color: 0x2e5a48 }), glass = lam({ color: 0xbfe2fa });
+  plane(g, 34, 20, lam({ map: flatTex(0xcfc8b8, 0xb8b0a0) }), 0, 0, -2, -Math.PI / 2, 0, 17, 10, 17, 10); box(g, 2.0, 0.02, 5.2, lam({ color: 0xe8e0d0 }), 0, 0.01, -4.1);
+  for (const sx of [-1, 1]) box(g, 6.6, 0.02, 4.8, lam({ color: 0x86bc6c }), sx * 4.4, 0.012, -4.1);
+  box(g, 9.5, 4.2, 1, brick, 0, 2.1, -7); box(g, 1.2, 2.0, 0.08, rail, 0, 1.0, -6.47); box(g, 1.5, 0.14, 0.14, white, 0, 2.08, -6.45);
+  for (const x of [-3.6, -2.2, 2.2, 3.6]) for (const y of [1.25, 3.05]) { box(g, 0.95, 0.95, 0.06, white, x, y, -6.48); box(g, 0.8, 0.8, 0.06, glass, x, y, -6.46); }
+  plane(g, 2.5, 0.5, basic({ map: signTex([['SCHOOL', 84, 68]], '#f6f2ea', '#2a2a30', 512, 128) }), 0, 3.3, -6.48);
+  box(g, 1.3, 1.3, 1.0, brick, 0, 4.85, -7); { const c = new THREE.Mesh(new THREE.ConeGeometry(1.05, 1.0, 4), lam({ color: 0x4a5a7a })); c.position.set(0, 6.0, -7); c.rotation.y = Math.PI / 4; g.add(c); } box(g, 0.34, 0.4, 0.3, lam({ color: 0xe8b23a }), 0, 4.8, -6.4);
+  for (const sx of [-1, 1]) { box(g, 6.6, 0.4, 0.2, brick, sx * 4.5, 0.2, -1.6); box(g, 6.6, 0.05, 0.05, rail, sx * 4.5, 1.25, -1.6); for (let i = 0; i < 17; i++) box(g, 0.05, 0.9, 0.05, rail, sx * (1.4 + i * 0.4), 0.82, -1.6);
+    box(g, 0.26, 1.7, 0.26, brick, sx * 1.14, 0.85, -1.6); box(g, 0.34, 0.1, 0.34, white, sx * 1.14, 1.75, -1.6); }
+  for (const [gt, s] of [[gateL, 1], [gateR, -1]]) { box(gt, 0.98, 0.06, 0.05, rail, s * 0.5, 1.3, 0); box(gt, 0.98, 0.06, 0.05, rail, s * 0.5, 0.25, 0); for (let i = 0; i < 6; i++) box(gt, 0.05, 1.1, 0.05, rail, s * (0.06 + i * 0.18), 0.78, 0); }
+  box(g, 0.3, 1.5, 0.3, lam({ map: T.wood, color: 0x9a7a5a }), -3.9, 0.75, -3.4); for (const [y, r] of [[2.0, 1.1], [2.8, 0.82], [3.5, 0.52]]) { const c = new THREE.Mesh(new THREE.ConeGeometry(r, 1.3, 6), lam({ color: 0x3f9a5a })); c.position.set(-3.9, y, -3.4); g.add(c); }
+  box(g, 0.07, 3.6, 0.07, white, 3.6, 1.8, -3.6); box(g, 0.7, 0.44, 0.03, lam({ color: 0xe8443a }), 3.98, 3.3, -3.6);
+}
+const sk1 = mkExtra(school, { skin: 0xc68a5e, top: 0x5a8af0, pants: 0x3a3a44, hair: 0x2a2a2a }), sk2 = mkExtra(school, { skin: lightSkin ? 0x7a4a2e : 0xf1c6a6, top: 0xf2a03a, pants: 0x4a4a52, hair: lightSkin ? 0x15100e : 0xa8442a, long: true });
+for (const [f, c] of [[sk1, 0x3f8f6a], [sk2, 0xe8556a]]) { box(f.e, 0.4, 0.48, 0.2, lam({ color: c }), 0, 1.0, -0.26); f.e.scale.setScalar(0.62); f.e.visible = false; }
+S.school_gate = (u, d, k, t) => {    // PLACE: the school gate. p.mode 'late' (default): the gate is shut, the yard empty; you and your kid run up, stop, and your kid looks up at you; 'talk' / 'phone': you at the shut gate talking to the camera (phone held up), your kid beside you staring up at you; 'early': the gate is open, other kids walk in, you two stroll up and your kid waves; 'end': your kid, inside the yard, turns and waves, you stand in front, calm (use p.view 'close': low and close on you)
+  const m = PARAM.mode || 'late', close = PARAM.view === 'close', early = m === 'early' || m === 'end', g = Math.sin(u * 5.2), g2 = Math.sin(u * 3.1 + 1), b = Math.sin(u * 2.2), w = Math.sin(u * 9), X = SGX + 0.55, Z = SGZ - 0.3;
+  mood('day', 0); setSky(early ? 0xf7dcb8 : 0x8ec8f0); gateL.rotation.y = early ? 1.35 : 0; gateR.rotation.y = early ? -1.35 : 0;
+  kid.e.rotation.set(0, 0, 0); kid.e.position.set(SGX - 0.35, 0, Z + 0.15);
+  if (early) [[sk1, -2.6, 0], [sk2, 2.3, 1.3]].forEach(([f, x, ph]) => { const st = Math.sin(u * 8 + ph); f.e.position.set(x * (1 - 0.12 * u) , 0.02 * Math.abs(st), -2.6 - 0.45 * u - ph * 0.6); f.e.rotation.set(0, Math.PI - x * 0.16, 0); xPose(f, { face: 'happy', aL: [30 * st, -6, 0], aR: [-30 * st, 6, 0] }); });
+  if (m === 'late' || m === 'early') { const run = m === 'late', v = clamp(u / (run ? 1.2 : 1.7), 0, 1), stop = sm(0.8, 1, v), st = Math.sin(u * (run ? 20 : 9)) * (1 - stop), sag = run ? sm(1.7, 2.3, u) : 0, x = lerp(2.9, 0.55, sm(0, 1, v)), A = run ? 50 : 34, hi = run ? 0 : sm(1.9, 2.2, u);
+    pose({ x: SGX + x, y: STAND_Y + (run ? 0.06 : 0.04) * Math.abs(st), z: Z, yaw: -80 + 72 * stop, face: run ? (sag > 0.5 ? 'groggy' : stop > 0.5 ? 'shock' : 'pant') : blinkAt(u, 'happy', [2.5]), torso: [(run ? 14 : 6) * (1 - stop) + 10 * sag, 0, 0], head: [-6 + 16 * sag, (run ? -30 : -14) * stop * (1 - sag), 0],
+      aL: [(-A * st - (run ? 20 : 0)) * (1 - stop), -14 * (1 - stop) - 8, (run ? -70 : -20) * (1 - stop)], aR: [(A * st - (run ? 20 : 0)) * (1 - stop), 14 * (1 - stop) + 8, (run ? -70 : -20) * (1 - stop)], lL: [-A * st, 0, 55 * Math.max(0, st)], lR: [A * st, 0, 55 * Math.max(0, -st)], sq: 0.04 * sag });
+    kid.e.position.set(SGX + x - 0.9, 0.05 * Math.abs(st), Z + 0.15); kid.e.rotation.set(0, (-80 + 80 * stop) * D, 0);
+    xPose(kid, { face: run ? 'dead' : 'happy', head: [run ? -16 * stop : -6, run ? 40 * sm(1.3, 1.7, u) : 0, 0], aL: [40 * st, -6, 0], aR: run ? [-40 * st, 6, 0] : [lerp(-40 * st, -150, hi), 6 + (14 + 12 * w) * hi, -30 * hi] }); }
+  else if (m === 'end') { const hi = sm(0.3, 0.6, u);
+    pose({ x: X, y: STAND_Y + 0.012 * b, z: Z, yaw: -6, face: blinkAt(u, 'happy', [1.0, 2.8]), torso: [-3 + 2 * b, 0, 0], head: [-5, 5 * g2, 2 * b], aL: [0, -10, -6], aR: [0, 10, -6], lL: [0, -5, 0], lR: [0, 5, 0] });
+    kid.e.position.set(SGX - 0.75, 0, SGZ - 2.3); xPose(kid, { face: 'happy', head: [-6, 8, 3 * b], aL: [0, -6, 0], aR: [-150 * hi, 14 + 14 * w, -30 * hi] }); }
+  else { const ph = m === 'phone';
+    pose({ x: X, z: Z, yaw: -6, face: blinkAt(u, ph ? (g2 > 0.2 ? 'happy' : 'neutral') : (g2 > 0.2 ? 'neutral' : 'groggy'), [0.7, 2.3, 3.9]), head: [-4 + 3 * g2, 6 * g, 2 * g], torso: [-2, 3 * g, 0], aR: ph ? [-70 + 3 * g, 4, -74] : [-52 - 14 * g, 22, -96 + 16 * g], aL: [-46 + 12 * g2, -24, -92 - 14 * g2], lL: [0, -4, 0], lR: [0, 4, 0] }); handPhone.visible = ph;
+    xPose(kid, { face: ph ? 'happy' : 'dead', head: [-16, 38, 0], aL: [-34, 26, -96], aR: [-34, -26, -96] }); }
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : (close ? 5 : 11);
+  if (close) cam([X + 0.5, 1.0, Z + 2.4], [X - 0.1, 1.16 * BS, Z], [X + 0.42, 1.02, Z + 2.15], [X - 0.1, 1.17 * BS, Z], k, 44);
+  else cam([SGX + 0.7, 1.5, SGZ + 4.6], [SGX, 1.1, SGZ - 1.4], [SGX + 0.55, 1.46, SGZ + 4.2], [SGX, 1.12, SGZ - 1.4], k, 48);
+};
+// --- the school office: the late desk (LATE SIGN-IN on the front), the secretary behind it, a digital clock and a noticeboard on the wall
+const SOX = 120, SOZ = -40, schoolOff = grp(scene, SOX, 0, SOZ), soLamp = new THREE.PointLight(0xfff0d8, 0, 0, 2); scene.add(soLamp); soLamp.position.set(SOX, 2.6, SOZ + 1.0);
+const soClk = ['8:25', '7:55'].map((s) => signTex([[s, 70, 68]], '#18181c', '#ff5a3a', 256, 128)), soClkMat = basic({ map: soClk[0] });
+{ const g = schoolOff, wallM = lam({ map: flatTex(0xf0e2c0) }), white = lam({ color: 0xf6f2ea }), dark = lam({ color: 0x2a2a30 }), woodM = lam({ map: T.wood, color: 0xb98a60 }), blue = lam({ color: 0x4a6aa8 });
+  plane(g, 10, 8, lam({ map: flatTex(0x8a9ab0, 0x7a8aa0) }), 0, 0, 0, -Math.PI / 2, 0, 5, 4, 8, 8);
+  plane(g, 10, 3.6, wallM, 0, 1.8, -2.6, 0, 0, 5, 2, 8, 4); plane(g, 8, 3.6, wallM, -4.4, 1.8, 0, 0, Math.PI / 2, 4, 2, 8, 4); plane(g, 8, 3.6, wallM, 4.4, 1.8, 0, 0, -Math.PI / 2, 4, 2, 8, 4);
+  box(g, 10, 0.9, 0.06, blue, 0, 0.45, -2.57);
+  box(g, 2.8, 1.0, 0.6, woodM, -0.4, 0.5, -1.5); box(g, 2.9, 0.06, 0.7, white, -0.4, 1.03, -1.5); plane(g, 2.0, 0.5, basic({ map: signTex([['LATE SIGN-IN', 60, 68]], '#f6f2ea', '#e8443a', 512, 128) }), -0.4, 0.58, -1.19);
+  box(g, 0.34, 0.03, 0.26, white, 0.5, 1.075, -1.42, 0, 0.2, 0); box(g, 0.03, 0.03, 0.2, blue, 0.72, 1.08, -1.4, 0, 0.5, 0); box(g, 0.14, 0.1, 0.14, lam({ color: 0xe8b23a }), -1.5, 1.11, -1.4);
+  box(g, 0.62, 0.34, 0.05, dark, 1.6, 2.6, -2.56); plane(g, 0.56, 0.28, soClkMat, 1.6, 2.6, -2.53);
+  box(g, 1.8, 1.1, 0.05, lam({ color: 0xc8a070 }), -1.0, 2.35, -2.56); [[-1.6, 2.6, 0xf6f2ea], [-1.15, 2.55, 0xf2d24a], [-0.6, 2.62, 0x9ad0f4], [-1.5, 2.1, 0xffa0c0], [-0.95, 2.08, 0xf6f2ea], [-0.45, 2.12, 0xb8e0a0]].forEach(([x, y, c]) => box(g, 0.34, 0.4, 0.02, lam({ color: c }), x, y, -2.52));
+  for (const x of [2.6, 3.2]) { box(g, 0.5, 0.06, 0.46, blue, x, 0.46, -2.2); box(g, 0.5, 0.56, 0.06, blue, x, 0.8, -2.42); box(g, 0.44, 0.44, 0.4, dark, x, 0.22, -2.2); }
+}
+const secy = mkExtra(schoolOff, { skin: lightSkin ? 0x7a4a2e : 0xf1c6a6, top: 0x8a5a9a, pants: 0x3a3a44, hair: 0xb8b8c0, long: true }); secy.e.visible = false;
+S.school_office = (u, d, k, t) => {  // PLACE: the school office's late desk. p.mode 'slip' (default): 8:25, your kid stands at the desk holding up a pink late slip and stares at the camera, you stand beside them rubbing your neck, the secretary glares at you; 'empty': 7:55, nobody at the desk, the secretary smiles
+  const m = PARAM.mode || 'slip', b = Math.sin(u * 2.2), g2 = Math.sin(u * 3.1 + 1), X = SOX + 0.75, Z = SOZ - 0.5;
+  mood('day', 0); setSky(0xdfe6ee); soLamp.intensity = 1.0; soClkMat.map = soClk[m === 'empty' ? 1 : 0];
+  secy.e.position.set(-0.6, 0, -2.1); secy.e.rotation.set(0, 0.15, 0);
+  if (m === 'empty') { pose({ x: 0, y: -5, z: 0, shadow: false }); xPose(secy, { face: 'happy', head: [-2, 10 * g2, 3 * b], aL: [-30, 10, -70], aR: [-30, -10, -70] }); }
+  else { const c = u % 2.6, lk = sm(0.4, 0.8, c) * (1 - sm(1.5, 1.9, c)), up = sm(0.15, 0.5, u);
+    xPose(secy, { face: 'angry', head: [4, 26, 0], aL: [-30, 10, -70], aR: [-30, -10, -70] });
+    kid.e.position.set(SOX - 0.3, 0, Z + 0.2); kid.e.rotation.set(0, 0, 0); kid.slip.visible = true; xPose(kid, { face: 'dead', head: [0, 0, 2 * b], aL: [0, -6, 0], aR: [-78 * up, 6, -70 * up] });
+    pose({ x: X, z: Z, yaw: -10, face: lk > 0.5 ? 'groggy' : 'blink', torso: [6, 0, 0], head: [8 + 6 * lk, -24 * lk + 14 * (1 - lk), 0], aR: [-150, 34, -128 + 6 * Math.sin(u * 7)], aL: [0, -10, -6], lL: [0, -4, 0], lR: [0, 4, 0], sq: 0.03 }); }
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : 11;
+  cam([SOX + 0.7, 1.45, SOZ + 4.2], [SOX - 0.05, 1.05, SOZ - 1.2], [SOX + 0.55, 1.42, SOZ + 3.8], [SOX - 0.05, 1.07, SOZ - 1.2], k, 46);
+};
 // story-friendly names for the shots (specs use these)
 const ALIAS = { asleep_smoke_alarm: 's01', bolt_upright: 's02', smoke_alarm_swat: 's03', phone_buzz_asleep: 's04', snooze_slaps: 's05', late_sprint: 's06', set_alarm_in_bed: 's07',
   pushups: 's08', walk_steps: 's09', stretch_win: 's10', floor_ping: 's11', thinking: 's12a', shake_phone: 's12b', out_the_door: 's14', store_art: 'ways' };
-const TILTS = { s05: 5, s06: 11, s07: 12, s08: 10, s09: 13, s10: 14, s11: 12, s12a: 15, s12b: 13, s14: 14, squats: 12, talk: 15, facepalm: 15, alarm_slapped: 8, alarm_talk: -2, alarm_thrown: 8, alarm_held: 6, bus_stop: 12, class_late: 10, class_desk: 4, across_room_go: 10, back_to_bed: 8, cafe_late: 10, cafe_work: -1, cafe_talk: 15, dog_wake: 10, dog_up: 10, dog_door: 10, dog_walk: 12, dog_end: 2, roommate_wake: 9, kitchen_mate: 9, kitchen_you: 15, kitchen_walk: 13, neighbor: 6, building: 0, gym_wait: 10, gym_alone: 8, gym_both: 8, gym_talk: 15, nightstand_ring: 10, phone_tap: 15, kitchen_scan: 15, hands_67: 13, stair_climb: 12, library_study: 9, exam_seat: 7, office_board: 0, office_in: 9, airport_gate: 15, airport_walk: 12, first_ring: 9, sofa_nap: 8, dinner: 9, mom_call: 9, phone_ear: 9, elevator: 9, door_dash: 9, train_platform: 12, train_inside: 9, keys_hunt: 11, court_dock: 6, court_judge: 0, meeting_nod: 9, cafe_order: 13, market: 11, hilltop: 10 };
+const TILTS = { s05: 5, s06: 11, s07: 12, s08: 10, s09: 13, s10: 14, s11: 12, s12a: 15, s12b: 13, s14: 14, squats: 12, talk: 15, facepalm: 15, alarm_slapped: 8, alarm_talk: -2, alarm_thrown: 8, alarm_held: 6, bus_stop: 12, class_late: 10, class_desk: 4, across_room_go: 10, back_to_bed: 8, cafe_late: 10, cafe_work: -1, cafe_talk: 15, dog_wake: 10, dog_up: 10, dog_door: 10, dog_walk: 12, dog_end: 2, roommate_wake: 9, kitchen_mate: 9, kitchen_you: 15, kitchen_walk: 13, neighbor: 6, building: 0, gym_wait: 10, gym_alone: 8, gym_both: 8, gym_talk: 15, nightstand_ring: 10, phone_tap: 15, kitchen_scan: 15, hands_67: 13, stair_climb: 12, library_study: 9, exam_seat: 7, office_board: 0, office_in: 9, airport_gate: 15, airport_walk: 12, first_ring: 9, sofa_nap: 8, dinner: 9, mom_call: 9, phone_ear: 9, elevator: 9, door_dash: 9, train_platform: 12, train_inside: 9, keys_hunt: 11, court_dock: 6, court_judge: 0, meeting_nod: 9, cafe_order: 13, market: 11, hilltop: 10, taxi_ride: -5, reception: 11, kid_wake: 0, school_gate: 11, school_office: 11 };
 window.renderAt = (t) => {
   const sh = SPEC.shots.find((s) => t >= s.t0 && t < s.t1) || SPEC.shots[SPEC.shots.length - 1];
   resetProps();

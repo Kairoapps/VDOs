@@ -1,0 +1,350 @@
+{
+ "id": "A20261206-002",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "your-kid-gets-the-late-slip",
+ "title": "your kid gets the late slip. you earned it.",
+ "summary": "Your kid gets the late slip, and you earned it: your kid was dressed and ready at seven while your alarm rang itself out right next to you, so you reach the school gate after the bell, and because your kid can't drive, your late is their late. Unsnooze fixes that: it rings until you say your affirmation out loud, find something in your house and shake it until it's done, so you're up before your kid is, you reach the gate before the bell does, the late desk forgets your name, and your kid gets there on time because you earned it.",
+ "beats": [
+  {
+   "shot": "school_office",
+   "min": 3.4,
+   "cap_pos": "top",
+   "line": "Your kid gets the late slip, and you earned it.",
+   "caption": "your kid gets\nthe late slip.\n*you earned it.*",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "LATE AGAIN",
+     "color": "red",
+     "at": 0.3,
+     "x": 540,
+     "y": 900
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 1.8,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "kid_wake",
+   "ring": true,
+   "min": 3.0,
+   "line": "Your kid was dressed and ready at seven,",
+   "caption": "your kid was dressed\nand ready *at seven,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "YOUR KID",
+     "big": "READY 7:00",
+     "accent": "green",
+     "at": 0.1,
+     "x": 300,
+     "y": 200
+    }
+   ]
+  },
+  {
+   "shot": "nightstand_ring",
+   "ring": true,
+   "p": {
+    "clock": "7:40"
+   },
+   "min": 2.6,
+   "line": "while your alarm rang itself out, right next to you,",
+   "caption": "while your alarm rang itself out,\n*right next to you,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM",
+     "big": "STILL RINGING",
+     "accent": "red",
+     "at": 0.1,
+     "x": 300,
+     "y": 190
+    }
+   ]
+  },
+  {
+   "shot": "school_gate",
+   "min": 3.2,
+   "line": "so you reach the school gate after the bell,",
+   "caption": "so you reach the school gate\n*after the bell,*",
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.0,
+     "vol": 0.5
+    },
+    {
+     "name": "steps",
+     "at": 0.0,
+     "dur": 1.2,
+     "vol": 0.8
+    },
+    {
+     "name": "scratch",
+     "at": 1.4,
+     "vol": 0.5
+    }
+   ],
+   "p": {
+    "tilt": 6
+   }
+  },
+  {
+   "shot": "school_gate",
+   "p": {
+    "mode": "talk",
+    "tilt": 6
+   },
+   "min": 2.8,
+   "line": "and since your kid can't drive, your late is their late.",
+   "caption": "your kid can't drive, so\n*your late is their late.*"
+  },
+  {
+   "shot": "school_gate",
+   "p": {
+    "mode": "phone",
+    "tilt": 6
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62,
+     "screen": "grid"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "say": true
+   },
+   "ring": true,
+   "min": 2.2,
+   "line": "It rings until you say your affirmation out loud,",
+   "caption": "it rings until you say your\naffirmation *out loud,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "affirmation",
+     "from": 2,
+     "to": 10,
+     "total": 10
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_scan",
+   "ring": true,
+   "min": 2.2,
+   "line": "then it sends you to find something in your house,",
+   "caption": "then it sends you to *find*\nsomething in your house,",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "house_hunt",
+     "from": 0,
+     "to": 10,
+     "total": 10
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.5,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "shake_phone",
+   "min": 2.0,
+   "line": "and then you shake it, until it's done.",
+   "caption": "and then you *shake it,*\nuntil it's done.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "shake",
+     "from": 31,
+     "to": 50,
+     "total": 50
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_you",
+   "p": {
+    "mug": true,
+    "tilt": 9
+   },
+   "min": 2.4,
+   "line": "So you're up before your kid is,",
+   "caption": "so you're up\n*before* your kid is,",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "RIGHT NOW",
+     "big": "6:30 AM",
+     "accent": "green",
+     "at": 0.1,
+     "x": 290,
+     "y": 200
+    }
+   ]
+  },
+  {
+   "shot": "school_gate",
+   "p": {
+    "mode": "early",
+    "tilt": 6
+   },
+   "min": 3.2,
+   "line": "you reach the gate before the bell does,",
+   "caption": "you reach the gate\n*before the bell* does,",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "dur": 1.6,
+     "vol": 0.6
+    },
+    {
+     "name": "bell",
+     "at": 2.2,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "school_office",
+   "p": {
+    "mode": "empty",
+    "tilt": 5
+   },
+   "min": 2.6,
+   "line": "the late desk forgets your name,",
+   "caption": "the late desk\n*forgets your name,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "LATE SLIPS",
+     "big": "ZERO",
+     "accent": "green",
+     "at": 0.2,
+     "x": 290,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.3,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "school_gate",
+   "p": {
+    "mode": "end",
+    "view": "close"
+   },
+   "min": 3.0,
+   "line": "and your kid gets there on time, because you earned it.",
+   "caption": "and your kid gets there on time,\nbecause *you earned it.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "cozy bedroom / bun hair",
+  "room": "cozy bedroom",
+  "skin": "#e0ac84",
+  "skinD": "#b88260",
+  "cheek": "#d8826a",
+  "hair": "#e8e0d0",
+  "hairStyle": "bun",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#5a8af0",
+  "top2": "#3e6ad0",
+  "pants": "#d8c8a8",
+  "shoe": "#2a2a30",
+  "sole": "#f06a39",
+  "beardColor": "#2a1a12",
+  "pack": "#2a2a30",
+  "capColor": "#3a9a6a",
+  "wall": "#b9c8f0",
+  "wallTex": "plain",
+  "floorKind": "wood",
+  "floor": [
+   "#9a6a42",
+   "#8a5c38",
+   "#a37046",
+   "#91633c"
+  ],
+  "floorLine": "#5a3a22",
+  "quilt": [
+   "#d9534a",
+   "#3f6fb5",
+   "#e8b23a",
+   "#4fa07a",
+   "#9a5fb0",
+   "#f0e6d0"
+  ],
+  "rug": "#d9603a",
+  "rugTrim": "#f2dcae",
+  "curtain": "#5568c0",
+  "poster": "#f06a39",
+  "wood": "#7a4a28",
+  "frame": "#e8e2d4",
+  "sheet": "#eeeae0",
+  "plant": true,
+  "lights": false,
+  "tall": 1.0,
+  "wide": 0.86,
+  "headS": 0.9,
+  "sleeves": "long",
+  "shorts": true,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

@@ -1,0 +1,365 @@
+{
+ "id": "A20261206-001",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "how-much-does-your-snooze-button-cost-you",
+ "title": "how much does your snooze button cost you?",
+ "summary": "How much does your snooze button cost you? You pay for a taxi because you missed the bus, you pay the dentist for a visit you slept through, and you pay for a gym you never see before work, and it all starts with one free tap. Unsnooze fixes that: it rings until you repeat the pattern from memory, bounce your hands up and down and climb the stairs, so you're at the stop before your bus, you get the gym in before work, you walk into the dentist five minutes early, and your mornings cost you one flight of stairs.",
+ "beats": [
+  {
+   "shot": "taxi_ride",
+   "min": 3.2,
+   "cap_pos": "top",
+   "line": "How much does your snooze button cost you?",
+   "caption": "how much does your\n*snooze button* cost you?",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "SNOOZE TAX",
+     "color": "red",
+     "at": 0.3,
+     "x": 540,
+     "y": 1300
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.6,
+     "dur": 2.2,
+     "vol": 0.6
+    }
+   ],
+   "p": {
+    "tilt": 2
+   }
+  },
+  {
+   "shot": "taxi_ride",
+   "p": {
+    "view": "close"
+   },
+   "min": 2.6,
+   "line": "You pay for a taxi, because you missed the bus,",
+   "caption": "you pay for a *taxi,*\nbecause you missed the bus,",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "TAXI FARE",
+     "big": "$34.00",
+     "accent": "red",
+     "at": 0.2,
+     "x": 290,
+     "y": 200
+    }
+   ]
+  },
+  {
+   "shot": "reception",
+   "min": 3.0,
+   "line": "you pay the dentist, for a visit you slept through,",
+   "caption": "you pay the dentist, for a visit\nyou *slept through,*",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "NO-SHOW FEE",
+     "color": "red",
+     "at": 0.6,
+     "x": 300,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 1.5,
+     "vol": 0.6
+    }
+   ],
+   "p": {
+    "tilt": 5
+   }
+  },
+  {
+   "shot": "gym_alone",
+   "min": 2.6,
+   "line": "and you pay for a gym you never see before work.",
+   "caption": "and you pay for a gym\nyou *never see* before work.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "MORNING VISITS",
+     "big": "ZERO",
+     "accent": "red",
+     "at": 0.2,
+     "x": 290,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "dur": 1.6,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true,
+    "once": true
+   },
+   "min": 2.6,
+   "line": "And it all starts with your one free tap.",
+   "caption": "and it all starts with\nyour one *free* tap.",
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.6,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "taxi_ride",
+   "p": {
+    "mode": "talk",
+    "view": "close"
+   },
+   "min": 2.6,
+   "line": "So your snooze button isn't free, you just pay later.",
+   "caption": "so your snooze button isn't free,\nyou just *pay later.*"
+  },
+  {
+   "shot": "taxi_ride",
+   "p": {
+    "mode": "phone",
+    "view": "close"
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62,
+     "screen": "grid"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "ring": true,
+   "min": 2.2,
+   "line": "It rings until you repeat the pattern from memory,",
+   "caption": "it rings until you repeat\nthe pattern *from memory,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "memory",
+     "from": 3,
+     "to": 8,
+     "total": 8
+    }
+   ]
+  },
+  {
+   "shot": "hands_67",
+   "ring": true,
+   "min": 2.0,
+   "line": "then you bounce your hands, up and down,",
+   "caption": "then you bounce your hands,\n*up and down,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "67",
+     "from": 44,
+     "to": 67,
+     "total": 67
+    }
+   ]
+  },
+  {
+   "shot": "stair_climb",
+   "ring": true,
+   "min": 2.0,
+   "line": "and then you climb the stairs.",
+   "caption": "and then you\n*climb the stairs.*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "stairs",
+     "from": 6,
+     "to": 12,
+     "total": 12
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "dur": 1.6,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "bus_stop",
+   "p": {
+    "mode": "catch"
+   },
+   "min": 3.0,
+   "line": "So you're at the stop before your bus is,",
+   "caption": "so you're at the stop\n*before* your bus is,",
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.0,
+     "dur": 2.6,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "gym_both",
+   "p": {
+    "view": "close",
+    "tilt": 3
+   },
+   "min": 2.2,
+   "line": "you get the gym in before work,",
+   "caption": "you get the gym in\n*before work,*",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "dur": 1.7,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "reception",
+   "p": {
+    "mode": "ontime",
+    "tilt": 5
+   },
+   "min": 2.8,
+   "line": "you walk into the dentist five minutes early,",
+   "caption": "you walk into the dentist\n*five minutes early,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "APPOINTMENT",
+     "big": "9:00 AM",
+     "accent": "green",
+     "at": 0.1,
+     "x": 290,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.3,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "reception",
+   "p": {
+    "mode": "ontime",
+    "view": "close",
+    "tilt": 3
+   },
+   "min": 2.8,
+   "line": "and now your mornings cost you one flight of stairs.",
+   "caption": "and now your mornings cost you\n*one flight of stairs.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "brick loft / long hair",
+  "room": "brick loft",
+  "skin": "#f1c6a6",
+  "skinD": "#d49a7a",
+  "cheek": "#e89a8a",
+  "hair": "#e05a9a",
+  "hairStyle": "long",
+  "glasses": true,
+  "beard": false,
+  "freckles": false,
+  "top": "#f2d24a",
+  "top2": "#d0b030",
+  "pants": "#3a4a3a",
+  "shoe": "#f2f0ea",
+  "sole": "#f06a39",
+  "beardColor": "#2a1a12",
+  "pack": "#e8556a",
+  "capColor": "#3a9a6a",
+  "wall": "#e0a088",
+  "wallTex": "brick",
+  "floorKind": "wood",
+  "floor": [
+   "#5a3a28",
+   "#4e3222",
+   "#62402c"
+  ],
+  "floorLine": "#2e1c12",
+  "quilt": [
+   "#2e3a4a",
+   "#d8d0c0",
+   "#8a2e2a",
+   "#2e3a4a"
+  ],
+  "rug": "#3a4a5a",
+  "rugTrim": "#d8d0c0",
+  "curtain": "#2e2e34",
+  "poster": "#e8c04a",
+  "wood": "#3a2a20",
+  "frame": "#2a2a2e",
+  "sheet": "#d8d0c0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#ffd27a",
+  "tall": 1.0,
+  "wide": 0.86,
+  "headS": 1.2,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

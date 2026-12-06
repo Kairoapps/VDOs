@@ -1,0 +1,118 @@
+{
+ "slots": [
+  {
+   "variant_id": "R20261125-004__v3",
+   "scheduled_at": "2026-12-06T11:00:00-05:00",
+   "time_slot": "11:00",
+   "hashtag_set": "snooze-relatable",
+   "post_caption_style": "question",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b14f72c6f7991d6c517b1d1",
+     "caption": "Download the Unsnooze app\nmy alarm made me shake my phone 53 times at 3:30am like a soda bottle.\nhow many shakes would it take to actually wake you up?\n\n#snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b14f72d1c202fc1dc59a807",
+     "caption": "Download the Unsnooze app\nhow many shakes would it take to get you out of bed? mine wanted 53 #snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b14f72db4760ec00e4cb7f7",
+     "caption": "Download the Unsnooze app\nhow many phone shakes would actually wake you up? mine made me do 53\n\n#snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b14f72e6f7991d6c517b22e",
+     "caption": "Download the Unsnooze app\nmy alarm made me shake my phone 53 times at 3:30am like a soda bottle.\nhow many shakes would it take to actually wake you up?\n\n#snooze #relatable #wakeupchallenge #alarm",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261206-002_v1",
+   "scheduled_at": "2026-12-06T16:00:00-05:00",
+   "time_slot": "16:00",
+   "hashtag_set": "unsnooze-clock",
+   "post_caption_style": "relatable",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b14f72e8f3fff7d72c24fdf",
+     "caption": "Download the Unsnooze app\nyour kid dressed, backpack on, standing by your bed while your alarm rings itself out 🎒⏰🫠\ntheir name is on the late slip but we both know who earned it\n\n#unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b14f72f1c202fc1dc59a864",
+     "caption": "Download the Unsnooze app\nyour kid getting the late slip you earned by snoozing 🎒🫠 #unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b14f7301c202fc1dc59a894",
+     "caption": "Download the Unsnooze app\nyour kid ready at seven, you still asking for five more minutes 🎒⏰\n\n#unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b14f730917a597feb90c9b8",
+     "caption": "Download the Unsnooze app\nyour kid dressed, backpack on, standing by your bed while your alarm rings itself out 🎒⏰🫠\ntheir name is on the late slip but we both know who earned it\n\n#unsnooze #alarmclock #morningroutine",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261206-001_v1",
+   "scheduled_at": "2026-12-06T19:30:00-05:00",
+   "time_slot": "19:30",
+   "hashtag_set": "app-challenge",
+   "post_caption_style": "hook_cta",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b14f7316f7991d6c517b366",
+     "caption": "Download the Unsnooze app\nhow much does your snooze button actually cost you? 💸\nthe taxi because you missed the bus, the dentist's no-show fee, the gym you never see before work 🚕🦷\n\nUnsnooze makes you actually get up. link in bio\n\n#alarmapp #wakeupchallenge #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b14f731917a597feb90c9f1",
+     "caption": "Download the Unsnooze app\nyour snooze button isn't free, you just pay later 💸🚕 Unsnooze makes you actually get up. link in bio #alarmapp #wakeupchallenge #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b14f7326f7991d6c517b3bc",
+     "caption": "Download the Unsnooze app\nhow much does your snooze button cost you? 💸🚕 Unsnooze makes you actually get up. it's on the app store\n\n#alarmapp #wakeupchallenge #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b14f732917a597feb90ca22",
+     "caption": "Download the Unsnooze app\nhow much does your snooze button actually cost you? 💸\nthe taxi because you missed the bus, the dentist's no-show fee, the gym you never see before work 🚕🦷\n\nUnsnooze makes you actually get up. link in bio\n\n#alarmapp #wakeupchallenge #alarm #morningroutine",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}
