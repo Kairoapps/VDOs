@@ -1,0 +1,355 @@
+{
+ "id": "A20261207-001",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "you-answer-every-notification-except-one",
+ "title": "you answer every notification, except one.",
+ "summary": "You answer every notification, except one: a like buzzes and you check it in the middle of the street, the group chat lights up and you answer in the middle of a movie, but your alarm rings for an hour right by your head, and that's the one you leave on read. Unsnooze fixes that: it rings until you unscramble the word, do your squats and climb the stairs, so it's the one notification you can't swipe away, and you cross the street with your head up and watch the whole movie, because you already answered the one that matters.",
+ "beats": [
+  {
+   "shot": "cinema",
+   "min": 3.4,
+   "cap_pos": "top",
+   "line": "You answer every notification, except one.",
+   "caption": "you answer every\nnotification,\n*except one.*",
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "group chat",
+     "text": "you up??",
+     "side": "left",
+     "at": 0.3,
+     "x": 330,
+     "y": 800
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.3,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "crosswalk",
+   "min": 3.4,
+   "line": "A like buzzes, and you check it, mid street,",
+   "caption": "a like buzzes, and you\ncheck it, *mid street,*",
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "new like",
+     "text": "liked your photo",
+     "side": "right",
+     "at": 0.2,
+     "x": 700,
+     "y": 260
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.2,
+     "vol": 0.7
+    },
+    {
+     "name": "honk",
+     "at": 1.6,
+     "vol": 0.8
+    },
+    {
+     "name": "honk",
+     "at": 2.3,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "cinema",
+   "p": {
+    "mode": "type"
+   },
+   "min": 3.0,
+   "line": "the group chat lights up, and you answer, mid movie,",
+   "caption": "the group chat lights up, and\nyou answer, *mid movie,*",
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "group chat",
+     "text": "who's still awake",
+     "side": "left",
+     "at": 0.15,
+     "x": 340,
+     "y": 240
+    },
+    {
+     "type": "bubble",
+     "from": "you",
+     "text": "meee",
+     "side": "right",
+     "at": 1.2,
+     "x": 740,
+     "y": 440
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.15,
+     "vol": 0.7
+    },
+    {
+     "name": "pop",
+     "at": 1.2,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "nightstand_ring",
+   "ring": true,
+   "p": {
+    "clock": "7:58"
+   },
+   "min": 2.8,
+   "line": "but your alarm rings for an hour, right by your head,",
+   "caption": "but your alarm rings for an hour,\n*right by your head,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM RINGING",
+     "big": "58 MIN",
+     "accent": "red",
+     "at": 0.1,
+     "x": 300,
+     "y": 190
+    }
+   ]
+  },
+  {
+   "shot": "crosswalk",
+   "p": {
+    "mode": "talk",
+    "tilt": 8
+   },
+   "min": 2.6,
+   "line": "and that's the one you leave on read.",
+   "caption": "and that's the one\nyou *leave on read.*",
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 1.2,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "crosswalk",
+   "p": {
+    "mode": "phone",
+    "tilt": 8
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62,
+     "screen": "grid"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 11
+   },
+   "ring": true,
+   "min": 2.2,
+   "line": "It rings until you unscramble the word,",
+   "caption": "it rings until you\n*unscramble* the word,",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "unscramble",
+     "from": 1,
+     "to": 3,
+     "total": 3
+    }
+   ]
+  },
+  {
+   "shot": "squats",
+   "min": 2.0,
+   "line": "then you do your squats,",
+   "caption": "then you do\nyour *squats,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "squats",
+     "from": 6,
+     "to": 10,
+     "total": 10
+    }
+   ]
+  },
+  {
+   "shot": "stair_climb",
+   "min": 2.2,
+   "line": "and then it sends you up the stairs.",
+   "caption": "and then it sends you\n*up the stairs.*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "stairs",
+     "from": 8,
+     "to": 20,
+     "total": 20
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "dur": 2.0,
+     "vol": 0.7
+    },
+    {
+     "name": "ding",
+     "at": 1.9,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "dog_up",
+   "p": {
+    "ring": true
+   },
+   "ring": true,
+   "min": 2.8,
+   "line": "So it's the one notification you can't swipe away,",
+   "caption": "so it's the one notification\nyou *can't swipe away,*"
+  },
+  {
+   "shot": "crosswalk",
+   "p": {
+    "mode": "calm"
+   },
+   "min": 2.8,
+   "line": "you cross the street with your head up,",
+   "caption": "you cross the street\nwith your *head up,*",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "dur": 2.4,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "cinema",
+   "p": {
+    "mode": "watch"
+   },
+   "min": 2.4,
+   "line": "you watch the whole movie,",
+   "caption": "you watch\nthe *whole movie,*"
+  },
+  {
+   "shot": "cinema",
+   "p": {
+    "mode": "watch",
+    "view": "close"
+   },
+   "min": 3.0,
+   "line": "because you already answered the one that matters.",
+   "caption": "because you already answered\n*the one that matters.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "night owl den / spiky hair",
+  "room": "night owl den",
+  "skin": "#c68a5e",
+  "skinD": "#9a6440",
+  "cheek": "#c86a4a",
+  "hair": "#6a3e1e",
+  "hairStyle": "spiky",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#f2a03a",
+  "top2": "#d0802a",
+  "pants": "#2e3a5a",
+  "shoe": "#5a8af0",
+  "sole": "#2a2a30",
+  "beardColor": "#6a3e1e",
+  "pack": "#3a9a6a",
+  "capColor": "#e8556a",
+  "wall": "#7a6ad0",
+  "wallTex": "plain",
+  "floorKind": "carpet",
+  "floor": [
+   "#3a3450",
+   "#342e48"
+  ],
+  "floorLine": "#4a4466",
+  "quilt": [
+   "#2a2a40",
+   "#e8556a",
+   "#2a2a40",
+   "#5ac8e8"
+  ],
+  "rug": "#5ac8e8",
+  "rugTrim": "#2a2a40",
+  "curtain": "#2a2a40",
+  "poster": "#5ac8e8",
+  "wood": "#2a2a34",
+  "frame": "#1a1a22",
+  "sheet": "#d8d4f0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#5ac8e8",
+  "tall": 1.08,
+  "wide": 1.24,
+  "headS": 1.0,
+  "sleeves": "short",
+  "shorts": false,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

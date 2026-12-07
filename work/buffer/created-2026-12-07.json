@@ -1,0 +1,118 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261207-001_v1",
+   "scheduled_at": "2026-12-07T09:00:00-05:00",
+   "time_slot": "09:00",
+   "hashtag_set": "unsnooze-pov",
+   "post_caption_style": "relatable",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1647aa85735df213980cd9",
+     "caption": "Download the Unsnooze app\nme answering a text in 4 seconds and my alarm in 58 minutes 📱\n\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1647ab12d16c2e39a3d069",
+     "caption": "Download the Unsnooze app\nreplying to the group chat mid movie but leaving my alarm on read 🫠\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1647aca5bed0ae3e3e81e3",
+     "caption": "Download the Unsnooze app\nevery notification gets answered except the 7am one 🙄\n\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1647ac85735df213980d4d",
+     "caption": "Download the Unsnooze app\nme answering a text in 4 seconds and my alarm in 58 minutes 📱\n\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261207-002_v1",
+   "scheduled_at": "2026-12-07T14:30:00-05:00",
+   "time_slot": "14:30",
+   "hashtag_set": "pov-dayinlife",
+   "post_caption_style": "relatable",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1647ad12d16c2e39a3d0c1",
+     "caption": "Download the Unsnooze app\nmy breakfast being whatever's left in the vending machine because i snoozed again 🥲\n\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1647ad66486dea50a3c264",
+     "caption": "Download the Unsnooze app\ni don't skip breakfast, i sleep through it 🍳\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1647aea5bed0ae3e3e83ae",
+     "caption": "Download the Unsnooze app\ntoast in my mouth at a full sprint is not a breakfast 🫠\n\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1647afd51de05ba6567ad4",
+     "caption": "Download the Unsnooze app\nmy breakfast being whatever's left in the vending machine because i snoozed again 🥲\n\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "R20261117-010__v16",
+   "scheduled_at": "2026-12-07T18:30:00-05:00",
+   "time_slot": "18:30",
+   "hashtag_set": "college-snooze",
+   "post_caption_style": "question",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1647af12d16c2e39a3d100",
+     "caption": "Download the Unsnooze app\nhow many shakes would it take to actually get you out of bed? 😤\n\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1647b012d16c2e39a3d21c",
+     "caption": "Download the Unsnooze app\nwould you survive a shake-to-dismiss alarm at 2am? 💀\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1647b085735df213980f29",
+     "caption": "Download the Unsnooze app\nwhat's the worst challenge you'd put on your own alarm? 📱\n\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1647b1d51de05ba6567bf6",
+     "caption": "Download the Unsnooze app\nhow many shakes would it take to actually get you out of bed? 😤\n\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

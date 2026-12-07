@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-07",
+ "slots": [
+  {
+   "variant_id": "A20261207-001_v1",
+   "clip_id": "A20261207-001",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261207-001_v1_ffecfc.mp4",
+   "file": "A20261207-001_v1_ffecfc.mp4",
+   "scheduled_at": "2026-12-07T09:00:00-05:00",
+   "time_slot": "09:00",
+   "hashtag_set": "unsnooze-pov",
+   "hashtags": [
+    "#unsnooze",
+    "#pov",
+    "#snooze",
+    "#alarmclock"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "you answer every notification, except one.",
+   "caption_text": "you answer every notification, except one.",
+   "duration_s": 41.566667,
+   "summary": "You answer every notification, except one: a like buzzes and you check it in the middle of the street, the group chat lights up and you answer in the middle of a movie, but your alarm rings for an hour right by your head, and that's the one you leave on read. Unsnooze fixes that: it rings until you unscramble the word, do your squats and climb the stairs, so it's the one notification you can't swipe away, and you cross the street with your head up and watch the whole movie, because you already answered the one that matters.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 1,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "relatable",
+   "post_emoji": "1",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "A20261128-003_v1",
+   "clip_id": "A20261128-003",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261128-003_v1_58b912.mp4",
+   "file": "A20261128-003_v1_58b912.mp4",
+   "scheduled_at": "2026-12-07T14:30:00-05:00",
+   "time_slot": "14:30",
+   "hashtag_set": "pov-dayinlife",
+   "hashtags": [
+    "#pov",
+    "#dayinthelife",
+    "#alarm",
+    "#morningroutine"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "i'm your alarm. you hit me every single morning.",
+   "caption_text": "i'm your alarm. you hit me every single morning.",
+   "duration_s": 57.033333,
+   "summary": "Your alarm tells its side: you set five alarms, put the phone across the room, got up, turned it off and went straight back to bed. Five more minutes became forty, you missed the bus and walked into class late. You're not lazy, the alarm is just too easy to turn off, so now it won't stop until you do 20 squats, walk 60 steps or solve math.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 1,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "relatable",
+   "post_emoji": "1",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "R20261117-010__v16",
+   "clip_id": "R20261117-010",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/R20261117-010__v16__c8f750.mp4",
+   "file": "R20261117-010__v16__c8f750.mp4",
+   "scheduled_at": "2026-12-07T18:30:00-05:00",
+   "time_slot": "18:30",
+   "hashtag_set": "college-snooze",
+   "hashtags": [
+    "#college",
+    "#dayinthelife",
+    "#snooze",
+    "#alarmclock"
+   ],
+   "topic": "shake",
+   "format": "pov",
+   "hook_type": "mid_action",
+   "overlay_text": null,
+   "caption_text": "crashing out because I'm shaking my phone at 2am \ud83d\ude2d\ud83d\ude2d\ud83d\ude2d",
+   "duration_s": 20.3,
+   "summary": "Alarm at 2:05; has to shake the phone like crazy until the challenge fills up to dismiss it.",
+   "transcript": "",
+   "use_number": 3,
+   "cap": 3,
+   "angle": "challenge",
+   "kind": "clip",
+   "style": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "question",
+   "post_emoji": "1",
+   "cta": "none",
+   "cta_text": null
+  }
+ ],
+ "shortfall": 0,
+ "inventory": {
+  "days": 10,
+  "level": "healthy",
+  "remaining_uses": 32,
+  "active_clips": 18,
+  "clips_needed": 0,
+  "covered_through": "2026-12-16",
+  "first_gap": "2026-12-17",
+  "available_now": 0
+ },
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ],
+ "animations": {
+  "planned": 2,
+  "ready": 3,
+  "wanted": [
+   2,
+   2
+  ]
+ },
+ "limits": {}
+}

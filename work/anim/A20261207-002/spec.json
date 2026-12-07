@@ -1,0 +1,325 @@
+{
+ "id": "A20261207-002",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "you-havent-sat-down-for-breakfast-in-months",
+ "title": "you haven't sat down for breakfast in months.",
+ "summary": "You haven't sat down for breakfast in months: your alarm rings and you go straight back to bed, so your breakfast is toast in your mouth at a run, or whatever the machine at work has left, because you don't skip breakfast, you sleep through it. Unsnooze fixes that: it rings until you tap the pattern back, solve the math and walk until it stops, so you're up with time to cook, you eat off a plate sitting down, and you walk right past the machine at work, because you sat down for breakfast this morning.",
+ "beats": [
+  {
+   "shot": "breakfast",
+   "min": 3.4,
+   "cap_pos": "top",
+   "line": "You haven't sat down for breakfast in months.",
+   "caption": "you haven't sat down\nfor breakfast\n*in months.*",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "GETTING COLD",
+     "color": "red",
+     "at": 0.3,
+     "x": 600,
+     "y": 840
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 1.8,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "back_to_bed",
+   "min": 3.4,
+   "line": "Your alarm rings, and you go straight back to bed,",
+   "caption": "your alarm rings, and you go\n*straight back to bed,*",
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 2.1,
+     "vol": 0.9
+    }
+   ]
+  },
+  {
+   "shot": "door_dash",
+   "min": 2.8,
+   "line": "so your breakfast is toast, in your mouth, at a run,",
+   "caption": "so your breakfast is toast,\nin your mouth, *at a run,*",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "dur": 1.6,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "vending",
+   "min": 3.4,
+   "line": "or it's whatever the machine at work has left,",
+   "caption": "or it's whatever the machine\nat work *has left,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "BREAKFAST",
+     "big": "SLOT B4",
+     "accent": "red",
+     "at": 0.2,
+     "x": 760,
+     "y": 210
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.4,
+     "vol": 0.8
+    },
+    {
+     "name": "thud",
+     "at": 1.3,
+     "vol": 0.7
+    }
+   ],
+   "p": {
+    "tilt": 5
+   }
+  },
+  {
+   "shot": "vending",
+   "p": {
+    "mode": "talk",
+    "tilt": 5
+   },
+   "min": 2.8,
+   "line": "You don't skip breakfast, you sleep through it.",
+   "caption": "you don't skip breakfast,\nyou *sleep through it.*"
+  },
+  {
+   "shot": "vending",
+   "p": {
+    "mode": "phone",
+    "tilt": 5
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62,
+     "screen": "grid"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 8
+   },
+   "ring": true,
+   "min": 2.2,
+   "line": "It rings until you tap the pattern back,",
+   "caption": "it rings until you tap\nthe *pattern* back,",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "tap_pattern",
+     "from": 2,
+     "to": 5,
+     "total": 5
+    }
+   ]
+  },
+  {
+   "shot": "thinking",
+   "min": 2.0,
+   "line": "then you solve the math,",
+   "caption": "then you solve\n*the math,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "math",
+     "from": 1,
+     "to": 3,
+     "total": 3
+    }
+   ],
+   "p": {
+    "tilt": 6
+   }
+  },
+  {
+   "shot": "kitchen_walk",
+   "ring": true,
+   "min": 2.2,
+   "line": "and then you walk, until it stops.",
+   "caption": "and then you *walk,*\nuntil it stops.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "walk",
+     "from": 22,
+     "to": 40,
+     "total": 40
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.9,
+     "vol": 0.8
+    }
+   ],
+   "p": {
+    "tilt": 10
+   }
+  },
+  {
+   "shot": "stove_cook",
+   "min": 2.6,
+   "line": "So you're up, with time to cook,",
+   "caption": "so you're up,\nwith *time to cook,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "RIGHT NOW",
+     "big": "6:40 AM",
+     "accent": "green",
+     "at": 0.1,
+     "x": 290,
+     "y": 200
+    }
+   ],
+   "p": {
+    "tilt": 9
+   }
+  },
+  {
+   "shot": "breakfast",
+   "p": {
+    "mode": "sit",
+    "tilt": 6
+   },
+   "min": 2.8,
+   "line": "you eat it off a plate, sitting down,",
+   "caption": "you eat it off a plate,\n*sitting down,*"
+  },
+  {
+   "shot": "vending",
+   "p": {
+    "mode": "pass",
+    "tilt": 6
+   },
+   "min": 2.6,
+   "line": "you walk right past the machine at work,",
+   "caption": "you walk right past\n*the machine* at work,",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "dur": 2.2,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "vending",
+   "p": {
+    "mode": "calm",
+    "view": "close",
+    "tilt": 6
+   },
+   "min": 3.0,
+   "line": "because you sat down for breakfast this morning.",
+   "caption": "because you *sat down*\nfor breakfast this morning."
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "green studio / cap hair",
+  "room": "green studio",
+  "skin": "#7a4a2e",
+  "skinD": "#5a321c",
+  "cheek": "#9a4a32",
+  "hair": "#c89a50",
+  "hairStyle": "cap",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#e8556a",
+  "top2": "#c03a50",
+  "pants": "#3a3a40",
+  "shoe": "#e8556a",
+  "sole": "#2a2a30",
+  "beardColor": "#c89a50",
+  "pack": "#2a2a30",
+  "capColor": "#3a9a6a",
+  "wall": "#a8d8b0",
+  "wallTex": "stripes",
+  "floorKind": "wood",
+  "floor": [
+   "#c89a60",
+   "#b88a54",
+   "#d0a468"
+  ],
+  "floorLine": "#8a6238",
+  "quilt": [
+   "#f2e2b0",
+   "#3a7a5a",
+   "#e07a3a",
+   "#f2e2b0"
+  ],
+  "rug": "#e8b23a",
+  "rugTrim": "#3a7a5a",
+  "curtain": "#f2e2b0",
+  "poster": "#3a7a5a",
+  "wood": "#a07040",
+  "frame": "#f2e2b0",
+  "sheet": "#fbf6e8",
+  "plant": true,
+  "lights": false,
+  "art": "#e07a3a",
+  "tall": 0.9,
+  "wide": 1.24,
+  "headS": 0.9,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}
