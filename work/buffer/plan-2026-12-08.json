@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-08",
+ "slots": [
+  {
+   "variant_id": "A20261208-001_v1",
+   "clip_id": "A20261208-001",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261208-001_v1_9db801.mp4",
+   "file": "A20261208-001_v1_9db801.mp4",
+   "scheduled_at": "2026-12-08T09:00:00-05:00",
+   "time_slot": "09:00",
+   "hashtag_set": "college-snooze",
+   "hashtags": [
+    "#college",
+    "#dayinthelife",
+    "#snooze",
+    "#alarmclock"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "\"on my way.\" you typed that from bed.",
+   "caption_text": "\"on my way.\" you typed that from bed.",
+   "duration_s": 44.033333,
+   "summary": "\"On my way.\" You typed that from bed: your friends are at the court by nine, your \"five minutes away\" is you brushing your teeth, so the game starts without you and you show up for the last ten minutes. Unsnooze fixes that: it rings until you type the whole sentence, do your push-ups and scan the cereal box, so you type \"on my way\" from the sidewalk, you're at the court before your friends are, you take the first shot of the game, and this time you really are on your way.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 1,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "relatable",
+   "post_emoji": "2-3",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "R20261125-002__v2",
+   "clip_id": "R20261125-002",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/R20261125-002__v2__788a56.mp4",
+   "file": "R20261125-002__v2__788a56.mp4",
+   "scheduled_at": "2026-12-08T16:00:00-05:00",
+   "time_slot": "16:00",
+   "hashtag_set": "pov-dayinlife",
+   "hashtags": [
+    "#pov",
+    "#dayinthelife",
+    "#alarm",
+    "#morningroutine"
+   ],
+   "topic": "scan",
+   "format": "pov",
+   "hook_type": "mid_action",
+   "overlay_text": null,
+   "caption_text": "crashing out because my alarm lives in the trash can now",
+   "duration_s": 29.308,
+   "summary": "Lying on the couch staring at the ceiling, alarm goes off and she has to walk down the hall to scan the QR code on the trash can.",
+   "transcript": "",
+   "use_number": 2,
+   "cap": 3,
+   "angle": "challenge",
+   "kind": "clip",
+   "style": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "relatable",
+   "post_emoji": "2-3",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "A20261208-002_v1",
+   "clip_id": "A20261208-002",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261208-002_v1_53b1bc.mp4",
+   "file": "A20261208-002_v1_53b1bc.mp4",
+   "scheduled_at": "2026-12-08T19:30:00-05:00",
+   "time_slot": "19:30",
+   "hashtag_set": "unsnooze-pov",
+   "hashtags": [
+    "#unsnooze",
+    "#pov",
+    "#snooze",
+    "#alarmclock"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "first one up picks. you get what's left.",
+   "caption_text": "first one up picks. you get what's left.",
+   "duration_s": 43.666667,
+   "summary": "First one up picks, and you get what's left: on your bus that's the pole by the door, at work your coffee is the bottom of the pot, and at the market yours is the sold out sign, because your alarm rang at six and you got up at eight. Unsnooze fixes that: it rings until you find the right cup, match every pair and walk your steps, so you're first at your stop, you pick the seat by the window and you pour the first cup of the pot, because the first one up picks, and now that's you.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 1,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "relatable",
+   "post_emoji": "1",
+   "cta": "none",
+   "cta_text": null
+  }
+ ],
+ "shortfall": 0,
+ "inventory": {
+  "days": 10,
+  "level": "healthy",
+  "remaining_uses": 31,
+  "active_clips": 17,
+  "clips_needed": 0,
+  "covered_through": "2026-12-17",
+  "first_gap": "2026-12-18",
+  "available_now": 0
+ },
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ],
+ "animations": {
+  "planned": 2,
+  "ready": 3,
+  "wanted": [
+   2,
+   2
+  ]
+ },
+ "limits": {}
+}

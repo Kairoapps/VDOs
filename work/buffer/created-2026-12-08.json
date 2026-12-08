@@ -1,0 +1,118 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261208-001_v1",
+   "scheduled_at": "2026-12-08T09:00:00-05:00",
+   "time_slot": "09:00",
+   "hashtag_set": "college-snooze",
+   "post_caption_style": "relatable",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b179a8094f7f1d40f737437",
+     "caption": "Download the Unsnooze app\nme typing \"on my way\" with my head still on the pillow 🛏️📱\n\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b179a8194f7f1d40f737475",
+     "caption": "Download the Unsnooze app\n\"5 min away\" is me brushing my teeth and everyone knows it 🪥😬\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b179a82e9a01f6c1ca2d640",
+     "caption": "Download the Unsnooze app\nthe game started at nine and so did my shower 🏀🫠\n\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b179a827206e7ff62098bcb",
+     "caption": "Download the Unsnooze app\nme typing \"on my way\" with my head still on the pillow 🛏️📱\n\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "R20261125-002__v2",
+   "scheduled_at": "2026-12-08T16:00:00-05:00",
+   "time_slot": "16:00",
+   "hashtag_set": "pov-dayinlife",
+   "post_caption_style": "relatable",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b179a83ee2d0d488214f5f7",
+     "caption": "Download the Unsnooze app\nmy alarm only shuts up when I scan the trash can down the hall 🗑️😩📱\n\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b179a83a28b87b0a41ad8e3",
+     "caption": "Download the Unsnooze app\nwalking to the trash can at full volume because past me set this up 🗑️💀\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b179a8494f7f1d40f737551",
+     "caption": "Download the Unsnooze app\nnobody warned me the barcode scan would send me all the way down the hall 🙄🗑️\n\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b179a85e9a01f6c1ca2d737",
+     "caption": "Download the Unsnooze app\nmy alarm only shuts up when I scan the trash can down the hall 🗑️😩📱\n\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261208-002_v1",
+   "scheduled_at": "2026-12-08T19:30:00-05:00",
+   "time_slot": "19:30",
+   "hashtag_set": "unsnooze-pov",
+   "post_caption_style": "relatable",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b179a85ee2d0d488214f65c",
+     "caption": "Download the Unsnooze app\nme getting the pole by the door and the bottom of the coffee pot every single morning 🚌\n\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b179a8694f7f1d40f7375d2",
+     "caption": "Download the Unsnooze app\nlast one up so I get whatever's left, again 🫠\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b179a87ee2d0d488214f6a0",
+     "caption": "Download the Unsnooze app\nthe sold out sign and I see each other every saturday 🥲\n\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b179a8794f7f1d40f73781e",
+     "caption": "Download the Unsnooze app\nme getting the pole by the door and the bottom of the coffee pot every single morning 🚌\n\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

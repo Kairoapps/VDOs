@@ -1,0 +1,399 @@
+{
+ "id": "A20261208-001",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "on-my-way-typed-from-bed",
+ "title": "\"on my way.\" you typed that from bed.",
+ "summary": "\"On my way.\" You typed that from bed: your friends are at the court by nine, your \"five minutes away\" is you brushing your teeth, so the game starts without you and you show up for the last ten minutes. Unsnooze fixes that: it rings until you type the whole sentence, do your push-ups and scan the cereal box, so you type \"on my way\" from the sidewalk, you're at the court before your friends are, you take the first shot of the game, and this time you really are on your way.",
+ "beats": [
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true,
+    "once": true
+   },
+   "min": 3.4,
+   "cap_pos": "top",
+   "line": "On my way. You typed that from bed.",
+   "caption": "\"on my way.\"\nyou typed that\n*from bed.*",
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "you",
+     "text": "on my way!!",
+     "side": "right",
+     "at": 0.3,
+     "x": 700,
+     "y": 820
+    }
+   ],
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.6,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "court",
+   "min": 3.2,
+   "line": "Your friends are at the court by nine,",
+   "caption": "your friends are at the court\n*by nine,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SATURDAY",
+     "big": "9:00 AM",
+     "accent": "red",
+     "at": 0.1,
+     "x": 290,
+     "y": 200
+    }
+   ]
+  },
+  {
+   "shot": "bathroom",
+   "min": 3.0,
+   "line": "and your five minutes away, is you brushing your teeth,",
+   "caption": "your *\"five minutes away\"*\nis you brushing your teeth,",
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "you",
+     "text": "5 min away",
+     "side": "right",
+     "at": 0.2,
+     "x": 720,
+     "y": 260
+    }
+   ]
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "short"
+   },
+   "min": 2.8,
+   "line": "so the game starts without you,",
+   "caption": "so the game starts\n*without you,*",
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 0.3,
+     "vol": 0.5
+    },
+    {
+     "name": "thud",
+     "at": 0.75,
+     "vol": 0.5
+    },
+    {
+     "name": "thud",
+     "at": 1.2,
+     "vol": 0.5
+    },
+    {
+     "name": "thud",
+     "at": 1.65,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "late"
+   },
+   "min": 3.4,
+   "line": "and you show up for the last ten minutes.",
+   "caption": "and you show up for\nthe *last ten minutes.*",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "LATE",
+     "color": "red",
+     "at": 1.5,
+     "x": 300,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "dur": 1.2,
+     "vol": 0.8
+    },
+    {
+     "name": "scratch",
+     "at": 1.3,
+     "vol": 0.5
+    },
+    {
+     "name": "sad",
+     "at": 2.1,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "talk"
+   },
+   "min": 2.6,
+   "line": "You're not on your way, you're still in bed.",
+   "caption": "you're not on your way,\nyou're *still in bed.*"
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62,
+     "screen": "grid"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "ring": true,
+   "min": 2.2,
+   "line": "It rings until you type the whole sentence,",
+   "caption": "it rings until you type\nthe *whole sentence,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "typing",
+     "from": 8,
+     "to": 36,
+     "total": 36
+    }
+   ]
+  },
+  {
+   "shot": "pushups",
+   "min": 2.0,
+   "line": "then you do your push-ups,",
+   "caption": "then you do\nyour *push-ups,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "pushups",
+     "from": 7,
+     "to": 12,
+     "total": 12
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_scan",
+   "ring": true,
+   "min": 2.4,
+   "line": "and then you scan the cereal box.",
+   "caption": "and then you scan\nthe *cereal box.*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "barcode",
+     "from": 0,
+     "to": 10,
+     "total": 10
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.7,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "car_curb",
+   "p": {
+    "mode": "phone",
+    "tilt": 3
+   },
+   "min": 2.8,
+   "line": "So you type on my way, from the sidewalk,",
+   "caption": "so you type \"on my way\"\n*from the sidewalk,*",
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "you",
+     "text": "on my way!!",
+     "side": "right",
+     "at": 0.3,
+     "x": 720,
+     "y": 260
+    }
+   ]
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "early"
+   },
+   "min": 3.6,
+   "line": "you're at the court before your friends are,",
+   "caption": "you're at the court\n*before* your friends are,",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SATURDAY",
+     "big": "8:50 AM",
+     "accent": "green",
+     "at": 0.1,
+     "x": 290,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 0.25,
+     "vol": 0.45
+    },
+    {
+     "name": "thud",
+     "at": 0.73,
+     "vol": 0.45
+    },
+    {
+     "name": "thud",
+     "at": 1.2,
+     "vol": 0.45
+    },
+    {
+     "name": "thud",
+     "at": 1.7,
+     "vol": 0.45
+    }
+   ]
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "play"
+   },
+   "min": 3.0,
+   "line": "you take the first shot of the game,",
+   "caption": "you take the *first shot*\nof the game,",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 1.5,
+     "vol": 0.7
+    },
+    {
+     "name": "ding",
+     "at": 1.6,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "end",
+    "view": "close"
+   },
+   "min": 3.0,
+   "line": "and this time, you really are on your way.",
+   "caption": "and this time, you really are\n*on your way.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "sunny apartment / buzz hair",
+  "room": "sunny apartment",
+  "skin": "#5a3520",
+  "skinD": "#3e2414",
+  "cheek": "#7a3a26",
+  "hair": "#3a2416",
+  "hairStyle": "buzz",
+  "glasses": false,
+  "beard": true,
+  "freckles": true,
+  "top": "#5a8af0",
+  "top2": "#3e6ad0",
+  "pants": "#d8c8a8",
+  "shoe": "#5a8af0",
+  "sole": "#f2f0ea",
+  "beardColor": "#3a2416",
+  "pack": "#3a9a6a",
+  "capColor": "#f06a39",
+  "wall": "#fbe6b0",
+  "wallTex": "plain",
+  "floorKind": "tile",
+  "floor": [
+   "#e8d8c0",
+   "#dccab0"
+  ],
+  "floorLine": "#c0ac90",
+  "quilt": [
+   "#f2a03a",
+   "#ffffff",
+   "#5a8af0",
+   "#ffffff"
+  ],
+  "rug": "#5a8af0",
+  "rugTrim": "#fbe6b0",
+  "curtain": "#f2a03a",
+  "poster": "#5a8af0",
+  "wood": "#d8b080",
+  "frame": "#ffffff",
+  "sheet": "#ffffff",
+  "plant": true,
+  "lights": false,
+  "art": "#5a8af0",
+  "tall": 1.0,
+  "wide": 0.86,
+  "headS": 0.9,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "headphones"
+ },
+ "voice_dir": "vo"
+}

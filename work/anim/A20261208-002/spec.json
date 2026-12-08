@@ -1,0 +1,333 @@
+{
+ "id": "A20261208-002",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "first-one-up-picks-you-get-whats-left",
+ "title": "first one up picks. you get what's left.",
+ "summary": "First one up picks, and you get what's left: on your bus that's the pole by the door, at work your coffee is the bottom of the pot, and at the market yours is the sold out sign, because your alarm rang at six and you got up at eight. Unsnooze fixes that: it rings until you find the right cup, match every pair and walk your steps, so you're first at your stop, you pick the seat by the window and you pour the first cup of the pot, because the first one up picks, and now that's you.",
+ "beats": [
+  {
+   "shot": "bus_inside",
+   "min": 3.4,
+   "cap_pos": "top",
+   "line": "First one up picks. You get what's left.",
+   "caption": "first one up picks.\n*you get what's left.*",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "LAST ONE ON",
+     "color": "red",
+     "at": 0.3,
+     "x": 540,
+     "y": 1330
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.0,
+     "dur": 2.8,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "bus_inside",
+   "p": {
+    "view": "close"
+   },
+   "min": 2.8,
+   "line": "On your bus, that's the pole by the door,",
+   "caption": "on your bus, that's\n*the pole* by the door,",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SEATS LEFT",
+     "big": "ZERO",
+     "accent": "red",
+     "at": 0.2,
+     "x": 290,
+     "y": 200
+    }
+   ]
+  },
+  {
+   "shot": "coffee_pot",
+   "min": 3.6,
+   "line": "at work, your coffee is the bottom of the pot,",
+   "caption": "at work, your coffee is\n*the bottom of the pot,*",
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 1.7,
+     "vol": 0.8
+    },
+    {
+     "name": "sad",
+     "at": 2.5,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "market",
+   "p": {
+    "tilt": 12
+   },
+   "min": 3.0,
+   "line": "and at the market, yours is the sold out sign.",
+   "caption": "and at the market, yours is\nthe *sold out* sign.",
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 1.6,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "nightstand_ring",
+   "ring": true,
+   "p": {
+    "clock": "8:02"
+   },
+   "min": 2.8,
+   "line": "Because your alarm rang at six, and you got up at eight,",
+   "caption": "your alarm rang at six,\nand you got up *at eight,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM SET FOR",
+     "big": "6:00 AM",
+     "accent": "red",
+     "at": 0.1,
+     "x": 300,
+     "y": 190
+    }
+   ]
+  },
+  {
+   "shot": "bus_inside",
+   "p": {
+    "mode": "talk"
+   },
+   "min": 2.6,
+   "line": "so by then, everyone has picked before you.",
+   "caption": "so by then, everyone\nhas picked *before you.*"
+  },
+  {
+   "shot": "bus_inside",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62,
+     "screen": "grid"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "thinking",
+   "p": {
+    "tilt": 6
+   },
+   "ring": true,
+   "min": 2.2,
+   "line": "It rings until you find the right cup,",
+   "caption": "it rings until you find\nthe *right cup,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "cups",
+     "from": 1,
+     "to": 3,
+     "total": 3
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "ring": true,
+   "min": 2.0,
+   "line": "then you match every pair,",
+   "caption": "then you match\n*every pair,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "matching",
+     "from": 2,
+     "to": 6,
+     "total": 6
+    }
+   ]
+  },
+  {
+   "shot": "walk_steps",
+   "min": 2.2,
+   "line": "and then you walk your steps.",
+   "caption": "and then you\n*walk your steps.*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "walk",
+     "from": 34,
+     "to": 60,
+     "total": 60
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.9,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "bus_stop",
+   "p": {
+    "mode": "catch"
+   },
+   "min": 3.0,
+   "line": "So you're first at your stop,",
+   "caption": "so you're *first*\nat your stop,",
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.0,
+     "dur": 2.6,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "bus_inside",
+   "p": {
+    "mode": "sit"
+   },
+   "min": 2.8,
+   "line": "you pick the seat by the window,",
+   "caption": "you pick the seat\n*by the window,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SEATS LEFT",
+     "big": "ALL OF THEM",
+     "accent": "green",
+     "at": 0.2,
+     "x": 330,
+     "y": 200
+    }
+   ]
+  },
+  {
+   "shot": "coffee_pot",
+   "p": {
+    "mode": "full"
+   },
+   "min": 2.8,
+   "line": "you pour the first cup of the pot,",
+   "caption": "you pour the *first cup*\nof the pot,"
+  },
+  {
+   "shot": "coffee_pot",
+   "p": {
+    "mode": "calm",
+    "view": "close"
+   },
+   "min": 3.0,
+   "line": "because the first one up picks, and now that's you.",
+   "caption": "the first one up picks,\nand now *that's you.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "gamer room / curly hair",
+  "room": "gamer room",
+  "skin": "#f1c6a6",
+  "skinD": "#d49a7a",
+  "cheek": "#e89a8a",
+  "hair": "#e8e0d0",
+  "hairStyle": "curly",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#2a2a30",
+  "top2": "#404048",
+  "pants": "#8a8a90",
+  "shoe": "#5a8af0",
+  "sole": "#2a2a30",
+  "beardColor": "#2a1a12",
+  "pack": "#e8556a",
+  "capColor": "#e8b23a",
+  "wall": "#3a3a48",
+  "wallTex": "block",
+  "floorKind": "carpet",
+  "floor": [
+   "#2a2a32",
+   "#26262e"
+  ],
+  "floorLine": "#3a3a46",
+  "quilt": [
+   "#e8556a",
+   "#1a1a22",
+   "#5af08a",
+   "#1a1a22"
+  ],
+  "rug": "#1a1a22",
+  "rugTrim": "#5af08a",
+  "curtain": "#e8556a",
+  "poster": "#5af08a",
+  "wood": "#1a1a22",
+  "frame": "#2a2a32",
+  "sheet": "#c8c8d0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#e8556a",
+  "tall": 1.08,
+  "wide": 1.0,
+  "headS": 1.15,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "scarf"
+ },
+ "voice_dir": "vo"
+}
