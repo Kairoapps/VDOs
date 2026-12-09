@@ -316,6 +316,7 @@ function resetProps() {
   for (const m of [...ringsR, ...ringsO, ...zs, bang, ...drops]) m.visible = false;
   phone.position.set(-2.0, 0.565, -1.22); phone.rotation.set(0, 0.3, 0); phoneScr.material = M.screen; M.screen.color.set(0x333333); phoneGlow.intensity = 0;
   handPhone.visible = false; pack.visible = false; pal.visible = false; deskLamp.intensity = 0; examPaper.visible = false; papers.forEach((p) => { p.visible = false; }); classmates.forEach((c) => { c.hd.rotation.x = 0; }); [cwA, cwB, cwC].forEach((f) => { f.e.visible = false; }); mate.e.visible = false; mugH.visible = false; boxH.visible = false; buddy.e.visible = false; bZ.forEach((m) => { m.visible = false; }); apron.visible = false; suitcase.visible = false; frA.e.visible = false; frB.e.visible = false; livLamp.intensity = 0; dinLamp.intensity = 0; dog.visible = false; leash.visible = false; car.visible = false; car.position.y = 0; [carA, carB, carC, jogger].forEach((f) => { f.e.visible = false; }); hallLamp.intensity = 0; stars.visible = true; shoeOff(false); toastM.visible = false; mum.e.visible = false; nbr.e.visible = false; mumLamp.intensity = 0; elevLamp.intensity = 0; runShoes.visible = true; train.position.x = 400; setDoors(0); keysH.visible = false; pax.e.visible = false; judge.e.visible = false; tinLamp.intensity = 0; courtLamp.intensity = 0; runShoes.visible = true; meetLamp.intensity = 0; [mtA, mtB, vend, hkA, hkB].forEach((f) => { f.e.visible = false; }); cafeCups.visible = false; breadH.visible = false; mkGoods.visible = true; [cab, recep, kid, sk1, sk2, secy].forEach((f) => { f.e.visible = false; }); kid.slip.visible = false; billH.visible = false; dentLamp.intensity = 0; soLamp.intensity = 0; [popH, barH, forkH, panH].forEach((m) => { m.visible = false; }); [cinLamp, cinGlow, vendLamp, bfLamp].forEach((l) => { l.intensity = 0; }); ped.e.visible = false; [bkA, bkB, bsA, bsB, bsC, bsD].forEach((f) => { f.e.visible = false; }); ballH.visible = false; brushM.visible = false; [bathLamp, busLamp, coffLamp].forEach((l) => { l.intensity = 0; }); potW.position.set(2.95, 1.1, -2.2); potW.rotation.set(0, 0, 0); potFill.visible = false; coffStream.visible = false; coffDrip.visible = false; ped.e.visible = false; quilt.position.set(0.33, 0.66, 0); quilt.rotation.set(0, 0, 0); quilt.scale.set(1, 1, 1); quilt.visible = true;
+  [ivA, ivB, cdA, cdB, cdC, binman].forEach((f) => { f.e.visible = false; }); [ivLamp, lobLamp].forEach((l) => { l.intensity = 0; }); gtruck.visible = false; binW.visible = false; flies.forEach((f) => { f.visible = false; });
 }
 const LIE = { x: -1.55, y: 0.66, z: -2.2, yaw: 90, pitch: -90, shadow: false };
 const SIT = { x: -1.75, y: 0.7, z: -2.2, yaw: 90, shadow: false, lL: [-90, 0, 0], lR: [-90, 0, 0] };
@@ -2146,10 +2147,178 @@ S.coffee_pot = (u, d, k, t) => {     // the coffee corner of the break room. p.m
   if (close) cam([X + 0.35, 1.42 * BS, Z + 2.5], [X, 1.24 * BS, Z], [X + 0.3, 1.42 * BS, Z + 2.2], [X, 1.25 * BS, Z], k, 42);
   else cam([VNX + 2.95, 1.5, VNZ + 2.5], [VNX + 2.45, 1.12, VNZ - 1.6], [VNX + 2.85, 1.46, VNZ + 2.2], [VNX + 2.45, 1.14, VNZ - 1.6], k, 46);
 };
+// ---------------------------------------------------------------- 2026-12-09: an interview room and its waiting lobby ("interview at nine, you woke up at 9:04"), your street on bin day with the garbage truck ("the garbage truck has never waited for you")
+// --- an interview room: two interviewers behind a table, your chair in front of it, the clock on the wall. The front wall (door, picture, second clock) only shows in the reverse shot ('sit')
+const IVX = 40, IVZ = 120, ivRoom = grp(scene, IVX, 0, IVZ), ivFront = grp(ivRoom, 0, 0, 0), ivLamp = new THREE.PointLight(0xfff0d8, 0, 0, 2); scene.add(ivLamp);
+const ivClk = ['9:04', '8:58'].map((s) => signTex([[s, 70, 68]], '#18181c', '#ff9a5a', 256, 128)), ivClkMat = basic({ map: ivClk[0] });
+{ const g = ivRoom, wallM = lam({ map: flatTex(0xe6e2d8) }), dark = lam({ color: 0x2a2a30 }), woodM = lam({ map: T.wood, color: 0xb88a5a }), white = lam({ color: 0xf6f2ea }), navy = lam({ color: 0x2e4a7a }), steel = lam({ color: 0xb8bcc4 });
+  plane(g, 9, 8, lam({ map: flatTex(0x6a7088, 0x5c627a) }), 0, 0, 0.4, -Math.PI / 2, 0, 5, 4, 8, 8);
+  plane(g, 9, 5, wallM, 0, 2.5, -2.6, 0, 0, 5, 3, 8, 4); plane(g, 8, 5, wallM, -4.2, 2.5, 0.4, 0, Math.PI / 2, 4, 3, 8, 4); plane(g, 8, 5, wallM, 4.2, 2.5, 0.4, 0, -Math.PI / 2, 4, 3, 8, 4);
+  plane(g, 9, 5, wallM, 0, 2.5, 3.4, 0, Math.PI, 5, 3, 8, 4);
+  box(g, 9, 0.5, 0.06, navy, 0, 0.25, -2.57); plane(g, 9, 0.5, navy, 0, 0.25, 3.37, 0, Math.PI);
+  box(g, 2.2, 1.3, 0.05, white, -0.55, 2.1, -2.59); plane(g, 2.04, 1.14, basic({ color: 0xbfe2fa }), -0.55, 2.1, -2.56); box(g, 0.05, 1.14, 0.03, white, -0.55, 2.1, -2.54);
+  for (const [x, h, c] of [[-1.3, 0.5, 0x9ab0c8], [-0.9, 0.8, 0xd8a888], [-0.2, 0.62, 0xe8d8a8], [0.2, 0.4, 0x9ab0c8]]) box(g, 0.38, h, 0.012, basic({ color: c }), x, 1.53 + h / 2, -2.552);
+  box(g, 0.74, 0.42, 0.05, dark, 1.15, 2.2, -2.56); plane(g, 0.66, 0.34, ivClkMat, 1.15, 2.2, -2.53);
+  plane(ivFront, 0.62, 0.34, dark, -1.6, 2.45, 3.36, 0, Math.PI); plane(ivFront, 0.56, 0.28, ivClkMat, -1.6, 2.45, 3.33, 0, Math.PI);
+  box(g, 3.0, 0.07, 0.9, woodM, 0, 0.8, -1.2); box(g, 2.8, 0.76, 0.06, dark, 0, 0.38, -0.84); box(g, 2.8, 0.76, 0.06, dark, 0, 0.38, -1.56);
+  for (const x of [-0.75, 0.75]) { box(g, 0.5, 0.06, 0.46, dark, x, 0.46, -1.78); box(g, 0.5, 0.74, 0.07, dark, x, 1.0, -2.04); }
+  box(g, 0.36, 0.02, 0.25, steel, 0.75, 0.85, -1.2); box(g, 0.36, 0.24, 0.02, steel, 0.75, 0.96, -1.04, 0.3, 0, 0);
+  box(g, 0.26, 0.012, 0.34, white, -0.7, 0.845, -1.12); for (const z of [-1.0, -1.08, -1.16]) box(g, 0.18, 0.014, 0.02, lam({ color: 0x8a8a90 }), -0.7, 0.847, z);
+  for (const x of [-0.2, 0.25]) box(g, 0.07, 0.12, 0.07, lam({ color: 0xbfe6fa, transparent: true, opacity: 0.8 }), x, 0.9, -1.3);
+  box(g, 0.5, 0.06, 0.46, navy, 0, 0.46, 0.3); box(g, 0.5, 0.6, 0.07, navy, 0, 0.8, 0.55); for (const sx of [-1, 1]) for (const z of [0.12, 0.5]) box(g, 0.05, 0.46, 0.05, dark, sx * 0.21, 0.23, z);
+  box(ivFront, 1.0, 2.1, 0.08, woodM, 1.7, 1.05, 3.36); box(ivFront, 0.08, 0.08, 0.08, M.knob, 1.35, 1.0, 3.3);
+  box(ivFront, 1.3, 0.85, 0.05, white, 0.0, 1.9, 3.37); box(ivFront, 1.14, 0.69, 0.05, lam({ color: 0x7ab0a8 }), 0.0, 1.9, 3.355); box(ivFront, 0.5, 0.3, 0.05, lam({ color: 0xf2c230 }), 0.2, 1.8, 3.34);
+  for (const [x, z] of [[1.9, -2.2], [-2.9, 2.9]]) { const g = z > 0 ? ivFront : ivRoom; box(g, 0.3, 0.3, 0.3, lam({ color: 0xd8805a }), x, 0.15, z); for (const [dx, dy] of [[0, .5], [-.14, .36], [.14, .4]]) { const c = new THREE.Mesh(new THREE.ConeGeometry(0.14, 0.6, 4), M.leaf); c.position.set(x + dx, 0.4 + dy, z); g.add(c); } }
+}
+const ivA = mkExtra(ivRoom, { skin: lightSkin ? 0x7a4a2e : 0xf1c6a6, top: 0x3a3e48, pants: 0x2a2a30, hair: lightSkin ? 0x15100e : 0x8a8a90 }), ivB = mkExtra(ivRoom, { skin: 0xc68a5e, top: 0x7a2e4a, pants: 0x2a2a30, hair: 0x2a1a12, long: true });
+box(ivA.e, 0.2, 0.3, 0.02, lam({ color: 0xf6f2ea }), 0, 1.16, 0.162); box(ivA.e, 0.07, 0.3, 0.03, lam({ color: 0xe8443a }), 0, 1.14, 0.17); box(ivA.hd, 0.34, 0.07, 0.02, lam({ color: 0x18181a }), 0, 0.22, 0.19);
+box(ivB.e, 0.16, 0.1, 0.02, lam({ color: 0xf6f2ea }), 0, 1.27, 0.162); ivA.e.visible = false; ivB.e.visible = false;
+S.interview = (u, d, k, t) => {      // PLACE: an interview room. p.mode 'empty' (default): 9:04 on the wall clock, your chair in front of the table is empty, one interviewer checks his watch, then both look up; 'late': you burst in from the side, both heads turn, you raise a hand and sag; 'talk' / 'phone': you at the front, talking to the camera (phone held up), the panel staring behind you; 'sit': the reverse shot over the interviewers' shoulders, 8:58 on the clock behind you, you in the chair, smiling and talking. p.view 'close'
+  const m = PARAM.mode || 'empty', close = PARAM.view === 'close', b = Math.sin(u * 2.2), g = Math.sin(u * 5.2), g2 = Math.sin(u * 3.1 + 1), ty = Math.sin(u * 14);
+  mood('day', 0); setSky(0xdfe6ee); ivLamp.intensity = 1.0; ivLamp.position.set(IVX, 2.5, IVZ + 1.2); ivFront.visible = m === 'sit'; ivClkMat.map = ivClk[m === 'sit' ? 1 : 0];
+  ivA.e.position.set(-0.75, -0.27, -1.78); ivB.e.position.set(0.75, -0.27, -1.78);
+  const desk = { aL: [-30, 10, -70], aR: [-30, -10, -70] }, cross = { aL: [-50, 34, -96], aR: [-50, -34, -96] };
+  if (m === 'sit') { const nod = 3 * Math.sin(u * 4);
+    ivLamp.position.set(IVX + 0.4, 2.2, IVZ - 1.0); ivLamp.intensity = 2.4;
+    pose({ x: IVX, y: 0.58, z: IVZ + 0.3, yaw: 180, ...SEAT, face: blinkAt(u, g2 > -0.2 ? 'happy' : 'neutral', [0.9, 2.6]), torso: [2, 3 * g, 0], head: [-3 + nod, 6 * g2, 2 * b], aL: [-40, -8, -70], aR: [-46 - 12 * g, 14, -84 + 14 * g] });
+    xPose(ivA, { face: 'happy', head: [3 + nod * 0.6, 0, 0], ...desk }); xPose(ivB, { face: 'happy', head: [2, 0, 3 * b], aL: [-30, 10, -70], aR: [-30, -10, -70 + 5 * ty] });
+    TILT = PARAM.tilt !== undefined ? PARAM.tilt : (close ? 6 : 4);
+    if (close) cam([IVX - 0.3, 1.3, IVZ - 1.5], [IVX, 1.12, IVZ + 0.3], [IVX - 0.25, 1.28, IVZ - 1.3], [IVX, 1.13, IVZ + 0.3], k, 42);
+    else cam([IVX + 0.25, 2.0, IVZ - 2.5], [IVX, 1.0, IVZ + 0.3], [IVX + 0.2, 1.95, IVZ - 2.4], [IVX, 1.02, IVZ + 0.3], k, 54);
+    return; }
+  if (m === 'empty') { const lk = sm(d * 0.5, d * 0.64, u); pose({ x: 0, y: -5, z: 0, shadow: false });
+    xPose(ivA, { face: lk > 0.5 ? 'angry' : 'dead', head: [20 * (1 - lk), 16 * (1 - lk), 0], aL: [-62, 34, -98], aR: [-30, -10, -70] });
+    xPose(ivB, { face: 'dead', head: [8 - 6 * lk, 0, 3 * b], aL: [-30, 10, -70], aR: [-30, -10, -70 + 6 * ty] }); }
+  else if (m === 'late') { const v = clamp(u / 1.2, 0, 1), stop = sm(0.8, 1, v), run = Math.sin(u * 20) * (1 - stop), sag = sm(1.9, 2.5, u), x = lerp(2.4, 0.78, sm(0, 1, v)), lk = sm(0.3, 0.7, u);
+    pose({ x: IVX + x, y: STAND_Y + 0.06 * Math.abs(run), z: IVZ + 0.25, yaw: -80 + 74 * stop, face: sag > 0.5 ? 'groggy' : 'pant', torso: [14 * (1 - stop) + 8 * sag, 0, 0], head: [-6 + 12 * sag, 0, 0],
+      aL: [(-50 * run - 20) * (1 - stop), -20 * (1 - stop) - 8, -70 * (1 - stop)], aR: [lerp((50 * run - 20), -150 * (1 - sag), stop), 20 * (1 - stop) + 10, lerp(-70, -24, stop) * (1 - sag)], lL: [-50 * run, 0, 55 * Math.max(0, run)], lR: [50 * run, 0, 55 * Math.max(0, -run)], sq: 0.04 * sag });
+    xPose(ivA, { face: 'angry', head: [0, 30 * lk, 0], ...cross }); xPose(ivB, { face: 'dead', head: [0, 22 * lk, 0], ...desk }); }
+  else { const ph = m === 'phone', X = IVX + 0.3, Z = IVZ + 1.7;
+    pose({ x: X, z: Z, yaw: -6, face: blinkAt(u, ph ? (g2 > 0.2 ? 'happy' : 'neutral') : (g2 > 0.2 ? 'neutral' : 'groggy'), [0.7, 2.3, 3.9]), head: [-4 + 3 * g2, 6 * g, 2 * g], torso: [-2, 3 * g, 0], aR: ph ? [-70 + 3 * g, 4, -74] : [-52 - 14 * g, 22, -96 + 16 * g], aL: [-46 + 12 * g2, -24, -92 - 14 * g2], lL: [0, -4, 0], lR: [0, 4, 0] }); handPhone.visible = ph;
+    xPose(ivA, { face: ph ? 'dead' : 'angry', head: [0, 8, 0], ...cross }); xPose(ivB, { face: 'dead', head: [0, -6, 0], ...desk });
+    if (close) { TILT = PARAM.tilt !== undefined ? PARAM.tilt : 7; cam([X + 0.35, 1.42 * BS, Z + 2.5], [X, 1.24 * BS, Z], [X + 0.3, 1.42 * BS, Z + 2.2], [X, 1.25 * BS, Z], k, 42); return; } }
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : 8;
+  cam([IVX + 0.45, 1.6, IVZ + 3.7], [IVX, 1.05, IVZ - 1.2], [IVX + 0.38, 1.56, IVZ + 3.4], [IVX, 1.07, IVZ - 1.2], k, 48);
+};
+// --- the lobby outside the interview room: a row of four chairs under the INTERVIEWS sign, three other candidates and your chair
+const LBX = -40, LBZ = 120, lobby = grp(scene, LBX, 0, LBZ), lobLamp = new THREE.PointLight(0xfff0d8, 0, 0, 2); scene.add(lobLamp); lobLamp.position.set(LBX, 2.6, LBZ + 1.0);
+const lobClk = ['8:59', '8:40'].map((s) => signTex([[s, 70, 68]], '#18181c', '#6af0a0', 256, 128)), lobClkMat = basic({ map: lobClk[0] });
+{ const g = lobby, wallM = lam({ map: flatTex(0xf0e6d6) }), dark = lam({ color: 0x2a2a30 }), woodM = lam({ map: T.wood, color: 0xb88a5a }), white = lam({ color: 0xf6f2ea }), teal = lam({ color: 0x2e8a8a }), navy = lam({ color: 0x2e4a7a });
+  plane(g, 10, 8, lam({ map: flatTex(0x8a94a4, 0x7a8494) }), 0, 0, 0, -Math.PI / 2, 0, 5, 4, 8, 8);
+  plane(g, 10, 5, wallM, 0, 2.5, -2.4, 0, 0, 5, 3, 8, 4); plane(g, 8, 5, wallM, -4.4, 2.5, 0, 0, Math.PI / 2, 4, 3, 8, 4); plane(g, 8, 5, wallM, 4.4, 2.5, 0, 0, -Math.PI / 2, 4, 3, 8, 4);
+  box(g, 10, 0.5, 0.06, navy, 0, 0.25, -2.37);
+  for (const x of [-1.2, -0.4, 0.4, 1.2]) { box(g, 0.7, 0.12, 0.5, teal, x, 0.5, -1.9); box(g, 0.7, 0.62, 0.1, teal, x, 0.92, -2.19); box(g, 0.56, 0.44, 0.4, dark, x, 0.22, -1.9); }
+  plane(g, 2.1, 0.46, basic({ map: signTex([['INTERVIEWS', 76, 68]], '#2e4a7a', '#f6f2ea', 512, 128) }), -0.35, 2.3, -2.37);
+  box(g, 0.74, 0.42, 0.05, dark, 1.2, 2.3, -2.36); plane(g, 0.66, 0.34, lobClkMat, 1.2, 2.3, -2.33);
+  box(g, 1.0, 2.1, 0.06, woodM, 3.0, 1.05, -2.37); box(g, 0.08, 0.08, 0.06, M.knob, 2.65, 1.0, -2.32); plane(g, 0.6, 0.2, basic({ map: signTex([['ROOM 2', 44, 38]], '#f6f2ea', '#2e4a7a', 256, 76) }), 3.0, 2.3, -2.36);
+  box(g, 0.34, 1.0, 0.34, white, -3.1, 0.5, -2.1); box(g, 0.26, 0.4, 0.26, lam({ color: 0x8fc8e4, transparent: true, opacity: 0.8 }), -3.1, 1.2, -2.1);
+  box(g, 0.3, 0.3, 0.3, lam({ color: 0xd8805a }), -2.3, 0.15, -2.05); for (const [dx, dy] of [[0, .5], [-.14, .36], [.14, .4]]) { const c = new THREE.Mesh(new THREE.ConeGeometry(0.14, 0.6, 4), M.leaf); c.position.set(-2.3 + dx, 0.4 + dy, -2.05); g.add(c); }
+  box(g, 0.6, 0.4, 0.5, woodM, 2.15, 0.2, -1.9); box(g, 0.3, 0.02, 0.22, lam({ color: 0xe8556a }), 2.1, 0.41, -1.9, 0, 0.3, 0);
+}
+const cdA = mkExtra(lobby, { skin: lightSkin ? 0x7a4a2e : 0xf1c6a6, top: 0x3a3e48, pants: 0x2a2a30, hair: lightSkin ? 0x15100e : 0xa8442a }), cdB = mkExtra(lobby, { skin: 0xc68a5e, top: 0x4a5a8a, pants: 0x2e3244, hair: 0x2a2a2a, long: true }), cdC = mkExtra(lobby, { skin: 0xf1c6a6, top: 0x5a4a3a, pants: 0x3a3028, hair: 0xd8b060 });
+seatLegs(cdA, 0x2a2a30); seatLegs(cdB, 0x2e3244); seatLegs(cdC, 0x3a3028);
+[[cdA, 0xe8443a], [cdC, 0x3a9a6a]].forEach(([f, c]) => { box(f.e, 0.2, 0.3, 0.02, lam({ color: 0xf6f2ea }), 0, 1.16, 0.162); box(f.e, 0.07, 0.3, 0.03, lam({ color: c }), 0, 1.14, 0.17); });
+[cdA, cdB, cdC].forEach((f, i) => { box(f.e, 0.32, 0.03, 0.24, lam({ color: [0xf2c230, 0xf6f2ea, 0x5a8af0][i] }), 0, 0.89, 0.34); f.e.visible = false; });
+S.lobby = (u, d, k, t) => {          // PLACE: the lobby outside the interview room (four chairs under the INTERVIEWS sign). p.mode 'wait' (default): 8:59, three candidates sit ready with their folders, one checks the time, then they all look at the empty chair; 'early': 8:40, nobody else is there yet, you sit with a coffee, calm. p.view 'close' (early)
+  const m = PARAM.mode || 'wait', close = PARAM.view === 'close', early = m === 'early', b = Math.sin(u * 2.2), g2 = Math.sin(u * 3.1 + 1);
+  mood('day', 0); setSky(0xdfe6ee); lobLamp.intensity = 1.0; lobClkMat.map = lobClk[early ? 1 : 0];
+  const X = LBX + 0.4, Z = LBZ - 1.86, lap = { aL: [-24, 8, -64], aR: [-24, -8, -64] };
+  if (early) { const sip = sm(0.6, 1.0, u) * (1 - sm(1.6, 2.0, u)) * (close ? 0 : 1); mugH.visible = true;
+    pose({ x: X, y: 0.66 / BS, z: Z, face: sip > 0.5 ? 'blink' : blinkAt(u, 'happy', [0.4, 2.6]), torso: [2, 0, 2 * b], head: [-4 - 8 * sip, 5 * g2, 3 * b], aL: [-50 - 34 * sip, -8, -96 - 24 * sip], aR: [-30, 10, -70], lL: [-90, -4, 90], lR: [-90, 4, 90], shadow: false });
+    TILT = PARAM.tilt !== undefined ? PARAM.tilt : (close ? 7 : 9);
+    if (close) cam([X + 0.3, 1.34, Z + 2.2], [X, 1.14, Z], [X + 0.25, 1.33, Z + 1.95], [X, 1.15, Z], k, 42);
+    else cam([LBX + 0.5, 1.5, LBZ + 4.3], [LBX + 0.1, 1.1, LBZ - 1.9], [LBX + 0.42, 1.47, LBZ + 3.9], [LBX + 0.1, 1.12, LBZ - 1.9], k, 44);
+    return; }
+  const lk = sm(d * 0.5, d * 0.64, u); pose({ x: 0, y: -5, z: 0, shadow: false });
+  cdA.e.position.set(-1.2, -0.19, -1.9); cdB.e.position.set(-0.4, -0.19, -1.9); cdC.e.position.set(1.2, -0.19, -1.9);
+  xPose(cdA, { face: 'happy', head: [4, 30 * lk, 2 * b], ...lap }); xPose(cdB, { face: 'dead', head: [16 * (1 - lk), 50 * lk, 0], aL: [-58 * (1 - lk) - 24 * lk, 30 * (1 - lk) + 8 * lk, -98 * (1 - lk) - 64 * lk], aR: [-24, -8, -64] });
+  xPose(cdC, { face: 'happy', head: [4, -44 * lk, -2 * b], ...lap });
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : 9;
+  cam([LBX + 0.4, 1.55, LBZ + 4.6], [LBX, 1.1, LBZ - 1.9], [LBX + 0.32, 1.5, LBZ + 4.2], [LBX, 1.12, LBZ - 1.9], k, 44);
+};
+// --- your street on bin day: a row of houses, your front path down to the curb, the neighbours' bins already out, and the garbage truck that does not wait
+const TRX = 80, TRZ = 120, trashSt = grp(scene, TRX, 0, TRZ), gtruck = grp(trashSt, 0, 0, -0.75), binW = grp(trashSt, 0, 0, 0), binLid = grp(binW, 0, 0.93, -0.26), binBags = grp(binW, 0, 0, 0), bagsPile = grp(binW, 0, 0, 0), flies = [];
+{ const g = trashSt, pave = lam({ map: flatTex(0xcfc8b8, 0xb8b0a0) }), white = lam({ color: 0xf2f0e8 }), dark = lam({ color: 0x2a2a30 }), glass = lam({ color: 0xbfe2fa }), grass = lam({ color: 0x7ab86a }), woodM = lam({ map: T.wood, color: 0x9a6a3a });
+  plane(g, 70, 30, lam({ color: 0x50525c }), 0, 0, 4, -Math.PI / 2, 0, 1, 1, 8, 6);
+  box(g, 70, 0.08, 1.6, pave, 0, 0.04, -3.0); box(g, 70, 0.08, 3.4, grass, 0, 0.03, -5.4);
+  for (let i = -7; i <= 7; i++) box(g, 1.3, 0.02, 0.12, white, i * 3.2, 0.012, 1.3);
+  const hc = [0xe8b08a, 0x9ab0c8, 0xf0dca8, 0xb8d0a0, 0xd89ab0, 0xc8b8e0, 0xe8c070], rc = [0x8a4a3a, 0x4a5a7a, 0x6a4a3a];
+  for (let i = -5; i <= 5; i++) { const x = i * 4.6, h = 3.0 + ((i + 5) % 2) * 0.5; box(g, 4.0, h, 3, lam({ color: hc[(i + 5) % 7] }), x, h / 2, -8.6); box(g, 4.4, 0.34, 3.5, lam({ color: rc[(i + 5) % 3] }), x, h + 0.17, -8.6); box(g, 3.2, 0.3, 2.4, lam({ color: rc[(i + 5) % 3] }), x, h + 0.49, -8.6);
+    box(g, 0.9, 1.9, 0.06, lam({ color: i === 0 ? 0xe8443a : 0x6a4a32 }), x, 0.95, -7.08); box(g, 0.08, 0.08, 0.06, M.knob, x + 0.3, 0.95, -7.04);
+    for (const dx of [-1.25, 1.25]) { box(g, 0.9, 0.9, 0.06, white, x + dx, 1.6, -7.08); box(g, 0.74, 0.74, 0.06, glass, x + dx, 1.6, -7.06); }
+    box(g, 1.0, 0.082, 3.5, pave, x, 0.032, -5.4); }
+  for (const x of [-6.9, -2.3, 2.3, 6.9]) { box(g, 0.2, 1.2, 0.2, woodM, x, 0.6, -6.3); for (const [dy, s] of [[1.6, 0.9], [2.2, 0.65]]) { const c = new THREE.Mesh(new THREE.ConeGeometry(s, 1.3, 5), M.leaf); c.position.set(x, dy + 0.2, -6.3); g.add(c); } }
+  for (const [x, cl] of [[-3.6, 0x4a5a7a], [3.9, 0x6a6e78], [-8.2, 0x4a5a7a], [8.5, 0x2e7a4a]]) { box(g, 0.5, 0.82, 0.5, lam({ color: cl }), x, 0.51, -2.75); box(g, 0.54, 0.05, 0.54, lam({ color: cl }), x, 1.18, -3.03, -1.35, 0, 0); }
+  for (const [x, y, w] of [[-4, 6.6, 2.4], [3.6, 7.3, 3.0]]) box(g, w, 0.5, 0.2, basic({ color: 0xffffff }), x, y, -12);
+  // the garbage truck (front toward +x)
+  const body = lam({ color: 0x3a9a6a }), bodyD = lam({ color: 0x2e7a54 }), cabM = lam({ color: 0xf6f2ea });
+  box(gtruck, 4.9, 0.24, 1.6, dark, 0, 0.56, 0); box(gtruck, 3.0, 1.9, 1.74, body, -0.25, 1.62, 0); box(gtruck, 3.02, 0.14, 1.76, bodyD, -0.25, 1.2, 0); box(gtruck, 3.02, 0.14, 1.76, bodyD, -0.25, 2.1, 0);
+  box(gtruck, 0.9, 1.5, 1.74, bodyD, -2.15, 1.42, 0, 0, 0, 0.16); box(gtruck, 0.5, 0.5, 1.5, dark, -2.5, 0.9, 0);
+  box(gtruck, 1.3, 1.55, 1.7, cabM, 1.95, 1.42, 0); box(gtruck, 0.06, 0.62, 1.44, glass, 2.61, 1.74, 0); box(gtruck, 0.7, 0.56, 1.72, glass, 2.0, 1.74, 0); box(gtruck, 0.3, 0.14, 0.3, basic({ color: 0xffa030 }), 1.9, 2.27, 0);
+  for (const x of [1.9, -0.7, -1.7]) for (const z of [-0.78, 0.78]) { const w = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.42, 0.3, 10), dark); w.rotation.x = Math.PI / 2; w.position.set(x, 0.42, z); gtruck.add(w); }
+  for (const z of [-0.6, 0.6]) { box(gtruck, 0.06, 0.16, 0.3, basic({ color: 0xfff2c0 }), 2.62, 0.9, z); box(gtruck, 0.06, 0.14, 0.24, basic({ color: 0xff4030 }), -2.62, 1.9, z); }
+  box(gtruck, 0.36, 0.06, 0.5, dark, -2.75, 0.5, 0.62); box(gtruck, 0.05, 1.0, 0.05, lam({ color: 0xf2c83a }), -2.6, 1.75, 0.86);
+  plane(gtruck, 1.9, 0.5, basic({ map: signTex([['CITY WASTE', 64, 66]], '#3a9a6a', '#f6f2ea', 512, 128) }), -0.25, 1.65, 0.875);
+  // your wheelie bin: body, hinged lid, wheels, handle; the bags that did not fit
+  const binM = lam({ color: 0x2e7a4a }), bag = lam({ color: 0x2a2a30 }), bag2 = lam({ color: 0x3a3a44 });
+  box(binW, 0.5, 0.82, 0.5, binM, 0, 0.51, 0); box(binLid, 0.54, 0.05, 0.54, lam({ color: 0x24643c }), 0, 0, 0.27); box(binW, 0.4, 0.04, 0.05, dark, 0, 0.9, -0.31);
+  for (const sx of [-1, 1]) { const w = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.1, 0.06, 8), dark); w.rotation.z = Math.PI / 2; w.position.set(sx * 0.28, 0.1, -0.18); binW.add(w); }
+  box(binBags, 0.4, 0.3, 0.4, bag, 0, 1.02, 0.0, 0.2, 0.3, 0.1); box(binBags, 0.3, 0.26, 0.3, bag2, 0.08, 1.24, 0.04, 0.3, 0.6, 0.2); box(binBags, 0.1, 0.1, 0.1, bag, 0.08, 1.4, 0.04);
+  box(bagsPile, 0.44, 0.36, 0.4, bag, -0.5, 0.2, 0.12, 0, 0.4, 0.1); box(bagsPile, 0.4, 0.32, 0.38, bag2, -0.42, 0.18, 0.55, 0.1, 0.9, 0); box(bagsPile, 0.34, 0.28, 0.32, bag, -0.52, 0.5, 0.3, 0.2, 0.2, 0.3); box(bagsPile, 0.1, 0.1, 0.1, bag, -0.52, 0.68, 0.3);
+  for (let i = 0; i < 4; i++) { const f = box(g, 0.035, 0.035, 0.035, basic({ color: 0x18181a }), 0, 0, 0); f.visible = false; flies.push(f); }
+}
+const binman = mkExtra(gtruck, { skin: 0xc68a5e, top: 0xe8e03a, pants: 0xf07a2a, hair: 0x2a2a2a });
+for (const y of [0.86, 1.1]) box(binman.e, 0.52, 0.05, 0.34, lam({ color: 0xd8dce4 }), 0, y, 0); box(binman.hd, 0.46, 0.1, 0.42, lam({ color: 0xf07a2a }), 0, 0.42, 0.0); box(binman.hd, 0.4, 0.03, 0.2, lam({ color: 0xf07a2a }), 0, 0.37, 0.27);
+binman.e.position.set(-2.78, 0.53, 0.62); binman.e.rotation.set(0, -Math.PI / 2, 0); binman.e.visible = false; gtruck.visible = false; binW.visible = false;
+const CURB = [0.3, -2.95];
+S.trash_day = (u, d, k, t) => {      // PLACE: your street on bin day. p.mode 'miss' (default): the garbage truck pulls away, you run down your front path dragging the full bin, get to the curb too late, look after it and sag; 'full': you stand next to your overflowing bin, bags piled beside it, flies, and hold your nose; 'talk' / 'phone': the same spot, talking to the camera (phone held up); 'out': sunrise, you wheel the bin down the path and park it at the curb, unhurried; 'early': the truck pulls up, you are already at the curb with a coffee, waving at the driver; 'end': the bin is empty, lid open, you stand beside it with the coffee (use p.view 'close')
+  const m = PARAM.mode || 'miss', close = PARAM.view === 'close', b = Math.sin(u * 2.2), g = Math.sin(u * 5.2), g2 = Math.sin(u * 3.1 + 1), w = Math.sin(u * 9), X = TRX + CURB[0], Z = TRZ + CURB[1];
+  mood('day', 0); setSky(m === 'out' ? 0xf7c8a8 : (m === 'early' || m === 'end') ? 0xf7dcb8 : 0xbfe2fa); stars.visible = false;
+  binW.visible = true; binW.position.set(CURB[0] - 0.75, 0.08, CURB[1] + 0.1); binW.rotation.set(0, 0, 0); binLid.rotation.x = 0; binBags.visible = false; bagsPile.visible = false;
+  const fly = () => flies.forEach((f, i) => { f.visible = true; f.position.set(binW.position.x + 0.42 * Math.sin(t * (3.1 + i) + i * 2), 1.35 + 0.22 * Math.sin(t * (4.3 + i * 0.7) + i), binW.position.z + 0.3 * Math.cos(t * (2.7 + i) + i)); });
+  if (m === 'miss') { const v = clamp(u / 1.5, 0, 1), stop = sm(0.85, 1, v), run = Math.sin(u * 20) * (1 - stop), sag = sm(2.0, 2.6, u), z = lerp(-6.2, CURB[1], sm(0, 1, v)), lk = sm(1.3, 1.6, u);
+    gtruck.visible = true; gtruck.position.set(0.9 + 0.5 * u + 1.5 * u * u, 0.015 * Math.sin(u * 30), -0.75); xPose(binman, { face: 'dead', head: [0, 70 * sm(0.2, 0.5, u), 0], aL: [-150, 0, -20], aR: [-40 * sm(0.4, 0.7, u), 30 * sm(0.4, 0.7, u), -60 * sm(0.4, 0.7, u)] });
+    binBags.visible = true; binW.position.set(CURB[0] - 0.62, 0.08, z - 0.3 * (1 - stop) + 0.1 * stop); binW.rotation.x = 0.4 * (1 - stop);
+    pose({ x: X, y: STAND_Y + 0.06 * Math.abs(run), z: TRZ + z, yaw: 0, face: sag > 0.5 ? 'groggy' : 'pant', torso: [14 * (1 - stop) + 8 * sag, 0, 0], head: [-6 + 14 * sag, 62 * lk * (1 - 0.7 * sag), 0],
+      aR: [lerp(50 * run - 20, -150 * (1 - sag), stop), 20 * (1 - stop) + 10, lerp(-70, -24, stop) * (1 - sag)], aL: [lerp(34, 0, stop), -22 + 14 * stop, -10], lL: [-50 * run, 0, 55 * Math.max(0, run)], lR: [50 * run, 0, 55 * Math.max(0, -run)], sq: 0.04 * sag }); }
+  else if (m === 'out') { const v = sm(0, d * 0.7, u), wk = 1 - sm(d * 0.62, d * 0.7, u), st = Math.sin(u * 9) * wk, z = lerp(-6.2, CURB[1], v), pat = sm(d * 0.78, d * 0.9, u);
+    binW.position.set(CURB[0] - 0.62, 0.08, z - 0.28 * wk + 0.1 * (1 - wk)); binW.rotation.x = 0.36 * wk;
+    pose({ x: X, y: STAND_Y + 0.03 * Math.abs(st), z: TRZ + z, face: blinkAt(u, 'happy', [1.1, 2.6]), torso: [3 * wk, 0, 3 * st], head: [-3, 20 * (1 - wk) * (1 - pat), 0], aR: [-26 * st, 8, -10], aL: [lerp(30, -8, 1 - wk), -22 + 6 * (1 - wk), -10 - 20 * pat], lL: [-30 * st, 0, 36 * Math.max(0, st)], lR: [30 * st, 0, 36 * Math.max(0, -st)] }); }
+  else if (m === 'early') { const inn = sm(0, d * 0.45, u), hi = sm(d * 0.3, d * 0.5, u);
+    gtruck.visible = true; gtruck.position.set(lerp(-10, -2.35, inn), 0.012 * Math.sin(u * 30) * (1 - inn), -0.75); binman.e.visible = false; mugH.visible = true; binW.position.x = CURB[0] - 0.2;
+    pose({ x: X + 0.62, z: Z, yaw: -8, face: blinkAt(u, 'happy', [0.9, 2.6]), torso: [-2, 0, 0], head: [-3, -24 * (1 - hi) - 8 * hi, 2 * b], aL: [-36, -10, -96], aR: [lerp(0, -150, hi), 12 + 14 * hi * w, lerp(-8, -30, hi)], lL: [0, -4, 0], lR: [0, 4, 0] }); }
+  else if (m === 'end') { binLid.rotation.x = -1.9; mugH.visible = true; const sip = sm(0.8, 1.2, u) * (1 - sm(1.8, 2.2, u)) * (close ? 0 : 1);
+    pose({ x: X, y: STAND_Y + 0.012 * b, z: Z, yaw: -6, face: sip > 0.5 ? 'blink' : blinkAt(u, 'happy', [1.0, 2.8]), torso: [-3 + 2 * b, 0, 0], head: [-5 - 6 * sip, 5 * g2, 2 * b], aL: [-36 - 40 * sip, -10, -96 - 28 * sip], aR: [0, 8, -6], lL: [0, -5, 0], lR: [0, 5, 0] }); }
+  else { binBags.visible = true; bagsPile.visible = true; binLid.rotation.x = -1.9; fly();
+    if (m === 'full') { const sag = sm(d * 0.45, d * 0.7, u);
+      pose({ x: X, z: Z, yaw: -22, face: sag > 0.5 ? 'groggy' : 'neutral', torso: [4 + 6 * sag, 0, 0], head: [10 + 6 * sag, -26, 0], aR: [-70, -30, -128], aL: [0, -10, -6], lL: [0, -4, 0], lR: [0, 4, 0], sq: 0.03 * sag }); }
+    else { const ph = m === 'phone';
+      pose({ x: X, z: Z, yaw: -6, face: blinkAt(u, ph ? (g2 > 0.2 ? 'happy' : 'neutral') : (g2 > 0.2 ? 'neutral' : 'groggy'), [0.7, 2.3, 3.9]), head: [-4 + 3 * g2, 6 * g, 2 * g], torso: [-2, 3 * g, 0], aR: ph ? [-70 + 3 * g, 4, -74] : [-52 - 14 * g, 22, -96 + 16 * g], aL: [-46 + 12 * g2, -24, -92 - 14 * g2], lL: [0, -4, 0], lR: [0, 4, 0] }); handPhone.visible = ph; } }
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : (close ? 7 : 10);
+  if (close) cam([X - 0.1, 1.42 * BS, Z + 2.6], [X - 0.2, 1.22 * BS, Z], [X - 0.1, 1.42 * BS, Z + 2.3], [X - 0.2, 1.23 * BS, Z], k, 44);
+  else cam([TRX + 0.5, 1.7, TRZ + 3.6], [TRX + 0.05, 1.2, TRZ - 3.4], [TRX + 0.4, 1.65, TRZ + 3.2], [TRX + 0.05, 1.22, TRZ - 3.4], k, 50);
+};
+S.truck_back = (u, d, k, t) => {     // your street from beside the moving garbage truck, looking back. p.mode 'chase' (default): the collector on the rear step watches you run after the truck dragging your bin, and you fall behind; 'wave': sunrise, the bin is empty, you stand at the curb with a coffee and wave the truck off, the collector waves back
+  const m = PARAM.mode || 'chase', wave = m === 'wave', w = Math.sin(u * 9), b = Math.sin(u * 2.2);
+  mood('day', 0); setSky(wave ? 0xf7dcb8 : 0xbfe2fa); stars.visible = false;
+  const tx = wave ? 2.2 + 0.2 * u + 0.35 * u * u : -7 + 2.4 * u;
+  gtruck.visible = true; gtruck.position.set(tx, 0.015 * Math.sin(u * 30), -0.75); binW.visible = true; binW.rotation.set(0, 0, 0); binLid.rotation.x = 0; binBags.visible = !wave; bagsPile.visible = false;
+  let hx, hz;
+  if (wave) { hx = CURB[0]; hz = CURB[1]; binW.position.set(hx + 0.75, 0.08, hz + 0.05); binLid.rotation.x = -1.9; mugH.visible = true;
+    pose({ x: TRX + hx, z: TRZ + hz, yaw: 8, face: blinkAt(u, 'happy', [0.9, 2.4]), torso: [-2, 0, 0], head: [-4, 8, 2 * b], aL: [-36, -10, -96], aR: [-150, 14 + 14 * w, -30], lL: [0, -4, 0], lR: [0, 4, 0] });
+    xPose(binman, { face: 'happy', head: [0, 0, 0], aL: [-150, 0, -20], aR: [-160, 14 + 14 * w, -24] }); }
+  else { const run = Math.sin(u * 19), tire = sm(d * 0.55, d * 0.9, u); hx = tx - 5.0 - 0.55 * u - 0.5 * tire; hz = -0.85;
+    binW.position.set(hx - 0.62, 0.0, hz - 0.1); binW.rotation.set(0, Math.PI / 2, 0); binW.rotateX(0.42);
+    pose({ x: TRX + hx, y: STAND_Y + 0.06 * Math.abs(run), z: TRZ + hz, yaw: 90, face: 'pant', torso: [16 + 6 * tire, 0, 0], head: [-10, 0, 0], aR: [-96 + 8 * run, 8, -20], aL: [36, -10, -8], lL: [-50 * run, 0, 55 * Math.max(0, run)], lR: [50 * run, 0, 55 * Math.max(0, -run)] });
+    xPose(binman, { face: 'dead', head: [0, 0, 6 * Math.sin(u * 3)], aL: [-150, 0, -20], aR: [0, 8, -10] }); }
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : 6;
+  const cx = TRX + tx - (wave ? 3.1 : 1.5), cz = TRZ - 0.75 + (wave ? 2.15 : 1.75), lx = TRX + (wave ? hx + 0.6 : hx + 0.9), lzz = TRZ + (wave ? hz + 0.3 : hz + 0.3);
+  cam([cx, 2.0, cz], [lx, 1.1, lzz], [cx, 2.0, cz], [lx, 1.12, lzz], k, 52, 0.01, t);
+};
 // story-friendly names for the shots (specs use these)
 const ALIAS = { asleep_smoke_alarm: 's01', bolt_upright: 's02', smoke_alarm_swat: 's03', phone_buzz_asleep: 's04', snooze_slaps: 's05', late_sprint: 's06', set_alarm_in_bed: 's07',
   pushups: 's08', walk_steps: 's09', stretch_win: 's10', floor_ping: 's11', thinking: 's12a', shake_phone: 's12b', out_the_door: 's14', store_art: 'ways' };
-const TILTS = { s05: 5, s06: 11, s07: 12, s08: 10, s09: 13, s10: 14, s11: 12, s12a: 15, s12b: 13, s14: 14, squats: 12, talk: 15, facepalm: 15, alarm_slapped: 8, alarm_talk: -2, alarm_thrown: 8, alarm_held: 6, bus_stop: 12, class_late: 10, class_desk: 4, across_room_go: 10, back_to_bed: 8, cafe_late: 10, cafe_work: -1, cafe_talk: 15, dog_wake: 10, dog_up: 10, dog_door: 10, dog_walk: 12, dog_end: 2, roommate_wake: 9, kitchen_mate: 9, kitchen_you: 15, kitchen_walk: 13, neighbor: 6, building: 0, gym_wait: 10, gym_alone: 8, gym_both: 8, gym_talk: 15, nightstand_ring: 10, phone_tap: 15, kitchen_scan: 15, hands_67: 13, stair_climb: 12, library_study: 9, exam_seat: 7, office_board: 0, office_in: 9, airport_gate: 15, airport_walk: 12, first_ring: 9, sofa_nap: 8, dinner: 9, mom_call: 9, phone_ear: 9, elevator: 9, door_dash: 9, train_platform: 12, train_inside: 9, keys_hunt: 11, court_dock: 6, court_judge: 0, meeting_nod: 9, cafe_order: 13, market: 11, hilltop: 10, taxi_ride: -5, reception: 11, kid_wake: 0, school_gate: 11, school_office: 11, cinema: 9, crosswalk: 11, vending: 11, breakfast: 9, stove_cook: 12, court: 9, bathroom: 10, bus_inside: 10, coffee_pot: 11 };
+const TILTS = { s05: 5, s06: 11, s07: 12, s08: 10, s09: 13, s10: 14, s11: 12, s12a: 15, s12b: 13, s14: 14, squats: 12, talk: 15, facepalm: 15, alarm_slapped: 8, alarm_talk: -2, alarm_thrown: 8, alarm_held: 6, bus_stop: 12, class_late: 10, class_desk: 4, across_room_go: 10, back_to_bed: 8, cafe_late: 10, cafe_work: -1, cafe_talk: 15, dog_wake: 10, dog_up: 10, dog_door: 10, dog_walk: 12, dog_end: 2, roommate_wake: 9, kitchen_mate: 9, kitchen_you: 15, kitchen_walk: 13, neighbor: 6, building: 0, gym_wait: 10, gym_alone: 8, gym_both: 8, gym_talk: 15, nightstand_ring: 10, phone_tap: 15, kitchen_scan: 15, hands_67: 13, stair_climb: 12, library_study: 9, exam_seat: 7, office_board: 0, office_in: 9, airport_gate: 15, airport_walk: 12, first_ring: 9, sofa_nap: 8, dinner: 9, mom_call: 9, phone_ear: 9, elevator: 9, door_dash: 9, train_platform: 12, train_inside: 9, keys_hunt: 11, court_dock: 6, court_judge: 0, meeting_nod: 9, cafe_order: 13, market: 11, hilltop: 10, taxi_ride: -5, reception: 11, kid_wake: 0, school_gate: 11, school_office: 11, cinema: 9, crosswalk: 11, vending: 11, breakfast: 9, stove_cook: 12, court: 9, bathroom: 10, bus_inside: 10, coffee_pot: 11, interview: 9, lobby: 9, trash_day: 10, truck_back: 6 };
 window.renderAt = (t) => {
   const sh = SPEC.shots.find((s) => t >= s.t0 && t < s.t1) || SPEC.shots[SPEC.shots.length - 1];
   resetProps();

@@ -1,0 +1,345 @@
+{
+ "id": "A20261209-001",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "the-garbage-truck-has-never-waited-for-you",
+ "title": "the garbage truck has never waited for you.",
+ "summary": "The garbage truck has never waited for you: it comes at seven and you get up at seven oh five, so you chase it down your street dragging the bin, and your trash stays with you for another week, because everything on your street is on time except you. Unsnooze fixes that: it rings until you say it out loud, bounce your hands 67 style and find the object it asks for, so your bin is out before the sun is, the truck pulls up and you're already there, you wave it off with your coffee, and this time you were waiting for the truck.",
+ "beats": [
+  {
+   "shot": "trash_day",
+   "min": 3.6,
+   "cap_pos": "top",
+   "line": "The garbage truck has never waited for you.",
+   "caption": "the garbage truck\nhas *never waited*\nfor you.",
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.0,
+     "dur": 3.0,
+     "vol": 0.7
+    },
+    {
+     "name": "steps",
+     "at": 0.2,
+     "dur": 1.3,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "nightstand_ring",
+   "ring": true,
+   "p": {
+    "clock": "7:05"
+   },
+   "min": 3.0,
+   "line": "It comes at seven, and you get up at seven oh five,",
+   "caption": "it comes at seven, and you\nget up at *seven oh five,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "PICKUP",
+     "big": "7:00 AM",
+     "accent": "red",
+     "at": 0.1,
+     "x": 300,
+     "y": 190
+    }
+   ]
+  },
+  {
+   "shot": "truck_back",
+   "min": 3.2,
+   "line": "so you chase it down your street, dragging the bin,",
+   "caption": "so you chase it down your street,\n*dragging the bin,*",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "dur": 3.0,
+     "vol": 0.9
+    },
+    {
+     "name": "bus",
+     "at": 0.0,
+     "dur": 3.2,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "trash_day",
+   "p": {
+    "mode": "full",
+    "tilt": 5
+   },
+   "min": 3.2,
+   "line": "and your trash stays with you, for another week.",
+   "caption": "and your trash stays with you\nfor *another week.*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "NEXT PICKUP",
+     "big": "IN 7 DAYS",
+     "accent": "red",
+     "at": 0.2,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 1.4,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "trash_day",
+   "p": {
+    "mode": "talk",
+    "view": "close"
+   },
+   "min": 2.6,
+   "line": "Everything on your street is on time, except you.",
+   "caption": "everything on your street\nis on time, *except you.*"
+  },
+  {
+   "shot": "trash_day",
+   "p": {
+    "mode": "phone",
+    "view": "close"
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62,
+     "screen": "grid"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "say": true
+   },
+   "ring": true,
+   "min": 2.2,
+   "line": "It rings until you say it out loud,",
+   "caption": "it rings until you\n*say it out loud,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "affirmation",
+     "from": 3,
+     "to": 10,
+     "total": 10
+    }
+   ]
+  },
+  {
+   "shot": "hands_67",
+   "ring": true,
+   "min": 2.4,
+   "line": "then you bounce your hands, six seven style,",
+   "caption": "then you bounce your hands,\n*67 style,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "67",
+     "from": 40,
+     "to": 67,
+     "total": 67
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_scan",
+   "ring": true,
+   "min": 2.6,
+   "line": "and then you find the object it asks for.",
+   "caption": "and then you find the object\n*it asks for.*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "house_hunt",
+     "from": 0,
+     "to": 10,
+     "total": 10
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.8,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "trash_day",
+   "p": {
+    "mode": "out",
+    "tilt": 5
+   },
+   "min": 3.4,
+   "line": "So your bin is out before the sun is,",
+   "caption": "so your bin is out\n*before the sun is,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "PICKUP AT 7:00",
+     "big": "6:50 AM",
+     "accent": "green",
+     "at": 0.2,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "dur": 2.0,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "trash_day",
+   "p": {
+    "mode": "early",
+    "tilt": 5
+   },
+   "min": 3.2,
+   "line": "the truck pulls up, and you're already there,",
+   "caption": "the truck pulls up, and\nyou're *already there,*",
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.0,
+     "dur": 2.2,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "truck_back",
+   "p": {
+    "mode": "wave"
+   },
+   "min": 2.8,
+   "line": "you wave it off with your coffee,",
+   "caption": "you wave it off\nwith *your coffee,*",
+   "sfx": [
+    {
+     "name": "honk",
+     "at": 0.5,
+     "vol": 0.5
+    },
+    {
+     "name": "bus",
+     "at": 0.0,
+     "dur": 2.8,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "trash_day",
+   "p": {
+    "mode": "end",
+    "view": "close"
+   },
+   "min": 3.0,
+   "line": "and this time, you were waiting for the truck.",
+   "caption": "and this time, *you* were\nwaiting for the truck."
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "dorm room / bun hair",
+  "room": "dorm room",
+  "skin": "#7a4a2e",
+  "skinD": "#5a321c",
+  "cheek": "#9a4a32",
+  "hair": "#a8442a",
+  "hairStyle": "bun",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#e8556a",
+  "top2": "#c03a50",
+  "pants": "#3a3a40",
+  "shoe": "#e8556a",
+  "sole": "#f06a39",
+  "beardColor": "#a8442a",
+  "pack": "#e8b23a",
+  "capColor": "#3a9a6a",
+  "wall": "#d8dce0",
+  "wallTex": "block",
+  "floorKind": "tile",
+  "floor": [
+   "#c8c0b0",
+   "#bcb4a4"
+  ],
+  "floorLine": "#9a9284",
+  "quilt": [
+   "#3a5a9a",
+   "#f2f2f2",
+   "#3a5a9a",
+   "#e8b23a"
+  ],
+  "rug": "#3a5a9a",
+  "rugTrim": "#f2f2f2",
+  "curtain": "#8a9aa8",
+  "poster": "#e8556a",
+  "wood": "#b89a70",
+  "frame": "#9aa4ae",
+  "sheet": "#f4f4f4",
+  "plant": false,
+  "lights": false,
+  "art": "#3a5a9a",
+  "tall": 1.08,
+  "wide": 0.86,
+  "headS": 0.9,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

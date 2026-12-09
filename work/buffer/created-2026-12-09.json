@@ -1,0 +1,118 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261209-002_v1",
+   "scheduled_at": "2026-12-09T08:00:00-05:00",
+   "time_slot": "08:00",
+   "hashtag_set": "college-snooze",
+   "post_caption_style": "hook_cta",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b18f24bee4647a4ea648515",
+     "caption": "Download the Unsnooze app\ninterview at nine and i woke up at 9:04 ⏰💀\nUnsnooze makes you actually get up. link in bio\n\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b18f267e1411cd087829ea5",
+     "caption": "Download the Unsnooze app\nthree alarms set and i still shook their hands at 9:40 😬👔 Unsnooze makes you actually get up. link in bio\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b18f26803621d5071748feb",
+     "caption": "Download the Unsnooze app\nlost the job before i even sat down 🫠⏰ Unsnooze makes you actually get up. it's on the app store\n\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b18f2689deff8d778f40986",
+     "caption": "Download the Unsnooze app\ninterview at nine and i woke up at 9:04 ⏰💀\nUnsnooze makes you actually get up. link in bio\n\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "R20261125-008__v2",
+   "scheduled_at": "2026-12-09T11:00:00-05:00",
+   "time_slot": "11:00",
+   "hashtag_set": "unsnooze-pov",
+   "post_caption_style": "question",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b18f2699deff8d778f409b5",
+     "caption": "Download the Unsnooze app\nwhat's the worst thing your alarm could send you to go find first thing in the morning?\n\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b18f26aee4647a4ea649059",
+     "caption": "Download the Unsnooze app\nwould you actually walk all the way to the bathroom just to turn your alarm off?\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b18f26aee4647a4ea6490c1",
+     "caption": "Download the Unsnooze app\nwhat would you least want to hunt for before you're even awake?\n\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b18f26b94ff62185649a5ff",
+     "caption": "Download the Unsnooze app\nwhat's the worst thing your alarm could send you to go find first thing in the morning?\n\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261209-001_v1",
+   "scheduled_at": "2026-12-09T18:30:00-05:00",
+   "time_slot": "18:30",
+   "hashtag_set": "pov-dayinlife",
+   "post_caption_style": "question",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b18f26cee4647a4ea6491f0",
+     "caption": "Download the Unsnooze app\nhow many times have you chased the garbage truck down the street with the bin? 🗑️\n\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b18f26c9deff8d778f40d81",
+     "caption": "Download the Unsnooze app\nbe honest, has the garbage truck ever waited for you? 🚛\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b18f26d94ff62185649a661",
+     "caption": "Download the Unsnooze app\nwhat's the one thing you always miss by five minutes? ⏰\n\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b18f26dee4647a4ea64925f",
+     "caption": "Download the Unsnooze app\nhow many times have you chased the garbage truck down the street with the bin? 🗑️\n\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-09",
+ "slots": [
+  {
+   "variant_id": "A20261209-002_v1",
+   "clip_id": "A20261209-002",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261209-002_v1_6f2a43.mp4",
+   "file": "A20261209-002_v1_6f2a43.mp4",
+   "scheduled_at": "2026-12-09T08:00:00-05:00",
+   "time_slot": "08:00",
+   "hashtag_set": "college-snooze",
+   "hashtags": [
+    "#college",
+    "#dayinthelife",
+    "#snooze",
+    "#alarmclock"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "interview at nine. you woke up at 9:04.",
+   "caption_text": "interview at nine. you woke up at 9:04.",
+   "duration_s": 43.4,
+   "summary": "Interview at nine, and you woke up at nine oh four: you set three alarms for this one, everyone else got there before you, and you shake their hands at nine forty. Unsnooze rings until you repeat the pattern, shake your phone hard and do your squats, so you're in the lobby at eight forty and this time you're early.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 1,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "hook_cta",
+   "post_emoji": "2-3",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "R20261125-008__v2",
+   "clip_id": "R20261125-008",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/R20261125-008__v2__d1dcf8.mp4",
+   "file": "R20261125-008__v2__d1dcf8.mp4",
+   "scheduled_at": "2026-12-09T11:00:00-05:00",
+   "time_slot": "11:00",
+   "hashtag_set": "unsnooze-pov",
+   "hashtags": [
+    "#unsnooze",
+    "#pov",
+    "#snooze",
+    "#alarmclock"
+   ],
+   "topic": "photo",
+   "format": "pov",
+   "hook_type": "bold_claim",
+   "overlay_text": null,
+   "caption_text": "crashing out because my alarm sent me to the bathroom \ud83e\udd21\ud83d\udebd\ud83d\ude2e\u200d\ud83d\udca8",
+   "duration_s": 24.214,
+   "summary": "Lying under a lamp, alarm goes off and House Hunt makes her walk the whole hallway to find and photograph a toilet.",
+   "transcript": "",
+   "use_number": 2,
+   "cap": 3,
+   "angle": "challenge",
+   "kind": "clip",
+   "style": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "question",
+   "post_emoji": "0",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "A20261209-001_v1",
+   "clip_id": "A20261209-001",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261209-001_v1_a1228d.mp4",
+   "file": "A20261209-001_v1_a1228d.mp4",
+   "scheduled_at": "2026-12-09T18:30:00-05:00",
+   "time_slot": "18:30",
+   "hashtag_set": "pov-dayinlife",
+   "hashtags": [
+    "#pov",
+    "#dayinthelife",
+    "#alarm",
+    "#morningroutine"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "the garbage truck has never waited for you.",
+   "caption_text": "the garbage truck has never waited for you.",
+   "duration_s": 42.266667,
+   "summary": "The garbage truck has never waited for you: it comes at seven and you get up at seven oh five, so you chase it down your street dragging the bin and your trash stays with you for another week. Unsnooze rings until you say it out loud, bounce your hands 67 style and find the object it asks for, so your bin is out before the sun is and this time you were waiting for the truck.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 1,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "question",
+   "post_emoji": "1",
+   "cta": "none",
+   "cta_text": null
+  }
+ ],
+ "shortfall": 0,
+ "inventory": {
+  "days": 10,
+  "level": "healthy",
+  "remaining_uses": 30,
+  "active_clips": 17,
+  "clips_needed": 0,
+  "covered_through": "2026-12-18",
+  "first_gap": "2026-12-19",
+  "available_now": 0
+ },
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ],
+ "animations": {
+  "planned": 2,
+  "ready": 3,
+  "wanted": [
+   2,
+   2
+  ]
+ },
+ "limits": {}
+}
