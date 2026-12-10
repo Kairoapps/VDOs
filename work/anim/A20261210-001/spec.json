@@ -1,0 +1,344 @@
+{
+ "id": "A20261210-001",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "four-alarm-clocks-and-you-sleep-through-all-four",
+ "title": "four alarm clocks. you sleep through all four.",
+ "summary": "Four alarm clocks, and you sleep through all four: you bought the loud one in March, went back for a louder one, your hand turns them off while you sleep, and you still walk in at nine thirty, because your problem was never the volume. Unsnooze fixes that: it rings until you solve the math, climb your stairs and scan the cereal box in your kitchen, so you're at your desk before nine, and you carry a box back to that shop and return all four alarm clocks.",
+ "beats": [
+  {
+   "shot": "clock_row",
+   "ring": true,
+   "min": 3.6,
+   "cap_pos": "top",
+   "line": "Four alarm clocks, and you sleep through all four.",
+   "caption": "four alarm clocks.\nyou sleep through\n*all four.*",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "STILL ASLEEP",
+     "color": "red",
+     "at": 0.3,
+     "x": 540,
+     "y": 1560
+    }
+   ]
+  },
+  {
+   "shot": "clock_shop",
+   "min": 2.8,
+   "line": "You bought the loud one in March,",
+   "caption": "you bought the *loud one*\nin March,",
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.1,
+     "vol": 0.5
+    },
+    {
+     "name": "ding",
+     "at": 1.6,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "clock_shop",
+   "p": {
+    "mode": "shelf"
+   },
+   "min": 3.0,
+   "line": "then you went back for a louder one,",
+   "caption": "then you went back for\na *louder one,*"
+  },
+  {
+   "shot": "clock_row",
+   "p": {
+    "mode": "off"
+   },
+   "ring": true,
+   "min": 3.2,
+   "line": "and your hand turns them off, while you sleep,",
+   "caption": "and your hand turns them off\n*while you sleep,*",
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.7,
+     "vol": 0.7
+    },
+    {
+     "name": "flop",
+     "at": 1.2,
+     "vol": 0.7
+    },
+    {
+     "name": "flop",
+     "at": 1.7,
+     "vol": 0.7
+    },
+    {
+     "name": "flop",
+     "at": 2.2,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "office_in",
+   "p": {
+    "mode": "late",
+    "tilt": 20
+   },
+   "min": 3.0,
+   "line": "so you still walk in at nine thirty.",
+   "caption": "so you still walk in\nat *nine thirty.*",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "LATE",
+     "color": "red",
+     "at": 1.4,
+     "x": 300,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "vol": 0.8,
+     "dur": 1.2
+    },
+    {
+     "name": "scratch",
+     "at": 1.3,
+     "vol": 0.5
+    },
+    {
+     "name": "sad",
+     "at": 2.0,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "clock_shop",
+   "p": {
+    "mode": "talk",
+    "view": "close"
+   },
+   "min": 2.6,
+   "line": "Your problem was never the volume.",
+   "caption": "your problem was never\n*the volume.*"
+  },
+  {
+   "shot": "clock_shop",
+   "p": {
+    "mode": "phone",
+    "view": "close"
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62,
+     "screen": "grid"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "thinking",
+   "p": {
+    "tilt": 6
+   },
+   "ring": true,
+   "min": 2.2,
+   "line": "It rings until you solve the math,",
+   "caption": "it rings until you\n*solve the math,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "math",
+     "from": 1,
+     "to": 3,
+     "total": 3
+    }
+   ]
+  },
+  {
+   "shot": "stair_climb",
+   "min": 2.2,
+   "line": "then you climb your stairs,",
+   "caption": "then you climb\n*your stairs,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "stairs",
+     "from": 9,
+     "to": 24,
+     "total": 24
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "vol": 0.7,
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_scan",
+   "min": 2.4,
+   "line": "and you scan the cereal box in your kitchen.",
+   "caption": "and you scan the cereal box\n*in your kitchen.*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "barcode",
+     "from": 0,
+     "to": 10,
+     "total": 10
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.7,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "office_in",
+   "p": {
+    "mode": "early"
+   },
+   "min": 2.8,
+   "line": "So you're at your desk before nine,",
+   "caption": "so you're at your desk\n*before nine,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "WORK STARTS AT 9:00",
+     "big": "8:45 AM",
+     "accent": "green",
+     "at": 0.2,
+     "x": 300,
+     "y": 200
+    }
+   ]
+  },
+  {
+   "shot": "clock_shop",
+   "p": {
+    "mode": "return"
+   },
+   "min": 2.8,
+   "line": "you carry a box back to that shop,",
+   "caption": "you carry a box\nback to *that shop,*",
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.1,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "clock_shop",
+   "p": {
+    "mode": "return",
+    "view": "close"
+   },
+   "min": 3.0,
+   "line": "and you return all four alarm clocks.",
+   "caption": "and you return\n*all four alarm clocks.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "brick loft / spiky hair",
+  "room": "brick loft",
+  "skin": "#5a3520",
+  "skinD": "#3e2414",
+  "cheek": "#7a3a26",
+  "hair": "#15100e",
+  "hairStyle": "spiky",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#3a9a6a",
+  "top2": "#2a7a52",
+  "pants": "#c8b89a",
+  "shoe": "#2a2a30",
+  "sole": "#f06a39",
+  "beardColor": "#15100e",
+  "pack": "#f06a39",
+  "capColor": "#3a9a6a",
+  "wall": "#e0a088",
+  "wallTex": "brick",
+  "floorKind": "wood",
+  "floor": [
+   "#5a3a28",
+   "#4e3222",
+   "#62402c"
+  ],
+  "floorLine": "#2e1c12",
+  "quilt": [
+   "#2e3a4a",
+   "#d8d0c0",
+   "#8a2e2a",
+   "#2e3a4a"
+  ],
+  "rug": "#3a4a5a",
+  "rugTrim": "#d8d0c0",
+  "curtain": "#2e2e34",
+  "poster": "#e8c04a",
+  "wood": "#3a2a20",
+  "frame": "#2a2a2e",
+  "sheet": "#d8d0c0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#ffd27a",
+  "tall": 1.0,
+  "wide": 1.0,
+  "headS": 1.2,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "headphones"
+ },
+ "voice_dir": "vo"
+}

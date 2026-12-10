@@ -1,0 +1,118 @@
+{
+ "slots": [
+  {
+   "variant_id": "R20261125-006__v2",
+   "scheduled_at": "2026-12-10T09:30:00-05:00",
+   "time_slot": "09:30",
+   "hashtag_set": "college-snooze",
+   "post_caption_style": "hook_cta",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1a3d4dc0e3979f17ca4e92",
+     "caption": "Download the Unsnooze app\nmy alarm made me shake my phone 53 times at 3:31am like i was seasoning an egg\n\nUnsnooze makes you actually get up. link in bio\n\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1a3d6f263843d08b42dad5",
+     "caption": "Download the Unsnooze app\n53 shakes at 3:31am or the alarm keeps going. Unsnooze makes you actually get up. link in bio #college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1a3d6fc0e3979f17ca53f1",
+     "caption": "Download the Unsnooze app\nmy alarm wanted 53 shakes at 3:31am before it would stop. Unsnooze makes you actually get up. it's on the app store\n\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1a3d6e263843d08b42dac6",
+     "caption": "Download the Unsnooze app\nmy alarm made me shake my phone 53 times at 3:31am like i was seasoning an egg\n\nUnsnooze makes you actually get up. link in bio\n\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261210-002_v1",
+   "scheduled_at": "2026-12-10T13:00:00-05:00",
+   "time_slot": "13:00",
+   "hashtag_set": "pov-dayinlife",
+   "post_caption_style": "hook_cta",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1a3d70263843d08b42db01",
+     "caption": "Download the Unsnooze app\ncamera off on the 9am call isn't fooling anyone. we all know you're still in bed 💻\n\nUnsnooze makes you actually get up. link in bio\n\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1a3d71daef79825d7ea09a",
+     "caption": "Download the Unsnooze app\ncamera off at 9am isn't fooling anyone 💻 Unsnooze makes you actually get up. link in bio #pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1a3d71263843d08b42db03",
+     "caption": "Download the Unsnooze app\ncamera off on the 9am call fools nobody 💻 Unsnooze makes you actually get up. it's on the app store\n\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1a3d70c0e3979f17ca53f2",
+     "caption": "Download the Unsnooze app\ncamera off on the 9am call isn't fooling anyone. we all know you're still in bed 💻\n\nUnsnooze makes you actually get up. link in bio\n\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261210-001_v1",
+   "scheduled_at": "2026-12-10T20:30:00-05:00",
+   "time_slot": "20:30",
+   "hashtag_set": "unsnooze-pov",
+   "post_caption_style": "relatable",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1a3d72daef79825d7ea09c",
+     "caption": "Download the Unsnooze app\nme buying a fourth alarm clock like the first three weren't loud enough ⏰🛒😴\n\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1a3d73263843d08b42db05",
+     "caption": "Download the Unsnooze app\nme buying alarm clock number four knowing i'll sleep through it too ⏰😴 #unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1a3d74ea9a707d3947705b",
+     "caption": "Download the Unsnooze app\nfour alarm clocks and i still slept through all of them ⏰🫠\n\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1a3d73563a660e279e7a89",
+     "caption": "Download the Unsnooze app\nme buying a fourth alarm clock like the first three weren't loud enough ⏰🛒😴\n\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

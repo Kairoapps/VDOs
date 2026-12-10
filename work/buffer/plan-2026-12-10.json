@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-10",
+ "slots": [
+  {
+   "variant_id": "R20261125-006__v2",
+   "clip_id": "R20261125-006",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/R20261125-006__v2__31f5d3.mp4",
+   "file": "R20261125-006__v2__31f5d3.mp4",
+   "scheduled_at": "2026-12-10T09:30:00-05:00",
+   "time_slot": "09:30",
+   "hashtag_set": "college-snooze",
+   "hashtags": [
+    "#college",
+    "#dayinthelife",
+    "#snooze",
+    "#alarmclock"
+   ],
+   "topic": "shake",
+   "format": "pov",
+   "hook_type": "text_overlay",
+   "overlay_text": null,
+   "caption_text": "crashing out because my alarm wants me to season breakfast \ud83e\udd72",
+   "duration_s": 21.043,
+   "summary": "Staring at the ceiling, 3:31am alarm hits; shakes the phone 53 times like a salt shaker over an egg.",
+   "transcript": "",
+   "use_number": 2,
+   "cap": 3,
+   "angle": "challenge",
+   "kind": "clip",
+   "style": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "hook_cta",
+   "post_emoji": "0",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "A20261210-002_v1",
+   "clip_id": "A20261210-002",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261210-002_v1_fac978.mp4",
+   "file": "A20261210-002_v1_fac978.mp4",
+   "scheduled_at": "2026-12-10T13:00:00-05:00",
+   "time_slot": "13:00",
+   "hashtag_set": "pov-dayinlife",
+   "hashtags": [
+    "#pov",
+    "#dayinthelife",
+    "#alarm",
+    "#morningroutine"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "your camera's off. it isn't fooling anyone.",
+   "caption_text": "your camera's off. it isn't fooling anyone.",
+   "duration_s": 42.933333,
+   "summary": "Your camera's off and it isn't fooling anyone: you joined the nine o'clock from bed, your good morning sounded like gravel, and when somebody asks you to turn it on you have ten seconds to look alive. With Unsnooze the alarm rings until you unscramble the word, do your push-ups and tap the pattern back, so you've had your coffee, you're at your desk two minutes early and your camera's on.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 1,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "hook_cta",
+   "post_emoji": "1",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "A20261210-001_v1",
+   "clip_id": "A20261210-001",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261210-001_v1_aa1cdd.mp4",
+   "file": "A20261210-001_v1_aa1cdd.mp4",
+   "scheduled_at": "2026-12-10T20:30:00-05:00",
+   "time_slot": "20:30",
+   "hashtag_set": "unsnooze-pov",
+   "hashtags": [
+    "#unsnooze",
+    "#pov",
+    "#snooze",
+    "#alarmclock"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "four alarm clocks. you sleep through all four.",
+   "caption_text": "four alarm clocks. you sleep through all four.",
+   "duration_s": 39.533333,
+   "summary": "You own four alarm clocks and sleep through all four: you keep buying louder ones, your hand turns them off while you sleep, and you still walk in at nine thirty. With Unsnooze the alarm rings until you solve the math, climb your stairs and scan the cereal box, so you're at your desk before nine and you return all four alarm clocks.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 1,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "relatable",
+   "post_emoji": "2-3",
+   "cta": "none",
+   "cta_text": null
+  }
+ ],
+ "shortfall": 0,
+ "inventory": {
+  "days": 9,
+  "level": "healthy",
+  "remaining_uses": 29,
+  "active_clips": 17,
+  "clips_needed": 0,
+  "covered_through": "2026-12-18",
+  "first_gap": "2026-12-19",
+  "available_now": 0
+ },
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ],
+ "animations": {
+  "planned": 2,
+  "ready": 3,
+  "wanted": [
+   2,
+   2
+  ]
+ },
+ "limits": {}
+}

@@ -1,0 +1,330 @@
+{
+ "id": "A20261210-002",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "your-cameras-off-and-it-isnt-fooling-anyone",
+ "title": "your camera's off. it isn't fooling anyone.",
+ "summary": "Your camera's off, and it isn't fooling anyone: you joined the nine o'clock from your bed, your good morning sounded like gravel, then somebody asks you to turn it on and you have ten seconds to look alive, because you don't wake up, you just log in. Unsnooze fixes that: it rings until you unscramble the word, do your push-ups and tap the pattern back, so you've had your coffee by eight thirty, you sit at your desk in a real shirt, you join the call two minutes early, and your camera's on, because nobody needs fooling.",
+ "beats": [
+  {
+   "shot": "video_call",
+   "min": 3.6,
+   "cap_pos": "top",
+   "line": "Your camera's off, and it isn't fooling anyone.",
+   "caption": "your camera's off.\nit isn't\n*fooling anyone.*",
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.2,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "bed_laptop",
+   "min": 3.0,
+   "line": "You joined the nine o'clock from your bed,",
+   "caption": "you joined the nine o'clock\n*from your bed,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "MEETING STARTED",
+     "big": "9:00 AM",
+     "accent": "red",
+     "at": 0.2,
+     "x": 300,
+     "y": 200
+    }
+   ]
+  },
+  {
+   "shot": "video_call",
+   "p": {
+    "mode": "croak"
+   },
+   "min": 2.8,
+   "line": "your good morning sounded like gravel,",
+   "caption": "your good morning\nsounded like *gravel,*",
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0.4,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "video_call",
+   "p": {
+    "mode": "ask"
+   },
+   "min": 3.0,
+   "line": "then somebody asks you to turn it on,",
+   "caption": "then somebody asks you\nto *turn it on,*",
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "Dana",
+     "text": "can you turn your camera on?",
+     "side": "left",
+     "at": 0.5,
+     "x": 520,
+     "y": 330
+    }
+   ]
+  },
+  {
+   "shot": "bed_laptop",
+   "p": {
+    "mode": "panic"
+   },
+   "min": 3.0,
+   "line": "and you have ten seconds to look alive.",
+   "caption": "and you have ten seconds\nto *look alive.*",
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.2,
+     "vol": 0.7
+    },
+    {
+     "name": "tick",
+     "at": 0.9,
+     "vol": 0.8
+    },
+    {
+     "name": "tick",
+     "at": 1.6,
+     "vol": 0.8
+    },
+    {
+     "name": "tick",
+     "at": 2.3,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "home_desk",
+   "p": {
+    "mode": "talk",
+    "view": "close"
+   },
+   "min": 2.6,
+   "line": "You don't wake up, you just log in.",
+   "caption": "you don't wake up.\nyou just *log in.*"
+  },
+  {
+   "shot": "home_desk",
+   "p": {
+    "mode": "phone",
+    "view": "close"
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62,
+     "screen": "grid"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "tilt": 9
+   },
+   "ring": true,
+   "min": 2.2,
+   "line": "It rings until you unscramble the word,",
+   "caption": "it rings until you\n*unscramble the word,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "unscramble",
+     "from": 1,
+     "to": 3,
+     "total": 3
+    }
+   ]
+  },
+  {
+   "shot": "pushups",
+   "min": 2.0,
+   "line": "then you do your push-ups,",
+   "caption": "then you do\nyour *push-ups,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "pushups",
+     "from": 4,
+     "to": 10,
+     "total": 10
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "min": 2.2,
+   "line": "and you tap the pattern back.",
+   "caption": "and you *tap the pattern*\nback.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "tap_pattern",
+     "from": 2,
+     "to": 5,
+     "total": 5
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.9,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_you",
+   "p": {
+    "mug": true
+   },
+   "min": 2.8,
+   "line": "So you've had your coffee by eight thirty,",
+   "caption": "so you've had your coffee\nby *eight thirty,*"
+  },
+  {
+   "shot": "home_desk",
+   "p": {
+    "mode": "ready"
+   },
+   "min": 2.8,
+   "line": "you sit at your desk, in a real shirt,",
+   "caption": "you sit at your desk\nin a *real shirt,*",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.3,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "video_call",
+   "p": {
+    "mode": "on"
+   },
+   "min": 2.8,
+   "line": "you join the call two minutes early,",
+   "caption": "you join the call\n*two minutes early,*",
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.2,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "video_call",
+   "p": {
+    "mode": "on",
+    "view": "close"
+   },
+   "min": 3.0,
+   "line": "and your camera's on, because nobody needs fooling.",
+   "caption": "your camera's on.\n*nobody needs fooling.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "cozy bedroom / long hair",
+  "room": "cozy bedroom",
+  "skin": "#a5673f",
+  "skinD": "#7a4a2c",
+  "cheek": "#c0603f",
+  "hair": "#e05a9a",
+  "hairStyle": "long",
+  "glasses": false,
+  "beard": false,
+  "freckles": true,
+  "top": "#5a8af0",
+  "top2": "#3e6ad0",
+  "pants": "#d8c8a8",
+  "shoe": "#e8556a",
+  "sole": "#2a2a30",
+  "beardColor": "#2a1a12",
+  "pack": "#f06a39",
+  "capColor": "#f06a39",
+  "wall": "#b9c8f0",
+  "wallTex": "plain",
+  "floorKind": "wood",
+  "floor": [
+   "#9a6a42",
+   "#8a5c38",
+   "#a37046",
+   "#91633c"
+  ],
+  "floorLine": "#5a3a22",
+  "quilt": [
+   "#d9534a",
+   "#3f6fb5",
+   "#e8b23a",
+   "#4fa07a",
+   "#9a5fb0",
+   "#f0e6d0"
+  ],
+  "rug": "#d9603a",
+  "rugTrim": "#f2dcae",
+  "curtain": "#5568c0",
+  "poster": "#f06a39",
+  "wood": "#7a4a28",
+  "frame": "#e8e2d4",
+  "sheet": "#eeeae0",
+  "plant": true,
+  "lights": false,
+  "tall": 1.08,
+  "wide": 0.86,
+  "headS": 1.2,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}
