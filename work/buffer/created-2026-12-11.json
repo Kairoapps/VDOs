@@ -1,0 +1,118 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261211-002_v1",
+   "scheduled_at": "2026-12-11T11:00:00-05:00",
+   "time_slot": "11:00",
+   "hashtag_set": "pov-dayinlife",
+   "post_caption_style": "hook_cta",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1b8caf661563a3c286f96d",
+     "caption": "Download the Unsnooze app\nyour whole morning routine fits in four minutes and you're still late 🏃\n\nUnsnooze makes you actually get up. link in bio\n\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1b8cd7d26164b7b9eafd32",
+     "caption": "Download the Unsnooze app\nbed to door in 4 minutes isn't a routine, it's a speedrun 🏃 Unsnooze makes you actually get up. link in bio #pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1b8cd78bef3245b35b15f1",
+     "caption": "Download the Unsnooze app\nyour morning routine shouldn't be a speedrun 🏃 Unsnooze makes you actually get up. it's on the app store\n\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1b8cd804d05f6a7370fc6f",
+     "caption": "Download the Unsnooze app\nyour whole morning routine fits in four minutes and you're still late 🏃\n\nUnsnooze makes you actually get up. link in bio\n\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "R20261125-006__v3",
+   "scheduled_at": "2026-12-11T17:00:00-05:00",
+   "time_slot": "17:00",
+   "hashtag_set": "unsnooze-pov",
+   "post_caption_style": "relatable",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1b8cd8f8a960ad80ed1fcf",
+     "caption": "Download the Unsnooze app\nme at 3:31am shaking my phone like a salt shaker because the alarm won't stop until i do 🧂\n\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1b8cd9623bb285404c0c5c",
+     "caption": "Download the Unsnooze app\npov: it's 3:31am and you're salting an invisible egg so your alarm shuts up 🧂 #unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1b8cdaf8a960ad80ed2016",
+     "caption": "Download the Unsnooze app\nshaking my phone 53 times at 3:31am just to make the alarm stop 🧂\n\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1b8cda661563a3c287065b",
+     "caption": "Download the Unsnooze app\nme at 3:31am shaking my phone like a salt shaker because the alarm won't stop until i do 🧂\n\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261211-001_v1",
+   "scheduled_at": "2026-12-11T21:00:00-05:00",
+   "time_slot": "21:00",
+   "hashtag_set": "college-snooze",
+   "post_caption_style": "hook_cta",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1b8cdb661563a3c287065c",
+     "caption": "Download the Unsnooze app\n\"sorry we missed you\" hits different when you were home the whole time, asleep\n\nUnsnooze makes you actually get up. link in bio\n\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1b8cdcd26164b7b9eafdb1",
+     "caption": "Download the Unsnooze app\nthe courier didn't miss you, you slept through the doorbell. Unsnooze makes you actually get up. link in bio #college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1b8cdcf8a960ad80ed2018",
+     "caption": "Download the Unsnooze app\n\"sorry we missed you.\" you were home, asleep. Unsnooze makes you actually get up. it's on the app store\n\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1b8cdd623bb285404c0cc1",
+     "caption": "Download the Unsnooze app\n\"sorry we missed you\" hits different when you were home the whole time, asleep\n\nUnsnooze makes you actually get up. link in bio\n\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

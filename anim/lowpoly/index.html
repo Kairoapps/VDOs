@@ -318,6 +318,7 @@ function resetProps() {
   handPhone.visible = false; pack.visible = false; pal.visible = false; deskLamp.intensity = 0; examPaper.visible = false; papers.forEach((p) => { p.visible = false; }); classmates.forEach((c) => { c.hd.rotation.x = 0; }); [cwA, cwB, cwC].forEach((f) => { f.e.visible = false; }); mate.e.visible = false; mugH.visible = false; boxH.visible = false; buddy.e.visible = false; bZ.forEach((m) => { m.visible = false; }); apron.visible = false; suitcase.visible = false; frA.e.visible = false; frB.e.visible = false; livLamp.intensity = 0; dinLamp.intensity = 0; dog.visible = false; leash.visible = false; car.visible = false; car.position.y = 0; [carA, carB, carC, jogger].forEach((f) => { f.e.visible = false; }); hallLamp.intensity = 0; stars.visible = true; shoeOff(false); toastM.visible = false; mum.e.visible = false; nbr.e.visible = false; mumLamp.intensity = 0; elevLamp.intensity = 0; runShoes.visible = true; train.position.x = 400; setDoors(0); keysH.visible = false; pax.e.visible = false; judge.e.visible = false; tinLamp.intensity = 0; courtLamp.intensity = 0; runShoes.visible = true; meetLamp.intensity = 0; [mtA, mtB, vend, hkA, hkB].forEach((f) => { f.e.visible = false; }); cafeCups.visible = false; breadH.visible = false; mkGoods.visible = true; [cab, recep, kid, sk1, sk2, secy].forEach((f) => { f.e.visible = false; }); kid.slip.visible = false; billH.visible = false; dentLamp.intensity = 0; soLamp.intensity = 0; [popH, barH, forkH, panH].forEach((m) => { m.visible = false; }); [cinLamp, cinGlow, vendLamp, bfLamp].forEach((l) => { l.intensity = 0; }); ped.e.visible = false; [bkA, bkB, bsA, bsB, bsC, bsD].forEach((f) => { f.e.visible = false; }); ballH.visible = false; brushM.visible = false; [bathLamp, busLamp, coffLamp].forEach((l) => { l.intensity = 0; }); potW.position.set(2.95, 1.1, -2.2); potW.rotation.set(0, 0, 0); potFill.visible = false; coffStream.visible = false; coffDrip.visible = false; ped.e.visible = false; quilt.position.set(0.33, 0.66, 0); quilt.rotation.set(0, 0, 0); quilt.scale.set(1, 1, 1); quilt.visible = true;
   [ivA, ivB, cdA, cdB, cdC, binman].forEach((f) => { f.e.visible = false; }); [ivLamp, lobLamp].forEach((l) => { l.intensity = 0; }); gtruck.visible = false; binW.visible = false; flies.forEach((f) => { f.visible = false; });
   [shopK, vcA, vcB, vcC].forEach((f) => { f.e.visible = false; }); [ckLamp, hdLamp, hdGlow, lapGlow].forEach((l) => { l.intensity = 0; }); [retBox, clockH, blanketH, lapB, ...clocks4].forEach((m) => { m.visible = false; }); clock.visible = true;
+  [cour, poK, pq1, pq2, pq3].forEach((f) => { f.e.visible = false; }); [poLamp, wrLamp].forEach((l) => { l.intensity = 0; }); [parcelH, slipH, shirtH, hangerH].forEach((m) => { m.visible = false; }); pileG.visible = true;
 }
 const LIE = { x: -1.55, y: 0.66, z: -2.2, yaw: 90, pitch: -90, shadow: false };
 const SIT = { x: -1.75, y: 0.7, z: -2.2, yaw: 90, shadow: false, lL: [-90, 0, 0], lR: [-90, 0, 0] };
@@ -2440,10 +2441,143 @@ S.bed_laptop = (u, d, k, t) => {     // bedroom: you in bed with the laptop on t
   else { pose({ ...LIE, face: Math.sin(u * 1.6) > 0.92 ? 'groggy' : 'sleep', head: [0, 0, 6], aL: [-50, -14, -50], aR: [0, 26, 0] }); zzz(new THREE.Vector3(-2.2, 1.1, -2.35), t); }
   cam([0.35, 1.6, 0.5], [-1.55, 0.9, -2.05], [0.2, 1.54, 0.3], [-1.6, 0.92, -2.05], k, 46);
 };
+// ---------------------------------------------------------------- 2026-12-11: your front doorstep with the courier, and the parcel depot ("sorry we missed you. you were home. asleep."); the wardrobe corner with The Chair ("your morning routine is a speedrun")
+const _hq = new THREE.Quaternion(), hang = (prop, hnd) => { prop.quaternion.copy(hnd.getWorldQuaternion(_hq).invert()); };   // keeps a hand prop hanging straight down whatever the arm does
+const CARD = 0xc89a62, mkParcel = (parent, w, h, dd, x, y, z) => { const q = grp(parent, x, y, z); box(q, w, h, dd, lam({ color: CARD }), 0, 0, 0); box(q, w * 0.22, h + 0.012, dd + 0.012, lam({ color: 0xe8d8a8 }), 0, 0, 0); box(q, w * 0.34, h * 0.36, 0.012, lam({ color: 0xfaf6ee }), w * 0.22, h * 0.12, dd / 2 + 0.004); return q; };
+// --- your front doorstep, seen from the path: the front door (it swings inward, the hallway behind it), the bell on the left, the mat, your bedroom window, a hedge
+const DSX = 0, DSZ = 160, dstep = grp(scene, DSX, 0, DSZ), dsLeaf = grp(dstep, -0.5, 0, -1.56), dsSlip = grp(dsLeaf, 0.58, 1.5, 0.04), dsWin = basic({ color: 0x3a4a72 });
+{ const g = dstep, wallM = lam({ map: flatTex(0xe8d8bc, 0xd8c8ac) }), white = lam({ color: 0xf6f2ea }), gold = lam({ color: 0xe8c040 }), doorM = lam({ color: LOOK.poster }), stone = lam({ map: flatTex(0xb8b4ac, 0xa8a49c) }), brick = lam({ color: 0x9a5a44 });
+  plane(g, 14, 10, lam({ map: flatTex(0x6aa858) }), 0, 0, 1.4, -Math.PI / 2, 0, 6, 4, 8, 8);
+  plane(g, 1.9, 6, stone, 0, 0.01, 2.2, -Math.PI / 2, 0, 1, 3, 2, 6); box(g, 2.4, 0.16, 0.95, stone, 0, 0.08, -1.2);
+  plane(g, 6.5, 6, wallM, -3.75, 3, -1.6, 0, 0, 4, 3, 6, 4); plane(g, 6.5, 6, wallM, 3.75, 3, -1.6, 0, 0, 4, 3, 6, 4); plane(g, 1.0, 3.74, wallM, 0, 4.13, -1.6, 0, 0, 1, 2, 1, 3);
+  box(g, 6.4, 0.5, 0.08, brick, -3.78, 0.25, -1.57); box(g, 6.4, 0.5, 0.08, brick, 3.78, 0.25, -1.57);
+  plane(g, 3, 3, lam({ color: 0x8a6e54 }), 0, 1.6, -3.3); plane(g, 3, 2, lam({ map: T.wood, color: 0xb88a5a }), 0, 0.16, -2.4, -Math.PI / 2, 0); box(g, 0.5, 0.36, 0.04, white, 0.6, 1.9, -3.27); box(g, 0.4, 0.26, 0.04, lam({ color: LOOK.rug }), 0.6, 1.9, -3.25);
+  box(g, 0.12, 2.3, 0.1, white, -0.58, 1.3, -1.56); box(g, 0.12, 2.3, 0.1, white, 0.58, 1.3, -1.56); box(g, 1.28, 0.12, 0.1, white, 0, 2.4, -1.56);
+  box(dsLeaf, 1.0, 2.1, 0.06, doorM, 0.5, 1.21, 0); plane(dsLeaf, 0.5, 0.36, dsWin, 0.5, 1.92, 0.036); box(dsLeaf, 0.07, 0.07, 0.09, gold, 0.9, 1.15, 0.05); box(dsLeaf, 0.32, 0.06, 0.02, gold, 0.5, 0.95, 0.036);
+  plane(dsSlip, 0.38, 0.46, basic({ map: signTex([['SORRY', 50, 44, '#d8443a'], ['WE MISSED', 42, 112], ['YOU', 76, 190], ['delivery attempted 9:02', 19, 262, '#70727e']], '#fffbe8', '#2a2a30', 256, 310) }), 0, 0, 0); dsSlip.rotation.z = -0.07; dsSlip.visible = false;
+  box(g, 0.14, 0.2, 0.04, white, -0.8, 1.25, -1.57); box(g, 0.06, 0.06, 0.04, gold, -0.8, 1.25, -1.55);
+  plane(g, 0.34, 0.26, basic({ map: signTex([['27', 80, 68]], '#2a2a30', '#fff6e0', 128, 128) }), 0.9, 1.75, -1.59);
+  box(g, 0.16, 0.3, 0.16, lam({ color: 0x2a2a30 }), 0.9, 2.25, -1.5); box(g, 0.1, 0.16, 0.1, basic({ color: 0xfff0c0 }), 0.9, 2.2, -1.5);
+  box(g, 0.95, 0.03, 0.55, lam({ color: LOOK.rug }), 0, 0.175, -1.1);
+  box(g, 1.5, 1.2, 0.08, white, -2.35, 1.8, -1.57); plane(g, 1.34, 1.04, dsWin, -2.35, 1.8, -1.52); box(g, 0.05, 1.04, 0.03, white, -2.35, 1.8, -1.51); box(g, 1.6, 0.08, 0.16, white, -2.35, 1.2, -1.52);
+  box(g, 1.5, 1.2, 0.08, white, 2.6, 1.8, -1.57); plane(g, 1.34, 1.04, basic({ color: 0xbfe2fa }), 2.6, 1.8, -1.52); box(g, 0.05, 1.04, 0.03, white, 2.6, 1.8, -1.51);
+  box(g, 2.3, 0.7, 0.55, lam({ color: 0x4a8a48 }), -2.6, 0.35, -1.15); box(g, 2.3, 0.7, 0.55, lam({ color: 0x4a8a48 }), 2.9, 0.35, -1.15);
+  box(g, 0.34, 0.34, 0.34, lam({ color: 0xd8805a }), 1.4, 0.33, -1.1); for (const [dx, dy] of [[0, .6], [-.16, .42], [.16, .46]]) { const c = new THREE.Mesh(new THREE.ConeGeometry(0.17, 0.75, 4), M.leaf); c.position.set(1.4 + dx, 0.6 + dy, -1.1); g.add(c); }
+}
+const cour = mkExtra(dstep, { skin: lightSkin ? 0x7a4a2e : 0xf1c6a6, top: 0x8a5a2e, pants: 0x5a3a20, hair: lightSkin ? 0x15100e : 0x4a2c1a });
+{ const capM = lam({ color: 0x6a4420 }); box(cour.hd, 0.46, 0.12, 0.42, capM, 0, 0.46, 0); box(cour.hd, 0.4, 0.035, 0.2, capM, 0, 0.42, 0.27); box(cour.e, 0.16, 0.1, 0.02, lam({ color: 0xf2c230 }), 0.12, 1.16, 0.165); }
+cour.par = mkParcel(cour.e, 0.5, 0.34, 0.36, -0.12, 0.88, 0.34); cour.e.visible = false;
+const parcelH = mkParcel(torso, 0.5, 0.34, 0.36, 0, 0.16, 0.36); parcelH.visible = false;
+S.doorstep = (u, d, k, t) => {       // PLACE: your front doorstep. p.mode 'slip' (default): close on the SORRY WE MISSED YOU slip stuck to your closed door; 'ring': the courier presses your bell twice (0.3, 1.1 s), waits, then turns to the camera with your parcel; 'leave': he sticks the slip on the door (0.6 s) and walks off down the path with the parcel; 'open': he rings (0.2 s), the door opens (0.6-1.0 s), you step out awake and he hands you the parcel; 'end': you on the doorstep holding the parcel, the door open behind you (use p.view 'close')
+  const m = PARAM.mode || 'slip', close = PARAM.view === 'close', b = Math.sin(u * 2.2), g2 = Math.sin(u * 3.1 + 1), away = m === 'slip' || m === 'ring' || m === 'leave', SY = 0.16, pu = (a) => sm(a, a + 0.12, u) * (1 - sm(a + 0.25, a + 0.45, u));
+  mood('day', 0); setSky(0xbfe2fa); dsWin.color.set(away ? 0x3a4a72 : 0xfff2c8); dsLeaf.rotation.y = 0; dsSlip.visible = false; cour.par.visible = true;
+  if (m === 'slip') { dsSlip.visible = true; pose({ x: 0, y: -5, z: 0, shadow: false }); TILT = PARAM.tilt !== undefined ? PARAM.tilt : 5;
+    cam([DSX + 0.7, 1.5, DSZ + 1.3], [DSX + 0.1, 1.5, DSZ - 1.56], [DSX + 0.5, 1.5, DSZ + 0.8], [DSX + 0.1, 1.5, DSZ - 1.56], k, 40); return; }
+  if (m === 'ring') { const pr = Math.max(pu(0.3), pu(1.1)), turn = sm(d * 0.55, d * 0.72, u); pose({ x: 0, y: -5, z: 0, shadow: false });
+    cour.e.position.set(-0.4, SY, -0.8); cour.e.rotation.y = lerp(-2.64, -0.7, turn);
+    xPose(cour, { face: 'dead', head: [turn > 0.5 ? 0 : -4, 0, 3 * b * turn], aR: [lerp(-50, -96, pr), 6, lerp(-60, -6, pr)], aL: [-50, -6, -60] });
+    TILT = PARAM.tilt !== undefined ? PARAM.tilt : 8; cam([DSX - 2.3, 1.55, DSZ + 2.7], [DSX - 0.3, 1.2, DSZ - 1.3], [DSX - 2.15, 1.5, DSZ + 2.4], [DSX - 0.3, 1.22, DSZ - 1.3], k, 46); return; }
+  if (m === 'leave') { const st = sm(0.25, 0.55, u) * (1 - sm(0.75, 1.0, u)), go = sm(1.0, d, u), wb = go > 0.02 && go < 0.98 ? Math.sin(u * 11) : 0; pose({ x: 0, y: -5, z: 0, shadow: false });
+    dsSlip.visible = u > 0.6;
+    cour.e.position.set(lerp(0.3, 0.85, go), SY * (1 - sm(0.08, 0.3, go)) + 0.03 * Math.abs(wb), lerp(-0.85, 2.4, go)); cour.e.rotation.y = lerp(Math.PI, 0.3, sm(0, 0.25, go));
+    xPose(cour, { face: 'dead', head: [0, 0, 3 * wb], aR: [lerp(-50, -128, st), 6, lerp(-60, -20, st)], aL: [-50, -6, -60] });
+    TILT = PARAM.tilt !== undefined ? PARAM.tilt : 8; cam([DSX - 0.9, 1.55, DSZ + 3.7], [DSX + 0.1, 1.2, DSZ - 1.4], [DSX - 0.8, 1.5, DSZ + 3.4], [DSX + 0.1, 1.22, DSZ - 1.4], k, 46); return; }
+  const op = m === 'open' ? sm(0.6, 1.0, u) : 1; dsLeaf.rotation.y = 1.65 * op;
+  if (m === 'open') { const pr = pu(0.2), step = sm(0.85, 1.35, u), give = sm(d * 0.55, d * 0.7, u), has = give >= 0.5, wv = Math.sin(u * 9) * step * (1 - give);
+    cour.e.position.set(-0.75, SY, -0.75); cour.e.rotation.y = 2.5; cour.par.visible = !has; parcelH.visible = has;
+    xPose(cour, { face: step > 0.5 ? 'happy' : 'dead', head: [0, 0, 2 * b], aR: has ? [-150, 20 + 12 * Math.sin(u * 9), -30] : [lerp(-50, -96, pr), 6, lerp(-60, -6, pr)], aL: has ? [0, -6, 0] : [-50 - 24 * give, -6, -60 + 30 * give] });
+    pose({ x: DSX + 0.08, y: STAND_Y + SY / BS, z: DSZ + lerp(-2.2, -1.38, step), yaw: -10, face: blinkAt(u, 'happy', [1.7, 2.9]), head: [-2, -16 * (1 - give) + 5 * g2, 2 * b], torso: [0, 0, 0],
+      aL: has ? [-48, -8, -74] : [-10 * step, -8, -10 * step], aR: has ? [-48, 8, -74] : [-140 * step * (1 - give), 14 + 14 * wv, -30 * step], lL: [0, -4, 0], lR: [0, 4, 0] });
+    TILT = PARAM.tilt !== undefined ? PARAM.tilt : 8; cam([DSX + 1.7, 1.6, DSZ + 2.2], [DSX - 0.15, 1.25, DSZ - 1.4], [DSX + 1.55, 1.55, DSZ + 1.9], [DSX - 0.15, 1.27, DSZ - 1.4], k, 46); return; }
+  const X = DSX + 0.08, Z = DSZ - 1.3; parcelH.visible = true;
+  pose({ x: X, y: STAND_Y + SY / BS, z: Z, yaw: 6, face: blinkAt(u, 'happy', [0.9, 2.6]), head: [-4 + 2 * g2, 5 * g2, 2 * b], torso: [-2, 0, 0], aL: [-48, -8, -74], aR: [-48, 8, -74], lL: [0, -4, 0], lR: [0, 4, 0] });
+  if (close) { TILT = PARAM.tilt !== undefined ? PARAM.tilt : 6; cam([X + 0.4, 1.42 * BS + SY, Z + 2.5], [X, 1.22 * BS + SY, Z], [X + 0.32, 1.42 * BS + SY, Z + 2.2], [X, 1.23 * BS + SY, Z], k, 42); return; }
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : 8; cam([DSX + 0.9, 1.6, DSZ + 3.4], [DSX, 1.25, DSZ - 1.4], [DSX + 0.8, 1.55, DSZ + 3.1], [DSX, 1.27, DSZ - 1.4], k, 46);
+};
+// --- the parcel depot: shelves of parcels under the PARCEL PICKUP sign, the counter and the clerk on the right, a rope and a queue of three ahead of you
+const POX = 80, POZ = 160, depot = grp(scene, POX, 0, POZ), poLamp = new THREE.PointLight(0xfff0d8, 0, 0, 2); scene.add(poLamp); poLamp.position.set(POX, 2.6, POZ + 1.0);
+{ const g = depot, wallM = lam({ map: flatTex(0xdde4ea) }), dark = lam({ color: 0x2a2a30 }), steel = lam({ color: 0xb8bcc4 }), white = lam({ color: 0xf6f2ea }), orange = lam({ color: 0xf07a2a });
+  plane(g, 10, 8, lam({ map: flatTex(0xc0c4ca, 0xb0b4ba) }), 0, 0, 0.4, -Math.PI / 2, 0, 5, 4, 8, 8);
+  plane(g, 10, 5, wallM, 0, 2.5, -2.6, 0, 0, 5, 3, 8, 4); plane(g, 8, 5, wallM, -4.4, 2.5, 0.4, 0, Math.PI / 2, 4, 3, 8, 4); plane(g, 8, 5, wallM, 4.4, 2.5, 0.4, 0, -Math.PI / 2, 4, 3, 8, 4);
+  box(g, 10, 0.34, 0.06, orange, 0, 0.17, -2.57);
+  for (let r = 0; r < 3; r++) { const y = 0.75 + r * 0.6; box(g, 3.4, 0.05, 0.5, steel, -0.75, y, -2.33); for (let i = 0; i < 6; i++) { const w = 0.3 + 0.14 * ((i * 2 + r) % 3), h = 0.22 + 0.1 * ((i + r * 2) % 3); mkParcel(g, w, h, 0.34, -2.15 + i * 0.56, y + 0.03 + h / 2, -2.3); } }
+  for (const x of [-2.48, 0.98]) box(g, 0.07, 2.3, 0.5, steel, x, 1.15, -2.33);
+  plane(g, 3.0, 0.52, basic({ map: signTex([['PARCEL PICKUP', 62, 66]], '#f07a2a', '#fff6e0', 512, 128) }), -0.75, 2.86, -2.57);
+  plane(g, 0.95, 0.5, basic({ map: signTex([['NOW SERVING', 28, 34], ['12', 66, 88]], '#18181a', '#6af0a0', 256, 128) }), 1.85, 2.5, -2.57);
+  box(g, 0.7, 0.95, 1.9, white, 1.65, 0.475, -0.9); box(g, 0.78, 0.05, 1.98, orange, 1.65, 0.975, -0.9); box(g, 0.34, 0.3, 0.36, dark, 1.7, 1.15, -1.5); box(g, 0.02, 0.2, 0.26, basic({ color: 0x6af0a0 }), 1.52, 1.17, -1.5); mkParcel(g, 0.4, 0.26, 0.3, 1.62, 1.13, -0.6);
+  for (const x of [-2.1, 1.05]) { box(g, 0.07, 0.9, 0.07, dark, x, 0.45, -0.15); box(g, 0.2, 0.04, 0.2, dark, x, 0.02, -0.15); } box(g, 3.15, 0.045, 0.045, lam({ color: 0xd8443a }), -0.52, 0.82, -0.15);
+}
+const poK = mkExtra(depot, { skin: 0xc68a5e, top: 0xf07a2a, pants: 0x2a2a30, hair: 0x2a1a12, long: true }), pq1 = mkExtra(depot, { skin: lightSkin ? 0x7a4a2e : 0xf1c6a6, top: 0x3a6ab0, pants: 0x3a3a40, hair: lightSkin ? 0x15100e : 0xd8b060 }), pq2 = mkExtra(depot, { skin: 0xa5673f, top: 0x9a5fe0, pants: 0xc8b89a, hair: 0x15100e, long: true }), pq3 = mkExtra(depot, { skin: 0xf1c6a6, top: 0x3a9a6a, pants: 0x2e3a5a, hair: 0xa8442a });
+poK.e.position.set(2.35, 0, -0.9); poK.e.rotation.y = -Math.PI / 2; [[pq1, 0.62], [pq2, 0.1], [pq3, -0.42]].forEach(([f, x]) => { f.e.position.set(x, 0, -0.8); f.e.rotation.y = Math.PI / 2; }); [poK, pq1, pq2, pq3].forEach((f) => { f.e.visible = false; });
+mkParcel(pq1.e, 0.42, 0.3, 0.3, 0, 0.9, 0.32); box(pq2.aR.b, 0.11, 0.2, 0.02, lam({ color: 0x18181a }), 0, -0.36, 0.06);
+const slipH = grp(aR.h, 0, -0.12, 0.07); box(slipH, 0.17, 0.21, 0.012, lam({ color: 0xfffbe8 }), 0, 0, 0); box(slipH, 0.17, 0.05, 0.014, lam({ color: 0xd8443a }), 0, 0.075, 0); slipH.visible = false;
+S.parcel_depot = (u, d, k, t) => {   // PLACE: the parcel depot. p.mode 'queue' (default): you stand last in a line of four with the slip in your hand, lean out to look past the line, then sag and look at the camera; 'talk' / 'phone': you at the front, talking to the camera (phone held up), the line behind you. p.view 'close'
+  const m = PARAM.mode || 'queue', close = PARAM.view === 'close', b = Math.sin(u * 2.2), g = Math.sin(u * 5.2), g2 = Math.sin(u * 3.1 + 1);
+  mood('day', 0); setSky(0xdfe6ee); poLamp.intensity = 1.0;
+  xPose(poK, { face: 'dead', head: [10 + 4 * Math.sin(u * 1.3), 0, 0], aL: [-40, 10, -70], aR: [-40, -10, -70] });
+  xPose(pq1, { face: 'dead', head: [0, 0, 2 * b], aL: [-50, -6, -60], aR: [-50, 6, -60] }); xPose(pq2, { face: 'dead', head: [16, 0, 0], aR: [-40, -10, -86], aL: [0, -6, 0] }); xPose(pq3, { face: 'sleep', head: [8 + 6 * Math.sin(u * 1.1), 0, 0] });
+  if (m === 'queue') { const lean = sm(0.3, 0.8, u) * (1 - sm(d * 0.5, d * 0.62, u)), sag = sm(d * 0.6, d * 0.78, u); slipH.visible = true;
+    pose({ x: POX - 0.98, z: POZ - 0.8, yaw: 90, face: sag > 0.5 ? 'groggy' : 'neutral', torso: [10 * sag, 0, 14 * lean], head: [12 * sag, -72 * sag, 8 * lean], aR: [-56 * (1 - sag) - 8, 6, -76 * (1 - sag)], aL: [0, -6, 0], lL: [0, -4, 0], lR: [0, 4, 0], sq: 0.04 * sag });
+    TILT = PARAM.tilt !== undefined ? PARAM.tilt : 8; cam([POX + 0.15, 1.7, POZ + 5.3], [POX - 0.05, 1.15, POZ - 1.0], [POX + 0.05, 1.64, POZ + 4.9], [POX - 0.05, 1.17, POZ - 1.0], k, 50); return; }
+  const ph = m === 'phone', X = POX - 0.75, Z = POZ + 1.5;
+  pose({ x: X, z: Z, yaw: -6, face: blinkAt(u, ph ? (g2 > 0.2 ? 'happy' : 'neutral') : (g2 > 0.2 ? 'neutral' : 'groggy'), [0.7, 2.3, 3.9]), head: [-4 + 3 * g2, 6 * g, 2 * g], torso: [-2, 3 * g, 0], aR: ph ? [-70 + 3 * g, 4, -74] : [-52 - 14 * g, 22, -96 + 16 * g], aL: [-46 + 12 * g2, -24, -92 - 14 * g2], lL: [0, -4, 0], lR: [0, 4, 0] }); handPhone.visible = ph;
+  if (close) { TILT = PARAM.tilt !== undefined ? PARAM.tilt : 7; cam([X + 0.35, 1.42 * BS, Z + 2.5], [X, 1.24 * BS, Z], [X + 0.3, 1.42 * BS, Z + 2.2], [X, 1.25 * BS, Z], k, 42); return; }
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : 8; cam([POX + 0.3, 1.6, POZ + 4.9], [POX - 0.3, 1.15, POZ - 1.6], [POX + 0.24, 1.56, POZ + 4.6], [POX - 0.3, 1.17, POZ - 1.6], k, 48);
+};
+// --- the wardrobe corner of your room: the open wardrobe with shirts on hangers, the mirror, and The Chair buried under a pile of clothes
+const WRX = -80, WRZ = 160, wroom = grp(scene, WRX, 0, WRZ), pileG = grp(wroom, -1.25, 0, -1.3), wrLamp = new THREE.PointLight(0xfff0d8, 0, 0, 2); scene.add(wrLamp); wrLamp.position.set(WRX, 2.6, WRZ + 1.0);
+{ const g = wroom, wallM = lam({ map: flatTex(0xe4dccc) }), dark = lam({ color: 0x2a2420 }), woodM = lam({ map: T.wood, color: 0xc89a6a }), white = lam({ color: 0xf6f2ea }), steel = lam({ color: 0xb8bcc4 });
+  plane(g, 9, 8, lam({ map: T.wood, color: 0xa87a52 }), 0, 0, 0.4, -Math.PI / 2, 0, 5, 4, 8, 8);
+  plane(g, 9, 5, wallM, 0, 2.5, -2.4, 0, 0, 5, 3, 8, 4); plane(g, 8, 5, wallM, -4.2, 2.5, 0.4, 0, Math.PI / 2, 4, 3, 8, 4); plane(g, 8, 5, wallM, 4.2, 2.5, 0.4, 0, -Math.PI / 2, 4, 3, 8, 4);
+  box(g, 9, 0.3, 0.06, white, 0, 0.15, -2.37);
+  box(g, 1.7, 2.3, 0.6, woodM, 0.75, 1.15, -2.08); plane(g, 1.52, 2.06, dark, 0.75, 1.17, -1.775); box(g, 1.52, 0.04, 0.04, steel, 0.75, 2.02, -1.74);
+  for (const x of [-0.13, 1.63]) box(g, 0.06, 2.2, 0.8, woodM, x, 1.15, -1.4);
+  for (let i = 0; i < 6; i++) { const c = lam({ color: CKC[(i * 3 + 1) % 8] }), x = 0.2 + i * 0.22; box(g, 0.17, 0.56, 0.2, c, x, 1.66, -1.7); box(g, 0.02, 0.1, 0.02, steel, x, 1.98, -1.72); }
+  for (let i = 0; i < 3; i++) box(g, 0.3, 0.16, 0.3, lam({ color: CKC[(i * 2 + 4) % 8] }), 0.3 + i * 0.45, 0.24, -1.72);
+  box(g, 0.74, 1.86, 0.06, white, 2.75, 1.1, -2.36); plane(g, 0.62, 1.74, basic({ color: 0xcfe6f4 }), 2.75, 1.1, -2.32); plane(g, 0.1, 1.2, basic({ color: 0xffffff, transparent: true, opacity: 0.5 }), 2.62, 1.2, -2.315);
+  box(g, 0.7, 0.5, 0.04, white, -1.3, 2.25, -2.38); box(g, 0.6, 0.4, 0.04, lam({ color: LOOK.poster }), -1.3, 2.25, -2.365);
+  box(g, 2.4, 0.03, 1.5, lam({ color: LOOK.rug }), 0.3, 0.015, -0.3);
+  box(g, 0.6, 0.07, 0.6, woodM, -1.25, 0.5, -1.3); box(g, 0.6, 0.75, 0.07, woodM, -1.25, 0.9, -1.58); for (const sx of [-1, 1]) for (const z of [-1.56, -1.04]) box(g, 0.06, 0.5, 0.06, woodM, -1.25 + sx * 0.26, 0.25, z);
+  [[0.58, 0.16, 0.5, 0xe8556a, 0, 0.62, 0, 0.2], [0.5, 0.14, 0.46, 0x3a8af0, 0.03, 0.76, 0.02, -0.3], [0.54, 0.15, 0.44, 0xf2c230, -0.03, 0.9, -0.02, 0.5], [0.46, 0.14, 0.42, 0x3a9a6a, 0.02, 1.04, 0, -0.15], [0.42, 0.13, 0.4, 0x9a5fe0, -0.02, 1.17, 0.02, 0.35], [0.36, 0.12, 0.34, 0xf6f2ea, 0.03, 1.29, 0, -0.5]].forEach(([w, h, dd, c, x, y, z, r]) => box(pileG, w, h, dd, lam({ color: c }), x, y, z, 0, r, r * 0.12));
+  box(pileG, 0.14, 0.5, 0.1, lam({ color: 0x3a8af0 }), 0.3, 0.52, 0.2, 0, 0, -0.1); box(pileG, 0.1, 0.34, 0.08, lam({ color: 0xf6f2ea }), -0.28, 0.48, 0.24, 0, 0, 0.14); box(pileG, 0.3, 0.1, 0.24, lam({ color: 0x2e3a5a }), 0.5, 0.05, 0.3, 0, 0.6, 0); box(pileG, 0.26, 0.09, 0.2, lam({ color: 0xf07a2a }), -0.5, 0.045, 0.36, 0, -0.4, 0);
+  box(g, 0.56, 0.5, 0.5, lam({ color: 0xd8c8a8 }), -2.5, 0.25, -1.9); box(g, 0.44, 0.16, 0.4, lam({ color: 0xe8556a }), -2.5, 0.56, -1.9, 0, 0.3, 0.1);
+}
+const shirtH = grp(aR.h, 0, -0.08, 0.04), hangerH = grp(aR.h, 0, -0.08, 0.04);
+{ const c = lam({ color: 0xe8556a }); box(shirtH, 0.36, 0.42, 0.05, c, 0, -0.24, 0); box(shirtH, 0.13, 0.24, 0.05, c, -0.23, -0.16, 0, 0, 0, -0.5); box(shirtH, 0.13, 0.24, 0.05, c, 0.23, -0.16, 0, 0, 0, 0.5); shirtH.visible = false;
+  const c2 = lam({ color: 0x3a8af0 }), st = lam({ color: 0xb8bcc4 }); box(hangerH, 0.02, 0.12, 0.02, st, 0, -0.04, 0); box(hangerH, 0.4, 0.025, 0.025, st, 0, -0.1, 0); box(hangerH, 0.4, 0.5, 0.06, c2, 0, -0.37, 0); box(hangerH, 0.13, 0.26, 0.06, c2, -0.25, -0.26, 0, 0, 0, -0.4); box(hangerH, 0.13, 0.26, 0.06, c2, 0.25, -0.26, 0, 0, 0, 0.4); box(hangerH, 0.14, 0.06, 0.065, lam({ color: 0xf6f2ea }), 0, -0.14, 0); hangerH.visible = false; }
+S.chair_clothes = (u, d, k, t) => {  // PLACE: the wardrobe corner, The Chair under its pile of clothes. p.mode 'grab' (default): you hop on one foot, a shoe in one hand, toast in your mouth, yanking a shirt off the pile; 'sniff': you hold the shirt up, sniff it twice (0.5, 1.0 s), shrug and look at the camera
+  const m = PARAM.mode || 'grab', b = Math.sin(u * 2.2), X = WRX - 0.25, Z = WRZ - 0.95, pu = (a) => sm(a, a + 0.12, u) * (1 - sm(a + 0.2, a + 0.4, u));
+  mood('day', 0); setSky(0xdfe6ee); wrLamp.intensity = 1.0; shirtH.visible = true;
+  if (m === 'grab') { const hop = Math.abs(Math.sin(u * 8)), sw = Math.sin(u * 8), yk = Math.sin(u * 16), sl = Math.sin(u * 4); toastM.visible = true; shoeOff(true);
+    pose({ x: X + 0.12 * sl, y: STAND_Y + 0.12 * hop, z: Z, yaw: -20 + 10 * sl, face: 'shock', torso: [10, 0, 8 * sw], head: [-4, 14 * sl, -6 * sw], aR: [-124 + 26 * yk, 26, -46 + 20 * yk], aL: [-40, -30, -80], lL: [-62, 0, 96], lR: [8 * sw, 4, 0] });
+    hang(shirtH, aR.h); shirtH.rotateZ(0.5 * yk);
+    TILT = PARAM.tilt !== undefined ? PARAM.tilt : 10; cam([WRX + 0.45, 1.45, WRZ + 2.7], [WRX - 0.45, 1.1, WRZ - 1.2], [WRX + 0.35, 1.42, WRZ + 2.4], [WRX - 0.45, 1.12, WRZ - 1.2], k, 48, 0.006, t); return; }
+  const sn = Math.max(pu(0.5), pu(1.0)), sh = sm(d * 0.55, d * 0.7, u);
+  pose({ x: X, z: Z, yaw: -12, face: sh > 0.5 ? blinkAt(u, 'neutral', [d * 0.86]) : 'groggy', torso: [4 - 3 * sh, 0, 0], head: [8 * (1 - sh) + 6 * sn, -6 * (1 - sh), 0],
+    aR: [lerp(-74, -44, sh), lerp(-20, 34, sh), lerp(-118, -70, sh)], aL: [lerp(0, -44, sh), lerp(-6, -34, sh), lerp(0, -70, sh)], lL: [0, -4, 0], lR: [0, 4, 0] });
+  hang(shirtH, aR.h);
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : 10; cam([WRX + 0.45, 1.45, WRZ + 2.7], [WRX - 0.45, 1.1, WRZ - 1.2], [WRX + 0.35, 1.42, WRZ + 2.4], [WRX - 0.45, 1.12, WRZ - 1.2], k, 48);
+};
+S.wardrobe = (u, d, k, t) => {       // the wardrobe corner, calm. p.mode 'hanger' (default): The Chair is empty, you reach into the wardrobe, take a shirt down on its hanger and turn round with it; 'mirror': you straighten your collar at the mirror, then drop your hands and smile; 'talk' / 'phone': you at the front, talking to the camera (phone held up), the piled chair behind you. p.view 'close'
+  const m = PARAM.mode || 'hanger', close = PARAM.view === 'close', b = Math.sin(u * 2.2), g = Math.sin(u * 5.2), g2 = Math.sin(u * 3.1 + 1);
+  mood('day', 0); setSky(0xdfe6ee); wrLamp.intensity = 1.0; pileG.visible = m === 'talk' || m === 'phone';
+  if (m === 'hanger') { const rc = sm(0.2, 0.8, u) * (1 - sm(d * 0.45, d * 0.6, u)), lk = sm(d * 0.5, d * 0.7, u); hangerH.visible = lk > 0.3;
+    pose({ x: WRX + 0.7, z: WRZ - 1.0, yaw: 172 - 160 * lk, face: lk > 0.5 ? blinkAt(u, 'happy', [d * 0.86]) : 'neutral', torso: [0, 0, 0], head: [-12 * (1 - lk), 0, 3 * b * lk], aR: [lerp(-150 * rc, -78, lk), 10, lerp(-14 * rc, -30, lk)], aL: [0, -8, 0], lL: [0, -4, 0], lR: [0, 4, 0] });
+    hang(hangerH, aR.h);
+    TILT = PARAM.tilt !== undefined ? PARAM.tilt : 8; cam([WRX + 0.25, 1.6, WRZ + 3.5], [WRX + 0.55, 1.2, WRZ - 1.6], [WRX + 0.3, 1.56, WRZ + 3.2], [WRX + 0.55, 1.22, WRZ - 1.6], k, 46); return; }
+  if (m === 'mirror') { const X = WRX + 2.25, Z = WRZ - 0.55, dn = sm(d * 0.55, d * 0.72, u), fx = Math.sin(u * 7) * (1 - dn);
+    pose({ x: X, z: Z, yaw: 12, face: blinkAt(u, 'happy', [0.9, 2.6]), head: [-4 + 2 * g2, 6 * g2 * dn, 2 * b], torso: [-2, 0, 0], aL: [lerp(-62, 0, dn), lerp(14, -8, dn), lerp(-124 + 5 * fx, -4, dn)], aR: [lerp(-62, 0, dn), lerp(-14, 8, dn), lerp(-124 - 5 * fx, -4, dn)], lL: [0, -4, 0], lR: [0, 4, 0] });
+    if (close) { TILT = PARAM.tilt !== undefined ? PARAM.tilt : 6; cam([X - 0.5, 1.42 * BS, Z + 2.5], [X, 1.24 * BS, Z], [X - 0.42, 1.42 * BS, Z + 2.2], [X, 1.25 * BS, Z], k, 42); return; }
+    TILT = PARAM.tilt !== undefined ? PARAM.tilt : 8; cam([WRX + 1.0, 1.6, WRZ + 3.3], [WRX + 1.7, 1.2, WRZ - 1.6], [WRX + 1.05, 1.56, WRZ + 3.0], [WRX + 1.7, 1.22, WRZ - 1.6], k, 46); return; }
+  const ph = m === 'phone', X = WRX - 0.05, Z = WRZ + 0.9;
+  pose({ x: X, z: Z, yaw: -6, face: blinkAt(u, ph ? (g2 > 0.2 ? 'happy' : 'neutral') : (g2 > 0.2 ? 'neutral' : 'groggy'), [0.7, 2.3, 3.9]), head: [-4 + 3 * g2, 6 * g, 2 * g], torso: [-2, 3 * g, 0], aR: ph ? [-70 + 3 * g, 4, -74] : [-52 - 14 * g, 22, -96 + 16 * g], aL: [-46 + 12 * g2, -24, -92 - 14 * g2], lL: [0, -4, 0], lR: [0, 4, 0] }); handPhone.visible = ph;
+  if (close) { TILT = PARAM.tilt !== undefined ? PARAM.tilt : 7; cam([X + 0.45, 1.42 * BS, Z + 2.5], [X, 1.24 * BS, Z], [X + 0.38, 1.42 * BS, Z + 2.2], [X, 1.25 * BS, Z], k, 42); return; }
+  TILT = PARAM.tilt !== undefined ? PARAM.tilt : 8; cam([WRX + 0.4, 1.6, WRZ + 4.4], [WRX - 0.3, 1.15, WRZ - 1.6], [WRX + 0.34, 1.56, WRZ + 4.1], [WRX - 0.3, 1.17, WRZ - 1.6], k, 48);
+};
 // story-friendly names for the shots (specs use these)
 const ALIAS = { asleep_smoke_alarm: 's01', bolt_upright: 's02', smoke_alarm_swat: 's03', phone_buzz_asleep: 's04', snooze_slaps: 's05', late_sprint: 's06', set_alarm_in_bed: 's07',
   pushups: 's08', walk_steps: 's09', stretch_win: 's10', floor_ping: 's11', thinking: 's12a', shake_phone: 's12b', out_the_door: 's14', store_art: 'ways' };
-const TILTS = { s05: 5, s06: 11, s07: 12, s08: 10, s09: 13, s10: 14, s11: 12, s12a: 15, s12b: 13, s14: 14, squats: 12, talk: 15, facepalm: 15, alarm_slapped: 8, alarm_talk: -2, alarm_thrown: 8, alarm_held: 6, bus_stop: 12, class_late: 10, class_desk: 4, across_room_go: 10, back_to_bed: 8, cafe_late: 10, cafe_work: -1, cafe_talk: 15, dog_wake: 10, dog_up: 10, dog_door: 10, dog_walk: 12, dog_end: 2, roommate_wake: 9, kitchen_mate: 9, kitchen_you: 15, kitchen_walk: 13, neighbor: 6, building: 0, gym_wait: 10, gym_alone: 8, gym_both: 8, gym_talk: 15, nightstand_ring: 10, phone_tap: 15, kitchen_scan: 15, hands_67: 13, stair_climb: 12, library_study: 9, exam_seat: 7, office_board: 0, office_in: 9, airport_gate: 15, airport_walk: 12, first_ring: 9, sofa_nap: 8, dinner: 9, mom_call: 9, phone_ear: 9, elevator: 9, door_dash: 9, train_platform: 12, train_inside: 9, keys_hunt: 11, court_dock: 6, court_judge: 0, meeting_nod: 9, cafe_order: 13, market: 11, hilltop: 10, taxi_ride: -5, reception: 11, kid_wake: 0, school_gate: 11, school_office: 11, cinema: 9, crosswalk: 11, vending: 11, breakfast: 9, stove_cook: 12, court: 9, bathroom: 10, bus_inside: 10, coffee_pot: 11, interview: 9, lobby: 9, trash_day: 10, truck_back: 6, clock_shop: 8, clock_row: 1, video_call: 0, home_desk: 8, bed_laptop: 8 };
+const TILTS = { s05: 5, s06: 11, s07: 12, s08: 10, s09: 13, s10: 14, s11: 12, s12a: 15, s12b: 13, s14: 14, squats: 12, talk: 15, facepalm: 15, alarm_slapped: 8, alarm_talk: -2, alarm_thrown: 8, alarm_held: 6, bus_stop: 12, class_late: 10, class_desk: 4, across_room_go: 10, back_to_bed: 8, cafe_late: 10, cafe_work: -1, cafe_talk: 15, dog_wake: 10, dog_up: 10, dog_door: 10, dog_walk: 12, dog_end: 2, roommate_wake: 9, kitchen_mate: 9, kitchen_you: 15, kitchen_walk: 13, neighbor: 6, building: 0, gym_wait: 10, gym_alone: 8, gym_both: 8, gym_talk: 15, nightstand_ring: 10, phone_tap: 15, kitchen_scan: 15, hands_67: 13, stair_climb: 12, library_study: 9, exam_seat: 7, office_board: 0, office_in: 9, airport_gate: 15, airport_walk: 12, first_ring: 9, sofa_nap: 8, dinner: 9, mom_call: 9, phone_ear: 9, elevator: 9, door_dash: 9, train_platform: 12, train_inside: 9, keys_hunt: 11, court_dock: 6, court_judge: 0, meeting_nod: 9, cafe_order: 13, market: 11, hilltop: 10, taxi_ride: -5, reception: 11, kid_wake: 0, school_gate: 11, school_office: 11, cinema: 9, crosswalk: 11, vending: 11, breakfast: 9, stove_cook: 12, court: 9, bathroom: 10, bus_inside: 10, coffee_pot: 11, interview: 9, lobby: 9, trash_day: 10, truck_back: 6, clock_shop: 8, clock_row: 1, video_call: 0, home_desk: 8, bed_laptop: 8, doorstep: 8, parcel_depot: 8, chair_clothes: 10, wardrobe: 8 };
 window.renderAt = (t) => {
   const sh = SPEC.shots.find((s) => t >= s.t0 && t < s.t1) || SPEC.shots[SPEC.shots.length - 1];
   resetProps();

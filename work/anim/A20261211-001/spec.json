@@ -1,0 +1,377 @@
+{
+ "id": "A20261211-001",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "sorry-we-missed-you-you-were-home-asleep",
+ "title": "sorry we missed you. you were home. asleep.",
+ "summary": "Sorry we missed you, except you were home, asleep: the courier rang your bell at nine while you snoozed the alarm you set for seven, so he left you a slip and took your parcel back, and now you stand in line for your own parcel, because you don't miss deliveries, you miss mornings. Unsnooze fixes that: it rings until you walk it off, type the sentence out and bounce your hands 67 style, so you're up and dressed by eight, the bell rings once and you open the door, and this time nobody missed you.",
+ "beats": [
+  {
+   "shot": "doorstep",
+   "min": 3.6,
+   "cap_pos": "top",
+   "line": "Sorry we missed you. You were home, asleep.",
+   "caption": "sorry we missed you.\nyou were home.\n*asleep.*",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "YOU WERE HOME",
+     "color": "red",
+     "at": 0.3,
+     "x": 540,
+     "y": 1560
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.1,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "doorstep",
+   "p": {
+    "mode": "ring"
+   },
+   "min": 3.2,
+   "line": "The courier rang your bell at nine,",
+   "caption": "the courier rang your bell\nat *nine,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "DELIVERY",
+     "big": "9:02 AM",
+     "accent": "red",
+     "at": 0.2,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.3,
+     "vol": 0.8
+    },
+    {
+     "name": "bell",
+     "at": 1.1,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true
+   },
+   "min": 3.0,
+   "line": "while you snoozed the alarm you set for seven,",
+   "caption": "while you snoozed the alarm\nyou set for *seven,*",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "SNOOZED ×2",
+     "color": "red",
+     "at": 1.75,
+     "x": 540,
+     "y": 1610
+    }
+   ],
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.7,
+     "vol": 0.7
+    },
+    {
+     "name": "flop",
+     "at": 1.6,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "doorstep",
+   "p": {
+    "mode": "leave"
+   },
+   "min": 3.4,
+   "line": "so he left you a slip, and took your parcel back,",
+   "caption": "so he left you a slip,\nand took *your parcel* back,",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 1.0,
+     "vol": 0.7,
+     "dur": 2.0
+    },
+    {
+     "name": "sad",
+     "at": 2.0,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "parcel_depot",
+   "min": 3.4,
+   "line": "and now you stand in line, for your own parcel.",
+   "caption": "and now you stand in line\nfor *your own parcel.*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "YOUR NUMBER",
+     "big": "47",
+     "accent": "red",
+     "at": 0.2,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.6,
+     "vol": 0.8
+    },
+    {
+     "name": "tick",
+     "at": 1.4,
+     "vol": 0.8
+    },
+    {
+     "name": "tick",
+     "at": 2.2,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "parcel_depot",
+   "p": {
+    "mode": "talk",
+    "view": "close"
+   },
+   "min": 2.6,
+   "line": "You don't miss deliveries, you miss mornings.",
+   "caption": "you don't miss deliveries.\nyou miss *mornings.*"
+  },
+  {
+   "shot": "parcel_depot",
+   "p": {
+    "mode": "phone",
+    "view": "close"
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62,
+     "screen": "grid"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_walk",
+   "ring": true,
+   "min": 2.2,
+   "line": "It rings until you walk it off,",
+   "caption": "it rings until you\n*walk it off,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "walk",
+     "from": 14,
+     "to": 25,
+     "total": 25
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "vol": 0.6,
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "tilt": 9
+   },
+   "ring": true,
+   "min": 2.2,
+   "line": "then you type the sentence out,",
+   "caption": "then you *type*\nthe sentence out,",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "typing",
+     "from": 1,
+     "to": 3,
+     "total": 3
+    }
+   ]
+  },
+  {
+   "shot": "hands_67",
+   "min": 2.4,
+   "line": "and you bounce your hands, six seven style.",
+   "caption": "and you bounce your hands,\n*67 style.*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "67",
+     "from": 38,
+     "to": 67,
+     "total": 67
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 2.0,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "bathroom",
+   "p": {
+    "mode": "brush"
+   },
+   "min": 2.8,
+   "line": "So you're up and dressed by eight,",
+   "caption": "so you're up and dressed\nby *eight,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "DELIVERY AT 9:00",
+     "big": "8:00 AM",
+     "accent": "green",
+     "at": 0.2,
+     "x": 300,
+     "y": 200
+    }
+   ]
+  },
+  {
+   "shot": "doorstep",
+   "p": {
+    "mode": "open"
+   },
+   "min": 3.4,
+   "line": "the bell rings once, and you open the door,",
+   "caption": "the bell rings once,\nand you *open the door,*",
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "vol": 0.8
+    },
+    {
+     "name": "sparkle",
+     "at": 2.0,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "doorstep",
+   "p": {
+    "mode": "end",
+    "view": "close"
+   },
+   "min": 3.0,
+   "line": "and this time, nobody missed you.",
+   "caption": "and this time,\n*nobody missed you.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "night owl den / cap hair",
+  "room": "night owl den",
+  "skin": "#e0ac84",
+  "skinD": "#b88260",
+  "cheek": "#d8826a",
+  "hair": "#c89a50",
+  "hairStyle": "cap",
+  "glasses": false,
+  "beard": false,
+  "freckles": true,
+  "top": "#ff8ab0",
+  "top2": "#e06a92",
+  "pants": "#f4f0e6",
+  "shoe": "#f2f0ea",
+  "sole": "#2a2a30",
+  "beardColor": "#c89a50",
+  "pack": "#2a2a30",
+  "capColor": "#2a2a30",
+  "wall": "#7a6ad0",
+  "wallTex": "plain",
+  "floorKind": "carpet",
+  "floor": [
+   "#3a3450",
+   "#342e48"
+  ],
+  "floorLine": "#4a4466",
+  "quilt": [
+   "#2a2a40",
+   "#e8556a",
+   "#2a2a40",
+   "#5ac8e8"
+  ],
+  "rug": "#5ac8e8",
+  "rugTrim": "#2a2a40",
+  "curtain": "#2a2a40",
+  "poster": "#5ac8e8",
+  "wood": "#2a2a34",
+  "frame": "#1a1a22",
+  "sheet": "#d8d4f0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#5ac8e8",
+  "tall": 0.9,
+  "wide": 0.86,
+  "headS": 0.9,
+  "sleeves": "short",
+  "shorts": false,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

@@ -1,0 +1,361 @@
+{
+ "id": "A20261211-002",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "your-morning-routine-is-a-speedrun",
+ "title": "your morning routine is a speedrun.",
+ "summary": "Your morning routine is a speedrun: you wake up at eight forty one, you wear whatever's on the chair, you brush your teeth for nine seconds, you eat your toast on the way out, and you still walk in late, because you don't have a routine, you have a getaway. Unsnooze fixes that: it rings until you find the right cup, match every pair and climb your stairs, so your shirt comes off a hanger, you sit down to eat your toast, and your morning stops being a speedrun.",
+ "beats": [
+  {
+   "shot": "chair_clothes",
+   "min": 3.6,
+   "cap_pos": "top",
+   "line": "Your morning routine is a speedrun.",
+   "caption": "your morning routine\nis a *speedrun.*",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "BED TO DOOR: 4:12",
+     "color": "red",
+     "at": 0.3,
+     "x": 540,
+     "y": 1560
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.5,
+     "vol": 0.8
+    },
+    {
+     "name": "tick",
+     "at": 1.2,
+     "vol": 0.8
+    },
+    {
+     "name": "tick",
+     "at": 1.9,
+     "vol": 0.8
+    },
+    {
+     "name": "tick",
+     "at": 2.6,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "bolt_upright",
+   "p": {
+    "clock": "8:41",
+    "mood": "dawn"
+   },
+   "min": 2.8,
+   "line": "You wake up at eight forty one,",
+   "caption": "you wake up at\n*eight forty one,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM WAS FOR",
+     "big": "7:00 AM",
+     "accent": "red",
+     "at": 0.2,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "chair_clothes",
+   "p": {
+    "mode": "sniff"
+   },
+   "min": 3.0,
+   "line": "you wear whatever's on the chair,",
+   "caption": "you wear whatever's\n*on the chair,*"
+  },
+  {
+   "shot": "bathroom",
+   "p": {
+    "mode": "brush",
+    "view": "close"
+   },
+   "min": 2.8,
+   "line": "you brush your teeth for nine seconds,",
+   "caption": "you brush your teeth\nfor *nine seconds,*",
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0.3,
+     "vol": 0.4
+    },
+    {
+     "name": "scratch",
+     "at": 1.2,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "shot": "door_dash",
+   "min": 2.8,
+   "line": "you eat your toast on the way out,",
+   "caption": "you eat your toast\n*on the way out,*",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "vol": 0.8,
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "shot": "class_late",
+   "min": 3.0,
+   "line": "and you still walk in late.",
+   "caption": "and you *still*\nwalk in late.",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "LATE",
+     "color": "red",
+     "at": 1.4,
+     "x": 300,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 1.8,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "wardrobe",
+   "p": {
+    "mode": "talk",
+    "view": "close"
+   },
+   "min": 2.6,
+   "line": "You don't have a routine, you have a getaway.",
+   "caption": "you don't have a routine.\nyou have a *getaway.*"
+  },
+  {
+   "shot": "wardrobe",
+   "p": {
+    "mode": "phone",
+    "view": "close"
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62,
+     "screen": "grid"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "tilt": 9
+   },
+   "ring": true,
+   "min": 2.2,
+   "line": "It rings until you find the right cup,",
+   "caption": "it rings until you find\n*the right cup,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "cups"
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "ring": true,
+   "min": 2.2,
+   "line": "then you match every pair,",
+   "caption": "then you match\n*every pair,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "matching",
+     "from": 3,
+     "to": 6,
+     "total": 6
+    }
+   ]
+  },
+  {
+   "shot": "stair_climb",
+   "min": 2.2,
+   "line": "and you climb your stairs.",
+   "caption": "and you climb\n*your stairs.*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "stairs",
+     "from": 10,
+     "to": 20,
+     "total": 20
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "vol": 0.7,
+     "dur": 2.0
+    },
+    {
+     "name": "ding",
+     "at": 1.9,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "wardrobe",
+   "min": 3.2,
+   "line": "So your shirt comes off a hanger,",
+   "caption": "so your shirt comes\n*off a hanger,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM AT 7:00",
+     "big": "7:20 AM",
+     "accent": "green",
+     "at": 0.2,
+     "x": 300,
+     "y": 200
+    }
+   ]
+  },
+  {
+   "shot": "breakfast",
+   "p": {
+    "mode": "sit"
+   },
+   "min": 2.8,
+   "line": "you sit down to eat your toast,",
+   "caption": "you *sit down*\nto eat your toast,",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.3,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "wardrobe",
+   "p": {
+    "mode": "mirror",
+    "view": "close"
+   },
+   "min": 3.0,
+   "line": "and your morning stops being a speedrun.",
+   "caption": "and your morning stops\nbeing a *speedrun.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "green studio / buzz hair",
+  "room": "green studio",
+  "skin": "#7a4a2e",
+  "skinD": "#5a321c",
+  "cheek": "#9a4a32",
+  "hair": "#15100e",
+  "hairStyle": "buzz",
+  "glasses": true,
+  "beard": true,
+  "freckles": false,
+  "top": "#f2a03a",
+  "top2": "#d0802a",
+  "pants": "#2e3a5a",
+  "shoe": "#e8556a",
+  "sole": "#f06a39",
+  "beardColor": "#15100e",
+  "pack": "#f06a39",
+  "capColor": "#e8b23a",
+  "wall": "#a8d8b0",
+  "wallTex": "stripes",
+  "floorKind": "wood",
+  "floor": [
+   "#c89a60",
+   "#b88a54",
+   "#d0a468"
+  ],
+  "floorLine": "#8a6238",
+  "quilt": [
+   "#f2e2b0",
+   "#3a7a5a",
+   "#e07a3a",
+   "#f2e2b0"
+  ],
+  "rug": "#e8b23a",
+  "rugTrim": "#3a7a5a",
+  "curtain": "#f2e2b0",
+  "poster": "#3a7a5a",
+  "wood": "#a07040",
+  "frame": "#f2e2b0",
+  "sheet": "#fbf6e8",
+  "plant": true,
+  "lights": false,
+  "art": "#e07a3a",
+  "tall": 0.9,
+  "wide": 0.86,
+  "headS": 1.0,
+  "sleeves": "short",
+  "shorts": false,
+  "acc": "scarf"
+ },
+ "voice_dir": "vo"
+}
