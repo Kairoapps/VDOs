@@ -1,0 +1,244 @@
+{
+ "id": "S20261212-4",
+ "style": "low_poly",
+ "theme": "classic",
+ "voice_sep": " ",
+ "music": "none",
+ "voice_name": "Jack John - Conversational and Upbeat",
+ "cta_style": "link_in_bio",
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "concept": "you-dont-need-a-louder-alarm",
+ "title": "you don't need a louder alarm. you need a harder one.",
+ "summary": "You don't need a louder alarm, you need a harder one: turning off an alarm takes one finger and no thinking. So we built Unsnooze, the alarm that only stops when you finish the challenge you picked the night before.",
+ "beats": [
+  {
+   "shot": "alarm_thrown",
+   "min": 3.4,
+   "line": "You don't need a louder alarm, you need a harder one.",
+   "caption": "you don't need a *louder* alarm.\nyou need a *harder* one.",
+   "cap_pos": "top",
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.8,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "bed_top",
+   "min": 3.0,
+   "line": "You've tried the loud one, and five alarms in a row,",
+   "caption": "you've tried the loud one\nand *five alarms in a row,*",
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.7,
+     "vol": 0.7
+    },
+    {
+     "name": "flop",
+     "at": 1.6,
+     "vol": 0.7
+    }
+   ],
+   "p": {
+    "slap": true
+   }
+  },
+  {
+   "shot": "across_room_go",
+   "min": 3.4,
+   "line": "you've put your phone across the room, walked over, turned it off,",
+   "caption": "you've put your phone\n*across the room,*"
+  },
+  {
+   "shot": "back_to_bed",
+   "min": 3.2,
+   "line": "and gone straight back to bed.",
+   "caption": "and gone *straight back* to bed."
+  },
+  {
+   "shot": "facepalm",
+   "min": 3.0,
+   "line": "Because turning off an alarm takes one finger, and no thinking at all.",
+   "caption": "turning it off takes *one finger*\nand no thinking at all."
+  },
+  {
+   "shot": "cafe_talk",
+   "min": 2.4,
+   "line": "So we built one that takes all of you.",
+   "caption": "so we built one\nthat takes *all of you.*",
+   "p": {
+    "view": "close"
+   }
+  },
+  {
+   "shot": "cafe_talk",
+   "min": 2.0,
+   "line": "It's called Unsnooze.",
+   "caption": "it's called *Unsnooze.*",
+   "lift": true,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62,
+     "screen": "grid"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ],
+   "p": {
+    "phone": true,
+    "view": "close"
+   }
+  },
+  {
+   "shot": "set_alarm_in_bed",
+   "min": 2.6,
+   "line": "You pick your challenge the night before,",
+   "caption": "you pick your challenge\n*the night before,*"
+  },
+  {
+   "shot": "phone_tap",
+   "min": 3.0,
+   "line": "typing a sentence, a memory game, sixteen different ones,",
+   "caption": "typing a sentence, a memory game,\n*sixteen different ones,*",
+   "ring": true,
+   "p": {
+    "tilt": 9
+   }
+  },
+  {
+   "shot": "pushups",
+   "min": 2.8,
+   "line": "and in the morning, the alarm only stops when you finish.",
+   "caption": "the alarm only stops\n*when you finish.*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "pushups",
+     "from": 6,
+     "to": 10,
+     "total": 10
+    }
+   ]
+  },
+  {
+   "shot": "floor_ping",
+   "min": 2.8,
+   "line": "Lock your phone halfway through, and it rings again.",
+   "caption": "lock your phone halfway\nand it *rings again.*"
+  },
+  {
+   "shot": "kitchen_you",
+   "min": 3.0,
+   "line": "By the time it's quiet, you're up, and a little bit proud of yourself.",
+   "caption": "by the time it's quiet\n*you're up.*",
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.3,
+     "vol": 0.7
+    }
+   ],
+   "p": {
+    "mug": true
+   }
+  },
+  {
+   "shot": "bus_stop",
+   "min": 3.0,
+   "line": "So you make your bus with time to spare,",
+   "caption": "so you make your bus\n*with time to spare,*",
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.4,
+     "vol": 0.8,
+     "dur": 2.4
+    }
+   ],
+   "p": {
+    "mode": "catch"
+   }
+  },
+  {
+   "shot": "cafe_order",
+   "min": 3.2,
+   "line": "because you never needed louder, you needed harder.",
+   "caption": "you never needed louder.\nyou needed *harder.*",
+   "p": {
+    "mode": "one",
+    "view": "close"
+   }
+  }
+ ],
+ "look": {
+  "name": "cozy bedroom / buzz hair",
+  "room": "cozy bedroom",
+  "skin": "#f1c6a6",
+  "skinD": "#d49a7a",
+  "cheek": "#e89a8a",
+  "hair": "#2a2a2a",
+  "hairStyle": "buzz",
+  "glasses": true,
+  "beard": true,
+  "freckles": false,
+  "top": "#7fe0b4",
+  "top2": "#5cc49a",
+  "pants": "#5a5d6a",
+  "shoe": "#5a8af0",
+  "sole": "#f2f0ea",
+  "beardColor": "#2a2a2a",
+  "pack": "#e8b23a",
+  "capColor": "#f06a39",
+  "wall": "#b9c8f0",
+  "wallTex": "plain",
+  "floorKind": "wood",
+  "floor": [
+   "#9a6a42",
+   "#8a5c38",
+   "#a37046",
+   "#91633c"
+  ],
+  "floorLine": "#5a3a22",
+  "quilt": [
+   "#d9534a",
+   "#3f6fb5",
+   "#e8b23a",
+   "#4fa07a",
+   "#9a5fb0",
+   "#f0e6d0"
+  ],
+  "rug": "#d9603a",
+  "rugTrim": "#f2dcae",
+  "curtain": "#5568c0",
+  "poster": "#f06a39",
+  "wood": "#7a4a28",
+  "frame": "#e8e2d4",
+  "sheet": "#eeeae0",
+  "plant": true,
+  "lights": false,
+  "tall": 1.08,
+  "wide": 1.24,
+  "headS": 1.0,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "none"
+ }
+}

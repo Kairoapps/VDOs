@@ -58,9 +58,9 @@ emojis = ["0", "1", "2-3"]
 [animation]
 new_per_night = 2
 max_uses = 1
-styles = { low_poly = 1.0 }                 # low poly only
+styles = { low_poly = 1.0 }                 # low poly only: the pixelated PS1 look of the /low-poly Claude skill (no "render" field in the spec)
 length_targets = ["30-40", "40-50", "50-60"]   # seconds (Chika, 2026-12-12: longer, more dialogue, 30-60 s)
-looks = ["serif", "bold", "pop", "clean"]      # caption look: serif = small italic; bold = big word-by-word; pop / clean = outlined lines
+looks = ["classic", "bold", "pop", "clean"]    # caption look: classic = yellow with a black outline (the low-poly skill's captions); bold = big word-by-word; pop / clean = outlined lines
 hook_shapes = ["claim", "question", "number", "comparison", "confession", "imagine"]
 # Music: "none" is a real arm (some videos have no music). Library ids are files in sounds/music (all CC0); "builtin" = the lo-fi bed the build writes.
 music = ["none", "builtin", "chill-soft", "chill-float", "chill-urban", "electro-softie", "feel-good-feel", "calm-sketch-piano", "ambient-thoughtful", "hiphop-outside"]

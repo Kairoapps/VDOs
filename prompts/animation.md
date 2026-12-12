@@ -3,6 +3,18 @@
 Two brand-new low-poly animated videos every night, one per posting slot. An animation is posted once and never repeated.
 LOW POLY ONLY (`anim/`, built with `python3 anim/build.py`; tool docs and the full shot table: `anim/README.md`).
 
+**The look is the /low-poly Claude skill's (Chika, 2026-12-12, after the samples: "please use low poly style based on the Claude
+skill. The characters are currently not low poly (pixel cube style)").** That means the PS1-era look of
+https://github.com/artemnovitckii/claude-animation-skills `skills/low-poly`: the scene rendered at 360x640 and shown 3x with
+hard pixels, blocky characters made of a few boxes, wobbly snapped vertices, dithered colours, pixel textures drawn in code.
+In a spec: **leave out `"render"` entirely** (never `"soft"` or `"clay"`: those are the smooth rounded looks she turned down).
+On the snaps and the sheet the character must read as pixel cubes; if anything looks smooth or rounded, the spec is wrong.
+
+**App screens are optional (Chika, 2026-12-12: "you don't always have to show screens from my app. If you do, only show like
+one or two").** At most 2 `phone` overlays in a video, and some videos have none: say what the app does in words and show the
+character doing it (squats, walking to the kitchen, climbing the stairs). No app-screen grid on the "it's called Unsnooze" beat
+unless it is one of the two.
+
 ## What Chika asked for (2026-12-12; newest wins over anything older in the repo)
 - **30-60 seconds, more dialogue.** 14-20 beats. Full spoken sentences that lead into each other, not three-word fragments.
   `anim-status` gives each video a length target (30-40, 40-50 or 50-60 s); check `seconds` in the build output.
@@ -46,10 +58,10 @@ LOW POLY ONLY (`anim/`, built with `python3 anim/build.py`; tool docs and the fu
   to the table in `anim/README.md`); with ~100 shots in the table, a new set is welcome but no longer required every night.
 - **A different character each night**: `build.py` picks the look (body build, hair, clothes, room); on the sheet the
   silhouette must differ from the last video's.
-- **App facts** from `references/unsnooze-site.md`: 16 challenges (use three per video, at least two not in the last 4 specs,
-  none repeated across the two videos of a night), rings again if you lock the phone, up to 4 challenges in a row, streaks.
+- **App facts** from `references/unsnooze-site.md`: 16 challenges (name two or three per video, at least two not in the last 4
+  specs, none repeated across the two videos of a night; shown mostly by the character, not by app screens), rings again if you lock the phone, up to 4 challenges in a row, streaks.
   iPhone only. No prices, ratings or promises about results. Write "Unsnooze" with a capital everywhere.
-- At least 4 story sound effects (`sfx`), `"render": "clay"`, `"voice_sep": " "`, no exclamation marks or hype tone tags.
+- At least 4 story sound effects (`sfx`), no `"render"` field (pixel low poly), `"voice_sep": " "`, no exclamation marks or hype tone tags.
 - **Voice is required**: always build with `--require-voice`; never add a captions-only video.
 
 ## Steps
@@ -62,13 +74,13 @@ LOW POLY ONLY (`anim/`, built with `python3 anim/build.py`; tool docs and the fu
    skip tonight's animations and start the push notification with "ANIMATION SKIPPED: no voice (<code>)".
 3. Read the last 4 specs in `work/anim/A*/spec.json` (shots, places, challenges, hooks). Write the two stories.
 4. Spec: `work/anim/<id>/spec.json`, `<id>` = `A<yyyymmdd>-<n>` (today, Eastern). Fields: `id`, `style: "low_poly"`,
-   `render: "clay"`, `voice_sep: " "`, `concept`, `title` (the hook), `summary` (2 sentences), the `spec` block from step 1,
+   no `render` field, `voice_sep: " "`, `concept`, `title` (the hook), `summary` (2 sentences), the `spec` block from step 1,
    `beats`. Put `"lift": true` on the beat where the app arrives.
 5. `python3 anim/build.py <spec> --snap` and Read the snaps: every shot shows what its line says.
 6. `ELEVENLABS_API_KEY=… python3 anim/build.py <spec> --require-voice` (5-10 minutes per video on this machine: run it in the
    background with `nohup` and poll; run the two builds one after the other). If the machine restarts and kills a build, run the
    same command again with `VDOS_RESUME=1` in front: it keeps the frames already rendered and the recorded voice. Read `<id>.sheet.jpg`: captions readable and off
-   the face, phone screens in the top third, download card last with the right wording, `seconds` inside the length target
+   the face, the pixel-cube look, at most 2 phone screens (in the top third), download card last with the right wording, `seconds` inside the length target
    (add or trim beats if not). At most 3 rebuilds per video. After a good build add `"voice_dir": "vo"` to the spec.
 7. `python3 -m vdos anim-add work/anim/<id>/<id>.mp4 --title "<hook>" --summary "<2 sentences>" --concept <slug> --voice elevenlabs`
    (it reads the tests from `spec.json` next to the mp4).

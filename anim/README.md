@@ -176,13 +176,19 @@ Keep overlays in the top third; the character is framed below them. Only show ch
 - Music: an original lo-fi bed generated in `build.py` (no licence needed), ducked under the voice.
 - Sound effects: smoke-alarm chirps, the phone alarm from `sounds/alarm/`, thuds on stamps, chimes on the win and the download card.
 
+## The look (2026-12-12)
+
+New videos use the pixelated PS1 look of the /low-poly skill: no `"render"` field in the spec (360x640 shown 3x with hard pixels,
+box characters, vertex snapping, dither). `"render": "soft"` and `"clay"` (smooth rounded shapes) still exist in the code but
+are not used: Chika asked for the pixel-cube look. At most 2 `phone` overlays per video; none is fine.
+
 ## Tests a spec can carry (2026-12-12)
 
 `vdos anim-status` assigns these per video and `vdos anim-add` stores them, so the dashboard can say what works:
 - `"music"`: a track id from `sounds/music/` (free-to-use, CC0, see `sounds/music/library.json`), `"none"` (no bed), or a built-in bed name.
 - `"voice_id"`, `"voice_name"`, `"voice_settings": {"stability", "speed"}`: the ElevenLabs narrator for this video (`[animation.voices]` in `config.toml`).
 - `"cta_style"`, `"cta_line"` (the last spoken line) and `"cta_card": {"title": [line 1, line 2], "bio": "LINK IN BIO"}`: the wording on the download card. The card's design does not change.
-- `"theme"`: the caption look. `serif` (small italic lines), `bold` (big bold captions, two or three words at a time in the middle of the frame, starred words in yellow), `pop` / `clean` / `classic` / `paper` (outlined lines).
+- `"theme"`: the caption look. `classic` (yellow, black outline), `bold` (big bold captions, two or three words at a time in the middle of the frame, starred words in yellow), `pop` / `clean` / `classic` / `paper` (outlined lines).
 - `"hook_shape"`: claim, question, number, comparison, confession or imagine (a label for the dashboard).
 The finished video is 30-60 seconds (14-20 beats).
 

@@ -512,6 +512,9 @@ def draw_caption(im, beat, t):
             x += d.textlength(w, font=font) + sp
         return
     font = F(TF(), 60); d = ImageDraw.Draw(im); sp = d.textlength(" ", font=font)
+    widest = max(sum(d.textlength(w, font=font) for w, _ in ln) + sp * (len(ln) - 1) for ln in lines)
+    if widest > W - 70:      # a long line never runs off the frame: shrink it to fit
+        font = F(TF(), int(60 * (W - 70) / widest)); sp = d.textlength(" ", font=font)
     main, hlc = THEME["cap"]; style = THEME["cap_style"]
     nchar = sum(len(w) for ln in lines for w, _ in ln) or 1
     y = int(H * (0.80 if beat["shot"] == "store_art" else 0.68)) - (40 if len(lines) > 2 else 0); acc = 0
