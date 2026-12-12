@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-12",
+ "slots": [
+  {
+   "variant_id": "A20261212-001_v1",
+   "clip_id": "A20261212-001",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261212-001_v1_9579b9.mp4",
+   "file": "A20261212-001_v1_9579b9.mp4",
+   "scheduled_at": "2026-12-12T12:00:00-05:00",
+   "time_slot": "12:00",
+   "hashtag_set": "unsnooze-pov",
+   "hashtags": [
+    "#unsnooze",
+    "#pov",
+    "#snooze",
+    "#alarmclock"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "hotel breakfast ends at ten. you've never made it.",
+   "caption_text": "hotel breakfast ends at ten. you've never made it.",
+   "duration_s": 44.8,
+   "summary": "Hotel breakfast ends at ten and you've never made it: you set your alarm for eight on your holiday, housekeeping knocks before you're even up, you get downstairs as they carry the eggs away, and your breakfast comes out of a machine. Unsnooze fixes that: it rings until you do your squats, repeat the pattern of taps and find the object it asks for, so you're out of your room by eight, you get the eggs while they're still hot, and breakfast still ends at ten, but this time you made it.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 1,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "question",
+   "post_emoji": "1",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "A20261212-002_v1",
+   "clip_id": "A20261212-002",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261212-002_v1_6673b3.mp4",
+   "file": "A20261212-002_v1_6673b3.mp4",
+   "scheduled_at": "2026-12-12T17:00:00-05:00",
+   "time_slot": "17:00",
+   "hashtag_set": "college-snooze",
+   "hashtags": [
+    "#college",
+    "#dayinthelife",
+    "#snooze",
+    "#alarmclock"
+   ],
+   "topic": "animation",
+   "format": "animation",
+   "hook_type": "story",
+   "overlay_text": "who signed you up for an 8 a.m. class?",
+   "caption_text": "who signed you up for an 8 a.m. class?",
+   "duration_s": 45.366667,
+   "summary": "Who signed you up for an 8 a.m. class? You did, in August, feeling like a morning person, and now it's December and you've been twice: you run across campus at eight forty, you walk in while everyone else is taking notes, and you learn the course from somebody else's notes. Unsnooze fixes that: it rings until you shake your phone, solve the math and say your affirmation out loud, so you cross campus at seven forty with your coffee, you take your seat before the professor does, and the morning person who signed you up finally shows up.",
+   "transcript": "",
+   "use_number": 1,
+   "cap": 1,
+   "angle": "animation",
+   "kind": "animation",
+   "style": "low_poly",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "relatable",
+   "post_emoji": "2-3",
+   "cta": "none",
+   "cta_text": null
+  },
+  {
+   "variant_id": "R20261117-009__v6",
+   "clip_id": "R20261117-009",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/R20261117-009__v6__cc128a.mp4",
+   "file": "R20261117-009__v6__cc128a.mp4",
+   "scheduled_at": "2026-12-12T20:30:00-05:00",
+   "time_slot": "20:30",
+   "hashtag_set": "pov-dayinlife",
+   "hashtags": [
+    "#pov",
+    "#dayinthelife",
+    "#alarm",
+    "#morningroutine"
+   ],
+   "topic": "photo",
+   "format": "pov",
+   "hook_type": "mid_action",
+   "overlay_text": null,
+   "caption_text": "POV: your alarm makes you go find a mirror",
+   "duration_s": 18.214,
+   "summary": "Alarm goes off; walks down the hall to the bathroom to photograph the mirror and dismiss it (sus setup cut: TikTok creator's face visible).",
+   "transcript": "",
+   "use_number": 3,
+   "cap": 5,
+   "angle": "challenge",
+   "kind": "clip",
+   "style": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "post_caption_style": "question",
+   "post_emoji": "1",
+   "cta": "none",
+   "cta_text": null
+  }
+ ],
+ "shortfall": 0,
+ "inventory": {
+  "days": 9,
+  "level": "healthy",
+  "remaining_uses": 27,
+  "active_clips": 16,
+  "clips_needed": 0,
+  "covered_through": "2026-12-20",
+  "first_gap": "2026-12-21",
+  "available_now": 0
+ },
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ],
+ "animations": {
+  "planned": 2,
+  "ready": 3,
+  "wanted": [
+   2,
+   2
+  ]
+ },
+ "limits": {}
+}

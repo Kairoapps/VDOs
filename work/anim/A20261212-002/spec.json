@@ -1,0 +1,338 @@
+{
+ "id": "A20261212-002",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "who-signed-you-up-for-an-8am-class",
+ "title": "who signed you up for an 8 a.m. class?",
+ "summary": "Who signed you up for an 8 a.m. class? You did, in August, feeling like a morning person, and now it's December and you've been twice: you run across campus at eight forty, you walk in while everyone else is taking notes, and you learn the course from somebody else's notes. Unsnooze fixes that: it rings until you shake your phone, solve the math and say your affirmation out loud, so you cross campus at seven forty with your coffee, you take your seat before the professor does, and the morning person who signed you up finally shows up.",
+ "beats": [
+  {
+   "shot": "lecture_hall",
+   "min": 3.6,
+   "cap_pos": "top",
+   "line": "Who signed you up for an eight a.m. class?",
+   "caption": "who signed you up for\nan *8 a.m.* class?",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "YOUR SEAT: EMPTY",
+     "color": "red",
+     "at": 0.3,
+     "x": 540,
+     "y": 1560
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.2,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "home_desk",
+   "p": {
+    "mode": "ready"
+   },
+   "min": 3.0,
+   "line": "You did, in August, feeling like a morning person,",
+   "caption": "you did, in august, feeling\nlike *a morning person,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "FALL SCHEDULE",
+     "big": "8:00 AM",
+     "accent": "green",
+     "at": 0.2,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.3,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true
+   },
+   "min": 3.0,
+   "line": "and now it's December, and you've been twice,",
+   "caption": "now it's december\nand you've been *twice,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "CLASSES ATTENDED",
+     "big": "2",
+     "accent": "red",
+     "at": 0.2,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.7,
+     "vol": 0.7
+    },
+    {
+     "name": "flop",
+     "at": 1.6,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "quad",
+   "min": 2.8,
+   "line": "so you run across campus at eight forty,",
+   "caption": "so you run across campus\nat *eight forty,*",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "vol": 0.8,
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "shot": "lecture_hall",
+   "p": {
+    "mode": "late",
+    "tilt": 2
+   },
+   "min": 3.0,
+   "line": "you walk in while everyone else is taking notes,",
+   "caption": "you walk in while everyone\nis *taking notes,*",
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0.5,
+     "vol": 0.5
+    },
+    {
+     "name": "sad",
+     "at": 1.9,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "library_study",
+   "min": 2.8,
+   "line": "and you learn the course from somebody else's notes.",
+   "caption": "and you learn the course from\n*somebody else's notes.*"
+  },
+  {
+   "shot": "lecture_hall",
+   "p": {
+    "mode": "talk",
+    "view": "close"
+   },
+   "min": 2.8,
+   "line": "August you had a plan, December you hits snooze.",
+   "caption": "august you had a plan.\ndecember you *hits snooze.*"
+  },
+  {
+   "shot": "lecture_hall",
+   "p": {
+    "mode": "phone",
+    "view": "close"
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62,
+     "screen": "grid"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "shake_phone",
+   "min": 2.0,
+   "line": "It rings until you shake your phone,",
+   "caption": "it rings until you\n*shake your phone,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "shake",
+     "from": 22,
+     "to": 50,
+     "total": 50
+    }
+   ]
+  },
+  {
+   "shot": "thinking",
+   "p": {
+    "tilt": 6
+   },
+   "ring": true,
+   "min": 2.2,
+   "line": "then you solve the math,",
+   "caption": "then you\n*solve the math,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "math",
+     "from": 1,
+     "to": 3,
+     "total": 3
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "say": true
+   },
+   "ring": true,
+   "min": 2.4,
+   "line": "and you say your affirmation out loud.",
+   "caption": "and you say your affirmation\n*out loud.*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "affirmation",
+     "from": 3,
+     "to": 10,
+     "total": 10
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.9,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "quad",
+   "p": {
+    "mode": "stroll"
+   },
+   "min": 3.0,
+   "line": "So you cross campus at seven forty, with your coffee,",
+   "caption": "you cross campus at seven forty\n*with your coffee,*"
+  },
+  {
+   "shot": "lecture_hall",
+   "p": {
+    "mode": "early"
+   },
+   "min": 3.0,
+   "line": "you take your seat before the professor does,",
+   "caption": "you take your seat before\n*the professor does,*",
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.3,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "lecture_hall",
+   "p": {
+    "mode": "end",
+    "view": "close"
+   },
+   "min": 3.2,
+   "line": "and the morning person who signed you up, finally showed up.",
+   "caption": "the one who signed you up\n*finally showed up.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "gamer room / long hair",
+  "room": "gamer room",
+  "skin": "#5a3520",
+  "skinD": "#3e2414",
+  "cheek": "#7a3a26",
+  "hair": "#a8442a",
+  "hairStyle": "long",
+  "glasses": false,
+  "beard": false,
+  "freckles": true,
+  "top": "#f2d24a",
+  "top2": "#d0b030",
+  "pants": "#3a4a3a",
+  "shoe": "#e8556a",
+  "sole": "#f2f0ea",
+  "beardColor": "#a8442a",
+  "pack": "#3a9a6a",
+  "capColor": "#e8556a",
+  "wall": "#3a3a48",
+  "wallTex": "block",
+  "floorKind": "carpet",
+  "floor": [
+   "#2a2a32",
+   "#26262e"
+  ],
+  "floorLine": "#3a3a46",
+  "quilt": [
+   "#e8556a",
+   "#1a1a22",
+   "#5af08a",
+   "#1a1a22"
+  ],
+  "rug": "#1a1a22",
+  "rugTrim": "#5af08a",
+  "curtain": "#e8556a",
+  "poster": "#5af08a",
+  "wood": "#1a1a22",
+  "frame": "#2a2a32",
+  "sheet": "#c8c8d0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#e8556a",
+  "tall": 0.9,
+  "wide": 1.2,
+  "headS": 0.9,
+  "sleeves": "long",
+  "shorts": true,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

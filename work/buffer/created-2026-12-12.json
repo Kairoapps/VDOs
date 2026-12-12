@@ -1,0 +1,118 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261212-001_v1",
+   "scheduled_at": "2026-12-12T12:00:00-05:00",
+   "time_slot": "12:00",
+   "hashtag_set": "unsnooze-pov",
+   "post_caption_style": "question",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1ce169f30f22d706ab180c",
+     "caption": "Download the Unsnooze app\nhotel breakfast ends at ten.\nbe real, how many have you actually made it to? 🍳\n\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1ce14abc9ba00e324be27b",
+     "caption": "Download the Unsnooze app\nhow many hotel breakfasts have you slept right through? 🍳 #unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1ce16af30f22d706ab1814",
+     "caption": "Download the Unsnooze app\nhow many hotel breakfasts have you slept right through? 🍳\n\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1ce16aeb81417f37f0090a",
+     "caption": "Download the Unsnooze app\nhotel breakfast ends at ten.\nbe real, how many have you actually made it to? 🍳\n\n#unsnooze #pov #snooze #alarmclock",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261212-002_v1",
+   "scheduled_at": "2026-12-12T17:00:00-05:00",
+   "time_slot": "17:00",
+   "hashtag_set": "college-snooze",
+   "post_caption_style": "relatable",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1ce16b669944ad5fb7df80",
+     "caption": "Download the Unsnooze app\naugust me signing up for the 8 a.m. class like i was a morning person 🫠📚\ndecember me has been twice 💀\n\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1ce16b669944ad5fb7df7f",
+     "caption": "Download the Unsnooze app\naugust me picking the 8 a.m. class like i was a morning person 🫠💀 #college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1ce16c6424bceeb2fd0258",
+     "caption": "Download the Unsnooze app\naugust me really thought i was a morning person when i picked the 8 a.m. 🫠💀\n\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1ce16c6424bceeb2fd0259",
+     "caption": "Download the Unsnooze app\naugust me signing up for the 8 a.m. class like i was a morning person 🫠📚\ndecember me has been twice 💀\n\n#college #dayinthelife #snooze #alarmclock",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "R20261117-009__v6",
+   "scheduled_at": "2026-12-12T20:30:00-05:00",
+   "time_slot": "20:30",
+   "hashtag_set": "pov-dayinlife",
+   "post_caption_style": "question",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1ce16ebc9ba00e324be960",
+     "caption": "Download the Unsnooze app\nmy alarm won't turn off until i go find a mirror 🪞\nwhat would you make yours send you to find?\n\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1ce16df30f22d706ab18e6",
+     "caption": "Download the Unsnooze app\nwhat would you make your alarm send you to go find? 🪞 #pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1ce16e6424bceeb2fd025c",
+     "caption": "Download the Unsnooze app\nwhat's the most annoying thing you'd make your alarm send you to find? 🪞\n\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1ce16f669944ad5fb7dfc8",
+     "caption": "Download the Unsnooze app\nmy alarm won't turn off until i go find a mirror 🪞\nwhat would you make yours send you to find?\n\n#pov #dayinthelife #alarm #morningroutine",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

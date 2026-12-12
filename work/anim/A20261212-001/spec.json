@@ -1,0 +1,335 @@
+{
+ "id": "A20261212-001",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "serif",
+ "voice_sep": " ",
+ "concept": "hotel-breakfast-ends-at-ten-youve-never-made-it",
+ "title": "hotel breakfast ends at ten. you've never made it.",
+ "summary": "Hotel breakfast ends at ten and you've never made it: you set your alarm for eight on your holiday, housekeeping knocks before you're even up, you get downstairs as they carry the eggs away, and your breakfast comes out of a machine. Unsnooze fixes that: it rings until you do your squats, repeat the pattern of taps and find the object it asks for, so you're out of your room by eight, you get the eggs while they're still hot, and breakfast still ends at ten, but this time you made it.",
+ "beats": [
+  {
+   "shot": "hotel_buffet",
+   "min": 3.6,
+   "cap_pos": "top",
+   "line": "Hotel breakfast ends at ten, and you've never made it.",
+   "caption": "hotel breakfast\nends at ten.\nyou've *never* made it.",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "BUFFET CLOSED",
+     "color": "red",
+     "at": 0.3,
+     "x": 540,
+     "y": 1560
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 1.9,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "nightstand_ring",
+   "p": {
+    "clock": "9:40"
+   },
+   "ring": true,
+   "min": 2.8,
+   "line": "You set your alarm for eight, on your holiday,",
+   "caption": "you set your alarm for eight\n*on your holiday,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM WAS FOR",
+     "big": "8:00 AM",
+     "accent": "red",
+     "at": 0.2,
+     "x": 300,
+     "y": 200
+    }
+   ]
+  },
+  {
+   "shot": "hotel_hall",
+   "min": 3.4,
+   "line": "housekeeping knocks before you're even up,",
+   "caption": "housekeeping knocks\nbefore *you're even up,*",
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 0.3,
+     "vol": 0.8
+    },
+    {
+     "name": "thud",
+     "at": 0.75,
+     "vol": 0.8
+    },
+    {
+     "name": "thud",
+     "at": 1.2,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "hotel_buffet",
+   "p": {
+    "mode": "late"
+   },
+   "min": 3.4,
+   "line": "you get downstairs as they carry the eggs away,",
+   "caption": "you get downstairs as they\n*carry the eggs away,*",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "vol": 0.8,
+     "dur": 1.2
+    },
+    {
+     "name": "sad",
+     "at": 2.3,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "shot": "vending",
+   "min": 3.0,
+   "line": "so your breakfast comes out of a machine.",
+   "caption": "so your breakfast\ncomes out of *a machine.*",
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.4,
+     "vol": 0.8
+    },
+    {
+     "name": "tick",
+     "at": 0.8,
+     "vol": 0.8
+    },
+    {
+     "name": "flop",
+     "at": 1.3,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "hotel_buffet",
+   "p": {
+    "mode": "talk",
+    "view": "close"
+   },
+   "min": 2.6,
+   "line": "You paid for that breakfast, every single night.",
+   "caption": "you paid for that breakfast.\n*every single night.*"
+  },
+  {
+   "shot": "hotel_buffet",
+   "p": {
+    "mode": "phone",
+    "view": "close"
+   },
+   "lift": true,
+   "min": 2.0,
+   "line": "Unsnooze fixes that.",
+   "caption": "*unsnooze* fixes that.",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62,
+     "screen": "grid"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "shot": "squats",
+   "min": 2.2,
+   "line": "It rings until you do your squats,",
+   "caption": "it rings until you\ndo *your squats,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "squats",
+     "from": 7,
+     "to": 12,
+     "total": 12
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "ring": true,
+   "min": 2.2,
+   "line": "then you repeat the pattern of taps,",
+   "caption": "then you repeat\n*the pattern of taps,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "memory",
+     "from": 2,
+     "to": 5,
+     "total": 5
+    }
+   ]
+  },
+  {
+   "shot": "kitchen_scan",
+   "ring": true,
+   "min": 2.6,
+   "line": "and you find the object it asks for.",
+   "caption": "and you find the object\n*it asks for.*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "house_hunt",
+     "from": 0,
+     "to": 10,
+     "total": 10
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.8,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "hotel_hall",
+   "p": {
+    "mode": "out"
+   },
+   "min": 3.2,
+   "line": "So you're out of your room by eight,",
+   "caption": "so you're out of your room\n*by eight,*",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM AT 7:30",
+     "big": "8:00 AM",
+     "accent": "green",
+     "at": 0.2,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.5,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "shot": "hotel_buffet",
+   "p": {
+    "mode": "early"
+   },
+   "min": 3.2,
+   "line": "you get the eggs while they're still hot,",
+   "caption": "you get the eggs\nwhile they're *still hot,*"
+  },
+  {
+   "shot": "hotel_buffet",
+   "p": {
+    "mode": "end",
+    "view": "close"
+   },
+   "min": 3.2,
+   "line": "and breakfast still ends at ten, but this time, you made it.",
+   "caption": "breakfast still ends at ten.\n*you made it.*"
+  }
+ ],
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "look": {
+  "name": "sunny apartment / afro hair",
+  "room": "sunny apartment",
+  "skin": "#c68a5e",
+  "skinD": "#9a6440",
+  "cheek": "#c86a4a",
+  "hair": "#e8e0d0",
+  "hairStyle": "afro",
+  "glasses": false,
+  "beard": true,
+  "freckles": true,
+  "top": "#3a9a6a",
+  "top2": "#2a7a52",
+  "pants": "#c8b89a",
+  "shoe": "#2a2a30",
+  "sole": "#f06a39",
+  "beardColor": "#2a1a12",
+  "pack": "#e8b23a",
+  "capColor": "#e8556a",
+  "wall": "#fbe6b0",
+  "wallTex": "plain",
+  "floorKind": "tile",
+  "floor": [
+   "#e8d8c0",
+   "#dccab0"
+  ],
+  "floorLine": "#c0ac90",
+  "quilt": [
+   "#f2a03a",
+   "#ffffff",
+   "#5a8af0",
+   "#ffffff"
+  ],
+  "rug": "#5a8af0",
+  "rugTrim": "#fbe6b0",
+  "curtain": "#f2a03a",
+  "poster": "#5a8af0",
+  "wood": "#d8b080",
+  "frame": "#ffffff",
+  "sheet": "#ffffff",
+  "plant": true,
+  "lights": false,
+  "art": "#5a8af0",
+  "tall": 1.0,
+  "wide": 0.86,
+  "headS": 1.2,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

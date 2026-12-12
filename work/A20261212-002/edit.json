@@ -1,0 +1,10 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "animation",
+  "summary": "Who signed you up for an 8 a.m. class? You did, in August, feeling like a morning person, and now it's December and you've been twice: you run across campus at eight forty, you walk in while everyone else is taking notes, and you learn the course from somebody else's notes. Unsnooze fixes that: it rings until you shake your phone, solve the math and say your affirmation out loud, so you cross campus at seven forty with your coffee, you take your seat before the professor does, and the morning person who signed you up finally shows up.",
+  "style": "low_poly",
+  "concept": "who-signed-you-up-for-an-8am-class",
+  "title": "who signed you up for an 8 a.m. class?",
+  "voice": "elevenlabs"
+}
