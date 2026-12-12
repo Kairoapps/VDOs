@@ -51,6 +51,7 @@ def _cfg():
         return {}
 
 
+VOICE = {}       # spec["voice_id"] / spec["voice_settings"] {"stability", "speed"}: per-video voice test (2026-12-12; falls back to config.toml)
 SEP = None      # spec["voice_sep"]: what joins the lines in the one-take read ("\n\n" = a pause after every line, " " = run on)
 
 
@@ -67,7 +68,7 @@ def elevenlabs(lines, out_dir):
         with urllib.request.urlopen(req, timeout=120) as r:
             return r.read()
     try:
-        vid = os.environ.get("ELEVENLABS_VOICE_ID") or cfg.get("elevenlabs_voice_id")
+        vid = VOICE.get("id") or os.environ.get("ELEVENLABS_VOICE_ID") or cfg.get("elevenlabs_voice_id")
         if not vid:
             name = cfg.get("elevenlabs_voice", "")
             for url in (f"https://api.elevenlabs.io/v2/voices?search={urllib.request.quote(name.split(' - ')[0])}", "https://api.elevenlabs.io/v1/voices"):
@@ -88,7 +89,7 @@ def elevenlabs(lines, out_dir):
                 m = models[0]; full = sep.join(lines); spans = []; pos = 0
                 for l in lines:
                     spans.append((pos, pos + len(l))); pos += len(l) + len(sep)
-                vs = {k: float(v) for k, v in (("stability", cfg.get("elevenlabs_stability")), ("speed", cfg.get("elevenlabs_speed"))) if v is not None}
+                vs = {k: float(v) for k, v in (("stability", VOICE.get("stability", cfg.get("elevenlabs_stability"))), ("speed", VOICE.get("speed", cfg.get("elevenlabs_speed")))) if v is not None}
                 d = json.loads(call(f"https://api.elevenlabs.io/v1/text-to-speech/{vid}/with-timestamps?output_format=mp3_44100_128",
                                     {"text": full, "model_id": m, **({"voice_settings": vs} if vs else {})}))
                 al = d["alignment"]; st, en = al["character_start_times_seconds"], al["character_end_times_seconds"]
@@ -192,6 +193,8 @@ THEMES = {
     "clean": dict(cap=((255, 255, 255), (120, 235, 165)), cap_style="outline", card="light", stamp="solid", font=INTER),
     "pop": dict(cap=((255, 255, 255), (255, 150, 90)), cap_style="outline", card="accent", stamp="outline", font=BOLD),
     # the quiet look that goes with "render": "soft": small italic serif captions (one accent word), cards as bare text
+    # 2026-12-12: big bold captions shown two or three words at a time in the middle of the frame, one word in yellow
+    "bold": dict(cap=((255, 255, 255), (255, 214, 10)), cap_style="chunks", card="dark", stamp="outline", font=BOLD),
     "serif": dict(cap=((255, 255, 255), (255, 104, 72)), cap_style="quiet", card="bare", stamp="outline", font=BOLD),
 }
 LORA = "/usr/share/fonts/truetype/google-fonts/Lora-Italic-Variable.ttf"
@@ -235,7 +238,7 @@ def pick_theme(spec, spec_path, name):
         except Exception:
             pass
     rng = random.Random(zlib.crc32(("theme" + name).encode()))
-    th = next((t for t in rng.sample(sorted(k for k in THEMES if k != "serif"), len(THEMES) - 1) if t not in used), "classic")
+    pool = sorted(k for k in THEMES if k not in ("serif", "bold")); th = next((t for t in rng.sample(pool, len(pool)) if t not in used), "classic")
     spec["theme"] = th
     if spec_path.name == "spec.json":
         spec_path.write_text(json.dumps(spec, indent=1, ensure_ascii=False))
@@ -463,9 +466,12 @@ def draw_caption(im, beat, t):
         return
     lines = C(("cap", beat["i"]), lambda: parse_caption(beat["caption"]))
     if THEME["cap_style"] == "quiet":      # small italic serif, the whole line at once; "cap_pos": "top" = the big hook line at the top
-        top = beat.get("cap_pos") == "top"; font = QF(92 if top else 62); d = ImageDraw.Draw(im); sp = d.textlength(" ", font=font)
+        top = beat.get("cap_pos") == "top"; size = 92 if top else 62; font = QF(size); d = ImageDraw.Draw(im); sp = d.textlength(" ", font=font)
         if t < beat["line_at"]:
             return
+        widest = max(sum(d.textlength(w, font=font) for w, _ in ln) + sp * (len(ln) - 1) for ln in lines)
+        if widest > W - 90:      # a long line never runs off the frame: shrink it to fit
+            size = int(size * (W - 90) / widest); font = QF(size); sp = d.textlength(" ", font=font)
         y = int(H * (0.085 if top else 0.655)); main, hlc = THEME["cap"]
         for ln in lines:
             x = (W - (sum(d.textlength(w, font=font) for w, _ in ln) + sp * (len(ln) - 1))) / 2
@@ -474,6 +480,36 @@ def draw_caption(im, beat, t):
                 d.text((x, y), w, font=font, fill=(*(hlc if hl else main), 255), stroke_width=3, stroke_fill=(14, 14, 22, 235))
                 x += d.textlength(w, font=font) + sp
             y += 112 if top else 80
+        return
+    if THEME["cap_style"] == "chunks":      # two or three words at a time, timed across the voice line; starred words (else the chunk's last word) in yellow
+        words = [wh for ln in lines for wh in ln]; chunks = []; cur = []
+        for ln in lines:
+            for wh in ln:
+                cur.append(wh)
+                if len(cur) == 3 or wh[0][-1:] in ",.?!:":
+                    chunks.append(cur); cur = []
+            if cur and len(cur) >= 2:
+                chunks.append(cur); cur = []
+        if cur:
+            chunks.append(cur)
+        tot = sum(len(w) + 1 for w, _ in words) or 1; a, dur = beat["line_at"], max(0.4, beat["line_dur"]); acc = 0; show = chunks[-1] if t >= a else None
+        for ch in chunks:
+            n_ = sum(len(w) + 1 for w, _ in ch)
+            if a + acc / tot * dur <= t < a + (acc + n_) / tot * dur:
+                show = ch; break
+            acc += n_
+        if not show:
+            return
+        top = beat.get("cap_pos") == "top"; font = F(BOLD, 96 if top else 88); d = ImageDraw.Draw(im); sp = d.textlength(" ", font=font); main, hlc = THEME["cap"]
+        anyhl = any(h for _, h in show); lw = sum(d.textlength(w, font=font) for w, _ in show) + sp * (len(show) - 1)
+        if lw > W - 90:
+            font = F(BOLD, int((96 if top else 88) * (W - 90) / lw)); sp = d.textlength(" ", font=font); lw = sum(d.textlength(w, font=font) for w, _ in show) + sp * (len(show) - 1)
+        x = (W - lw) / 2; y = int(H * (0.16 if top else 0.725))      # below the chin in close shots
+        for i, (w, hl) in enumerate(show):
+            on = hl or (not anyhl and i == len(show) - 1)
+            d.text((x + 3, y + 6), w, font=font, fill=(0, 0, 0, 160), stroke_width=10, stroke_fill=(0, 0, 0, 160))
+            d.text((x, y), w, font=font, fill=(*(hlc if on else main), 255), stroke_width=8, stroke_fill=(12, 12, 18, 255))
+            x += d.textlength(w, font=font) + sp
         return
     font = F(TF(), 60); d = ImageDraw.Draw(im); sp = d.textlength(" ", font=font)
     main, hlc = THEME["cap"]; style = THEME["cap_style"]
@@ -506,6 +542,9 @@ def emoji(ch, size):
         return Image.new("RGBA", (size, size), (0, 0, 0, 0))
 
 
+CTA_TXT = {}     # spec["cta_card"] {"title": [line1, line2], "bio": "LINK IN BIO"}: wording test on the same download card (2026-12-12)
+
+
 def cta_layers():
     icon = Image.open(ASSETS / "icon.png"); L = {}
     g = np.linspace(0, 1, H)[:, None]; top, bot = np.array([244, 170, 128]), np.array([206, 100, 62])
@@ -514,8 +553,10 @@ def cta_layers():
     L["bg"] = Image.fromarray(np.clip(arr + glow, 0, 255).astype("uint8")).convert("RGBA")
     L["icon"] = shadowed(rounded_img(icon.resize((280, 280), Image.LANCZOS), 64), 26, 18, 90)
     t = Image.new("RGBA", (W, 300), (0, 0, 0, 0)); d = ImageDraw.Draw(t)
-    for i, s in enumerate(("Download", "Unsnooze Today")):
-        d.text((W / 2 + 2, 70 + i * 128 + 5), s, font=F(BOLD, 112), fill=(120, 50, 20, 70), anchor="mm"); d.text((W / 2, 70 + i * 128), s, font=F(BOLD, 112), fill=(255, 255, 255, 255), anchor="mm")
+    ttl = tuple(CTA_TXT.get("title") or ("Download", "Unsnooze Today"))[:2]
+    tsz = min(112, int(112 * (W - 120) / max(d.textlength(x, font=F(BOLD, 112)) for x in ttl)))      # long wording shrinks to fit the card
+    for i, s in enumerate(ttl):
+        d.text((W / 2 + 2, 70 + i * 128 + 5), s, font=F(BOLD, tsz), fill=(120, 50, 20, 70), anchor="mm"); d.text((W / 2, 70 + i * 128), s, font=F(BOLD, tsz), fill=(255, 255, 255, 255), anchor="mm")
     L["title"] = t
     cw = 920; c = rr((cw, 1400), 52, (255, 255, 255, 255)); d = ImageDraw.Draw(c)
     c.alpha_composite(rounded_img(icon.resize((124, 124), Image.LANCZOS), 28), (36, 36))
@@ -532,8 +573,8 @@ def cta_layers():
     bd.paste((255, 255, 255, 255), (26, 14), Image.open(ASSETS / "apple_mask.png").convert("L"))
     d.text((156, 22), "Download on the", font=F(MED, 30), fill=(255, 255, 255, 255)); d.text((154, 52), "App Store", font=F(MED, 64), fill=(255, 255, 255, 255))
     L["badge"] = shadowed(bd, 18, 10, 90)
-    lb = Image.new("RGBA", (W, 110), (0, 0, 0, 0)); d = ImageDraw.Draw(lb); tw = d.textlength("LINK IN BIO", font=F(BOLD, 66)); x0 = (W - tw - 84) / 2
-    d.text((x0, 12), "LINK IN BIO", font=F(BOLD, 66), fill=(255, 255, 255, 255)); lb.alpha_composite(emoji("👇", 70), (int(x0 + tw + 14), 18)); L["bio"] = lb
+    lb = Image.new("RGBA", (W, 110), (0, 0, 0, 0)); d = ImageDraw.Draw(lb); bio = str(CTA_TXT.get("bio") or "LINK IN BIO").upper(); tw = d.textlength(bio, font=F(BOLD, 66)); x0 = (W - tw - 84) / 2
+    d.text((x0, 12), bio, font=F(BOLD, 66), fill=(255, 255, 255, 255)); lb.alpha_composite(emoji("👇", 70), (int(x0 + tw + 14), 18)); L["bio"] = lb
     return L
 
 
@@ -674,14 +715,25 @@ def pick_look(spec, spec_path, name):
     return look
 
 
+MUSIC_DIR = ROOT / "sounds" / "music"      # free-to-use library (CC0, sounds/music/library.json); spec["music"] = a track id, "none", or a built-in bed
+
+
 def pick_track(spec, name):
     import zlib
     t = spec.get("music")
+    if t == "none" or (t and (MUSIC_DIR / f"{t}.mp3").exists()):
+        return t
     return t if t in TRACKS else sorted(TRACKS)[zlib.crc32(name.encode()) % len(TRACKS)]
 
 
 def music(n, lift):
-    """Original lo-fi bed: soft electric-piano chords, then bass + drums from the 'lift' time."""
+    """The music bed: silence ("none"), a library track (looped to length, 1 s fade-in), or the original lo-fi bed
+    (soft electric-piano chords, then bass + drums from the 'lift' time)."""
+    if TRACK == "none":
+        return np.zeros(n)
+    if (MUSIC_DIR / f"{TRACK}.mp3").exists():
+        x = load_audio(MUSIC_DIR / f"{TRACK}.mp3"); x = x / (np.sqrt(np.mean(x ** 2)) * 6 + 1e-9)      # level by loudness, not by peak
+        x = np.clip(np.resize(x, n), -1, 1); f = min(n, SR); x[:f] *= np.linspace(0, 1, f); return x
     bpm, chords, bass = TRACKS[TRACK]; beat = 60 / bpm; bar = beat * 4; out = np.zeros(n + SR * 4); N = lambda m: 440 * 2 ** ((m - 69) / 12)
 
     def ep(f, dur, vol):
@@ -863,6 +915,10 @@ def main():
             sys.exit(f"unknown shot '{b['shot']}'. Shots: {sorted(SHOTS)} (or add S.{b['shot']} to anim/lowpoly/index.html)")
     global SEP
     SEP = spec.get("voice_sep")
+    if spec.get("voice_id"):
+        VOICE["id"] = spec["voice_id"]
+    VOICE.update({k: v for k, v in (spec.get("voice_settings") or {}).items() if k in ("stability", "speed")})
+    CTA_TXT.update(spec.get("cta_card") or {})
     cta_line = spec.get("cta_line", "Download Unsnooze. Link in bio!")
     lines = [b.get("line") or re.sub(r"[*\n]", " ", b.get("caption", "")) for b in beats] + [cta_line]
     # voice: pre-made lines in spec["voice_dir"], else ElevenLabs, else captions only
@@ -962,8 +1018,10 @@ def main():
     for i, t in enumerate(ts):
         sh.paste(frame(t).resize((216, 384)), ((i % 8) * 216, (i // 8) * 384))
     sh.save(work / f"{name}.sheet.jpg", quality=85)
-    import shutil; shutil.rmtree(rdir / "frames", ignore_errors=True); wav.unlink(missing_ok=True)
-    print(json.dumps({"video": str(out), "sheet": str(work / f"{name}.sheet.jpg"), "seconds": total, "voice": "elevenlabs" if voice else "none",
+    import shutil; wav.unlink(missing_ok=True)
+    if os.environ.get("VDOS_KEEP") != "1":      # VDOS_KEEP=1 keeps the 3D frames, so a caption / overlay fix re-encodes in ~3 minutes with VDOS_RESUME=1
+        shutil.rmtree(rdir / "frames", ignore_errors=True)
+    print(json.dumps({"video": str(out), "sheet": str(work / f"{name}.sheet.jpg"), "seconds": total, "voice": "elevenlabs" if voice else "none", "music": TRACK, "theme": th,
                       "beats": [(b["shot"], b["t0"], b["t1"]) for b in beats]}))
 
 

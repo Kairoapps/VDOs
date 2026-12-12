@@ -10,11 +10,10 @@ def _git(*args: str) -> str:
     return subprocess.run(["git", *args], cwd=config.ROOT, check=True, capture_output=True, text=True).stdout.strip()
 
 
-MAC_PATHS = ("media/raw", "references")                       # what the Mac uploads (Git LFS)
-CLOUD_PATHS = ("data", "work", "reports", "sounds", "config.toml", "media/inbox", "anim")  # what the cloud run saves (plain git)
+CLOUD_PATHS = ("data", "work", "reports", "sounds", "config.toml", "anim")  # what the nightly run saves
 
 
-def sync(message: str, push: bool = True, paths: tuple[str, ...] = MAC_PATHS) -> str:
+def sync(message: str, push: bool = True, paths: tuple[str, ...] = CLOUD_PATHS) -> str:
     paths = tuple(p for p in paths if (config.ROOT / p).exists())
     if not paths:
         return "nothing to commit"

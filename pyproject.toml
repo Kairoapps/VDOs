@@ -1,7 +1,7 @@
 [project]
 name = "vdos"
 version = "0.1.0"
-description = "Ray-Ban clips -> edited short-form variants -> Buffer, with reuse tracking and weekly learning"
+description = "Low-poly animated Unsnooze videos -> Buffer, with daily analytics and tests"
 requires-python = ">=3.10"
 dependencies = ["pillow>=10", "tomli>=2; python_version < '3.11'"]
 

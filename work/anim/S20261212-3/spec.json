@@ -1,0 +1,364 @@
+{
+ "id": "S20261212-3",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "pop",
+ "voice_sep": " ",
+ "music": "feel-good-feel",
+ "voice_id": "cgSgspJ2msm6clMCkdW9",
+ "voice_name": "Jessica - Playful, Bright, Warm",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "try_tomorrow",
+ "cta_line": "Try it tomorrow morning. Unsnooze, link in bio.",
+ "cta_card": {
+  "title": [
+   "Try Unsnooze",
+   "Tomorrow Morning"
+  ],
+  "bio": "Link in bio"
+ },
+ "concept": "five-more-minutes-has-never-been-five-minutes",
+ "title": "five more minutes has never been five minutes.",
+ "summary": "Five more minutes has never once been five minutes: you snooze at seven, wake at 7:52, skip breakfast and watch your bus leave, all for nine minutes of sleep you don't remember. With Unsnooze you can't just tap it off, so five more minutes becomes something you spend on coffee.",
+ "beats": [
+  {
+   "shot": "bed_top",
+   "min": 3.4,
+   "line": "Five more minutes has never, once, been five minutes.",
+   "caption": "*five more minutes* has never\nbeen five minutes.",
+   "cap_pos": "top",
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.7,
+     "vol": 0.7
+    },
+    {
+     "name": "flop",
+     "at": 1.6,
+     "vol": 0.7
+    }
+   ],
+   "p": {
+    "slap": true
+   }
+  },
+  {
+   "shot": "snooze_slaps",
+   "min": 3.0,
+   "line": "You hit snooze at seven, and again at seven oh nine,",
+   "caption": "you hit snooze at seven\nand again at *7:09,*",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "SNOOZED ×2",
+     "color": "red",
+     "at": 1.75,
+     "x": 540,
+     "y": 380
+    }
+   ]
+  },
+  {
+   "shot": "bolt_upright",
+   "min": 3.0,
+   "line": "and then it's seven fifty two, and you have no idea what happened.",
+   "caption": "then it's *7:52* and you have\nno idea what happened.",
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "p": {
+    "clock": "7:52",
+    "mood": "dawn"
+   }
+  },
+  {
+   "shot": "chair_clothes",
+   "min": 2.6,
+   "line": "So you get dressed in ninety seconds,",
+   "caption": "so you get dressed\nin *ninety seconds,*",
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.4,
+     "vol": 0.8
+    },
+    {
+     "name": "tick",
+     "at": 1.0,
+     "vol": 0.8
+    },
+    {
+     "name": "tick",
+     "at": 1.6,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "door_dash",
+   "min": 2.2,
+   "line": "you skip breakfast,",
+   "caption": "you *skip* breakfast,",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "vol": 0.8,
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "shot": "bus_stop",
+   "min": 3.0,
+   "line": "and you watch your bus leave without you.",
+   "caption": "and you watch your bus\n*leave without you.*",
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.0,
+     "vol": 0.9,
+     "dur": 2.6
+    }
+   ]
+  },
+  {
+   "shot": "office_in",
+   "min": 3.2,
+   "line": "All of that, for nine minutes of sleep you don't even remember.",
+   "caption": "all for *nine minutes* of sleep\nyou don't even remember.",
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0.5,
+     "vol": 0.5
+    },
+    {
+     "name": "sad",
+     "at": 2.0,
+     "vol": 0.6
+    }
+   ],
+   "p": {
+    "mode": "late",
+    "tilt": 17
+   }
+  },
+  {
+   "shot": "elevator",
+   "min": 3.2,
+   "line": "Here's the thing, snoozing isn't rest, it's being late in installments.",
+   "caption": "snoozing isn't rest. it's being\nlate *in installments.*",
+   "p": {
+    "mode": "talk",
+    "view": "close"
+   }
+  },
+  {
+   "shot": "elevator",
+   "min": 2.4,
+   "line": "With Unsnooze, you can't just tap it off.",
+   "caption": "with *Unsnooze* you can't\njust tap it off.",
+   "lift": true,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62,
+     "screen": "grid"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ],
+   "p": {
+    "mode": "phone",
+    "view": "close"
+   }
+  },
+  {
+   "shot": "walk_steps",
+   "min": 2.4,
+   "line": "It rings until you walk your steps,",
+   "caption": "it rings until you\n*walk your steps,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "walk",
+     "from": 30,
+     "to": 60,
+     "total": 60
+    }
+   ]
+  },
+  {
+   "shot": "phone_tap",
+   "min": 2.2,
+   "line": "or unscramble a word,",
+   "caption": "or *unscramble* a word,",
+   "ring": true,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "unscramble"
+    }
+   ],
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   }
+  },
+  {
+   "shot": "stair_climb",
+   "min": 2.4,
+   "line": "or climb your stairs,",
+   "caption": "or climb *your stairs,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "stairs",
+     "from": 8,
+     "to": 20,
+     "total": 20
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "vol": 0.7,
+     "dur": 2.0
+    },
+    {
+     "name": "ding",
+     "at": 2.0,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "set_alarm_in_bed",
+   "min": 2.6,
+   "line": "whichever one you picked the night before.",
+   "caption": "whichever one you picked\n*the night before.*"
+  },
+  {
+   "shot": "breakfast",
+   "min": 3.0,
+   "line": "So at seven fifteen, you're eating an actual breakfast,",
+   "caption": "so at 7:15 you're eating\nan *actual breakfast,*",
+   "p": {
+    "mode": "sit"
+   }
+  },
+  {
+   "shot": "bus_stop",
+   "min": 2.8,
+   "line": "you're early for your bus,",
+   "caption": "you're *early* for your bus,",
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.4,
+     "vol": 0.8,
+     "dur": 2.2
+    }
+   ],
+   "p": {
+    "mode": "catch"
+   }
+  },
+  {
+   "shot": "bus_inside",
+   "min": 3.4,
+   "line": "and five more minutes, is something you spend on coffee.",
+   "caption": "and *five more minutes* is\nsomething you spend on coffee.",
+   "p": {
+    "mode": "sit",
+    "view": "close"
+   }
+  }
+ ],
+ "look": {
+  "name": "brick loft / curly hair",
+  "room": "brick loft",
+  "skin": "#c68a5e",
+  "skinD": "#9a6440",
+  "cheek": "#c86a4a",
+  "hair": "#15100e",
+  "hairStyle": "curly",
+  "glasses": true,
+  "beard": false,
+  "freckles": false,
+  "top": "#2a2a30",
+  "top2": "#404048",
+  "pants": "#8a8a90",
+  "shoe": "#5a8af0",
+  "sole": "#f06a39",
+  "beardColor": "#15100e",
+  "pack": "#e8556a",
+  "capColor": "#e8b23a",
+  "wall": "#e0a088",
+  "wallTex": "brick",
+  "floorKind": "wood",
+  "floor": [
+   "#5a3a28",
+   "#4e3222",
+   "#62402c"
+  ],
+  "floorLine": "#2e1c12",
+  "quilt": [
+   "#2e3a4a",
+   "#d8d0c0",
+   "#8a2e2a",
+   "#2e3a4a"
+  ],
+  "rug": "#3a4a5a",
+  "rugTrim": "#d8d0c0",
+  "curtain": "#2e2e34",
+  "poster": "#e8c04a",
+  "wood": "#3a2a20",
+  "frame": "#2a2a2e",
+  "sheet": "#d8d0c0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#ffd27a",
+  "tall": 1.08,
+  "wide": 1.0,
+  "headS": 1.2,
+  "sleeves": "short",
+  "shorts": false,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

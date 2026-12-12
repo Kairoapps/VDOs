@@ -1,2 +1,2 @@
-"""VDOs: Ray-Ban clips -> edited short-form variants -> Buffer, with reuse tracking and weekly learning."""
+"""VDOs: low-poly animated Unsnooze videos -> Buffer, with daily analytics and tests."""
 __version__ = "0.1.0"

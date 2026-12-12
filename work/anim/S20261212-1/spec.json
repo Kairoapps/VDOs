@@ -1,0 +1,312 @@
+{
+ "id": "S20261212-1",
+ "style": "low_poly",
+ "render": "clay",
+ "theme": "bold",
+ "voice_sep": " ",
+ "music": "chill-soft",
+ "voice_id": "bIHbv24MWmeRgasZH58o",
+ "voice_name": "Will - Relaxed Optimist",
+ "voice_settings": {
+  "stability": 0.6,
+  "speed": 1.0
+ },
+ "cta_style": "search_app_store",
+ "cta_line": "Search Unsnooze on the App Store.",
+ "cta_card": {
+  "title": [
+   "Get Unsnooze",
+   "on the App Store"
+  ],
+  "bio": "Search Unsnooze"
+ },
+ "concept": "the-sleepiest-you-makes-the-first-decision",
+ "title": "the sleepiest version of you makes your first decision.",
+ "summary": "At 7 a.m. the first decision of your day is made by the sleepiest version of you, who only wants five more minutes. Unsnooze doesn't argue with that version: it rings until you prove you're awake, so the first decision of the day gets made by you.",
+ "beats": [
+  {
+   "shot": "nightstand_ring",
+   "min": 3.0,
+   "line": "It's seven a.m., and your alarm is going off.",
+   "caption": "it's *seven a.m.* and your alarm is going off.",
+   "ring": true,
+   "cap_pos": "top",
+   "p": {
+    "clock": "7:00"
+   }
+  },
+  {
+   "shot": "bed_top",
+   "min": 2.8,
+   "line": "The first decision of your day is about to be made,",
+   "caption": "the *first decision* of your day is about to be made,",
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.6,
+     "vol": 0.7
+    }
+   ],
+   "p": {
+    "slap": true,
+    "once": true
+   }
+  },
+  {
+   "shot": "facepalm",
+   "min": 2.2,
+   "line": "by the sleepiest version of you there is.",
+   "caption": "by the *sleepiest* version of you there is."
+  },
+  {
+   "shot": "snooze_slaps",
+   "min": 3.0,
+   "line": "That version of you has one goal, and it's five more minutes.",
+   "caption": "that version has *one goal:* five more minutes.",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "SNOOZED",
+     "color": "red",
+     "at": 1.75,
+     "x": 540,
+     "y": 380
+    }
+   ]
+  },
+  {
+   "shot": "meeting_nod",
+   "min": 2.6,
+   "line": "It doesn't care about your nine o'clock meeting,",
+   "caption": "it doesn't care about your *meeting,*",
+   "p": {
+    "mode": "caught"
+   }
+  },
+  {
+   "shot": "train_platform",
+   "min": 2.8,
+   "line": "or your train,",
+   "caption": "or your *train,*",
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.0,
+     "vol": 0.8,
+     "dur": 2.6
+    }
+   ]
+  },
+  {
+   "shot": "set_alarm_in_bed",
+   "min": 2.6,
+   "line": "or the promise you made to yourself last night.",
+   "caption": "or the *promise* you made last night."
+  },
+  {
+   "shot": "kitchen_you",
+   "min": 3.0,
+   "line": "And honestly, you can't win an argument with someone who's asleep.",
+   "caption": "you can't win an argument with someone who's *asleep.*",
+   "p": {
+    "view": "close"
+   }
+  },
+  {
+   "shot": "kitchen_you",
+   "min": 2.0,
+   "line": "So Unsnooze doesn't argue.",
+   "caption": "so *Unsnooze* doesn't argue.",
+   "lift": true,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.15,
+     "x": 540,
+     "y": 370,
+     "rot": 0,
+     "scale": 0.62,
+     "screen": "grid"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.15,
+     "vol": 0.7
+    }
+   ],
+   "p": {
+    "phone": true,
+    "view": "close"
+   }
+  },
+  {
+   "shot": "alarm_talk",
+   "min": 2.8,
+   "line": "It just keeps ringing, until you prove you're awake.",
+   "caption": "it keeps ringing until you *prove* you're awake.",
+   "ring": true,
+   "p": {
+    "face": "determined",
+    "view": 1,
+    "bg": "asleep"
+   }
+  },
+  {
+   "shot": "squats",
+   "min": 2.4,
+   "line": "Maybe that's ten squats next to your bed,",
+   "caption": "maybe that's *ten squats,*",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "squats",
+     "from": 4,
+     "to": 10,
+     "total": 10
+    }
+   ]
+  },
+  {
+   "shot": "thinking",
+   "min": 2.2,
+   "line": "maybe it's a math problem,",
+   "caption": "maybe a *math problem,*",
+   "ring": true,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "math",
+     "from": 1,
+     "to": 3,
+     "total": 3
+    }
+   ],
+   "p": {
+    "tilt": 6
+   }
+  },
+  {
+   "shot": "kitchen_scan",
+   "min": 2.8,
+   "line": "or walking to the kitchen, to scan the cereal box.",
+   "caption": "or scanning the *cereal box.*",
+   "ring": true,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "barcode",
+     "from": 0,
+     "to": 10,
+     "total": 10
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.9,
+     "vol": 0.8
+    }
+   ]
+  },
+  {
+   "shot": "stove_cook",
+   "min": 3.0,
+   "line": "By the time the alarm stops, the sleepy version of you is gone,",
+   "caption": "by then the sleepy you is *gone,*"
+  },
+  {
+   "shot": "breakfast",
+   "min": 3.0,
+   "line": "and the one who made the promise is sitting down to breakfast.",
+   "caption": "and the one who *made the promise* is at breakfast.",
+   "p": {
+    "mode": "sit"
+   }
+  },
+  {
+   "shot": "train_platform",
+   "min": 3.4,
+   "line": "So tomorrow at seven, the first decision of your day, gets made by you.",
+   "caption": "tomorrow, the first decision gets made *by you.*",
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.3,
+     "vol": 0.7,
+     "dur": 2.6
+    }
+   ],
+   "p": {
+    "mode": "wait"
+   }
+  }
+ ],
+ "look": {
+  "name": "dorm room / afro hair",
+  "room": "dorm room",
+  "skin": "#e0ac84",
+  "skinD": "#b88260",
+  "cheek": "#d8826a",
+  "hair": "#3a2416",
+  "hairStyle": "afro",
+  "glasses": true,
+  "beard": false,
+  "freckles": true,
+  "top": "#e8556a",
+  "top2": "#c03a50",
+  "pants": "#3a3a40",
+  "shoe": "#5a8af0",
+  "sole": "#f2f0ea",
+  "beardColor": "#3a2416",
+  "pack": "#f06a39",
+  "capColor": "#f06a39",
+  "wall": "#d8dce0",
+  "wallTex": "block",
+  "floorKind": "tile",
+  "floor": [
+   "#c8c0b0",
+   "#bcb4a4"
+  ],
+  "floorLine": "#9a9284",
+  "quilt": [
+   "#3a5a9a",
+   "#f2f2f2",
+   "#3a5a9a",
+   "#e8b23a"
+  ],
+  "rug": "#3a5a9a",
+  "rugTrim": "#f2f2f2",
+  "curtain": "#8a9aa8",
+  "poster": "#e8556a",
+  "wood": "#b89a70",
+  "frame": "#9aa4ae",
+  "sheet": "#f4f4f4",
+  "plant": false,
+  "lights": false,
+  "art": "#3a5a9a",
+  "tall": 1.08,
+  "wide": 1.24,
+  "headS": 1.2,
+  "sleeves": "short",
+  "shorts": false,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

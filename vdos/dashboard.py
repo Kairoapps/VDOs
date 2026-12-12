@@ -1,32 +1,18 @@
-"""Self-contained HTML dashboard built from the latest analysis result (no external assets)."""
+"""Self-contained HTML dashboard (no external assets), rebuilt every night after the Buffer sync.
+
+It answers two questions: how are the videos doing on every channel (views, likes, comments, shares), and what is
+working or not among the things under test (posting time, hashtags, description, music, voice, call to action...).
+"""
 from __future__ import annotations
 
 import html
-import json
+from datetime import date
 from pathlib import Path
 
 from . import analysis, config
 
-PLAT = {"instagram": "IG", "tiktok": "TikTok", "youtube": "YT", "facebook": "FB"}
-STATUS_LABEL = {"available": "Available", "cooling": "Cooling down", "needs_edit": "Needs edit", "exhausted": "Used up",
-                "retired": "Retired", "unusable": "Unusable"}
-LEVEL = {"healthy": ("good", "Healthy"), "heads_up": ("warning", "Heads-up"), "urgent": ("critical", "Urgent"),
-         "empty": ("critical", "Empty")}
-DIM_TITLES = {"topic_format": "Video type", "format": "Format", "hook_type": "Opening",
-              "caption_style": "Caption style", "title_style": "Title style", "caption_text": "On-screen title", "music_mood": "Music mood",
-              "track": "Track", "length_bucket": "Length", "time_slot": "Posting time", "hashtag_set": "Hashtag set (test)",
-              "angle": "Content angle", "title_emoji": "Emojis in title", "cta_mode": "CTA timing", "cta_text": "CTA wording",
-              "cta_color": "CTA colour", "sound": "Alarm sound", "sound_type": "Sound type", "speed_level": "Speed level",
-              "speed": "Speed", "hashtag_count": "Hashtag count", "post_caption_style": "Post caption style",
-              "post_emoji": "Emojis in post caption"}
-# Every test the system runs, grouped for the "All A/B tests" grid.
-GROUPS = [("Video", ["topic_format", "angle", "length_bucket", "speed_level", "speed"]),
-          ("Title", ["title_style", "title_emoji", "caption_text"]),
-          ("Sound", ["sound_type", "sound"]),
-          ("Call to action", ["cta_mode", "cta_color", "cta_text"]),
-          ("Posting", ["time_slot", "hashtag_set", "post_caption_style", "post_emoji"])]
-LEADERS = ["topic_format", "angle", "title_style", "title_emoji", "sound_type", "cta_mode", "cta_color", "speed_level",
-           "length_bucket", "time_slot", "hashtag_set", "post_caption_style"]
+PLAT = {"instagram": "Instagram", "tiktok": "TikTok", "youtube": "YouTube", "facebook": "Facebook", "all": "All channels"}
+SHORT = {"instagram": "IG", "tiktok": "TT", "youtube": "YT", "facebook": "FB"}
 
 CSS = """
 :root{--surface:#ffffff;--page:#f6f6f3;--ink:#121212;--ink2:#55544f;--muted:#8a8984;--grid:#e7e6e1;--bar:#2a78d6;--bar-weak:#c4dbf6;
@@ -74,6 +60,17 @@ tr:hover td{background:color-mix(in srgb,var(--bar) 6%,transparent)}.scroll{over
 .filters button{border:1px solid var(--grid);background:var(--surface);color:var(--ink2);border-radius:999px;padding:4px 10px;cursor:pointer;font-size:12px}
 .filters button.on{border-color:var(--bar);color:var(--ink)}ul{margin:0;padding-left:18px}
 .how{color:var(--ink2);font-size:13px;margin:-4px 0 12px}
+
+:root{--c-instagram:#c2410c;--c-tiktok:#0f766e;--c-youtube:#b91c1c;--c-facebook:#1d4ed8}
+@media (prefers-color-scheme:dark){:root{--c-instagram:#fb923c;--c-tiktok:#2dd4bf;--c-youtube:#f87171;--c-facebook:#60a5fa}}
+.delta{font-size:12px;font-weight:600}.delta.up{color:var(--good)}.delta.down{color:var(--critical)}
+.verdict{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:9px 0;border-bottom:1px solid var(--grid)}
+.verdict:last-child{border-bottom:0}.verdict .what{color:var(--muted);font-size:12px}.verdict .val{font-weight:650;overflow-wrap:anywhere}
+.verdict .num{text-align:right;font-variant-numeric:tabular-nums;font-size:12px;color:var(--ink2);grid-row:span 2;align-self:center}
+h3 .dot{display:inline-block;margin-right:7px;vertical-align:1px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--ink2);margin-top:8px}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+svg text{fill:var(--muted);font-size:10px}td.r,th.r{text-align:right}
+.pill{display:inline-block;font-size:11px;padding:1px 7px;border-radius:999px;background:var(--chip);color:var(--ink2);margin:0 3px 3px 0;white-space:nowrap}
 """
 
 
@@ -81,203 +78,136 @@ def _e(x) -> str:
     return html.escape("" if x is None else str(x))
 
 
-def _label(v) -> str:
-    return str(v).replace("|", " × ")
+def _num(x) -> str:
+    x = float(x or 0)
+    return f"{x / 1000000:.1f}M" if x >= 1000000 else f"{x / 1000:.1f}k" if x >= 10000 else f"{x:,.0f}"
 
 
-def _bars(rows: list[dict], limit: int = 8, swatch: bool = False) -> str:
+def _delta(now: float, prev: float) -> str:
+    if not prev:
+        return ""
+    ch = 100 * (now - prev) / prev
+    return f'<span class="delta {"up" if ch >= 0 else "down"}">{"▲" if ch >= 0 else "▼"} {abs(ch):.0f}% vs the week before</span>'
+
+
+def _bars(rows: list[dict], limit: int = 10) -> str:
     if not rows:
-        return '<div class="note">No scored posts yet.</div>'
+        return '<div class="note">No scored videos yet.</div>'
     out = []
     for r in rows[:limit]:
-        cls = "fill" if r["enough"] else "fill weak"
-        label = _label(r["value"])
-        tip = f"{label}: median score {r['median']} from {r['n']} posts" + ("" if r["enough"] else " (not enough data yet)")
-        sw = f'<span class="swatch" style="background:{_e(r["value"])}"></span>' if swatch and str(r["value"]).startswith("#") else ""
-        out.append(f'<div class="row" title="{_e(tip)}"><div class="k">{sw}{_e(label)}</div>'
-                   f'<div class="track"><div class="{cls}" style="width:{max(2, min(100, r["median"])):.1f}%"></div></div>'
+        tip = f"{r['value']}: score {r['median']} from {r['n']} videos, {r['avg_views']:,} views on average" + ("" if r["enough"] else " (not enough data yet)")
+        out.append(f'<div class="row" title="{_e(tip)}"><div class="k">{_e(r["value"])}</div>'
+                   f'<div class="track"><div class="{"fill" if r["enough"] else "fill weak"}" style="width:{max(2, min(100, r["median"])):.1f}%"></div></div>'
                    f'<div class="n">{r["median"]:.0f} · n={r["n"]}</div></div>')
     return "".join(out)
 
 
-def _cover(inv: dict) -> str:
-    from datetime import date
-    f = lambda x: date.fromisoformat(x).strftime("%a %b %-d")
-    if not inv.get("covered_through"):
-        return "Nothing can post today"
-    out = f"Covered through {f(inv['covered_through'])}"
-    if inv.get("first_gap"):
-        out += f" · first gap {f(inv['first_gap'])}"
-    return _e(out)
+def _chart(series: list[dict]) -> str:
+    """Stacked bars: views by the day a video was posted, one colour per channel."""
+    W, H, L, B = 760, 220, 38, 22
+    top = max((sum(d[p] for p in analysis.PLATFORMS) for d in series), default=0) or 1
+    step = 10 ** (len(str(int(top))) - 1)
+    top = -(-top // step) * step
+    bw = (W - L) / len(series)
+    g = []
+    for k in range(5):
+        y = H - B - (H - B - 8) * k / 4
+        g.append(f'<line x1="{L}" x2="{W}" y1="{y:.1f}" y2="{y:.1f}" stroke="var(--grid)"/><text x="{L - 5}" y="{y + 3:.1f}" text-anchor="end">{_num(top * k / 4)}</text>')
+    for i, d in enumerate(series):
+        y = H - B
+        tot = sum(d[p] for p in analysis.PLATFORMS)
+        tip = f"{d['date']}: {tot:,.0f} views on {d['posts']} posts (" + ", ".join(f"{SHORT[p]} {d[p]:,.0f}" for p in analysis.PLATFORMS) + ")"
+        seg = ""
+        for p in analysis.PLATFORMS:
+            h = (H - B - 8) * d[p] / top
+            if h > 0:
+                y -= h
+                seg += f'<rect x="{L + i * bw + 1.5:.1f}" y="{y:.1f}" width="{bw - 3:.1f}" height="{h:.1f}" fill="var(--c-{p})" rx="1"/>'
+        g.append(f'<g><title>{_e(tip)}</title><rect x="{L + i * bw:.1f}" y="8" width="{bw:.1f}" height="{H - B - 8}" fill="transparent"/>{seg}</g>')
+        if i % 5 == 0 or i == len(series) - 1:
+            g.append(f'<text x="{L + i * bw + bw / 2:.1f}" y="{H - 6}" text-anchor="middle">{date.fromisoformat(d["date"]).strftime("%b %-d")}</text>')
+    legend = "".join(f'<span><i style="background:var(--c-{p})"></i>{PLAT[p]}</span>' for p in analysis.PLATFORMS)
+    return (f'<div class="scroll"><svg viewBox="0 0 {W} {H}" style="width:100%;min-width:520px;height:auto" role="img" '
+            f'aria-label="Views by posting day and channel, last 30 days">{"".join(g)}</svg></div><div class="legend">{legend}</div>')
 
 
-def _num(x) -> str:
-    x = float(x or 0)
-    return f"{x / 1000:.1f}k" if x >= 10000 else f"{x:,.0f}"
+def _channels(rows: list[dict]) -> str:
+    body = "".join(
+        f'<tr{" style=font-weight:650" if r["platform"] == "all" else ""}><td>{_e(PLAT[r["platform"]])}</td><td class="r">{r["posts"]}</td>'
+        f'<td class="r">{_num(r["views"])}</td><td class="r">{_num(r["avg_views"])}</td><td class="r">{_num(r["likes"])}</td>'
+        f'<td class="r">{_num(r["comments"])}</td><td class="r">{_num(r["shares"])}</td><td class="r">{r["engagement"]:.1f}%</td></tr>' for r in rows)
+    return ('<div class="scroll"><table><thead><tr><th>Channel</th><th class="r">Posts</th><th class="r">Views</th><th class="r">Views / post</th>'
+            '<th class="r">Likes</th><th class="r">Comments</th><th class="r">Shares + saves</th><th class="r">Engagement</th></tr></thead>'
+            f'<tbody>{body}</tbody></table></div>')
 
 
-def _video(i: int, s: dict, cfg) -> str:
-    links = "".join(f'<a href="{_e(u)}" target="_blank" rel="noopener">{_e(PLAT.get(p, p))} ↗</a>'
-                    for p, u in (s.get("urls") or {}).items())
-    per = " · ".join(f"{PLAT.get(k, k)} {_num(v)}" for k, v in s["views"].items())
-    tags = "".join(f'<span class="tag">{_e(t)}</span>' for t in
-                   [_label(s["topic_format"]), s.get("angle"), s.get("title_style"), s.get("sound_type"), s.get("speed"),
-                    "CTA " + str(s.get("cta_mode")), s.get("hashtag_set"), s.get("time_slot")] if t and t != "none")
-    watch = f'{s["watch"]:.0f}%' if s.get("watch") is not None else "—"
-    return (f'<div class="card video"><div class="rank">#{i} · score {s["score"]:.0f}/100 · {_e(s["scheduled_at"][:10])}</div>'
-            f'<div class="t">{_e(s.get("caption_text") if s.get("caption_text") not in (None, "none") else s["variant_id"])}</div>'
-            f'<div class="meta">{tags}</div>'
-            f'<div class="stats"><div><b>{_num(s.get("total_views"))}</b><span>views</span></div>'
-            f'<div><b>{watch}</b><span>avg watched</span></div><div><b>{_num(s.get("comments"))}</b><span>comments</span></div>'
-            f'<div><b>{_num(s.get("shares"))}</b><span>shares+saves</span></div></div>'
-            f'<div class="note" style="margin:0">{_e(per)} · {_e(s["variant_id"])}</div><div class="links">{links}</div></div>')
+def _verdicts(rows: list[dict], empty: str) -> str:
+    if not rows:
+        return f'<div class="note">{_e(empty)}</div>'
+    return "".join(f'<div class="verdict"><div class="what">{_e(r["test"])}</div><div class="num">score {r["median"]:.0f}<br>{_num(r["avg_views"])} views · n={r["n"]}</div>'
+                   f'<div class="val">{_e(r["value"])}</div></div>' for r in rows[:8])
 
 
 def build(result: dict | None = None, out: Path | None = None) -> Path:
     cfg = config.load()
-    r = result or analysis.weekly(write=False)
-    inv = r["inventory"]
-    min_n = cfg["analysis"]["min_posts_per_value"]
-    lvl_color, lvl_label = LEVEL[inv["level"]]
-    sent = sum(x["n"] for x in r["week_posts"] if x["status"] == "sent")
-    failed = sum(x["n"] for x in r["week_posts"] if x["status"] == "error")
-    sched = sum(x["n"] for x in r["week_posts"] if x["status"] == "scheduled")
-    wt = r.get("week_totals") or {}
-    cta_c = [x for x in r.get("cta_comments", []) if x["dim"] == "cta_mode"]
-    cta_on = [x for x in cta_c if x["value"] != "none"]
-    cta_off = next((x for x in cta_c if x["value"] == "none"), None)
-
-    tiles = f"""
-<div class="grid g4">
- <div class="card tile"><div class="l">Views (posts from the last 7 days)</div><div class="v">{_num(wt.get('views'))}</div>
-  <span class="badge">{sent} posts sent · {sched} scheduled</span></div>
- <div class="card tile"><div class="l">Comments (last 7 days)</div><div class="v">{_num(wt.get('comments'))}</div>
-  <span class="badge">CTA posts: {sum(x['comments'] for x in cta_on)} comments on {sum(x['posts'] for x in cta_on)} posts</span></div>
- <div class="card tile"><div class="l">Days of clips left</div><div class="v">{inv['days']}</div>
-  <span class="badge"><span class="dot" style="background:var(--{lvl_color})"></span>{lvl_label} · {_cover(inv)}</span></div>
- <div class="card tile"><div class="l">Active clips</div><div class="v">{inv['active_clips']}</div>
-  <span class="badge">{inv['remaining_uses']} uses left{' · record ~' + str(inv['clips_needed']) if inv['clips_needed'] else ''}</span></div>
- <div class="card tile"><div class="l">Failed posts (7 days)</div><div class="v">{failed}</div>
-  <span class="badge"><span class="dot" style="background:var(--{'good' if failed == 0 else 'critical'})"></span>{'None' if failed == 0 else 'Check Buffer'}</span></div>
-</div>"""
-
-    # Leaders: current best value of every test.
-    leaders = []
-    for d in LEADERS:
-        rows = r["ranking"].get(d, [])
-        if not rows:
-            continue
-        top = rows[0]
-        if d == "cta_color" and top["value"] == "none":
-            top = next((x for x in rows if x["value"] != "none"), None)
-            if not top:
-                continue
-        ok = '<span class="tag ok">trusted</span>' if top["enough"] else f'<span class="tag">early · n={top["n"]}</span>'
-        sw = f'<span class="swatch" style="background:{_e(top["value"])}"></span>' if str(top["value"]).startswith("#") else ""
-        leaders.append(f'<div class="leader"><div class="d">{_e(DIM_TITLES.get(d, d))}</div>'
-                       f'<div class="w">{sw}{_e(_label(top["value"]))}</div><div class="s">score {top["median"]:.0f} {ok}</div></div>')
-    leaders_html = f'<div class="leaders">{"".join(leaders) or "<div class=note>No scored posts yet.</div>"}</div>'
-
-    week = r.get("top_week") or r.get("top5") or []
-    videos = "".join(_video(i + 1, s, cfg) for i, s in enumerate(week)) or '<div class="card note">No scored posts this week yet (posts are scored at ~3–7 days old).</div>'
-
-    # Hashtags
-    hs = r.get("hashtags") or {}
-    def tag_rows(rows):
-        return "".join(f'<tr><td>{_e(x["value"])}</td><td>{x["median"]:.0f}</td><td>{_num(x["avg_views"])}</td><td>{x["n"]}</td></tr>'
-                       for x in rows[:15]) or '<tr><td colspan="4" class="note">Not enough posts yet.</td></tr>'
-    th = "<thead><tr><th>Hashtag</th><th>Score</th><th>Avg views</th><th>Posts</th></tr></thead>"
-    arms = cfg["experiments"]["hashtag_set"]["arms"]
-    set_rows = r["ranking"].get("hashtag_set", [])
-    set_map = {x["value"]: x for x in set_rows}
-    test_rows = "".join(
-        f'<tr><td><b>{_e(k)}</b><br><span class="note">{_e(" ".join(v))}</span></td>'
-        f'<td>{_e(set_map[k]["median"]) if k in set_map else "—"}</td><td>{set_map[k]["n"] if k in set_map else 0}</td></tr>'
-        for k, v in sorted(arms.items(), key=lambda kv: -(set_map.get(kv[0], {}).get("median") or -1)))
-    hashtags = f"""
-<div class="grid g3">
- <div class="card"><h3>Hashtag sets being tested now</h3><div class="scroll"><table><thead><tr><th>Set</th><th>Score</th><th>Posts</th></tr></thead>
-  <tbody>{test_rows}</tbody></table></div><div class="note">Each slot gets one set on every platform, rotated evenly. A set needs {min_n}+ posts to be trusted.</div></div>
- <div class="card"><h3>Best single hashtags (last 40 days)</h3><div class="scroll"><table>{th}<tbody>{tag_rows(hs.get('tags', []))}</tbody></table></div>
-  <div class="note">All {hs.get('posts', 0)} Buffer posts at least 2 days old, including ones from before the tests. Score = views rank within the platform (0–100).</div></div>
- <div class="card"><h3>Best hashtag combinations (last 40 days)</h3><div class="scroll"><table><thead><tr><th>Combination</th><th>Score</th><th>Avg views</th><th>Posts</th></tr></thead>
-  <tbody>{tag_rows(hs.get('sets', []))}</tbody></table></div></div>
-</div>"""
-
-    # CTA
-    def cta_table(dim, title, swatch=False):
-        rows = [x for x in r.get("cta_comments", []) if x["dim"] == dim]
-        body = "".join(
-            f'<tr><td>{"<span class=swatch style=background:" + _e(x["value"]) + "></span>" if swatch and str(x["value"]).startswith("#") else ""}{_e("no CTA" if x["value"] == "none" else x["value"])}</td>'
-            f'<td>{x["posts"]}</td><td>{x["comments"]}</td><td>{x["per_post"]}</td><td>{x["per_1k_views"]}</td></tr>' for x in rows) \
-            or '<tr><td colspan="5" class="note">No posts yet.</td></tr>'
-        return (f'<div class="card"><h3>{title}</h3><div class="scroll"><table><thead><tr><th>Option</th><th>Posts</th><th>Comments</th>'
-                f'<th>/post</th><th>/1k views</th></tr></thead><tbody>{body}</tbody></table></div></div>')
-    cta = f"""
-<div class="how">Comments the "comment UNSNOOZE" line brings in, per option (posts from the last 30 days, latest numbers).
-{('No-CTA posts average ' + str(cta_off['per_post']) + ' comments each.') if cta_off else ''}</div>
-<div class="grid g3">{cta_table('cta_mode', 'CTA timing (none / whole video / end)')}{cta_table('cta_color', 'CTA colour', True)}{cta_table('cta_text', 'CTA wording')}</div>"""
-
-    # All tests
-    groups = ""
-    for gname, dims in GROUPS:
-        cards = "".join(f'<div class="card"><h3>{_e(DIM_TITLES.get(d, d))}</h3>{_bars(r["ranking"].get(d, []), swatch=(d == "cta_color"))}</div>'
-                        for d in dims if d in r["ranking"])
-        groups += f'<h3 style="margin:18px 0 8px;color:var(--ink2)">{_e(gname)}</h3><div class="grid g3">{cards}</div>'
-
-    exps = r["experiment"] if isinstance(r["experiment"], list) else [r["experiment"]]
-    exp = ""
-    for e in exps or []:
-        if e.get("active") == "hashtag_set":
-            continue
-        exp_rows = "".join(f"<tr><td>{_e(a['arm'])}</td><td>{_e(a['median'] if a['median'] is not None else '—')}</td><td>{a['n']}</td></tr>"
-                           for a in sorted(e.get("arms", []), key=lambda a: -(a["median"] or -1)))
-        exp += (f'<div class="card"><h3>Posting times being tested</h3><div class="scroll">'
-                f'<table><thead><tr><th>Time (ET)</th><th>Score</th><th>Posts</th></tr></thead><tbody>{exp_rows}</tbody></table></div>'
-                f'<div class="note">{_e(e.get("recommendation", ""))}</div></div>')
-
-    clip_rows = "".join(
-        f'<tr data-status="{c["status"]}"><td>{_e(c["id"])}</td><td>{_e(c["topic"])}</td><td>{_e(c.get("angle") or "")}</td>'
-        f'<td>{c["uses"]} / {c["cap"]}{" ★" if c["evergreen"] else ""}</td><td>{_e(c["last_used"] or "—")}</td>'
-        f'<td>{_e(c["next_eligible"] or "—")}</td><td>{_e(STATUS_LABEL.get(c["status"], c["status"]))}</td><td>{c["variants"]}</td></tr>'
-        for c in r["clips"])
-    statuses = sorted({c["status"] for c in r["clips"]})
-    filt = '<button class="on" data-f="all">All</button>' + "".join(
-        f'<button data-f="{s}">{_e(STATUS_LABEL.get(s, s))}</button>' for s in statuses)
-    library = (f'<div class="card"><div class="filters">{filt}</div><div class="scroll">'
-               f'<table id="clips"><thead><tr><th>Clip</th><th>Challenge</th><th>Angle</th><th>Uses</th><th>Last used</th>'
-               f'<th>Next eligible</th><th>Status</th><th>Versions</th></tr></thead><tbody>{clip_rows}</tbody></table></div>'
-               '<div class="note">★ evergreen (more uses allowed). Click a header to sort.</div></div>')
-    shot = "".join(f"<li>{_e(s)}</li>" for s in r["shot_list"]) or "<li>Not enough data yet</li>"
-    retired = "".join(f"<li>{_e(x['clip'])} ({_e(x.get('topic'))})</li>" for x in r["retired_this_week"]) or "<li>None</li>"
-    sw = r.get("score_weights") or {}
-    how = ("Score = rank within each platform (0–100): " + ", ".join(f"{k.replace('_', ' + ')} {int(v * 100)}%" for k, v in sw.items())
-           + ". Watch time comes from Instagram and TikTok only (YouTube doesn't report it through Buffer).") if sw else ""
-    js = """
-document.querySelectorAll('table').forEach(t=>t.querySelectorAll('th').forEach((th,i)=>th.onclick=()=>{const tb=t.tBodies[0];
-const rows=[...tb.rows];const dir=th.dataset.d=th.dataset.d==='1'?'-1':'1';
-rows.sort((a,b)=>a.cells[i].innerText.localeCompare(b.cells[i].innerText,undefined,{numeric:true})*dir).forEach(r=>tb.appendChild(r));}));
-document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));
-b.classList.add('on');document.querySelectorAll('#clips tbody tr').forEach(tr=>tr.style.display=(b.dataset.f==='all'||tr.dataset.status===b.dataset.f)?'':'none');});
-"""
-    doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>VDOs dashboard</title><style>{CSS}</style></head><body><main>
-<header><h1>Unsnooze videos</h1><div class="sub">Updated {_e(r['generated_at'][:16].replace('T', ' '))} UTC · {r['n_scored_slots']} scored posts (30 days)</div></header>
-<nav><a href="#top">Overview</a><a href="#videos">Top videos</a><a href="#leaders">What's winning</a><a href="#hashtags">Hashtags</a>
-<a href="#cta">CTA &amp; comments</a><a href="#tests">All A/B tests</a><a href="#clips">Clips</a></nav>
-<section id="top">{tiles}
-<div class="grid g2" style="margin-top:12px"><div class="card"><h3>Record more like this</h3><ul>{shot}</ul></div>
-<div class="card"><h3>Retired this week</h3><ul>{retired}</ul></div></div></section>
-<h2 id="videos">Best videos this week</h2><div class="grid g3">{videos}</div>
-<h2 id="leaders">What's winning right now</h2><div class="how">The best option in every test. "Early" = fewer than {min_n} posts, so it can still change.</div>{leaders_html}
-<h2 id="hashtags">Hashtags</h2>{hashtags}
-<h2 id="cta">CTA &amp; comments</h2>{cta}
-<h2 id="tests">All A/B tests</h2><div class="how">{_e(how)} Light bars = fewer than {min_n} posts. Each version picks every option at random,
-weighted toward what's winning (70%) while still testing the rest (30%).</div>{groups}
-<div class="grid g2" style="margin-top:12px">{exp}</div>
-<h2 id="clips">Clip library</h2>{library}
-</main><script>{js}</script></body></html>"""
-    out = out or cfg.path("reports") / "dashboard.html"
-    out.write_text(doc)
-    (cfg.path("reports") / "dashboard.json").write_text(json.dumps(r, indent=1, default=str))
+    r = result or analysis.review(write=False)
+    a7 = next(x for x in r["channels"]["7"] if x["platform"] == "all")
+    p7 = next(x for x in r["channels"]["prev7"] if x["platform"] == "all")
+    tiles = "".join(
+        f'<div class="card tile"><div class="l">{label}</div><div class="v">{_num(a7[k])}</div>{_delta(a7[k], p7[k])}</div>'
+        for k, label in (("views", "Views, last 7 days"), ("likes", "Likes"), ("comments", "Comments"), ("shares", "Shares + saves")))
+    tiles += (f'<div class="card tile"><div class="l">Posts sent, last 7 days</div><div class="v">{a7["posts"]}</div>'
+              f'<span class="badge">{r["scheduled"]} scheduled · {len(r["failed"])} failed</span></div>')
+    v = r["verdicts"]
+    early = ", ".join(_e(x["test"]) for x in v["too_early"]) or "none"
+    tests = "".join(f'<div class="card"><h3>{_e(title)}</h3>{_bars(r["ranking"].get(dim, []))}'
+                    f'{f"<div class=note>{_e(note)}</div>" if note else ""}</div>' for dim, title, note in analysis.DIMENSIONS)
+    tag_rows = "".join(f'<tr><td>{_e(x["value"])}</td><td class="r">{x["median"]:.0f}</td><td class="r">{_num(x["avg_views"])}</td>'
+                       f'<td class="r">{x["n"]}</td><td>{"trusted" if x["enough"] else "early"}</td></tr>' for x in r["ranking"].get("hashtag", []))
+    vids = "".join(
+        f'<tr><td>{_e(s["date"])}<br><span class="note">{_e(s["time_slot"])}</span></td><td><b>{_e(s["title"])}</b><br>'
+        + "".join(f'<span class="pill">{_e(t)}</span>' for t in s["tags"])
+        + f'</td><td class="r">{s["score"]:.0f}</td><td class="r">{_num(s["total_views"])}</td>'
+        + "".join(f'<td class="r">{_num(s["views"].get(p, 0))}</td>' for p in analysis.PLATFORMS)
+        + f'<td class="r">{_num(s["likes"])}</td><td class="r">{_num(s["comments"])}</td><td class="r">{_num(s["shares"])}</td>'
+        f'<td class="r">{str(s["watch"]) + "%" if s["watch"] is not None else "—"}</td>'
+        f'<td><span class="pill">{_e(s["music"])}</span><span class="pill">{_e(s["voice"])}</span><span class="pill">{_e(s["cta_style"])}</span>'
+        f'<span class="pill">{_e(s["length"])}</span><span class="pill">{_e(s["post_caption_style"])}</span></td></tr>'
+        for s in sorted(r["videos"], key=lambda s: s["scheduled_at"], reverse=True))
+    failed = "".join(f"<li>{_e(f['scheduled_at'][:10])} {_e(PLAT.get(f['platform'], f['platform']))}: {_e((f['error'] or '')[:140])}</li>" for f in r["failed"])
+    page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unsnooze videos</title><style>{CSS}</style></head><body><main>
+<header><h1>Unsnooze videos</h1><div class="sub">Updated {_e(r["generated_at"][:16].replace("T", " "))} UTC from Buffer · refreshed every night · {r["n_posts"]} posts tracked</div></header>
+<nav><a href="#top">Overview</a><a href="#channels">Channels</a><a href="#working">What's working</a><a href="#tests">All tests</a>
+<a href="#hashtags">Hashtags</a><a href="#videos">Every video</a></nav>
+<section id="top"><div class="grid g4">{tiles}</div>
+<div class="card" style="margin-top:12px"><h3>Views by posting day, last 30 days</h3>{_chart(r["series"])}
+<div class="note">Each bar is the views so far on the videos posted that day. The newest days are still growing.</div></div></section>
+<h2 id="channels">Channels</h2>
+<div class="grid"><div class="card"><h3>Last 7 days</h3>{_channels(r["channels"]["7"])}</div>
+<div class="card"><h3>Last 30 days</h3>{_channels(r["channels"]["30"])}</div></div>
+<div class="note">Engagement = likes + comments + shares + saves, as a share of views.</div>
+<h2 id="working">What's working, and what isn't</h2>
+<div class="how">For every test with enough data: the best and the worst option. Score is 0-100 (how a video ranks against the others on the
+same channel: views 40%, watch time 30%, shares and saves 15%, comments 15%). An option is trusted after {cfg["analysis"]["min_posts_per_value"]} videos.</div>
+<div class="grid g2"><div class="card"><h3><span class="dot" style="background:var(--good)"></span>Working</h3>{_verdicts(v["working"], "Not enough data yet: the new tests started on 2026-12-12.")}</div>
+<div class="card"><h3><span class="dot" style="background:var(--critical)"></span>Not working</h3>{_verdicts(v["not_working"], "Not enough data yet.")}</div></div>
+<div class="note">Still collecting data: {early}.</div>
+<h2 id="tests">All tests</h2><div class="how">Light bars have fewer than {cfg["analysis"]["min_posts_per_value"]} videos. New videos pick little-tested options first, then lean {int(cfg["analysis"]["exploit_share"] * 100)}% toward what scores best.</div>
+<div class="grid g3">{tests}</div>
+<h2 id="hashtags">Hashtags</h2><div class="card"><div class="scroll"><table><thead><tr><th>Hashtag</th><th class="r">Score</th><th class="r">Avg views / video</th><th class="r">Videos</th><th>Data</th></tr></thead>
+<tbody>{tag_rows or '<tr><td colspan="5" class="note">No scored videos yet.</td></tr>'}</tbody></table></div>
+<div class="note">Every post gets 2-4 tags from the pool in config.toml; no tag is used twice on the same day.</div></div>
+<h2 id="videos">Every video</h2><div class="card"><div class="scroll"><table id="vids"><thead><tr><th>Posted</th><th>Video</th><th class="r">Score</th><th class="r">Views</th>
+{"".join(f'<th class="r">{SHORT[p]}</th>' for p in analysis.PLATFORMS)}<th class="r">Likes</th><th class="r">Comments</th><th class="r">Shares</th><th class="r">Watched</th><th>Tested</th></tr></thead>
+<tbody>{vids or '<tr><td colspan="13" class="note">No scored videos yet.</td></tr>'}</tbody></table></div>
+<div class="note">Animations from the last 60 days that are at least {cfg["analysis"]["early_age_days"]} days old. Click a header to sort. Watched = average share of the video watched (Instagram and TikTok).</div></div>
+{f'<h2>Failed posts (7 days)</h2><div class="card"><ul>{failed}</ul></div>' if failed else ''}
+</main><script>
+document.querySelectorAll('table').forEach(t=>t.querySelectorAll('th').forEach((th,i)=>th.onclick=()=>{{const tb=t.tBodies[0];
+const rows=[...tb.rows];const dir=th.dataset.d=th.dataset.d==='1'?'-1':'1';const n=s=>{{s=s.replace(/,/g,'');const m=parseFloat(s);return isNaN(m)?null:m*(/k\b/.test(s)?1e3:/M\b/.test(s)?1e6:1)}};
+rows.sort((a,b)=>{{const x=a.cells[i].innerText,y=b.cells[i].innerText,p=n(x),q=n(y);return (p!==null&&q!==null?p-q:x.localeCompare(y))*dir}}).forEach(r=>tb.appendChild(r));}}));
+</script></body></html>"""
+    out = out or (cfg.path("reports") / "dashboard.html")
+    out.write_text(page)
     return out

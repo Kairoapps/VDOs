@@ -114,19 +114,7 @@ def connect() -> sqlite3.Connection:
                                 "cta_text": "TEXT", "title_emoji": "TEXT", "cta_color": "TEXT"})
     _add_cols(con, "clips", {"angle": "TEXT"})
     _add_cols(con, "slots", {"post_caption_style": "TEXT", "post_emoji": "TEXT", "platforms": "TEXT"})
-    _backfill(con)
     return con
-
-
-def _backfill(con: sqlite3.Connection) -> None:
-    """Fill the tracked labels for variants rendered before they existed (no CTA was shown back then)."""
-    from . import labels
-    rows = con.execute("SELECT id, sfx_ids, track_id, caption_text FROM variants WHERE cta_mode IS NULL").fetchall()
-    for r in rows:
-        sound = (r["sfx_ids"] or "").split(",")[0] or r["track_id"]
-        con.execute("""UPDATE variants SET sound_id=?, sound_type=?, speed_level=COALESCE(speed_level, 'legacy'), cta_mode='none',
-                       title_emoji=? WHERE id=?""",
-                    (sound, labels.sound_type(sound), labels.emoji_bucket(r["caption_text"]) if r["caption_text"] else None, r["id"]))
 
 
 def _add_cols(con: sqlite3.Connection, table: str, cols: dict[str, str]) -> None:

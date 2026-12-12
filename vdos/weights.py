@@ -1,4 +1,4 @@
-"""Weighted choices driven by the weekly analysis (falls back to uniform)."""
+"""Weighted choices driven by the nightly review (falls back to uniform)."""
 from __future__ import annotations
 
 import random

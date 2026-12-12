@@ -1,11 +1,10 @@
-"""Daily planning: choose clips/variants, times and hashtag sets for the day's slots.
+"""Daily planning: which animations post today, at what times, with which hashtags and description style.
 
-`plan()` returns a JSON-able plan that Claude turns into Buffer posts (writing the captions),
-then `record()` stores what was actually created.
+`plan()` returns a JSON-able plan that Claude turns into Buffer posts (writing the descriptions),
+then `record()` stores what was actually created. Every choice is a test the dashboard reports on.
 """
 from __future__ import annotations
 
-import itertools
 import json
 import random
 from datetime import date, datetime, time, timedelta
@@ -14,111 +13,62 @@ from zoneinfo import ZoneInfo
 from . import config, db, reuse, weights
 
 
-def _exposure(con, column: str) -> dict[str, int]:
-    return {r[column]: r["n"] for r in con.execute(f"SELECT {column}, COUNT(*) n FROM slots GROUP BY {column}")}
-
-
-def active_experiments(cfg=None) -> list[str]:
-    a = (cfg or config.load())["experiments"].get("active", [])
-    if isinstance(a, str):
-        a = [] if a == "none" else [a]
-    return list(a)
-
-
 def _mins(a: str) -> int:
     return int(a[:2]) * 60 + int(a[3:])
 
 
-def _pick_times(con, n: int, rng) -> list[str]:
-    cfg = config.load()
-    exp = cfg["experiments"]
-    min_gap = cfg["posting"]["min_gap_hours"] * 60
-    if "time_slot" in active_experiments(cfg):
-        # every set of n arms that are min_gap apart; take the least-exposed set (random tie-break)
-        arms = sorted(exp["time_slot"]["arms"], key=_mins)
-        seen = _exposure(con, "time_slot")
-        combos = [c for c in itertools.combinations(arms, n)
-                  if all(_mins(b) - _mins(a) >= min_gap for a, b in zip(c, c[1:]))]
-        if combos:
-            best = min(combos, key=lambda c: (sum(seen.get(a, 0) for a in c), max(seen.get(a, 0) for a in c), rng.random()))
-            return list(best)
-    # no experiment (or not enough spaced arms): exploit the weighted best slots, else defaults
-    w = weights.get(con, "time_slot")
-    if w:
-        ranked = sorted(w, key=lambda k: -w[k])
-        chosen = []
-        for a in ranked + cfg["posting"]["default_slots"]:
-            m = int(a[:2]) * 60 + int(a[3:])
-            if a not in chosen and all(abs(m - (int(c[:2]) * 60 + int(c[3:]))) >= min_gap for c in chosen):
-                chosen.append(a)
-            if len(chosen) == n:
-                return sorted(chosen)
-    return cfg["posting"]["default_slots"][:n]
+def _exposure(con, column: str) -> dict[str, int]:
+    return {r[column]: r["n"] for r in con.execute(f"SELECT {column}, COUNT(*) n FROM slots GROUP BY {column}")}
 
 
-def _pick_hashtags(con, rng, today: dict[str, int] | None = None) -> str:
-    cfg = config.load()
-    exp = cfg["experiments"]
-    sets = list(exp["hashtag_set"]["arms"])
-    if "hashtag_set" in active_experiments(cfg):
-        seen = _exposure(con, "hashtag_set")
-        today = today or {}
-        rng.shuffle(sets)
-        return min(sets, key=lambda s: seen.get(s, 0) + today.get(s, 0))
-    w = weights.get(con, "hashtag_set")
-    return max(w, key=w.get) if w else exp["hashtag_set"]["default"]
+def _balanced(con, dimension: str, options: list[str], seen: dict[str, int], rng, min_n: int, exploit: float) -> str:
+    """Test first, then lean on winners: an option with fewer than `min_n` uses is picked first (least used wins);
+    once every option has enough, follow the weights `vdos review` learned `exploit` of the time, else pick at random."""
+    opts = list(options)
+    rng.shuffle(opts)
+    under = [o for o in opts if seen.get(o, 0) < min_n]
+    if under:
+        return min(under, key=lambda o: seen.get(o, 0))
+    if rng.random() < exploit:
+        return weights.choose(con, dimension, opts, rng=rng)
+    return opts[0]
 
 
-def _youtube_slots(d: date, times: list[str], cap: int) -> set[str]:
-    """Which of the day's slots go to a capped platform (YouTube: Buffer free plan allows 2 per 24 h).
-    Rotates daily so every time of day gets posts."""
-    if cap >= len(times):
-        return set(times)
-    if cap <= 0:
-        return set()
-    patterns = [p for p in itertools.combinations(range(len(times)), cap)]
-    spread = [p for p in patterns if all(b - a >= 2 for a, b in zip(p, p[1:]))] or patterns
-    return {times[i] for i in spread[d.toordinal() % len(spread)]}
+def _pick_times(con, cfg, rng) -> list[str]:
+    """One morning and one night time, at least `min_gap_hours` apart."""
+    p, a = cfg["posting"], cfg["analysis"]
+    seen = _exposure(con, "time_slot")
+    am = _balanced(con, "time_slot", p["morning_slots"], seen, rng, a["min_posts_per_value"], a["exploit_share"])
+    ok = [t for t in p["night_slots"] if _mins(t) - _mins(am) >= p["min_gap_hours"] * 60] or p["night_slots"][-1:]
+    pm = _balanced(con, "time_slot", ok, seen, rng, a["min_posts_per_value"], a["exploit_share"])
+    return [am, pm][: int(p["posts_per_day"])]
 
 
-ROLLING_WINDOW = timedelta(hours=24, minutes=45)   # Buffer counts a rolling 24 h; 45 min of margin
+def tag_exposure(con) -> dict[str, int]:
+    seen: dict[str, int] = {}
+    for r in con.execute("SELECT hashtag_set FROM slots WHERE hashtag_set LIKE '#%'"):
+        for t in r["hashtag_set"].split():
+            seen[t] = seen.get(t, 0) + 1
+    return seen
 
 
-def _rolling_ok(chosen: list[datetime], prior: list[datetime], cap: int, window: timedelta = ROLLING_WINDOW) -> bool:
-    """True if no post in `chosen` would have `cap` or more other posts in the `window` before it."""
-    allp = sorted(prior + chosen)
-    for t in chosen:
-        if sum(1 for x in allp if t - window < x < t) >= cap:
-            return False
-    return True
-
-
-def _capped_slots(d: date, times: list[str], cap: int, prior: list[datetime], tz) -> set[str]:
-    """Slots for a platform with a Buffer rolling-24h limit: the most slots (up to `cap`) whose posts,
-    together with the platform's recent posts (`prior`), never exceed `cap` in any rolling window.
-    Patterns rotate daily so every time of day gets its share."""
-    when = {t: datetime.combine(d, time(int(t[:2]), int(t[3:])), tzinfo=tz) for t in times}
-    for k in range(min(cap, len(times)), 0, -1):
-        patterns = list(itertools.combinations(times, k))
-        off = d.toordinal() % len(patterns)
-        for p in patterns[off:] + patterns[:off]:
-            if _rolling_ok([when[t] for t in p], prior, cap):
-                return set(p)
-    return set()
-
-
-def _recent_platform_posts(con, platform: str, d: date) -> list[datetime]:
-    """Scheduled/sent posts on `platform` from the two days before `d` through `d` (errors and deletions don't count)."""
-    lo, hi = (d - timedelta(days=2)).isoformat(), (d + timedelta(days=1)).isoformat()
-    rows = con.execute("""SELECT s.scheduled_at FROM posts p JOIN slots s ON s.id=p.slot_id
-                          WHERE p.platform=? AND p.status NOT IN ('error','deleted')
-                            AND substr(s.scheduled_at,1,10) BETWEEN ? AND ?""", (platform, lo, hi)).fetchall()
-    out = []
-    for r in rows:
-        try:
-            out.append(datetime.fromisoformat(r["scheduled_at"].replace("Z", "+00:00")))
-        except (TypeError, ValueError):
-            pass
+def _pick_hashtags(con, cfg, rng, taken: set[str], n_seen: dict[str, int]) -> list[str]:
+    """2-4 different tags from the pool, none already used today. Little-used tags first, then tags weighted by score."""
+    h, a = cfg["hashtags"], cfg["analysis"]
+    n = int(_balanced(con, "hashtag_count", [f"{k} tags" for k in h["per_post"]], n_seen, rng, a["min_posts_per_value"], a["exploit_share"]).split()[0])
+    pool = [t.lower() for t in h["pool"] if t.lower() not in taken]
+    seen, w = tag_exposure(con), weights.get(con, "hashtag")
+    mean = sum(w.values()) / len(w) if w else 1.0
+    out: list[str] = []
+    while pool and len(out) < n:
+        under = [t for t in pool if seen.get(t, 0) < a["min_posts_per_value"]]
+        if under and (len(out) < max(1, n // 2) or rng.random() > a["exploit_share"]):
+            lo = min(seen.get(t, 0) for t in under)
+            t = rng.choice([x for x in under if seen.get(x, 0) == lo])
+        else:
+            t = rng.choices(pool, weights=[max(0.01, w.get(x, mean)) for x in pool], k=1)[0]
+        out.append(t)
+        pool.remove(t)
     return out
 
 
@@ -127,90 +77,45 @@ def plan(day: str | None = None, seed: int | None = None) -> dict:
     tz = ZoneInfo(cfg["posting"]["timezone"])
     rng = random.Random(seed)
     d = date.fromisoformat(day) if day else datetime.now(tz).date()
-    n = cfg["posting"]["posts_per_day"]
     base = cfg.public_base_url
+    a = cfg["analysis"]
     with db.tx() as con:
         already = con.execute("SELECT COUNT(*) c FROM slots WHERE substr(scheduled_at,1,10)=?", (d.isoformat(),)).fetchone()["c"]
-        n = max(0, n - already)
-        table = {r["id"]: r for r in reuse.clip_table(con)}
-        avail = [r for r in table.values() if r["status"] == "available"]
-        times = _pick_times(con, cfg["posting"]["posts_per_day"], rng)[-n:] if n else []
-        picks, used = [], set()
-        pl = cfg["posting"]["platforms"]
-        cap = cfg["posting"].get("platform_daily_max", {})
-        # Platforms with a Buffer rolling-24h cap (YouTube on the free plan) only get the slots that fit.
-        capped = {p: _capped_slots(d, times, int(cap[p]), _recent_platform_posts(con, p, d), tz)
-                  for p in pl if p in cap and int(cap[p]) < len(times)}
-        # Animations: `animation.min_per_day`..`max_per_day` of the day's slots are animated videos (Chika, 2026-11-25:
-        # 3 videos a day, 2 of them animations). Which slots get them is random, so they are spread over all times.
-        acfg = cfg.get("animation") or {}
-        anim_ready = [r for r in avail if r["topic"] == "animation"]
-        lo_a, hi_a = int(acfg.get("min_per_day", 0)), int(acfg.get("max_per_day", 0))
-        had_a = con.execute("""SELECT COUNT(*) c FROM slots s JOIN clips c ON c.id=s.clip_id
-                               WHERE c.topic='animation' AND substr(s.scheduled_at,1,10)=?""", (d.isoformat(),)).fetchone()["c"]
-        k_a = hi_a if (hi_a > lo_a and len(anim_ready) >= hi_a and rng.random() < float(acfg.get("two_share", 0.5))) else lo_a
-        k_a = max(0, min(k_a - had_a, len(anim_ready), len(times)))
-        anim_times = set(rng.sample(times, k_a)) if k_a else set()
-        tags_today: dict[str, int] = {}
-        pcfg = cfg.get("post_captions") or {}
-        cta_ok = list((cfg.get("cta") or {}).get("modes", ["none"])) or ["none"]  # prefer versions with an allowed CTA
-        for t in times:
-            pool = [r for r in avail if r["id"] not in used]
-            if not pool:
-                break
-            want_anim = t in anim_times
-            kind_pool = [r for r in pool if (r["topic"] == "animation") == want_anim]
-            pool = kind_pool or pool      # nothing of the wanted kind left: fill the slot with the other kind
-            # weight: topic x format performance, evergreen boost, fresher clips slightly favored
-            tf = weights.get(con, "topic_format")
-            mean = sum(tf.values()) / len(tf) if tf else 1.0
-            aw = weights.get(con, "angle")
-            amean = sum(aw.values()) / len(aw) if aw else 1.0
-            ws = [max(0.05, tf.get(f"{r['topic']}|{r['format']}", mean)) * (1.5 if r["evergreen"] else 1.0)
-                  * (1.2 if r["committed"] == 0 else 1.0) * max(0.2, aw.get(r.get("angle") or "challenge", amean) / amean)
-                  for r in pool]
-            clip = rng.choices(pool, weights=ws, k=1)[0]
-            used.add(clip["id"])
-            v = con.execute(
-                f"""SELECT v.*, (SELECT COUNT(*) FROM slots s WHERE s.variant_id=v.id) n FROM variants v
-                   WHERE v.clip_id=? AND v.active=1
-                   ORDER BY (COALESCE(v.cta_mode, 'none') NOT IN ({','.join('?' * len(cta_ok))})), n, v.id""",
-                (clip["id"], *cta_ok)).fetchone()
-            hs = _pick_hashtags(con, rng, tags_today)
-            tags_today[hs] = tags_today.get(hs, 0) + 1
+        n = max(0, int(cfg["posting"]["posts_per_day"]) - already)
+        ready = [r for r in reuse.clip_table(con) if r["status"] == "available" and r["topic"] == "animation"]
+        ready.sort(key=lambda r: r["id"], reverse=True)          # newest first: tonight's videos before older stock
+        times = _pick_times(con, cfg, rng)[-n:] if n else []
+        picks, taken = [], set()
+        style_seen, emoji_seen = _exposure(con, "post_caption_style"), _exposure(con, "post_emoji")
+        count_seen: dict[str, int] = {}
+        for r in con.execute("SELECT hashtag_set FROM slots WHERE hashtag_set LIKE '#%'"):
+            k = f"{len(r['hashtag_set'].split())} tags"
+            count_seen[k] = count_seen.get(k, 0) + 1
+        for t, clip in zip(times, ready):
             local = datetime.combine(d, time(int(t[:2]), int(t[3:])), tzinfo=tz)
             if local < datetime.now(tz) + timedelta(minutes=15):
-                used.discard(clip["id"])
                 continue  # slot already passed today
+            v = con.execute("SELECT * FROM variants WHERE clip_id=? AND active=1 ORDER BY id", (clip["id"],)).fetchone()
             spec = json.loads(v["spec_json"] or "{}")
-            wd = cfg.path("work") / clip["id"]
-            edit = json.loads((wd / "edit.json").read_text()) if (wd / "edit.json").exists() else {}
-            transcript = ""
-            if (wd / "transcript.json").exists():
-                segs = json.loads((wd / "transcript.json").read_text())["segments"]
-                transcript = " ".join(s["text"] for s in segs)[:600]
+            tags = _pick_hashtags(con, cfg, rng, taken, count_seen)
+            taken |= set(tags)
+            count_seen[f"{len(tags)} tags"] = count_seen.get(f"{len(tags)} tags", 0) + 1
+            ds = _balanced(con, "post_caption_style", cfg["descriptions"]["styles"], style_seen, rng, a["min_posts_per_value"], a["exploit_share"])
+            em = _balanced(con, "post_emoji", cfg["descriptions"]["emojis"], emoji_seen, rng, a["min_posts_per_value"], a["exploit_share"])
+            style_seen[ds] = style_seen.get(ds, 0) + 1
+            emoji_seen[em] = emoji_seen.get(em, 0) + 1
             picks.append({
-                "variant_id": v["id"], "clip_id": clip["id"],
+                "variant_id": v["id"], "clip_id": clip["id"], "kind": "animation",
                 "video_url": f"{base}/{v['file_name']}" if base else None, "file": v["file_name"],
-                "scheduled_at": local.isoformat(), "time_slot": t,
-                "hashtag_set": hs, "hashtags": cfg["experiments"]["hashtag_set"]["arms"][hs],
-                "topic": clip["topic"], "format": clip["format"], "hook_type": v["hook_type"],
-                "overlay_text": v["overlay_text"], "caption_text": v["caption_text"], "duration_s": v["duration_s"],
-                "summary": edit.get("summary", ""), "transcript": transcript,
-                "use_number": clip["committed"] + 1, "cap": clip["cap"],
-                "angle": clip.get("angle") or "challenge",
-                "kind": "animation" if clip["topic"] == "animation" else "clip", "style": spec.get("style"),
-                "platforms": [p for p in pl if p not in capped or t in capped[p]],
-                "post_caption_style": weights.choose(con, "post_caption_style", pcfg.get("styles", ["hook_cta"]), rng=rng),
-                "post_emoji": weights.choose(con, "post_emoji", pcfg.get("emojis", ["1"]), rng=rng),
-                "cta": v["cta_mode"], "cta_text": v["cta_text"],
+                "scheduled_at": local.isoformat(), "time_slot": t, "daypart": "morning" if local.hour < 12 else "night",
+                "hashtags": tags, "hashtag_set": " ".join(tags),
+                "description_style": ds, "post_caption_style": ds, "post_emoji": em,
+                "hook": v["caption_text"], "summary": spec.get("summary", ""), "duration_s": v["duration_s"],
+                "music": v["sound_type"], "voice": v["sound_id"], "cta_style": v["cta_mode"], "cta_line": v["cta_text"],
+                "platforms": list(cfg["posting"]["platforms"]),
             })
-        inv = reuse.inventory(con)
-    return {"date": d.isoformat(), "slots": picks, "shortfall": n - len(picks), "inventory": inv,
-            "platforms": cfg["posting"]["platforms"],
-            "animations": {"planned": sum(1 for p in picks if p["kind"] == "animation"), "ready": len(anim_ready),
-                           "wanted": [lo_a, hi_a]},
-            "limits": {p: sorted(ts) for p, ts in capped.items()} if n else {}}
+    return {"date": d.isoformat(), "slots": picks, "shortfall": n - len(picks), "animations_ready": len(ready),
+            "platforms": cfg["posting"]["platforms"]}
 
 
 def record(payload: dict) -> int:
@@ -223,7 +128,7 @@ def record(payload: dict) -> int:
             cur = con.execute("""INSERT INTO slots(variant_id, clip_id, scheduled_at, time_slot, hashtag_set, created_at,
                                  post_caption_style, post_emoji, platforms) VALUES (?,?,?,?,?,?,?,?,?)""",
                               (s["variant_id"], v["clip_id"], s["scheduled_at"], s.get("time_slot"), s.get("hashtag_set"), db.now_iso(),
-                               s.get("post_caption_style"), s.get("post_emoji"),
+                               s.get("post_caption_style") or s.get("description_style"), s.get("post_emoji"),
                                ",".join(p["platform"] for p in s.get("posts", [])) or None))
             for p in s.get("posts", []):
                 con.execute("INSERT INTO posts(slot_id, platform, channel_id, buffer_post_id, caption, status, error) VALUES (?,?,?,?,?,?,?)",

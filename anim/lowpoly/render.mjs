@@ -16,6 +16,8 @@ const spec = JSON.parse(fs.readFileSync(path.join(work, 'spec.json')));
 const shot = async (t, out) => { const url = await page.evaluate((t) => { window.renderAt(t); return document.getElementById('c').toDataURL('image/png'); }, t); fs.writeFileSync(out, Buffer.from(url.split(',')[1], 'base64')); };
 const mode = process.argv[3];
 if (mode === 'snap') { fs.mkdirSync(path.join(work, 'snaps'), { recursive: true }); for (const t of process.argv[4].split(',').map(Number)) await shot(t, path.join(work, 'snaps', `s_${t.toFixed(2).padStart(6, '0')}.png`)); }
-else { const od = path.join(work, 'frames'); fs.rmSync(od, { recursive: true, force: true }); fs.mkdirSync(od); const n = Math.round(spec.total * spec.fps); const t0 = Date.now();
-  for (let i = 0; i < n; i++) await shot(i / spec.fps, path.join(od, `f_${String(i).padStart(5, '0')}.png`)); console.log('frames', n, 'secs', (Date.now() - t0) / 1000); }
+else { const od = path.join(work, 'frames'); const resume = process.env.VDOS_RESUME === '1' && fs.existsSync(od);      // VDOS_RESUME=1: keep the frames a killed build already rendered
+  if (!resume) { fs.rmSync(od, { recursive: true, force: true }); fs.mkdirSync(od); } const n = Math.round(spec.total * spec.fps); const t0 = Date.now();
+  if (resume) { const have = fs.readdirSync(od).sort(); if (have.length) fs.rmSync(path.join(od, have[have.length - 1])); }      // the last one may be half-written
+  for (let i = 0; i < n; i++) { const f = path.join(od, `f_${String(i).padStart(5, '0')}.png`); if (!(resume && fs.existsSync(f))) await shot(i / spec.fps, f); } console.log('frames', n, 'secs', (Date.now() - t0) / 1000); }
 await browser.close(); srv.close();

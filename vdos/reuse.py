@@ -51,7 +51,7 @@ def clip_table(con) -> list[dict]:
 
 
 def retire_exhausted(con) -> list[str]:
-    """Move clips whose final use has been SENT (no pending posts) to media/raw/_retired."""
+    """Retire videos whose final use has been SENT (no pending posts): animations post once, then leave the library."""
     cfg = config.load()
     retired = []
     for row in clip_table(con):
@@ -62,13 +62,6 @@ def retire_exhausted(con) -> list[str]:
             (row["id"],)).fetchone()["n"]
         if pending:
             continue
-        c = con.execute("SELECT file_name FROM clips WHERE id=?", (row["id"],)).fetchone()
-        src = cfg.clip_path(c["file_name"])
-        if src.exists():
-            if src.parent == cfg.path("raw"):
-                shutil.move(str(src), cfg.path("retired") / c["file_name"])
-            else:
-                src.unlink()  # web upload: drop it from the repo (history keeps it)
         con.execute("UPDATE variants SET active=0 WHERE clip_id=?", (row["id"],))
         con.execute("UPDATE clips SET status='retired' WHERE id=?", (row["id"],))
         db.log_event(con, "retired", {"clip": row["id"], "topic": row["topic"], "format": row["format"]})
@@ -89,16 +82,6 @@ def cleanup(con) -> list[str]:
             except OSError:
                 pass
     return removed
-
-
-def unretire(con, clip_id: str) -> None:
-    cfg = config.load()
-    c = con.execute("SELECT file_name FROM clips WHERE id=?", (clip_id,)).fetchone()
-    src = cfg.path("retired") / c["file_name"]
-    if src.exists():
-        shutil.move(str(src), cfg.path("raw") / c["file_name"])
-    used = con.execute("SELECT COUNT(*) n FROM slots WHERE clip_id=?", (clip_id,)).fetchone()["n"]
-    con.execute("UPDATE clips SET status='new', reuse_cap=? WHERE id=?", (used + config.load()["reuse"]["max_uses"], clip_id))
 
 
 def inventory(con, horizon: int = 60) -> dict:

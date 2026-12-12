@@ -1,6 +1,6 @@
 # Animations
 
-Animated Unsnooze videos made entirely in code. Each day 2 of the 4 posting slots are animations (`config.toml` `[animation]`).
+Animated Unsnooze videos made entirely in code. Since 2026-12-12 they are the only videos: two new ones a night, one per posting slot.
 The nightly run writes a story spec, builds it here, checks the contact sheet and adds it to the library with `vdos anim-add`.
 The procedure for the run is in `prompts/animation.md`; this file documents the tool.
 
@@ -175,6 +175,16 @@ Keep overlays in the top third; the character is framed below them. Only show ch
   run always passes it: captions-only animations are not posted).
 - Music: an original lo-fi bed generated in `build.py` (no licence needed), ducked under the voice.
 - Sound effects: smoke-alarm chirps, the phone alarm from `sounds/alarm/`, thuds on stamps, chimes on the win and the download card.
+
+## Tests a spec can carry (2026-12-12)
+
+`vdos anim-status` assigns these per video and `vdos anim-add` stores them, so the dashboard can say what works:
+- `"music"`: a track id from `sounds/music/` (free-to-use, CC0, see `sounds/music/library.json`), `"none"` (no bed), or a built-in bed name.
+- `"voice_id"`, `"voice_name"`, `"voice_settings": {"stability", "speed"}`: the ElevenLabs narrator for this video (`[animation.voices]` in `config.toml`).
+- `"cta_style"`, `"cta_line"` (the last spoken line) and `"cta_card": {"title": [line 1, line 2], "bio": "LINK IN BIO"}`: the wording on the download card. The card's design does not change.
+- `"theme"`: the caption look. `serif` (small italic lines), `bold` (big bold captions, two or three words at a time in the middle of the frame, starred words in yellow), `pop` / `clean` / `classic` / `paper` (outlined lines).
+- `"hook_shape"`: claim, question, number, comparison, confession or imagine (a label for the dashboard).
+The finished video is 30-60 seconds (14-20 beats).
 
 ## Background music
 

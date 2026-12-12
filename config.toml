@@ -1,19 +1,13 @@
-# VDOs configuration. Paths are relative to the repo root unless absolute.
+# VDOs configuration (animation-only engine since 2026-12-12). Paths are relative to the repo root.
 
 [paths]
-raw = "media/raw"
-retired = "media/raw/_retired"
-inbox = "media/inbox"       # clips uploaded on github.com (already compressed; plain git, not LFS)
-sounds = "sounds"         # all audio: sounds/<category>/... (music beds in sounds/music-<mood>/)
-edited = "media/edited"
-work = "work"              # transcripts, sampled frames, edit decisions (git-ignored)
-db = "data/ledger.sqlite"  # git-ignored
-reports = "reports"        # weekly reports + dashboard (committed)
+sounds = "sounds"          # sounds/alarm (ring sounds) and sounds/music (free-to-use beds, see sounds/music/library.json)
+edited = "media/edited"    # finished videos (git-ignored; served from the `publish` branch)
+work = "work"              # animation specs, voice takes, Buffer snapshots
+db = "data/ledger.sqlite"
+reports = "reports"        # the dashboard
 
 [server]
-port = 8787
-# Public base URL that Tailscale Funnel exposes, e.g. https://my-mac.tail1234.ts.net
-# Set PUBLIC_BASE_URL in .env (preferred) or here.
 public_base_url = "https://raw.githubusercontent.com/Kairoapps/VDOs/publish"   # Buffer downloads videos from here
 
 [buffer]
@@ -21,137 +15,84 @@ organization_id = "6acd0dec0ee270b5947c74de"
 channels = { instagram = "6acd0e54778b240e2fe91763", tiktok = "6acd0e18778b240e2fe9157f", youtube = "6ad5c498778b240e2f557a0c", facebook = "6b0698338541f09ecb99dbf0" }
 
 [posting]
-# 3 slots a day, 2 of them animations (Chika, 2026-11-28: back to 3 from 4; 2 animations since 2026-11-27). Every slot goes to TikTok + Instagram Reels +
-# Facebook Page Reels + YouTube Shorts. (A daily slideshow slot was tried on 2026-11-25 and dropped the same night.)
-# Buffer is on a paid plan (2026-11-25). Paid-plan YouTube limit is 5 per rolling 24 h; the planner still enforces it.
-posts_per_day = 3
+# Chika, 2026-12-12: animations only, 2 posts a day (was 3), at least 3 hours apart, ideally one in the morning and one at night.
+posts_per_day = 2
 timezone = "America/New_York"
 min_gap_hours = 3.0
 platforms = ["instagram", "tiktok", "youtube", "facebook"]
 platform_daily_max = { youtube = 5 }
-# Same variant goes to every platform in a slot (one "use").
-same_variant_all_platforms = true
-# Used when no time-slot experiment is running (and as the fallback).
-default_slots = ["09:00", "14:00", "19:30"]   # posting window: 8:00am-9:00pm Eastern (2026-11-25)
-
-[compress]
-# The Mac shrinks every new raw clip before uploading (Ray-Ban files are ~15 Mbps HEVC, far more than a 1080p post needs).
-enabled = true
-width = 1080   # final videos are 1080x1920
-fps = 30
-crf = 23       # lower = better quality / bigger file
-min_age_seconds = 60   # leave files alone while they are still being copied in
+# One time from each list per day; every time is tested evenly, then the winners get most of the days (see [analysis]).
+# Posting window stays 8:00am-9:00pm Eastern.
+morning_slots = ["08:00", "08:30", "09:00", "09:30", "10:00", "11:00"]
+night_slots = ["17:00", "18:00", "19:00", "19:30", "20:00", "20:30", "21:00"]
 
 [reuse]
-max_uses = 3            # lifetime uses before a clip retires
-min_days_between = 1    # a clip never posts twice on the same day; otherwise reuse any time
-evergreen_max_uses = 5
-music_min_days_between = 5
-
-[inventory]
-heads_up_days = 7
-urgent_days = 3
-
-[render]
-width = 1080
-height = 1920
-fps = 30
-crf = 20
-preset = "veryfast"
-target_lufs = -14
-music_bed_lufs = -26      # music level under speech (then ducked further while talking)
-music_solo_lufs = -16     # music level for clips with no speech
-sfx_lufs = -14            # level of the alarm bed and sound effects
-mute_original = true      # always drop the camera audio; the soundtrack is the alarm/sfx (+ music)
-title_size = 56           # on-screen title font size (px at 1080 wide); max 3 lines, shrinks to fit (Chika, 2026-11-25: 64 -> 56)
-title_top = 0.14          # title top edge, as a fraction of the height (Chika, 2026-11-25: moved up from 18%)
-max_voice_boost_db = 10   # clips with no speech: raise quiet camera audio by at most this much
-reframe = "blurpad"       # "crop" (fill) or "blurpad" (fit + blurred background)
-min_len = 12
-max_len = 45
-
-[variants]
-per_clip = 3
-caption_styles = ["pop", "minimal", "karaoke"]   # word-by-word styles, used when the clip has speech
-hook_types = ["question", "bold_claim", "mid_action", "text_overlay"]
-# Speed by how long the cut is at normal speed (see README "Speed guidelines"). Longer cut = faster.
-# [up_to_seconds, [base, faster, fastest]]: the first row whose limit the cut fits under wins; each
-# variant picks a level (weighted by how each level has performed), so speed is tested per length.
-speed_tiers = [[15, [1.0, 1.05, 1.1]], [25, [1.05, 1.15, 1.25]], [35, [1.2, 1.3, 1.4]], [9999, [1.3, 1.4, 1.5]]]
-speed_levels = ["base", "faster", "fastest"]
-speed_min = 1.0                      # never slow a clip down
-speed_max = 1.5                      # never faster than 1.5x
-
-# Call to action: green text under the title. Each variant picks a mode (weighted by results).
-# 2026-11-25: on-screen CTA turned OFF ("comment UNSNOOZE" can't be auto-answered on TikTok/YouTube).
-# To bring it back, set modes = ["none", "always", "end"].
-[cta]
-modes = ["none"]                     # was ["none", "always", "end"]; end = from the moment the challenge completes
-end_min_seconds = 3.0
-texts = ["comment UNSNOOZE for the app 👇", "comment \"UNSNOOZE\" and I'll send it", "comment UNSNOOZE for the link 🔗"]
-color = "#2BFF4F"     # fallback
-# A/B tested per version (weighted by results like everything else): green, yellow, white, pink
-colors = ["#2BFF4F", "#FFE135", "#FFFFFF", "#FF4FA3"]
-size = 46
+max_uses = 1               # every animation is posted once, never repeated (Chika, 2026-11-29)
+min_days_between = 1
+evergreen_max_uses = 1
 
 [analysis]
-min_posts_per_value = 6
-exploit_share = 0.7
-score_age_days = 7      # compare posts at this age
-early_age_days = 3
+min_posts_per_value = 4    # videos an option needs before the dashboard calls its score "trusted"
+exploit_share = 0.6        # share of choices that follow what is winning; the rest keeps testing everything else
+score_age_days = 5         # compare posts at this age
+early_age_days = 2
 
-# Experiments that rotate arms evenly (least-exposed first). Several can run at once: each slot's time
-# and hashtag set are assigned independently, so their effects don't mix. Remove one from "active" once
-# its winner is locked in (`default_slots` / `hashtag_set.default`).
-[experiments]
-active = ["time_slot", "hashtag_set"]
+# ---- per-post tests (picked by `vdos plan`) --------------------------------------------------------------------------
+[hashtags]
+# Chika, 2026-12-12: "Experiment with different hashtags. Each post should have 2-4 unique hashtags."
+# Every post gets 2, 3 or 4 tags drawn from this pool (never the same tag twice in a day). Tags that score well are drawn
+# more often; add or drop tags here any time.
+per_post = [2, 3, 4]
+pool = ["#alarm", "#alarmclock", "#snooze", "#wakeup", "#heavysleeper", "#morningroutine", "#morningperson", "#notamorningperson",
+        "#sleep", "#sleeptok", "#productivity", "#discipline", "#selfimprovement", "#habits", "#motivation", "#college",
+        "#studentlife", "#relatable", "#pov", "#animation", "#3danimation", "#lowpoly", "#apps", "#iphoneapps", "#unsnooze", "#lifehack"]
 
-[experiments.time_slot]
-# Candidate local times; 3 are used per day (>= min_gap_hours apart), rotated for equal exposure.
-arms = ["08:00", "09:00", "09:30", "11:00", "12:00", "13:00", "14:30", "16:00", "17:00", "18:30", "19:30", "20:30", "21:00"]   # 8:00am-9:00pm
-
-[experiments.hashtag_set]
-# Always 3-5 tags, all matching the content. 2026-11-22: swapped "student" and "discipline" for #alarmapp sets
-# 2026-11-25: added two sets with the branded #unsnooze tag.
-# 2026-11-29: replaced heavy-sleeper-5 (25.7, n=2) and alarm-app (46.8, n=3) with unsnooze-clock (#unsnooze #alarmclock #morningroutine: best 40-day combo, 94, n=3)
-#   and snooze-relatable (built on leader snooze-pov + #relatable 62 / #wakeupchallenge 61).
-# (#college/#pov/#5amclub were weakest or off-niche in 40 days of history; #alarmapp/#alarm/#morningroutine strongest). The same set goes to every platform in a slot.
-# 2026-12-06: replaced the 3 weakest: snooze-relatable (37.1, n=4), wake-up (40.5, n=3), unsnooze-brand (47.5, n=4) with
-#   pov-dayinlife and college-snooze (built on 40-day leaders #dayinthelife 67 / #pov 66 / #college 66, combo #college #dayinthelife #pov 72, n=27)
-#   and unsnooze-pov (combo #alarmclock #snooze #unsnooze 69 + #pov). #unsnooze stays in 3 sets (unsnooze-clock, unsnooze-wake, unsnooze-pov).
-arms = { "alarm-core" = ["#alarm", "#snooze", "#morningroutine", "#alarmclock"], "snooze-pov" = ["#pov", "#snooze", "#alarm", "#relatable"], "unsnooze-clock" = ["#unsnooze", "#alarmclock", "#morningroutine"], "app-challenge" = ["#alarmapp", "#wakeupchallenge", "#alarm", "#morningroutine"], "minimal-3" = ["#alarm", "#snooze", "#wakeup"], "unsnooze-wake" = ["#unsnooze", "#wakeup", "#heavysleeper", "#snooze"], "pov-dayinlife" = ["#pov", "#dayinthelife", "#alarm", "#morningroutine"], "college-snooze" = ["#college", "#dayinthelife", "#snooze", "#alarmclock"], "unsnooze-pov" = ["#unsnooze", "#pov", "#snooze", "#alarmclock"] }
-# Removed arms, kept so old posts still count their tags in the weekly report.
-retired_arms = { "heavy-sleeper-5" = ["#heavysleeper", "#cantwakeup", "#alarmclock", "#snoozebutton", "#morningroutine"], "alarm-app" = ["#alarmapp", "#alarm", "#morningroutine", "#snooze"], "snooze-relatable" = ["#snooze", "#relatable", "#wakeupchallenge", "#alarm"], "wake-up" = ["#wakeup", "#morningroutine", "#heavysleeper", "#alarm"], "unsnooze-brand" = ["#unsnooze", "#alarmapp", "#alarm", "#morningroutine"] }
-default = "alarm-core"
-
-# Per-post caption tests (weighted by results, like the variant choices).
-[post_captions]
-styles = ["hook_cta", "relatable", "question"]   # 2026-11-25: dropped "comment_cta" (no comment CTAs)
+[descriptions]
+# The line(s) above the hashtags. Short and simple; "Download Unsnooze" is one style among several, not a fixed first line.
+# hook = the video's hook reworded; question = one real question; relatable = one "me when..." line, no pitch;
+# one_liner = a dry 3-6 word line; soft_pitch = one line + "Unsnooze, link in bio"; download = starts "Download Unsnooze".
+styles = ["hook", "question", "relatable", "one_liner", "soft_pitch", "download"]
 emojis = ["0", "1", "2-3"]
 
-# Animated videos, made in code by the nightly run (anim/, prompts/animation.md). Each day 2 of the 3 slots are animations (Chika, 2026-11-27; 3 slots since 2026-11-28).
+# ---- per-video tests (assigned by `vdos anim-status`, written into the spec, stored by `vdos anim-add`) ---------------
 [animation]
-min_per_day = 2
-max_per_day = 2
-two_share = 0.5            # unused while min_per_day = max_per_day = 2
-max_uses = 1               # Chika, 2026-11-29: "animations should NOT repeat at all": each animation is posted once, then retired
-new_per_night = 2          # new animations the nightly run makes (2 a day and no repeats = 2 new ones every night; was 1)
-# Styles Chika allowed (2026-11-25): low poly and zach-3d-films, leaning low poly. The weekly ranking of
-# title_style anim_low_poly / anim_zach_3d nudges this.
-styles = { low_poly = 1.0, zach_3d = 0.0 }   # zach_3d stays 0 until an Unsnooze version of that engine has been built and checked once
-skill_repo = "https://github.com/artemnovitckii/claude-animation-skills"
-skill_commit = "86f7010"   # pinned: the nightly run executes this code unattended
-voice = "elevenlabs"       # needs ELEVENLABS_API_KEY + api.elevenlabs.io allowed in the cloud; otherwise captions only
-elevenlabs_voice = "Jack John - Conversational and Upbeat"
-# Chika, 2026-11-27: EVERY animation uses this one voice (the fire-alarm video's). The id is pinned so a name search can never
-# pick someone else; don't change voice, id or model without Chika asking.
-elevenlabs_voice_id = "7EzWGsX10sAS4c9m9cPf"
+new_per_night = 2
+max_uses = 1
+styles = { low_poly = 1.0 }                 # low poly only
+length_targets = ["30-40", "40-50", "50-60"]   # seconds (Chika, 2026-12-12: longer, more dialogue, 30-60 s)
+looks = ["serif", "bold", "pop", "clean"]      # caption look: serif = small italic; bold = big word-by-word; pop / clean = outlined lines
+hook_shapes = ["claim", "question", "number", "comparison", "confession", "imagine"]
+# Music: "none" is a real arm (some videos have no music). Library ids are files in sounds/music (all CC0); "builtin" = the lo-fi bed the build writes.
+music = ["none", "builtin", "chill-soft", "chill-float", "chill-urban", "electro-softie", "feel-good-feel", "calm-sketch-piano", "ambient-thoughtful", "hiphop-outside"]
+music_gain = 0.48
+voice = "elevenlabs"       # needs ELEVENLABS_API_KEY (given on the build command only; never committed)
 elevenlabs_model = "eleven_v3"
-elevenlabs_stability = 1.0   # Chika, 2026-11-28: the voice sounded too enthusiastic -> same voice, steadiest delivery (0.0 expressive, 0.5 natural, 1.0 steady)
-elevenlabs_continuous = true # Chika, 2026-11-28: line-by-line takes sounded fast and choppy -> the whole script is read in one take, cut at the pauses
-elevenlabs_speed = 0.9       # a little slower (1.0 = the voice's normal pace)
-music_gain = 0.48            # Chika, 2026-11-28: background music a bit louder (was 0.34)
+elevenlabs_continuous = true   # the whole script is read in one take, then cut at the pauses
+# defaults when a spec sets no voice (the original narrator)
+elevenlabs_voice = "Jack John - Conversational and Upbeat"
+elevenlabs_voice_id = "7EzWGsX10sAS4c9m9cPf"
+elevenlabs_stability = 1.0
+elevenlabs_speed = 0.9
 
-# Content angles (set per clip in edit.json "angle"); ranked weekly and used to weight which clips post.
-[angles]
-values = ["challenge", "sus", "multi_challenge", "animation"]
+# Voices under test (Chika, 2026-12-12: "feel free to toy around with the elevenlabs voice").
+[animation.voices]
+"Jack John" = { id = "7EzWGsX10sAS4c9m9cPf", stability = 1.0, speed = 0.9 }
+"Will" = { id = "bIHbv24MWmeRgasZH58o", stability = 0.6, speed = 1.0 }
+"Jessica" = { id = "cgSgspJ2msm6clMCkdW9", stability = 0.5, speed = 1.0 }
+"Chris" = { id = "iP95p4xoKVk53GoZ742B", stability = 0.6, speed = 1.0 }
+"River" = { id = "SAz9YHcvj6GT2YYXdXww", stability = 0.7, speed = 1.0 }
+
+# Calls to action under test: the last spoken line + the wording on the download card.
+# Chika, 2026-12-12 (later the same day): "comment Unsnooze" is allowed as ONE of the calls to action (if enough people comment,
+# a ManyChat auto-reply may be added later; until then never promise to send anything). "Send this to that one friend who ___"
+# is another; fill the blank to fit the video's story, and it can be combined with another call to action.
+# Outside these two entries, videos and descriptions still don't ask for comments.
+[animation.ctas]
+link_in_bio = { line = "Download Unsnooze. Link in bio.", title = ["Download", "Unsnooze Today"], bio = "LINK IN BIO" }
+search_app_store = { line = "Search Unsnooze on the App Store.", title = ["Get Unsnooze", "on the App Store"], bio = "SEARCH UNSNOOZE" }
+try_tomorrow = { line = "Try it tomorrow morning. Unsnooze, link in bio.", title = ["Try Unsnooze", "Tomorrow Morning"], bio = "LINK IN BIO" }
+set_one_alarm = { line = "Set one alarm with Unsnooze tonight. Link in bio.", title = ["Set One Alarm", "Tonight"], bio = "LINK IN BIO" }
+name_only = { line = "It's called Unsnooze.", title = ["Unsnooze", "The Challenge Alarm"], bio = "ON THE APP STORE" }
+comment_unsnooze = { line = "Comment Unsnooze if this is you. Link in bio.", title = ["Download", "Unsnooze Today"], bio = "COMMENT UNSNOOZE" }
+send_to_friend = { line = "Send this to that one friend who ___.", title = ["Send This to", "That One Friend"], bio = "LINK IN BIO" }
+friend_plus_link = { line = "Send this to that one friend who ___. Then download Unsnooze, link in bio.", title = ["Download", "Unsnooze Today"], bio = "LINK IN BIO" }
