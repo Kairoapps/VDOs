@@ -1,0 +1,16 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "animation",
+  "summary": "On Saturday you're up at seven with no alarm at all, and on Monday six alarms can't get you out of bed. It's the same you in the same bed: Saturday gives you something to do, Monday only has a snooze button. Unsnooze gives Monday something to do: unscramble a word or tap a pattern back before the alarm stops.",
+  "style": "low_poly",
+  "concept": "up-at-seven-on-saturday-six-alarms-on-monday",
+  "title": "up at 7 on saturday. six alarms on monday.",
+  "voice": "elevenlabs",
+  "music": "chill-urban",
+  "voice_name": "Will",
+  "cta_style": "name_only",
+  "cta_line": "It's called Unsnooze.",
+  "look": "pop",
+  "hook_shape": "comparison"
+}

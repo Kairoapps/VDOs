@@ -1,0 +1,330 @@
+{
+ "id": "A20261213-001",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "imagine-a-morning-without-snooze-math",
+ "title": "imagine waking up without doing snooze math.",
+ "summary": "Imagine waking up without doing snooze math: skip the shower for nine more minutes, skip breakfast for nine more, then get dressed in the elevator and watch your train leave. Unsnooze doesn't take the deal: it rings until you do your push-ups or scan a barcode in your kitchen, so there's no math left to do.",
+ "music": "none",
+ "theme": "classic",
+ "hook_shape": "imagine",
+ "voice_name": "Jessica",
+ "voice_id": "cgSgspJ2msm6clMCkdW9",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "comment_unsnooze",
+ "cta_line": "Comment Unsnooze if this is you. Link in bio.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "COMMENT UNSNOOZE"
+ },
+ "hook_candidates": [
+  "imagine waking up without doing snooze math.",
+  "imagine an alarm that doesn't take the deal.",
+  "imagine a morning where you don't skip anything."
+ ],
+ "beats": [
+  {
+   "shot": "dog_up",
+   "p": {
+    "ring": true
+   },
+   "min": 3.0,
+   "cap_pos": "top",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SNOOZE MATH",
+     "big": "+9 MIN",
+     "accent": "red",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "Imagine waking up without doing snooze math.",
+   "caption": "imagine waking up without\ndoing *snooze math.*"
+  },
+  {
+   "shot": "nightstand_ring",
+   "p": {
+    "clock": "6:30"
+   },
+   "min": 3.0,
+   "ring": true,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM",
+     "big": "6:30 AM",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "Your alarm goes off, and before your eyes open, you're negotiating.",
+   "caption": "before your eyes open\nyou're *negotiating.*"
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true,
+    "once": true
+   },
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SHOWER",
+     "big": "+9 MIN",
+     "accent": "red",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.6,
+     "vol": 0.7
+    }
+   ],
+   "line": "Skip the shower, that's nine more minutes.",
+   "caption": "skip the shower, that's\n*nine more minutes.*"
+  },
+  {
+   "shot": "breakfast",
+   "min": 2.2,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "BREAKFAST",
+     "big": "+9 MIN",
+     "accent": "red",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.3,
+     "vol": 0.6
+    }
+   ],
+   "line": "Skip breakfast, that's nine more.",
+   "caption": "skip breakfast,\nthat's *nine more.*"
+  },
+  {
+   "shot": "elevator",
+   "min": 2.4,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.6,
+     "vol": 0.6
+    }
+   ],
+   "line": "So you get dressed in the elevator,",
+   "caption": "so you get dressed\n*in the elevator,*"
+  },
+  {
+   "shot": "train_platform",
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.2,
+     "vol": 0.8,
+     "dur": 2.4
+    },
+    {
+     "name": "sad",
+     "at": 2.1,
+     "vol": 0.5
+    }
+   ],
+   "line": "you watch your train leave without you,",
+   "caption": "you watch your train\n*leave without you,*"
+  },
+  {
+   "shot": "coffee_pot",
+   "min": 3.2,
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 1.45,
+     "vol": 0.7
+    }
+   ],
+   "line": "and your coffee is what's left in the pot.",
+   "caption": "and your coffee is\n*what's left in the pot.*"
+  },
+  {
+   "shot": "train_platform",
+   "p": {
+    "mode": "talk",
+    "view": "close",
+    "tilt": 6
+   },
+   "min": 2.8,
+   "line": "Because half asleep, you say yes to every deal.",
+   "caption": "half asleep, you say\n*yes to every deal.*"
+  },
+  {
+   "shot": "train_platform",
+   "p": {
+    "mode": "phone",
+    "view": "close",
+    "tilt": 6
+   },
+   "lift": true,
+   "min": 3.2,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built an alarm that doesn't take the deal. It's called Unsnooze.",
+   "caption": "an alarm that doesn't\ntake the deal: *unsnooze.*"
+  },
+  {
+   "shot": "pushups",
+   "min": 2.6,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "pushups",
+     "from": 6,
+     "to": 10,
+     "total": 10
+    }
+   ],
+   "line": "It keeps ringing until you do your push-ups,",
+   "caption": "it keeps ringing until\nyou do *your push-ups,*"
+  },
+  {
+   "shot": "kitchen_scan",
+   "min": 2.6,
+   "ring": true,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.8,
+     "vol": 0.8
+    }
+   ],
+   "line": "or scan a barcode in your kitchen.",
+   "caption": "or scan a barcode\n*in your kitchen.*"
+  },
+  {
+   "shot": "floor_ping",
+   "min": 2.8,
+   "line": "Lock your phone and lie back down, and it rings again.",
+   "caption": "lock your phone, lie back\ndown and it *rings again.*"
+  },
+  {
+   "shot": "bathroom",
+   "p": {
+    "mode": "brush"
+   },
+   "min": 3.0,
+   "line": "So there's no math left. You brush your teeth without a countdown,",
+   "caption": "you brush your teeth\n*without a countdown,*"
+  },
+  {
+   "shot": "train_platform",
+   "p": {
+    "mode": "wait"
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.3,
+     "vol": 0.7,
+     "dur": 2.2
+    }
+   ],
+   "line": "and you're on the platform before your train.",
+   "caption": "you're on the platform\n*before your train.*"
+  },
+  {
+   "shot": "train_inside",
+   "p": {
+    "view": "close",
+    "tilt": 3
+   },
+   "min": 3.0,
+   "line": "Imagine that. A morning with no snooze math.",
+   "caption": "imagine that. a morning\nwith *no snooze math.*"
+  }
+ ],
+ "look": {
+  "name": "green studio / bun hair",
+  "room": "green studio",
+  "skin": "#5a3520",
+  "skinD": "#3e2414",
+  "cheek": "#7a3a26",
+  "hair": "#6a3e1e",
+  "hairStyle": "bun",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#f4f0e6",
+  "top2": "#d8d2c4",
+  "pants": "#4a6a9a",
+  "shoe": "#5a8af0",
+  "sole": "#2a2a30",
+  "beardColor": "#6a3e1e",
+  "pack": "#3a9a6a",
+  "capColor": "#e8b23a",
+  "wall": "#a8d8b0",
+  "wallTex": "stripes",
+  "floorKind": "wood",
+  "floor": [
+   "#c89a60",
+   "#b88a54",
+   "#d0a468"
+  ],
+  "floorLine": "#8a6238",
+  "quilt": [
+   "#f2e2b0",
+   "#3a7a5a",
+   "#e07a3a",
+   "#f2e2b0"
+  ],
+  "rug": "#e8b23a",
+  "rugTrim": "#3a7a5a",
+  "curtain": "#f2e2b0",
+  "poster": "#3a7a5a",
+  "wood": "#a07040",
+  "frame": "#f2e2b0",
+  "sheet": "#fbf6e8",
+  "plant": true,
+  "lights": false,
+  "art": "#e07a3a",
+  "tall": 1.0,
+  "wide": 1.24,
+  "headS": 1.0,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

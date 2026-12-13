@@ -1,0 +1,16 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "animation",
+  "summary": "Imagine waking up without doing snooze math: skip the shower for nine more minutes, skip breakfast for nine more, then get dressed in the elevator and watch your train leave. Unsnooze doesn't take the deal: it rings until you do your push-ups or scan a barcode in your kitchen, so there's no math left to do.",
+  "style": "low_poly",
+  "concept": "imagine-a-morning-without-snooze-math",
+  "title": "imagine waking up without doing snooze math.",
+  "voice": "elevenlabs",
+  "music": "none",
+  "voice_name": "Jessica",
+  "cta_style": "comment_unsnooze",
+  "cta_line": "Comment Unsnooze if this is you. Link in bio.",
+  "look": "classic",
+  "hook_shape": "imagine"
+}

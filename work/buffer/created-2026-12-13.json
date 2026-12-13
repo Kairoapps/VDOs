@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261213-002_v1",
+   "scheduled_at": "2026-12-13T10:00:00-05:00",
+   "time_slot": "10:00",
+   "hashtag_set": "#iphoneapps #notamorningperson",
+   "post_caption_style": "hook",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1e2ca574fb133409333a85",
+     "caption": "saturday me is up at 7 with no alarm. monday me needs six 😩⏰ #iphoneapps #notamorningperson",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1e2ca52efac0defcfa2150",
+     "caption": "saturday me is up at 7 with no alarm. monday me needs six 😩⏰\n\n#iphoneapps #notamorningperson",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1e2ca574fb133409333a86",
+     "caption": "saturday me is up at 7 with no alarm. monday me needs six 😩⏰\n\n#iphoneapps #notamorningperson",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1e2ca6bee0e9daaebf81ab",
+     "caption": "saturday me is up at 7 with no alarm. monday me needs six 😩⏰\n\n#iphoneapps #notamorningperson",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261213-001_v1",
+   "scheduled_at": "2026-12-13T18:00:00-05:00",
+   "time_slot": "18:00",
+   "hashtag_set": "#selfimprovement #sleeptok",
+   "post_caption_style": "download",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1e2ca64e5641fbcca20974",
+     "caption": "Download Unsnooze. no more snooze math at 6:30 a.m. comment Unsnooze if this is you #selfimprovement #sleeptok",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1e2ca72efac0defcfa2152",
+     "caption": "Download Unsnooze\nno more snooze math at 6:30 a.m. comment Unsnooze if this is you\n\n#selfimprovement #sleeptok",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1e2ca774fb133409333b7b",
+     "caption": "Download Unsnooze\nno more snooze math at 6:30 a.m. comment Unsnooze if this is you\n\n#selfimprovement #sleeptok",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1e2ca84e5641fbcca20a75",
+     "caption": "Download Unsnooze\nno more snooze math at 6:30 a.m. comment Unsnooze if this is you\n\n#selfimprovement #sleeptok",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

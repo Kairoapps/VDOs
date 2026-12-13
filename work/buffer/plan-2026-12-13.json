@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-13",
+ "slots": [
+  {
+   "variant_id": "A20261213-002_v1",
+   "clip_id": "A20261213-002",
+   "kind": "animation",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261213-002_v1_a746d7.mp4",
+   "file": "A20261213-002_v1_a746d7.mp4",
+   "scheduled_at": "2026-12-13T10:00:00-05:00",
+   "time_slot": "10:00",
+   "daypart": "morning",
+   "hashtags": [
+    "#iphoneapps",
+    "#notamorningperson"
+   ],
+   "hashtag_set": "#iphoneapps #notamorningperson",
+   "description_style": "hook",
+   "post_caption_style": "hook",
+   "post_emoji": "2-3",
+   "hook": "up at 7 on saturday. six alarms on monday.",
+   "summary": "On Saturday you're up at seven with no alarm at all, and on Monday six alarms can't get you out of bed. It's the same you in the same bed: Saturday gives you something to do, Monday only has a snooze button. Unsnooze gives Monday something to do: unscramble a word or tap a pattern back before the alarm stops.",
+   "duration_s": 49.333333,
+   "music": "chill-urban",
+   "voice": "Will",
+   "cta_style": "name_only",
+   "cta_line": "It's called Unsnooze.",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  },
+  {
+   "variant_id": "A20261213-001_v1",
+   "clip_id": "A20261213-001",
+   "kind": "animation",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261213-001_v1_508605.mp4",
+   "file": "A20261213-001_v1_508605.mp4",
+   "scheduled_at": "2026-12-13T18:00:00-05:00",
+   "time_slot": "18:00",
+   "daypart": "night",
+   "hashtags": [
+    "#selfimprovement",
+    "#sleeptok"
+   ],
+   "hashtag_set": "#selfimprovement #sleeptok",
+   "description_style": "download",
+   "post_caption_style": "download",
+   "post_emoji": "0",
+   "hook": "imagine waking up without doing snooze math.",
+   "summary": "Imagine waking up without doing snooze math: skip the shower for nine more minutes, skip breakfast for nine more, then get dressed in the elevator and watch your train leave. Unsnooze doesn't take the deal: it rings until you do your push-ups or scan a barcode in your kitchen, so there's no math left to do.",
+   "duration_s": 56.6,
+   "music": "none",
+   "voice": "Jessica",
+   "cta_style": "comment_unsnooze",
+   "cta_line": "Comment Unsnooze if this is you. Link in bio.",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  }
+ ],
+ "shortfall": 0,
+ "animations_ready": 2,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ]
+}

@@ -1,0 +1,322 @@
+{
+ "id": "A20261213-002",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "up-at-seven-on-saturday-six-alarms-on-monday",
+ "title": "up at 7 on saturday. six alarms on monday.",
+ "summary": "On Saturday you're up at seven with no alarm at all, and on Monday six alarms can't get you out of bed. It's the same you in the same bed: Saturday gives you something to do, Monday only has a snooze button. Unsnooze gives Monday something to do: unscramble a word or tap a pattern back before the alarm stops.",
+ "music": "chill-urban",
+ "theme": "pop",
+ "hook_shape": "comparison",
+ "voice_name": "Will",
+ "voice_id": "bIHbv24MWmeRgasZH58o",
+ "voice_settings": {
+  "stability": 0.6,
+  "speed": 1.0
+ },
+ "cta_style": "name_only",
+ "cta_line": "It's called Unsnooze.",
+ "cta_card": {
+  "title": [
+   "Unsnooze",
+   "The Challenge Alarm"
+  ],
+  "bio": "ON THE APP STORE"
+ },
+ "hook_candidates": [
+  "up at 7 on saturday. six alarms on monday.",
+  "saturday you needs no alarm. monday you needs six.",
+  "you wake up early on the one day you don't have to."
+ ],
+ "beats": [
+  {
+   "shot": "park_run",
+   "p": {
+    "mode": "run",
+    "tilt": 5
+   },
+   "min": 3.0,
+   "cap_pos": "top",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SATURDAY",
+     "big": "7:00 AM",
+     "accent": "green",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    },
+    {
+     "type": "stamp",
+     "text": "NO ALARM",
+     "color": "green",
+     "at": 0.5,
+     "x": 760,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "vol": 0.7,
+     "dur": 2.6
+    }
+   ],
+   "line": "Up at seven on Saturday. Six alarms on Monday.",
+   "caption": "up at 7 on saturday.\n*six alarms* on monday."
+  },
+  {
+   "shot": "stretch_win",
+   "min": 2.2,
+   "line": "On Saturday, your eyes just open,",
+   "caption": "on saturday\n*your eyes just open,*"
+  },
+  {
+   "shot": "market",
+   "p": {
+    "mode": "early",
+    "tilt": 6
+   },
+   "min": 2.2,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.3,
+     "vol": 0.5
+    }
+   ],
+   "line": "and you're first in line at the market.",
+   "caption": "and you're *first in line*\nat the market."
+  },
+  {
+   "shot": "alarm_slapped",
+   "min": 3.1,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "MONDAY: ALARMS SET",
+     "big": "6",
+     "accent": "red",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    },
+    {
+     "type": "stamp",
+     "text": "SNOOZED",
+     "color": "red",
+     "at": 0.75,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "Then Monday comes, and six alarms can't get you up.",
+   "caption": "then monday comes and\n*six alarms* can't get you up."
+  },
+  {
+   "shot": "late_sprint",
+   "min": 2.2,
+   "line": "You snooze until there's no time left,",
+   "caption": "you snooze until\nthere's *no time left,*"
+  },
+  {
+   "shot": "bus_stop",
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.0,
+     "vol": 0.9,
+     "dur": 2.6
+    },
+    {
+     "name": "sad",
+     "at": 2.1,
+     "vol": 0.5
+    }
+   ],
+   "line": "you run for a bus that's already leaving,",
+   "caption": "you run for a bus\nthat's *already leaving,*"
+  },
+  {
+   "shot": "office_in",
+   "p": {
+    "mode": "late",
+    "tilt": 17
+   },
+   "min": 1.8,
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0.4,
+     "vol": 0.5
+    }
+   ],
+   "line": "and you walk in late.",
+   "caption": "and you walk in *late.*"
+  },
+  {
+   "shot": "cafe_order",
+   "p": {
+    "mode": "talk",
+    "view": "close",
+    "tilt": 4
+   },
+   "min": 2.6,
+   "line": "It's the same you, in the same bed.",
+   "caption": "it's the same you\nin *the same bed.*"
+  },
+  {
+   "shot": "market",
+   "p": {
+    "mode": "bread",
+    "tilt": 6
+   },
+   "min": 3.4,
+   "line": "But Saturday gives you something to do, and Monday only has a snooze button.",
+   "caption": "monday only has\n*a snooze button.*"
+  },
+  {
+   "shot": "kitchen_you",
+   "p": {
+    "phone": true,
+    "view": "close",
+    "tilt": 10
+   },
+   "lift": true,
+   "min": 2.6,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built an alarm that gives you something to do.",
+   "caption": "an alarm that gives you\n*something to do.*"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "tilt": 9
+   },
+   "min": 2.4,
+   "ring": true,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "unscramble",
+     "from": 1,
+     "to": 3,
+     "total": 3
+    }
+   ],
+   "line": "It rings until you unscramble a word,",
+   "caption": "it rings until you\n*unscramble a word,*"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "min": 1.9,
+   "ring": true,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.7,
+     "vol": 0.8
+    }
+   ],
+   "line": "or tap a pattern back,",
+   "caption": "or *tap a pattern* back,"
+  },
+  {
+   "shot": "bus_stop",
+   "p": {
+    "mode": "catch"
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.4,
+     "vol": 0.8,
+     "dur": 2.2
+    }
+   ],
+   "line": "and by then, you're awake.",
+   "caption": "and by then\n*you're awake.*"
+  },
+  {
+   "shot": "office_in",
+   "p": {
+    "mode": "early",
+    "view": "close",
+    "tilt": 4
+   },
+   "min": 2.8,
+   "line": "So Monday you gets up like it's Saturday.",
+   "caption": "so monday you gets up\nlike *it's saturday.*"
+  }
+ ],
+ "look": {
+  "name": "night owl den / long hair",
+  "room": "night owl den",
+  "skin": "#e0ac84",
+  "skinD": "#b88260",
+  "cheek": "#d8826a",
+  "hair": "#e8e0d0",
+  "hairStyle": "long",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#f2d24a",
+  "top2": "#d0b030",
+  "pants": "#3a4a3a",
+  "shoe": "#5a8af0",
+  "sole": "#f2f0ea",
+  "beardColor": "#2a1a12",
+  "pack": "#e8b23a",
+  "capColor": "#f06a39",
+  "wall": "#7a6ad0",
+  "wallTex": "plain",
+  "floorKind": "carpet",
+  "floor": [
+   "#3a3450",
+   "#342e48"
+  ],
+  "floorLine": "#4a4466",
+  "quilt": [
+   "#2a2a40",
+   "#e8556a",
+   "#2a2a40",
+   "#5ac8e8"
+  ],
+  "rug": "#5ac8e8",
+  "rugTrim": "#2a2a40",
+  "curtain": "#2a2a40",
+  "poster": "#5ac8e8",
+  "wood": "#2a2a34",
+  "frame": "#1a1a22",
+  "sheet": "#d8d4f0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#5ac8e8",
+  "tall": 1.0,
+  "wide": 0.86,
+  "headS": 1.0,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "headphones"
+ },
+ "voice_dir": "vo"
+}
