@@ -1,0 +1,349 @@
+{
+ "id": "A20261214-002",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "fourteen-day-ones-and-zero-day-twos",
+ "title": "you've had 14 day ones and zero day twos.",
+ "summary": "You've had fourteen day ones of waking up early and zero day twos: at night you have all the motivation in the world, and at six a.m. the only thing awake is your thumb. Unsnooze is an alarm your thumb can't turn off: it rings until you walk to your kitchen, say your affirmation out loud or win a cup shuffle, and it keeps your wake-up streak.",
+ "music": "calm-sketch-piano",
+ "theme": "clean",
+ "hook_shape": "number",
+ "voice_name": "Chris",
+ "voice_id": "iP95p4xoKVk53GoZ742B",
+ "voice_settings": {
+  "stability": 0.6,
+  "speed": 1.0
+ },
+ "cta_style": "set_one_alarm",
+ "cta_line": "Set one alarm with Unsnooze tonight. Link in bio.",
+ "cta_card": {
+  "title": [
+   "Set One Alarm",
+   "Tonight"
+  ],
+  "bio": "LINK IN BIO"
+ },
+ "hook_candidates": [
+  "you've had 14 day ones and zero day twos.",
+  "your 14th day one of waking up early.",
+  "14 mondays. 14 fresh starts. still on day one."
+ ],
+ "beats": [
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "set"
+   },
+   "min": 3.0,
+   "cap_pos": "top",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "WAKING UP EARLY",
+     "big": "DAY 1",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    },
+    {
+     "type": "stamp",
+     "text": "x14",
+     "color": "red",
+     "at": 0.9,
+     "x": 760,
+     "y": 420
+    }
+   ],
+   "line": "You've had fourteen day ones, and zero day twos.",
+   "caption": "you've had *14 day ones*\nand zero day twos."
+  },
+  {
+   "shot": "dinner",
+   "p": {
+    "mode": "there"
+   },
+   "min": 2.8,
+   "line": "Every Sunday night, you tell your friends this is the week.",
+   "caption": "you tell your friends\n*this is the week.*"
+  },
+  {
+   "shot": "set_alarm_in_bed",
+   "min": 2.6,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM",
+     "big": "6:00 AM",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ],
+   "line": "You set your alarm for six, and you really mean it.",
+   "caption": "you set your alarm for six\nand you *really mean it.*"
+  },
+  {
+   "shot": "phone_buzz_asleep",
+   "min": 2.0,
+   "line": "Then Monday at six, it rings,",
+   "caption": "then monday at six\n*it rings,*"
+  },
+  {
+   "shot": "snooze_slaps",
+   "min": 2.6,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "SNOOZED",
+     "color": "red",
+     "at": 1.75,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "and the you who made the plan isn't the one who answers.",
+   "caption": "the you who made the plan\n*isn't the one who answers.*"
+  },
+  {
+   "shot": "gym_wait",
+   "p": {
+    "mode": "text"
+   },
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "gym buddy",
+     "text": "you coming??",
+     "side": "left",
+     "at": 0.6,
+     "x": 540,
+     "y": 300
+    }
+   ],
+   "line": "Your gym buddy waits by the door,",
+   "caption": "your gym buddy\n*waits by the door,*"
+  },
+  {
+   "shot": "gym_alone",
+   "min": 2.0,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "vol": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "line": "then starts without you.",
+   "caption": "then starts\n*without you.*"
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "late",
+    "view": "close"
+   },
+   "min": 2.8,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "WAKING UP EARLY",
+     "big": "DAY 1",
+     "accent": "red",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 0.4,
+     "vol": 0.5
+    }
+   ],
+   "line": "And by Monday night, you're planning day one again.",
+   "caption": "by monday night you're\nplanning *day one again.*"
+  },
+  {
+   "shot": "kitchen_you",
+   "p": {
+    "view": "close",
+    "tilt": 10
+   },
+   "min": 3.0,
+   "line": "Here's the thing: your plan was never the problem.",
+   "caption": "your plan was never\n*the problem.*"
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true,
+    "once": true
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.6,
+     "vol": 0.7
+    }
+   ],
+   "line": "At six a.m., the only thing awake is your thumb.",
+   "caption": "at 6 a.m. the only thing\nawake is *your thumb.*"
+  },
+  {
+   "shot": "gym_talk",
+   "lift": true,
+   "min": 3.4,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built an alarm your thumb can't turn off: Unsnooze.",
+   "caption": "an alarm your thumb\ncan't turn off: *unsnooze.*"
+  },
+  {
+   "shot": "kitchen_walk",
+   "min": 2.4,
+   "ring": true,
+   "line": "It rings until you walk to your kitchen,",
+   "caption": "it rings until you\n*walk to your kitchen,*"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "say": true,
+    "tilt": 9
+   },
+   "min": 2.0,
+   "ring": true,
+   "line": "say your affirmation out loud,",
+   "caption": "say your affirmation\n*out loud,*"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "tilt": 9
+   },
+   "min": 2.2,
+   "ring": true,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.9,
+     "vol": 0.8
+    }
+   ],
+   "line": "or find the ball in a cup shuffle.",
+   "caption": "or find the ball\nin a *cup shuffle.*"
+  },
+  {
+   "shot": "gym_both",
+   "p": {
+    "mode": "look"
+   },
+   "min": 3.0,
+   "line": "By then you're awake, and your gym buddy looks twice.",
+   "caption": "by then you're awake and your\ngym buddy *looks twice.*"
+  },
+  {
+   "shot": "alarm_held",
+   "min": 3.0,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "WAKE-UP STREAK",
+     "big": "DAY 2",
+     "accent": "green",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.3,
+     "vol": 0.6
+    }
+   ],
+   "line": "It keeps your wake-up streak, so you can see day two.",
+   "caption": "it keeps your streak\nso you can see *day two.*"
+  },
+  {
+   "shot": "gym_both",
+   "p": {
+    "view": "close"
+   },
+   "min": 3.0,
+   "line": "Fourteen day ones. Imagine your first day two.",
+   "caption": "14 day ones. imagine\nyour *first day two.*"
+  }
+ ],
+ "look": {
+  "name": "sunny apartment / afro hair",
+  "room": "sunny apartment",
+  "skin": "#a5673f",
+  "skinD": "#7a4a2c",
+  "cheek": "#c0603f",
+  "hair": "#e05a9a",
+  "hairStyle": "afro",
+  "glasses": true,
+  "beard": true,
+  "freckles": false,
+  "top": "#ff8ab0",
+  "top2": "#e06a92",
+  "pants": "#f4f0e6",
+  "shoe": "#5a8af0",
+  "sole": "#2a2a30",
+  "beardColor": "#2a1a12",
+  "pack": "#3a9a6a",
+  "capColor": "#f06a39",
+  "wall": "#fbe6b0",
+  "wallTex": "plain",
+  "floorKind": "tile",
+  "floor": [
+   "#e8d8c0",
+   "#dccab0"
+  ],
+  "floorLine": "#c0ac90",
+  "quilt": [
+   "#f2a03a",
+   "#ffffff",
+   "#5a8af0",
+   "#ffffff"
+  ],
+  "rug": "#5a8af0",
+  "rugTrim": "#fbe6b0",
+  "curtain": "#f2a03a",
+  "poster": "#5a8af0",
+  "wood": "#d8b080",
+  "frame": "#ffffff",
+  "sheet": "#ffffff",
+  "plant": true,
+  "lights": false,
+  "art": "#5a8af0",
+  "tall": 1.08,
+  "wide": 0.86,
+  "headS": 0.9,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "scarf"
+ },
+ "voice_dir": "vo"
+}

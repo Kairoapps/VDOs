@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261214-002_v1",
+   "scheduled_at": "2026-12-14T10:00:00-05:00",
+   "time_slot": "10:00",
+   "hashtag_set": "#apps #studentlife",
+   "post_caption_style": "soft_pitch",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1f7f6a5f81751efe4e041c",
+     "caption": "day one, for the 14th time 🥲⏰ the alarm your thumb can't turn off. Unsnooze, link in bio #apps #studentlife",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1f7f6acc218f1d97eb8897",
+     "caption": "day one, for the 14th time 🥲⏰ the alarm your thumb can't turn off. Unsnooze, link in bio\n\n#apps #studentlife",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1f7f6bbee0e9daae23fdd7",
+     "caption": "day one, for the 14th time 🥲⏰ the alarm your thumb can't turn off. Unsnooze, link in bio\n\n#apps #studentlife",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1f7f6bcc218f1d97eb8899",
+     "caption": "day one, for the 14th time 🥲⏰ the alarm your thumb can't turn off. Unsnooze, link in bio\n\n#apps #studentlife",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261214-001_v1",
+   "scheduled_at": "2026-12-14T20:00:00-05:00",
+   "time_slot": "20:00",
+   "hashtag_set": "#lifehack #heavysleeper",
+   "post_caption_style": "one_liner",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b1f7f6c5764005428bfac3f",
+     "caption": "sleep-you can't be trusted 💀 #lifehack #heavysleeper",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b1f7f6ccc218f1d97eb889a",
+     "caption": "sleep-you can't be trusted 💀\n\n#lifehack #heavysleeper",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b1f7f6cbee0e9daae23fdd9",
+     "caption": "sleep-you can't be trusted 💀\n\n#lifehack #heavysleeper",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b1f7f6d4e5641fbcc068e52",
+     "caption": "sleep-you can't be trusted 💀\n\n#lifehack #heavysleeper",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

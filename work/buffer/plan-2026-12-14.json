@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-14",
+ "slots": [
+  {
+   "variant_id": "A20261214-002_v1",
+   "clip_id": "A20261214-002",
+   "kind": "animation",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261214-002_v1_b780ca.mp4",
+   "file": "A20261214-002_v1_b780ca.mp4",
+   "scheduled_at": "2026-12-14T10:00:00-05:00",
+   "time_slot": "10:00",
+   "daypart": "morning",
+   "hashtags": [
+    "#apps",
+    "#studentlife"
+   ],
+   "hashtag_set": "#apps #studentlife",
+   "description_style": "soft_pitch",
+   "post_caption_style": "soft_pitch",
+   "post_emoji": "2-3",
+   "hook": "you've had 14 day ones and zero day twos.",
+   "summary": "You've had fourteen day ones of waking up early and zero day twos: at night you have all the motivation in the world, and at six a.m. the only thing awake is your thumb. Unsnooze is an alarm your thumb can't turn off: it rings until you walk to your kitchen, say your affirmation out loud or win a cup shuffle, and it keeps your wake-up streak.",
+   "duration_s": 54.533333,
+   "music": "calm-sketch-piano",
+   "voice": "Chris",
+   "cta_style": "set_one_alarm",
+   "cta_line": "Set one alarm with Unsnooze tonight. Link in bio.",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  },
+  {
+   "variant_id": "A20261214-001_v1",
+   "clip_id": "A20261214-001",
+   "kind": "animation",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261214-001_v1_561854.mp4",
+   "file": "A20261214-001_v1_561854.mp4",
+   "scheduled_at": "2026-12-14T20:00:00-05:00",
+   "time_slot": "20:00",
+   "daypart": "night",
+   "hashtags": [
+    "#lifehack",
+    "#heavysleeper"
+   ],
+   "hashtag_set": "#lifehack #heavysleeper",
+   "description_style": "one_liner",
+   "post_caption_style": "one_liner",
+   "post_emoji": "1",
+   "hook": "you turn your alarm off in your sleep.",
+   "summary": "You turn your alarm off in your sleep: you walk over, tap it and go straight back to bed, awake enough to turn it off but not awake enough to decide. Unsnooze is an alarm you can't turn off in your sleep: it rings until you climb your stairs or bounce your hands 67 style.",
+   "duration_s": 37.866667,
+   "music": "electro-softie",
+   "voice": "River",
+   "cta_style": "try_tomorrow",
+   "cta_line": "Try it tomorrow morning. Unsnooze, link in bio.",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  }
+ ],
+ "shortfall": 0,
+ "animations_ready": 2,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ]
+}

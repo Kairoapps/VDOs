@@ -1,0 +1,16 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "animation",
+  "summary": "You turn your alarm off in your sleep: you walk over, tap it and go straight back to bed, awake enough to turn it off but not awake enough to decide. Unsnooze is an alarm you can't turn off in your sleep: it rings until you climb your stairs or bounce your hands 67 style.",
+  "style": "low_poly",
+  "concept": "you-turn-your-alarm-off-in-your-sleep",
+  "title": "you turn your alarm off in your sleep.",
+  "voice": "elevenlabs",
+  "music": "electro-softie",
+  "voice_name": "River",
+  "cta_style": "try_tomorrow",
+  "cta_line": "Try it tomorrow morning. Unsnooze, link in bio.",
+  "look": "bold",
+  "hook_shape": "confession"
+}

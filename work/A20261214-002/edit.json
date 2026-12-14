@@ -1,0 +1,16 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "animation",
+  "summary": "You've had fourteen day ones of waking up early and zero day twos: at night you have all the motivation in the world, and at six a.m. the only thing awake is your thumb. Unsnooze is an alarm your thumb can't turn off: it rings until you walk to your kitchen, say your affirmation out loud or win a cup shuffle, and it keeps your wake-up streak.",
+  "style": "low_poly",
+  "concept": "fourteen-day-ones-and-zero-day-twos",
+  "title": "you've had 14 day ones and zero day twos.",
+  "voice": "elevenlabs",
+  "music": "calm-sketch-piano",
+  "voice_name": "Chris",
+  "cta_style": "set_one_alarm",
+  "cta_line": "Set one alarm with Unsnooze tonight. Link in bio.",
+  "look": "clean",
+  "hook_shape": "number"
+}

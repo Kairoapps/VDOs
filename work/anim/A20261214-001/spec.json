@@ -1,0 +1,282 @@
+{
+ "id": "A20261214-001",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "you-turn-your-alarm-off-in-your-sleep",
+ "title": "you turn your alarm off in your sleep.",
+ "summary": "You turn your alarm off in your sleep: you walk over, tap it and go straight back to bed, awake enough to turn it off but not awake enough to decide. Unsnooze is an alarm you can't turn off in your sleep: it rings until you climb your stairs or bounce your hands 67 style.",
+ "music": "electro-softie",
+ "theme": "bold",
+ "hook_shape": "confession",
+ "voice_name": "River",
+ "voice_id": "SAz9YHcvj6GT2YYXdXww",
+ "voice_settings": {
+  "stability": 0.7,
+  "speed": 1.0
+ },
+ "cta_style": "try_tomorrow",
+ "cta_line": "Try it tomorrow morning. Unsnooze, link in bio.",
+ "cta_card": {
+  "title": [
+   "Try Unsnooze",
+   "Tomorrow Morning"
+  ],
+  "bio": "LINK IN BIO"
+ },
+ "hook_candidates": [
+  "you turn your alarm off in your sleep.",
+  "you don't remember turning your alarm off.",
+  "your alarm rang. you just weren't there for it."
+ ],
+ "beats": [
+  {
+   "shot": "across_room_go",
+   "min": 3.2,
+   "cap_pos": "top",
+   "ring": true,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM",
+     "big": "6:30 AM",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "You turn your alarm off in your sleep.",
+   "caption": "you turn your alarm off\n*in your sleep.*"
+  },
+  {
+   "shot": "back_to_bed",
+   "min": 3.2,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "vol": 0.6,
+     "dur": 1.6
+    },
+    {
+     "name": "flop",
+     "at": 2.0,
+     "vol": 0.8
+    }
+   ],
+   "line": "You walk over, tap it, and go right back to bed.",
+   "caption": "you tap it and go\n*right back to bed.*"
+  },
+  {
+   "shot": "door_dash",
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "NOW",
+     "big": "8:40 AM",
+     "accent": "red",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.0,
+     "vol": 0.8,
+     "dur": 2.0
+    }
+   ],
+   "line": "At eight forty, you're running for the door,",
+   "caption": "at 8:40 you're\n*running for the door,*"
+  },
+  {
+   "shot": "reception",
+   "p": {
+    "tilt": 5
+   },
+   "min": 2.6,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "LATE FEE",
+     "color": "red",
+     "at": 1.2,
+     "x": 760,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 1.6,
+     "vol": 0.5
+    }
+   ],
+   "line": "and paying the late fee at the dentist.",
+   "caption": "and paying the *late fee*\nat the dentist."
+  },
+  {
+   "shot": "reception",
+   "p": {
+    "mode": "talk",
+    "view": "close",
+    "tilt": 3
+   },
+   "min": 3.4,
+   "line": "You were awake enough to turn it off, but not enough to decide.",
+   "caption": "awake enough to turn it off,\n*not enough to decide.*"
+  },
+  {
+   "shot": "reception",
+   "p": {
+    "mode": "phone",
+    "view": "close",
+    "tilt": 3
+   },
+   "lift": true,
+   "min": 3.4,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built an alarm you can't turn off in your sleep: Unsnooze.",
+   "caption": "an alarm you can't turn off\nin your sleep: *unsnooze.*"
+  },
+  {
+   "shot": "stair_climb",
+   "min": 2.2,
+   "ring": true,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "stairs",
+     "from": 8,
+     "to": 14,
+     "total": 20
+    }
+   ],
+   "line": "It rings until you climb your stairs,",
+   "caption": "it rings until you\n*climb your stairs,*"
+  },
+  {
+   "shot": "hands_67",
+   "min": 2.2,
+   "ring": true,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.8,
+     "vol": 0.8
+    }
+   ],
+   "line": "or bounce your hands, six seven style.",
+   "caption": "or bounce your hands\n*67 style.*"
+  },
+  {
+   "shot": "stove_cook",
+   "min": 2.0,
+   "line": "By the time it stops, you're up,",
+   "caption": "by the time it stops\n*you're up,*"
+  },
+  {
+   "shot": "reception",
+   "p": {
+    "mode": "ontime",
+    "tilt": 5
+   },
+   "min": 2.2,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.3,
+     "vol": 0.5
+    }
+   ],
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "ON TIME",
+     "color": "green",
+     "at": 0.8,
+     "x": 760,
+     "y": 420
+    }
+   ],
+   "line": "and you're early for once.",
+   "caption": "and you're *early*\nfor once."
+  },
+  {
+   "shot": "reception",
+   "p": {
+    "mode": "ontime",
+    "view": "close",
+    "tilt": 3
+   },
+   "min": 3.0,
+   "line": "Now the only thing you do in your sleep is sleep.",
+   "caption": "the only thing you do\nin your sleep *is sleep.*"
+  }
+ ],
+ "look": {
+  "name": "gamer room / bun hair",
+  "room": "gamer room",
+  "skin": "#5a3520",
+  "skinD": "#3e2414",
+  "cheek": "#7a3a26",
+  "hair": "#2a2a2a",
+  "hairStyle": "bun",
+  "glasses": false,
+  "beard": false,
+  "freckles": true,
+  "top": "#e8556a",
+  "top2": "#c03a50",
+  "pants": "#3a3a40",
+  "shoe": "#e8556a",
+  "sole": "#2a2a30",
+  "beardColor": "#2a2a2a",
+  "pack": "#e8556a",
+  "capColor": "#2a2a30",
+  "wall": "#3a3a48",
+  "wallTex": "block",
+  "floorKind": "carpet",
+  "floor": [
+   "#2a2a32",
+   "#26262e"
+  ],
+  "floorLine": "#3a3a46",
+  "quilt": [
+   "#e8556a",
+   "#1a1a22",
+   "#5af08a",
+   "#1a1a22"
+  ],
+  "rug": "#1a1a22",
+  "rugTrim": "#5af08a",
+  "curtain": "#e8556a",
+  "poster": "#5af08a",
+  "wood": "#1a1a22",
+  "frame": "#2a2a32",
+  "sheet": "#c8c8d0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#e8556a",
+  "tall": 1.0,
+  "wide": 1.24,
+  "headS": 1.0,
+  "sleeves": "short",
+  "shorts": false,
+  "acc": "headphones"
+ },
+ "voice_dir": "vo"
+}
