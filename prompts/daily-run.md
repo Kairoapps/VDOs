@@ -28,7 +28,7 @@ Buffer org `6acd0dec0ee270b5947c74de`; channel ids are in `config.toml` `[buffer
    push notification.
 
 ## 2. Tonight's two animations
-Follow `prompts/animation.md`: `python3 -m vdos anim-status` says what each of tonight's two videos tests (music, voice, call to
+Follow `prompts/animation.md`: `python3 -m vdos anim-status` says what each of tonight's two videos tests (subject, music, voice, call to
 action, caption look, hook type, length); write two new stories, build each with `anim/build.py`, check the sheets, add each
 with `vdos anim-add`. If one can't be made right in 3 rebuilds, skip it and say so (that day then has one post).
 

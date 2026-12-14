@@ -171,7 +171,7 @@ def build(result: dict | None = None, out: Path | None = None) -> Path:
         + "".join(f'<td class="r">{_num(s["views"].get(p, 0))}</td>' for p in analysis.PLATFORMS)
         + f'<td class="r">{_num(s["likes"])}</td><td class="r">{_num(s["comments"])}</td><td class="r">{_num(s["shares"])}</td>'
         f'<td class="r">{str(s["watch"]) + "%" if s["watch"] is not None else "—"}</td>'
-        f'<td><span class="pill">{_e(s["music"])}</span><span class="pill">{_e(s["voice"])}</span><span class="pill">{_e(s["cta_style"])}</span>'
+        f'<td><span class="pill">{_e(s["music"])}</span><span class="pill">{_e(s["voice"])}</span><span class="pill">{_e(s["cta_style"])}</span><span class="pill">{_e(s["subject"])}</span>'
         f'<span class="pill">{_e(s["length"])}</span><span class="pill">{_e(s["post_caption_style"])}</span></td></tr>'
         for s in sorted(r["videos"], key=lambda s: s["scheduled_at"], reverse=True))
     failed = "".join(f"<li>{_e(f['scheduled_at'][:10])} {_e(PLAT.get(f['platform'], f['platform']))}: {_e((f['error'] or '')[:140])}</li>" for f in r["failed"])

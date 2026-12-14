@@ -15,7 +15,32 @@ one or two").** At most 2 `phone` overlays in a video, and some videos have none
 character doing it (squats, walking to the kitchen, climbing the stairs). No app-screen grid on the "it's called Unsnooze" beat
 unless it is one of the two.
 
-## What Chika asked for (2026-12-12; newest wins over anything older in the repo)
+## What Chika asked for (2026-12-14; newest wins over anything below or older in the repo)
+- **Not every video is about waking up.** Each video gets a `subject` from `anim-status` (in its `spec` block); write the story
+  for that subject, and the two videos of a night always have different subjects. App facts for every subject:
+  `references/unsnooze-app.md` (from the app's own docs; the app now has 21 challenges).
+  - `wake_struggle`: the classic one: snoozing, being late, the alarm you sleep through. (The only one built on that pain point.)
+  - `early_benefits`: what waking up earlier gives you (a quiet hour, coffee before anyone texts, breakfast, not rushing, the
+    gym before class). Mostly the good morning, shown; the app arrives late as the way to actually get up for it. Everyday
+    benefits only, no health or science claims.
+  - `feature_voice`: recording your own voice as the alarm (up to 2 minutes). Tell it through what someone records: a message
+    from last-night you, a roommate's recording, a pep talk, a threat to yourself.
+  - `challenge_spotlight`: one specific challenge, front to back, as the whole story (e.g. Scan a Code with your toothpaste's
+    barcode, Make Bed, Simon Says, Dancing that freezes when you stop, Stair Climb, Maze, Cup Shuffle, House Hunt). Name its
+    setting ("the barcode on your toothpaste", "20 push-ups"). Pick one not spotlighted in the last 6 specs.
+  - `challenge_stack`: up to 4 challenges in a row on one alarm, each one waking you up a bit more.
+  - `streaks`: the streak, streak freezes, the calendar, badges like Early Bird, the evening "streak at risk" reminder.
+  - `no_escape`: what happens when you try to cheat it: lock the phone, force-quit, dismiss from the lock screen: it rings
+    again; only 3 Emergency Stops a week.
+  - `random_challenge`: Random mode, a surprise challenge every morning (and practice mode in the Explore tab).
+  The "real pain point" rule below applies to `wake_struggle`; other subjects open on their own moment (the good morning, the
+  funny recording, the challenge in action) and keep the hook, callback and "talk to the viewer" rules.
+- **Background music is quieter** (`music_gain` 0.25 and a deeper dip under the voice; set in `config.toml`, applied by
+  `build.py`). Don't raise it in a spec.
+- **Calls to action keep rotating** (`[animation.ctas]`, now 11). New ones: `save_this`, `follow_tomorrow`, `try_challenge`
+  (fill its blank with the challenge the video shows, in `cta_line` only). Use exactly the one `anim-status` assigns.
+
+## What Chika asked for (2026-12-12)
 - **30-60 seconds, more dialogue.** 14-20 beats. Full spoken sentences that lead into each other, not three-word fragments.
   `anim-status` gives each video a length target (30-40, 40-50 or 50-60 s); check `seconds` in the build output.
 - **Experiment.** Each video is a test of music, voice, call to action, caption look and hook type. Use what `anim-status`
@@ -48,7 +73,7 @@ unless it is one of the two.
   ("so we built..."). No "I/he" narration.
 - **One idea carried through**: the hook's claim comes back as the last story line (the callback), on a calm close shot. The
   download card rises over that shot automatically.
-- **A real pain point** of heavy sleepers, shown specifically, named before the app appears.
+- **A real pain point** of heavy sleepers, shown specifically, named before the app appears (for `wake_struggle`; see the subjects above).
 - **The hook decides the video**: beat 1's caption and voice line must work in the first 2 seconds with the sound off:
   <= 9 words on screen, no app name, no greeting, `"cap_pos": "top"`. Write 3 candidates in the hook type `anim-status`
   assigned (claim, question, number, comparison, confession, imagine) and pick the strongest.
@@ -58,14 +83,14 @@ unless it is one of the two.
   to the table in `anim/README.md`); with ~100 shots in the table, a new set is welcome but no longer required every night.
 - **A different character each night**: `build.py` picks the look (body build, hair, clothes, room); on the sheet the
   silhouette must differ from the last video's.
-- **App facts** from `references/unsnooze-site.md`: 16 challenges (name two or three per video, at least two not in the last 4
+- **App facts** from `references/unsnooze-app.md` (newer) and `references/unsnooze-site.md`: 21 challenges (name two or three per video, at least two not in the last 4
   specs, none repeated across the two videos of a night; shown mostly by the character, not by app screens), rings again if you lock the phone, up to 4 challenges in a row, streaks.
   iPhone only. No prices, ratings or promises about results. Write "Unsnooze" with a capital everywhere.
 - At least 4 story sound effects (`sfx`), no `"render"` field (pixel low poly), `"voice_sep": " "`, no exclamation marks or hype tone tags.
 - **Voice is required**: always build with `--require-voice`; never add a captions-only video.
 
 ## Steps
-1. `python3 -m vdos anim-status` → `tonight`: two entries. Each has `length_seconds`, `hook_shape` and a `spec` block (music,
+1. `python3 -m vdos anim-status` → `tonight`: two entries. Each has `length_seconds`, `hook_shape`, `subject` and a `spec` block (subject, music,
    theme, voice_name / voice_id / voice_settings, cta_style, cta_line, cta_card). Copy the block into that video's spec as is.
    Also read `working` / `not_working` from `vdos review` (daily-run step 1) and lean the story choices that way.
 2. Voice check: `curl -s -o /dev/null -w '%{http_code}' -H "xi-api-key: $ELEVENLABS_API_KEY" https://api.elevenlabs.io/v1/user`

@@ -2,7 +2,7 @@
 
 An animation is one row in `clips` (id A<yyyymmdd>-<nnn>, topic "animation") and one row in `variants` (the finished mp4 in
 media/edited). What the video tests is stored on the variant: music -> sound_type, voice -> sound_id, call to action ->
-cta_mode / cta_text, caption look -> caption_style, hook type -> hook_type. `vdos review` ranks those.
+cta_mode / cta_text, caption look -> caption_style, hook type -> hook_type; the subject (what the video is about) -> clips.angle. `vdos review` ranks those.
 """
 from __future__ import annotations
 
@@ -37,7 +37,8 @@ def _spec_fields(mp4: Path, spec_path: Path | None) -> dict:
     music = "none" if m == "none" else m if m and (lib / f"{m}.mp3").exists() else "builtin"
     return {"music": music, "voice_name": (d.get("voice_name") or cfg.get("elevenlabs_voice", "Jack John")).split(" - ")[0],
             "cta_style": d.get("cta_style") or "link_in_bio", "cta_line": d.get("cta_line") or "Download Unsnooze. Link in bio.",
-            "look": d.get("theme") or "serif", "hook_shape": d.get("hook_shape") or "claim"}
+            "look": d.get("theme") or "serif", "hook_shape": d.get("hook_shape") or "claim",
+            "subject": d.get("subject") or "wake_struggle"}
 
 
 def register(mp4: Path, title: str, summary: str, style: str = "low_poly", concept: str = "", voice: str = "none",
@@ -63,7 +64,7 @@ def register(mp4: Path, title: str, summary: str, style: str = "low_poly", conce
         con.execute("""INSERT INTO clips(id, file_name, sha256, duration_s, width, height, has_audio, captured_at, ingested_at,
                        topic, format, status, notes, angle) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
                     (cid, mp4.name, sha, info.get("duration"), info.get("width"), info.get("height"), 1, db.now_iso(), db.now_iso(),
-                     TOPIC, FORMAT, "edited", f"animation:{style}:{concept}", ANGLE))
+                     TOPIC, FORMAT, "edited", f"animation:{style}:{concept}", t["subject"]))
         spec = {"kind": "animation", "style": style, "concept": concept, "voice": voice, "summary": summary, **t}
         con.execute("""INSERT INTO variants(id, clip_id, file_name, hook_type, caption_style, overlay_text, speed, start_s, duration_s,
                        spec_json, created_at, active, caption_text, title_style, sound_id, sound_type, speed_level, cta_mode, cta_text, title_emoji)
@@ -74,7 +75,7 @@ def register(mp4: Path, title: str, summary: str, style: str = "low_poly", conce
         db.log_event(con, "animation", {"clip": cid, "style": style, "concept": concept})
     wd = cfg.path("work") / cid
     wd.mkdir(parents=True, exist_ok=True)
-    (wd / "edit.json").write_text(json.dumps({"topic": TOPIC, "format": FORMAT, "angle": ANGLE, "summary": summary,
+    (wd / "edit.json").write_text(json.dumps({"topic": TOPIC, "format": FORMAT, "angle": t["subject"], "summary": summary,
                                               "style": style, "concept": concept, "title": title, "voice": voice, **t}, indent=2))
     return {"clip_id": cid, "variant_id": vid, "file": fname, "duration_s": info.get("duration"), "tests": t}
 
@@ -97,6 +98,10 @@ def status() -> dict:
             used.append({"clip": r["id"], "concept": parts[2] if len(parts) > 2 else ""})
         cols = {"music": "sound_type", "voice": "sound_id", "cta_style": "cta_mode", "look": "caption_style", "hook_shape": "hook_type"}
         seen = {k: {r[0]: r[1] for r in con.execute(f"SELECT {c}, COUNT(*) FROM variants WHERE clip_id LIKE 'A%' GROUP BY {c}")} for k, c in cols.items()}
+        seen["subject"] = {}
+        for r in con.execute("SELECT angle, COUNT(*) FROM clips WHERE id LIKE 'A%' GROUP BY angle"):
+            k = r[0] if r[0] and r[0] != ANGLE else "wake_struggle"      # videos before 2026-12-14 were all wake-up stories
+            seen["subject"][k] = seen["subject"].get(k, 0) + r[1]
         seen["length"] = {}
         for r in con.execute("SELECT duration_s FROM variants WHERE clip_id LIKE 'A%'"):
             from .analysis import length_bucket
@@ -104,7 +109,8 @@ def status() -> dict:
             seen["length"][b] = seen["length"].get(b, 0) + 1
         opts = {"music": list(acfg.get("music", ["builtin"])), "voice": list((acfg.get("voices") or {"Jack John": {}})),
                 "cta_style": list((acfg.get("ctas") or {"link_in_bio": {}})), "look": list(acfg.get("looks", ["serif"])),
-                "hook_shape": list(acfg.get("hook_shapes", ["claim"])), "length": list(acfg.get("length_targets", ["40-50"]))}
+                "hook_shape": list(acfg.get("hook_shapes", ["claim"])), "length": list(acfg.get("length_targets", ["40-50"])),
+                "subject": list(acfg.get("subjects", ["wake_struggle"]))}
         tonight = []
         for _ in range(n_new):
             pick = {}
@@ -118,8 +124,10 @@ def status() -> dict:
                 seen[k][v] = seen[k].get(v, 0) + 1
             vc = (acfg.get("voices") or {}).get(pick["voice"], {})
             ct = (acfg.get("ctas") or {}).get(pick["cta_style"], {})
-            tonight.append({"length_seconds": pick["length"], "hook_shape": pick["hook_shape"],
-                            "spec": {"music": pick["music"], "theme": pick["look"], "hook_shape": pick["hook_shape"],
+            if len(tonight) and pick["subject"] == tonight[-1]["subject"] and len(opts["subject"]) > 1:      # two different subjects a night
+                pick["subject"] = min((x for x in opts["subject"] if x != pick["subject"]), key=lambda x: seen["subject"].get(x, 0))
+            tonight.append({"length_seconds": pick["length"], "hook_shape": pick["hook_shape"], "subject": pick["subject"],
+                            "spec": {"subject": pick["subject"], "music": pick["music"], "theme": pick["look"], "hook_shape": pick["hook_shape"],
                                      "voice_name": pick["voice"], **({"voice_id": vc["id"]} if vc.get("id") else {}),
                                      "voice_settings": {k: vc[k] for k in ("stability", "speed") if k in vc},
                                      "cta_style": pick["cta_style"], "cta_line": ct.get("line", "Download Unsnooze. Link in bio."),

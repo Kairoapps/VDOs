@@ -26,6 +26,7 @@ DIMENSIONS = [
     ("look", "Caption look", "how the on-screen words are drawn"),
     ("hook_shape", "Hook type", "how the first line is built"),
     ("length", "Length", "seconds"),
+    ("subject", "Subject", "what the video is about (wake-up story, benefits of waking early, a feature, one challenge...)"),
 ]
 SCORE_WEIGHTS = {"views": 0.4, "watch": 0.3, "shares_saves": 0.15, "comments": 0.15}
 PLATFORMS = ["instagram", "tiktok", "youtube", "facebook"]
@@ -61,7 +62,7 @@ def all_posts(con) -> list[dict]:
     rows = con.execute(
         """SELECT p.id, p.platform, p.slot_id, p.external_url, p.sent_at, s.scheduled_at, s.time_slot, s.hashtag_set, s.variant_id,
                   s.post_caption_style, s.post_emoji, v.clip_id, v.caption_text, v.duration_s, v.sound_type, v.sound_id, v.cta_mode,
-                  v.caption_style, v.hook_type, c.topic,
+                  v.caption_style, v.hook_type, c.topic, c.angle,
                   m.views, m.likes, m.comments, m.shares, m.saves, m.reach, m.raw_json, m.age_days
            FROM posts p JOIN slots s ON s.id=p.slot_id JOIN variants v ON v.id=s.variant_id JOIN clips c ON c.id=v.clip_id
            LEFT JOIN metrics m ON m.post_id=p.id AND m.pulled_at=(SELECT MAX(pulled_at) FROM metrics WHERE post_id=p.id)
@@ -125,6 +126,7 @@ def scored_videos(con, days: int = 60) -> list[dict]:
             "post_caption_style": r0["post_caption_style"] or "older", "post_emoji": r0["post_emoji"] or "older",
             "music": r0["sound_type"] or "builtin", "voice": r0["sound_id"] or "Jack John", "cta_style": r0["cta_mode"] or "link_in_bio",
             "look": r0["caption_style"] or "serif", "hook_shape": r0["hook_type"] or "claim", "length": length_bucket(r0["duration_s"]),
+            "subject": r0["angle"] if r0.get("angle") and r0["angle"] not in ("animation", "challenge", "sus", "multi_challenge") else "wake_struggle",
         })
     return sorted(out, key=lambda s: s["scheduled_at"])
 

@@ -889,8 +889,9 @@ def build_audio(path, beats, total, cta0, voice):
             v = b["vo"]; i0 = int(b["line_at"] * SR); v = v[: n - i0]; vo[i0:i0 + len(v)] += v * 0.9
     env = np.abs(vo); k = int(0.25 * SR); env = np.clip(np.convolve(env, np.ones(k) / k, mode="same") / 0.08, 0, 1)
     lift = next((b["t0"] for b in beats if b.get("lift")), beats[len(beats) // 2]["t0"])
-    mg = float(_cfg().get("music_gain", 0.48))      # louder bed (Chika, 2026-11-28; was 0.34), ducked to half under the voice
-    a += music(n, lift) * ((mg - 0.5 * mg * env) if voice else mg + 0.08)
+    mg = float(_cfg().get("music_gain", 0.25))      # Chika, 2026-12-14: quieter bed (was 0.48)
+    dk = float(_cfg().get("music_duck", 0.6))       # share the bed drops under the voice
+    a += music(n, lift) * ((mg - dk * mg * env) if voice else mg + 0.05)
     a += vo
     a = np.tanh(a * 1.1) * 0.95 * np.minimum(1, (total - tt) / 0.3)
     with wave.open(str(path), "wb") as w:
