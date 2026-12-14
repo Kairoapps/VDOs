@@ -100,7 +100,4 @@ set_one_alarm = { line = "Set one alarm with Unsnooze tonight. Link in bio.", ti
 name_only = { line = "It's called Unsnooze.", title = ["Unsnooze", "The Challenge Alarm"], bio = "ON THE APP STORE" }
 comment_unsnooze = { line = "Comment Unsnooze if this is you. Link in bio.", title = ["Download", "Unsnooze Today"], bio = "COMMENT UNSNOOZE" }
 send_to_friend = { line = "Send this to that one friend who ___.", title = ["Send This to", "That One Friend"], bio = "LINK IN BIO" }
-save_this = { line = "Save this for the next time you hit snooze. Unsnooze, link in bio.", title = ["Download", "Unsnooze Today"], bio = "LINK IN BIO" }
-follow_tomorrow = { line = "Follow to see if I actually get up tomorrow. Unsnooze, link in bio.", title = ["Download", "Unsnooze Today"], bio = "LINK IN BIO" }
-try_challenge = { line = "Try the ___ challenge free in the Explore tab. Unsnooze, link in bio.", title = ["Try a Challenge", "in Unsnooze"], bio = "LINK IN BIO" }
 friend_plus_link = { line = "Send this to that one friend who ___. Then download Unsnooze, link in bio.", title = ["Download", "Unsnooze Today"], bio = "LINK IN BIO" }

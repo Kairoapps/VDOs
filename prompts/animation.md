@@ -37,8 +37,8 @@ unless it is one of the two.
   funny recording, the challenge in action) and keep the hook, callback and "talk to the viewer" rules.
 - **Background music is quieter** (`music_gain` 0.25 and a deeper dip under the voice; set in `config.toml`, applied by
   `build.py`). Don't raise it in a spec.
-- **Calls to action keep rotating** (`[animation.ctas]`, now 11). New ones: `save_this`, `follow_tomorrow`, `try_challenge`
-  (fill its blank with the challenge the video shows, in `cta_line` only). Use exactly the one `anim-status` assigns.
+- **Calls to action keep rotating** (`[animation.ctas]`, 8). Use exactly the one `anim-status` assigns. (Chika, 2026-12-14,
+  turned down `save_this`, `follow_tomorrow` and `try_challenge`: don't add them back.)
 
 ## What Chika asked for (2026-12-12)
 - **30-60 seconds, more dialogue.** 14-20 beats. Full spoken sentences that lead into each other, not three-word fragments.
