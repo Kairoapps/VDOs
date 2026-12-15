@@ -1,0 +1,410 @@
+{
+ "id": "A20261215-001",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "you-keep-every-streak-alive-except-waking-up",
+ "title": "you keep every streak alive. except waking up.",
+ "summary": "You keep every streak alive, the daily lesson, the word puzzle, even at 11:58 at night, but you slap your alarm quiet every morning. Unsnooze counts your mornings: a wake-up streak, a calendar of the days you made it, streak freezes and an evening reminder when the streak is at risk.",
+ "subject": "streaks",
+ "music": "chill-soft",
+ "theme": "clean",
+ "hook_shape": "confession",
+ "voice_name": "Jessica",
+ "voice_id": "cgSgspJ2msm6clMCkdW9",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "search_app_store",
+ "cta_line": "Search Unsnooze on the App Store.",
+ "cta_card": {
+  "title": [
+   "Get Unsnooze",
+   "on the App Store"
+  ],
+  "bio": "SEARCH UNSNOOZE"
+ },
+ "hook_candidates": [
+  "you keep every streak alive. except waking up.",
+  "you'd do anything to not break a streak.",
+  "your longest streak isn't getting out of bed."
+ ],
+ "beats": [
+  {
+   "shot": "cinema",
+   "p": {
+    "mode": "type"
+   },
+   "min": 2.6,
+   "cap_pos": "top",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "STREAK",
+     "big": "212 DAYS",
+     "accent": "green",
+     "at": 0.3,
+     "x": 330,
+     "y": 820
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.3,
+     "vol": 0.6
+    }
+   ],
+   "line": "You keep every streak alive except waking up.",
+   "caption": "you keep *every streak* alive.\nexcept waking up."
+  },
+  {
+   "shot": "bathroom",
+   "min": 1.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "DAILY LESSON",
+     "big": "DONE",
+     "accent": "green",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.9,
+     "vol": 0.5
+    }
+   ],
+   "line": "Your daily lesson mid-toothbrush.",
+   "caption": "your daily lesson,\n*mid-toothbrush.*"
+  },
+  {
+   "shot": "bus_inside",
+   "min": 1.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "WORD PUZZLE",
+     "big": "DAY 87",
+     "accent": "green",
+     "at": 0.15,
+     "x": 290,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.0,
+     "vol": 0.5,
+     "dur": 2.0
+    }
+   ],
+   "line": "Your word puzzle on the bus.",
+   "caption": "your word puzzle,\n*on the bus.*"
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "late",
+    "view": "close",
+    "tilt": 8
+   },
+   "min": 1.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "RIGHT NOW",
+     "big": "11:58 PM",
+     "accent": "red",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.4,
+     "vol": 0.6
+    }
+   ],
+   "line": "At midnight, you save it.",
+   "caption": "at midnight\n*you save it.*"
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true
+   },
+   "min": 2.2,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "WAKE-UP STREAK",
+     "big": "0 DAYS",
+     "accent": "red",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.7,
+     "vol": 0.7
+    },
+    {
+     "name": "flop",
+     "at": 1.6,
+     "vol": 0.7
+    }
+   ],
+   "line": "But your alarm gets slapped.",
+   "caption": "but your alarm\n*gets slapped.*"
+  },
+  {
+   "shot": "bus_inside",
+   "p": {
+    "mode": "talk"
+   },
+   "min": 1.4,
+   "line": "You show up when something's counting.",
+   "caption": "you show up when\n*something's counting.*"
+  },
+  {
+   "shot": "bus_inside",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 1.4,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built Unsnooze.",
+   "caption": "so we built\n*unsnooze.*"
+  },
+  {
+   "shot": "shake_phone",
+   "min": 1.4,
+   "ring": true,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "shake",
+     "from": 22,
+     "to": 50,
+     "total": 50
+    }
+   ],
+   "line": "Shake your phone to stop it,",
+   "caption": "*shake your phone*\nto stop it,"
+  },
+  {
+   "shot": "thinking",
+   "p": {
+    "tilt": 6
+   },
+   "min": 1.4,
+   "ring": true,
+   "overlay": [
+    {
+     "type": "tiles",
+     "names": [
+      "math"
+     ],
+     "ats": [
+      0.1
+     ]
+    }
+   ],
+   "line": "or do math,",
+   "caption": "or *do math,*"
+  },
+  {
+   "shot": "door_dash",
+   "p": {
+    "mode": "calm"
+   },
+   "min": 1.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "WAKE-UP STREAK",
+     "big": "DAY 12",
+     "accent": "green",
+     "at": 0.3,
+     "x": 290,
+     "y": 180
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.3,
+     "vol": 0.6
+    }
+   ],
+   "line": "and your streak grows.",
+   "caption": "and your\n*streak grows.*"
+  },
+  {
+   "shot": "home_desk",
+   "p": {
+    "mode": "ready"
+   },
+   "min": 1.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "DECEMBER",
+     "big": "12 / 12",
+     "accent": "green",
+     "at": 0.2,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "A calendar marks your days.",
+   "caption": "a calendar\n*marks your days.*"
+  },
+  {
+   "shot": "dog_wake",
+   "min": 1.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "STREAK FREEZE",
+     "big": "SAVED",
+     "accent": "orange",
+     "at": 0.4,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.4,
+     "vol": 0.5
+    }
+   ],
+   "line": "A streak freeze covers a miss.",
+   "caption": "a *streak freeze*\ncovers a miss."
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "set"
+   },
+   "min": 1.4,
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "Unsnooze",
+     "text": "streak at risk",
+     "side": "left",
+     "at": 0.3,
+     "x": 430,
+     "y": 260
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.3,
+     "vol": 0.6
+    }
+   ],
+   "line": "It nudges you when it's at risk.",
+   "caption": "it nudges you when\nit's *at risk.*"
+  },
+  {
+   "shot": "bus_inside",
+   "p": {
+    "mode": "sit",
+    "view": "close"
+   },
+   "min": 1.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "WAKE-UP STREAK",
+     "big": "DAY 30",
+     "accent": "green",
+     "at": 0.2,
+     "x": 330,
+     "y": 200
+    }
+   ],
+   "line": "Now waking up is your streak.",
+   "caption": "now waking up\nis *your streak.*"
+  }
+ ],
+ "look": {
+  "name": "night owl den / cap hair",
+  "room": "night owl den",
+  "skin": "#e0ac84",
+  "skinD": "#b88260",
+  "cheek": "#d8826a",
+  "hair": "#e8e0d0",
+  "hairStyle": "cap",
+  "glasses": true,
+  "beard": false,
+  "freckles": false,
+  "top": "#b07ae8",
+  "top2": "#8a58c8",
+  "pants": "#2a2a30",
+  "shoe": "#e8556a",
+  "sole": "#f06a39",
+  "beardColor": "#2a1a12",
+  "pack": "#2a2a30",
+  "capColor": "#3a5a9a",
+  "wall": "#7a6ad0",
+  "wallTex": "plain",
+  "floorKind": "carpet",
+  "floor": [
+   "#3a3450",
+   "#342e48"
+  ],
+  "floorLine": "#4a4466",
+  "quilt": [
+   "#2a2a40",
+   "#e8556a",
+   "#2a2a40",
+   "#5ac8e8"
+  ],
+  "rug": "#5ac8e8",
+  "rugTrim": "#2a2a40",
+  "curtain": "#2a2a40",
+  "poster": "#5ac8e8",
+  "wood": "#2a2a34",
+  "frame": "#1a1a22",
+  "sheet": "#d8d4f0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#5ac8e8",
+  "tall": 1.0,
+  "wide": 1.0,
+  "headS": 0.9,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "headphones"
+ },
+ "voice_dir": "vo"
+}

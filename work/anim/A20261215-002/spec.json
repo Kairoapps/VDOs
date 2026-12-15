@@ -1,0 +1,346 @@
+{
+ "id": "A20261215-002",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "your-alarm-wants-twenty-squats",
+ "title": "your alarm wants 20 squats. half squats don't count.",
+ "summary": "Your alarm wants twenty squats and half squats don't count: it rings until your whole body is in the frame and you do real ones. That's the squat challenge in Unsnooze; you pick the number, and by twenty you're up, making breakfast and first to the court.",
+ "subject": "challenge_spotlight",
+ "music": "hiphop-outside",
+ "theme": "classic",
+ "hook_shape": "number",
+ "voice_name": "Chris",
+ "voice_id": "iP95p4xoKVk53GoZ742B",
+ "voice_settings": {
+  "stability": 0.6,
+  "speed": 1.0
+ },
+ "cta_style": "send_to_friend",
+ "cta_line": "Send this to that one friend who skips leg day.",
+ "cta_card": {
+  "title": [
+   "Send This to",
+   "That One Friend"
+  ],
+  "bio": "LINK IN BIO"
+ },
+ "hook_candidates": [
+  "your alarm wants 20 squats. half squats don't count.",
+  "20 squats. that's how your alarm turns off.",
+  "20 squats stand between you and a quiet room."
+ ],
+ "beats": [
+  {
+   "shot": "squats",
+   "min": 2.8,
+   "ring": true,
+   "cap_pos": "top",
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "squats",
+     "from": 2,
+     "to": 4,
+     "total": 20
+    }
+   ],
+   "line": "Your alarm wants twenty squats, and half squats don't count.",
+   "caption": "your alarm wants *20 squats.*\nhalf squats don't count."
+  },
+  {
+   "shot": "squats",
+   "p": {
+    "tilt": 8
+   },
+   "min": 2.6,
+   "ring": true,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM",
+     "big": "6:00 AM",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "It rings until your whole body is in frame.",
+   "caption": "it rings until your\n*whole body* is in frame."
+  },
+  {
+   "shot": "squats",
+   "min": 2.6,
+   "ring": true,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "DOESN'T COUNT",
+     "color": "red",
+     "at": 1.2,
+     "x": 560,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 1.3,
+     "vol": 0.5
+    }
+   ],
+   "line": "You try a lazy half squat. The counter doesn't move.",
+   "caption": "you try a lazy half squat.\n*the counter doesn't move.*"
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "talk"
+   },
+   "min": 1.8,
+   "line": "You can sleep through a sound.",
+   "caption": "you can sleep\n*through a sound.*"
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "talk"
+   },
+   "min": 1.8,
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ],
+   "line": "Nobody sleeps through twenty squats.",
+   "caption": "nobody sleeps through\n*20 squats.*"
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "That's the squat challenge in Unsnooze.",
+   "caption": "that's the *squat challenge*\nin unsnooze."
+  },
+  {
+   "shot": "squats",
+   "p": {
+    "tilt": 8
+   },
+   "min": 2.6,
+   "ring": true,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "squats",
+     "from": 14,
+     "to": 17,
+     "total": 20
+    }
+   ],
+   "line": "Your camera tracks you, so only real squats count.",
+   "caption": "your camera tracks you.\n*only real squats count.*"
+  },
+  {
+   "shot": "library_study",
+   "p": {
+    "mode": "phone"
+   },
+   "min": 3.0,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SQUATS",
+     "big": "x 20",
+     "accent": "orange",
+     "at": 0.3,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ],
+   "line": "You pick the number: five if you're kind, twenty if you're honest.",
+   "caption": "five if you're kind.\n*twenty if you're honest.*"
+  },
+  {
+   "shot": "kitchen_you",
+   "p": {
+    "mug": true,
+    "tilt": 9
+   },
+   "min": 2.0,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "DISMISSED",
+     "color": "green",
+     "at": 0.5,
+     "x": 560,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ],
+   "line": "At twenty, it goes quiet.",
+   "caption": "at twenty\n*it goes quiet.*"
+  },
+  {
+   "shot": "stove_cook",
+   "p": {
+    "tilt": 9
+   },
+   "min": 2.0,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 1.3,
+     "vol": 0.5
+    }
+   ],
+   "line": "By then you're up, making breakfast.",
+   "caption": "by then you're up,\n*making breakfast.*"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "min": 2.6,
+   "line": "Not into squats? Try jumping jacks, or making your bed.",
+   "caption": "not into squats? *jumping jacks.*\nor *making your bed.*"
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "early"
+   },
+   "min": 3.0,
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 0.4,
+     "vol": 0.5
+    },
+    {
+     "name": "thud",
+     "at": 1.0,
+     "vol": 0.5
+    }
+   ],
+   "line": "So when your friends show up, you're already warm.",
+   "caption": "when your friends show up\nyou're *already warm.*"
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "play"
+   },
+   "min": 3.0,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.5,
+     "vol": 0.7
+    }
+   ],
+   "line": "Twenty squats before sunrise will do that.",
+   "caption": "20 squats before sunrise\n*will do that.*"
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "end",
+    "view": "close"
+   },
+   "min": 2.8,
+   "line": "Your alarm wants twenty squats. Give it real ones.",
+   "caption": "your alarm wants 20 squats.\n*give it real ones.*"
+  }
+ ],
+ "look": {
+  "name": "green studio / spiky hair",
+  "room": "green studio",
+  "skin": "#f1c6a6",
+  "skinD": "#d49a7a",
+  "cheek": "#e89a8a",
+  "hair": "#e05a9a",
+  "hairStyle": "spiky",
+  "glasses": false,
+  "beard": false,
+  "freckles": true,
+  "top": "#3a9a6a",
+  "top2": "#2a7a52",
+  "pants": "#c8b89a",
+  "shoe": "#e8556a",
+  "sole": "#f06a39",
+  "beardColor": "#2a1a12",
+  "pack": "#3a5a9a",
+  "capColor": "#e8b23a",
+  "wall": "#a8d8b0",
+  "wallTex": "stripes",
+  "floorKind": "wood",
+  "floor": [
+   "#c89a60",
+   "#b88a54",
+   "#d0a468"
+  ],
+  "floorLine": "#8a6238",
+  "quilt": [
+   "#f2e2b0",
+   "#3a7a5a",
+   "#e07a3a",
+   "#f2e2b0"
+  ],
+  "rug": "#e8b23a",
+  "rugTrim": "#3a7a5a",
+  "curtain": "#f2e2b0",
+  "poster": "#3a7a5a",
+  "wood": "#a07040",
+  "frame": "#f2e2b0",
+  "sheet": "#fbf6e8",
+  "plant": true,
+  "lights": false,
+  "art": "#e07a3a",
+  "tall": 1.0,
+  "wide": 1.24,
+  "headS": 1.0,
+  "sleeves": "short",
+  "shorts": false,
+  "acc": "headphones"
+ },
+ "voice_dir": "vo"
+}

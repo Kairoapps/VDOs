@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "challenge_spotlight",
+  "summary": "Your alarm wants twenty squats and half squats don't count: it rings until your whole body is in the frame and you do real ones. That's the squat challenge in Unsnooze; you pick the number, and by twenty you're up, making breakfast and first to the court.",
+  "style": "low_poly",
+  "concept": "your-alarm-wants-twenty-squats",
+  "title": "your alarm wants 20 squats. half squats don't count.",
+  "voice": "elevenlabs",
+  "music": "hiphop-outside",
+  "voice_name": "Chris",
+  "cta_style": "send_to_friend",
+  "cta_line": "Send this to that one friend who skips leg day.",
+  "look": "classic",
+  "hook_shape": "number",
+  "subject": "challenge_spotlight"
+}

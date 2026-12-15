@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "streaks",
+  "summary": "You keep every streak alive, the daily lesson, the word puzzle, even at 11:58 at night, but your alarm gets slapped every morning. Unsnooze counts your mornings: a wake-up streak, a calendar of the days you made it, streak freezes and an evening reminder when the streak is at risk.",
+  "style": "low_poly",
+  "concept": "you-keep-every-streak-alive-except-waking-up",
+  "title": "you keep every streak alive. except waking up.",
+  "voice": "elevenlabs",
+  "music": "chill-soft",
+  "voice_name": "Jessica",
+  "cta_style": "search_app_store",
+  "cta_line": "Search Unsnooze on the App Store.",
+  "look": "clean",
+  "hook_shape": "confession",
+  "subject": "streaks"
+}

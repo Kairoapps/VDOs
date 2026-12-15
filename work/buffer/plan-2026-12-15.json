@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-15",
+ "slots": [
+  {
+   "variant_id": "A20261215-002_v1",
+   "clip_id": "A20261215-002",
+   "kind": "animation",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261215-002_v1_07b3c9.mp4",
+   "file": "A20261215-002_v1_07b3c9.mp4",
+   "scheduled_at": "2026-12-15T10:00:00-05:00",
+   "time_slot": "10:00",
+   "daypart": "morning",
+   "hashtags": [
+    "#sleep",
+    "#lowpoly",
+    "#wakeup"
+   ],
+   "hashtag_set": "#sleep #lowpoly #wakeup",
+   "description_style": "hook",
+   "post_caption_style": "hook",
+   "post_emoji": "1",
+   "hook": "your alarm wants 20 squats. half squats don't count.",
+   "summary": "Your alarm wants twenty squats and half squats don't count: it rings until your whole body is in the frame and you do real ones. That's the squat challenge in Unsnooze; you pick the number, and by twenty you're up, making breakfast and first to the court.",
+   "duration_s": 46.9,
+   "music": "hiphop-outside",
+   "voice": "Chris",
+   "cta_style": "send_to_friend",
+   "cta_line": "Send this to that one friend who skips leg day.",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  },
+  {
+   "variant_id": "A20261215-001_v1",
+   "clip_id": "A20261215-001",
+   "kind": "animation",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261215-001_v1_9348f3.mp4",
+   "file": "A20261215-001_v1_9348f3.mp4",
+   "scheduled_at": "2026-12-15T20:00:00-05:00",
+   "time_slot": "20:00",
+   "daypart": "night",
+   "hashtags": [
+    "#productivity",
+    "#motivation"
+   ],
+   "hashtag_set": "#productivity #motivation",
+   "description_style": "download",
+   "post_caption_style": "download",
+   "post_emoji": "1",
+   "hook": "you keep every streak alive. except waking up.",
+   "summary": "You keep every streak alive, the daily lesson, the word puzzle, even at 11:58 at night, but your alarm gets slapped every morning. Unsnooze counts your mornings: a wake-up streak, a calendar of the days you made it, streak freezes and an evening reminder when the streak is at risk.",
+   "duration_s": 33.6,
+   "music": "chill-soft",
+   "voice": "Jessica",
+   "cta_style": "search_app_store",
+   "cta_line": "Search Unsnooze on the App Store.",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  }
+ ],
+ "shortfall": 0,
+ "animations_ready": 2,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ]
+}

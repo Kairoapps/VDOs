@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261215-002_v1",
+   "scheduled_at": "2026-12-15T10:00:00-05:00",
+   "time_slot": "10:00",
+   "hashtag_set": "#sleep #lowpoly #wakeup",
+   "post_caption_style": "hook",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b20d12c54d6a426ba9fdf82",
+     "caption": "your alarm wants 20 squats. real ones 😤 #sleep #lowpoly #wakeup",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b20d14154d6a426ba9fe00b",
+     "caption": "your alarm wants 20 squats. real ones 😤\n\n#sleep #lowpoly #wakeup",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b20d142eb329bc9ebc86f3e",
+     "caption": "your alarm wants 20 squats. real ones 😤\n\n#sleep #lowpoly #wakeup",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b20d142eb329bc9ebc86f41",
+     "caption": "your alarm wants 20 squats. real ones 😤\n\n#sleep #lowpoly #wakeup",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261215-001_v1",
+   "scheduled_at": "2026-12-15T20:00:00-05:00",
+   "time_slot": "20:00",
+   "hashtag_set": "#productivity #motivation",
+   "post_caption_style": "download",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b20d14376fbc494e9a29444",
+     "caption": "Download Unsnooze. the one streak you keep losing is getting up ⏰ #productivity #motivation",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b20d144116c75075ce58cda",
+     "caption": "Download Unsnooze\nthe one streak you keep losing is getting up ⏰\n\n#productivity #motivation",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b20d14408e878e28e7603da",
+     "caption": "Download Unsnooze\nthe one streak you keep losing is getting up ⏰\n\n#productivity #motivation",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b20d145eb329bc9ebc86f5b",
+     "caption": "Download Unsnooze\nthe one streak you keep losing is getting up ⏰\n\n#productivity #motivation",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}
