@@ -1,0 +1,322 @@
+{
+ "id": "A20261216-001",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "imagine-your-alarm-was-your-own-voice",
+ "title": "imagine your alarm was your own voice.",
+ "summary": "Imagine your alarm was your own voice: tonight you record a message for tomorrow's you, and at six it's you, from last night, saying the run was your idea. Unsnooze lets you record your own alarm, up to two minutes, and it plays until you finish a challenge like push-ups or typing your own sentence.",
+ "subject": "feature_voice",
+ "music": "ambient-thoughtful",
+ "theme": "bold",
+ "hook_shape": "imagine",
+ "voice_name": "Will",
+ "voice_id": "bIHbv24MWmeRgasZH58o",
+ "voice_settings": {
+  "stability": 0.6,
+  "speed": 1.0
+ },
+ "cta_style": "friend_plus_link",
+ "cta_line": "Send this to that one friend who never listens. Then download Unsnooze, link in bio.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "LINK IN BIO"
+ },
+ "hook_candidates": [
+  "imagine your alarm was your own voice.",
+  "imagine last night's you woke you up.",
+  "imagine waking up to a message from yourself."
+ ],
+ "beats": [
+  {
+   "shot": "library_study",
+   "p": {
+    "mode": "phone"
+   },
+   "min": 2.4,
+   "cap_pos": "top",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "RECORDING",
+     "big": "0:12",
+     "accent": "red",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.15,
+     "vol": 0.6
+    }
+   ],
+   "line": "Imagine your alarm was your own voice.",
+   "caption": "imagine your alarm was\n*your own voice.*"
+  },
+  {
+   "shot": "library_study",
+   "p": {
+    "mode": "talk",
+    "view": "close"
+   },
+   "min": 1.3,
+   "line": "Tonight, you record it.",
+   "caption": "tonight, *you record it.*"
+  },
+  {
+   "shot": "shoes_door",
+   "p": {
+    "mode": "promise"
+   },
+   "min": 1.3,
+   "line": "You know your excuses.",
+   "caption": "you know *your excuses.*"
+  },
+  {
+   "shot": "nightstand_ring",
+   "p": {
+    "clock": "6:00"
+   },
+   "min": 1.3,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM",
+     "big": "6:00 AM",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.2,
+     "vol": 0.6
+    }
+   ],
+   "line": "At six, it plays,",
+   "caption": "at six, *it plays,*"
+  },
+  {
+   "shot": "dog_up",
+   "p": {
+    "ring": true
+   },
+   "min": 1.3,
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "last night you",
+     "text": "get up. the run was YOUR idea.",
+     "side": "left",
+     "at": 0.3,
+     "x": 540,
+     "y": 300
+    }
+   ],
+   "line": "and it's you, from last night.",
+   "caption": "and it's you,\n*from last night.*"
+  },
+  {
+   "shot": "bolt_upright",
+   "min": 1.3,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.1,
+     "vol": 0.5
+    }
+   ],
+   "line": "You can't argue with you.",
+   "caption": "you can't *argue with you.*"
+  },
+  {
+   "shot": "shoes_door",
+   "p": {
+    "mode": "phone",
+    "tilt": 7
+   },
+   "lift": true,
+   "min": 1.8,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "Unsnooze lets you record your alarm,",
+   "caption": "*unsnooze* lets you\nrecord your alarm,"
+  },
+  {
+   "shot": "shoes_door",
+   "p": {
+    "mode": "talk",
+    "tilt": 7
+   },
+   "min": 1.3,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "UP TO",
+     "big": "2:00",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "up to two minutes,",
+   "caption": "up to *two minutes,*"
+  },
+  {
+   "shot": "kitchen_mate",
+   "min": 1.8,
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "your roommate",
+     "text": "PLEASE. get. up.",
+     "side": "right",
+     "at": 0.4,
+     "x": 560,
+     "y": 300
+    }
+   ],
+   "line": "a pep talk, or a threat.",
+   "caption": "a pep talk, *or a threat.*"
+  },
+  {
+   "shot": "pushups",
+   "min": 1.8,
+   "ring": true,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 540,
+     "y": 350,
+     "rot": 0,
+     "scale": 0.58,
+     "screen": "pushups",
+     "from": 6,
+     "to": 9,
+     "total": 10
+    }
+   ],
+   "line": "It plays until you do push-ups,",
+   "caption": "it plays until you\n*do push-ups,*"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "min": 1.3,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.9,
+     "vol": 0.8
+    }
+   ],
+   "line": "or type your own sentence.",
+   "caption": "or type *your own sentence.*"
+  },
+  {
+   "shot": "shoes_door",
+   "p": {
+    "mode": "tie"
+   },
+   "min": 1.3,
+   "line": "So you lace up,",
+   "caption": "so you *lace up,*"
+  },
+  {
+   "shot": "park_run",
+   "p": {
+    "mode": "run",
+    "tilt": 5
+   },
+   "min": 1.3,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "vol": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "line": "and you're out early.",
+   "caption": "and you're *out early.*"
+  },
+  {
+   "shot": "park_run",
+   "p": {
+    "mode": "end"
+   },
+   "min": 1.8,
+   "line": "The one voice you can't ignore.",
+   "caption": "the one voice\n*you can't ignore.*"
+  }
+ ],
+ "look": {
+  "name": "sunny apartment / cap hair",
+  "room": "sunny apartment",
+  "skin": "#5a3520",
+  "skinD": "#3e2414",
+  "cheek": "#7a3a26",
+  "hair": "#2a2a2a",
+  "hairStyle": "cap",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#5a8af0",
+  "top2": "#3e6ad0",
+  "pants": "#d8c8a8",
+  "shoe": "#2a2a30",
+  "sole": "#f06a39",
+  "beardColor": "#2a2a2a",
+  "pack": "#f06a39",
+  "capColor": "#e8b23a",
+  "wall": "#fbe6b0",
+  "wallTex": "plain",
+  "floorKind": "tile",
+  "floor": [
+   "#e8d8c0",
+   "#dccab0"
+  ],
+  "floorLine": "#c0ac90",
+  "quilt": [
+   "#f2a03a",
+   "#ffffff",
+   "#5a8af0",
+   "#ffffff"
+  ],
+  "rug": "#5a8af0",
+  "rugTrim": "#fbe6b0",
+  "curtain": "#f2a03a",
+  "poster": "#5a8af0",
+  "wood": "#d8b080",
+  "frame": "#ffffff",
+  "sheet": "#ffffff",
+  "plant": true,
+  "lights": false,
+  "art": "#5a8af0",
+  "tall": 0.9,
+  "wide": 0.86,
+  "headS": 1.2,
+  "sleeves": "long",
+  "shorts": true,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "random_challenge",
+  "summary": "Your alarm never changes, so your hand turns it off before you're awake. Unsnooze has a Random mode that gives you a surprise challenge every morning: a maze on Monday, dancing on Tuesday, Simon Says on Wednesday.",
+  "style": "low_poly",
+  "concept": "your-alarm-never-changes-this-one-changes-every-morning",
+  "title": "your alarm never changes. this one changes every morning.",
+  "voice": "elevenlabs",
+  "music": "feel-good-feel",
+  "voice_name": "River",
+  "cta_style": "set_one_alarm",
+  "cta_line": "Set one alarm with Unsnooze tonight. Link in bio.",
+  "look": "pop",
+  "hook_shape": "comparison",
+  "subject": "random_challenge"
+}

@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261216-002_v1",
+   "scheduled_at": "2026-12-16T10:00:00-05:00",
+   "time_slot": "10:00",
+   "hashtag_set": "#animation #morningperson",
+   "post_caption_style": "one_liner",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b2221043926306790438a63",
+     "caption": "same alarm, same result. #animation #morningperson",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b222116ff6a6920646fb13f",
+     "caption": "same alarm, same result.\n\n#animation #morningperson",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b2221163926306790438e80",
+     "caption": "same alarm, same result.\n\n#animation #morningperson",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b222117ff6a6920646fb140",
+     "caption": "same alarm, same result.\n\n#animation #morningperson",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261216-001_v1",
+   "scheduled_at": "2026-12-16T18:00:00-05:00",
+   "time_slot": "18:00",
+   "hashtag_set": "#3danimation #habits #college #discipline",
+   "post_caption_style": "soft_pitch",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b22211815fab30c3c5a08ae",
+     "caption": "the alarm that sounds like last night's you. Unsnooze, link in bio #3danimation #habits #college #discipline",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b2221187015302f331df04b",
+     "caption": "the alarm that sounds like last night's you. Unsnooze, link in bio\n\n#3danimation #habits #college #discipline",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b2221193bd148c2c9ae559f",
+     "caption": "the alarm that sounds like last night's you. Unsnooze, link in bio\n\n#3danimation #habits #college #discipline",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b2221193926306790438e85",
+     "caption": "the alarm that sounds like last night's you. Unsnooze, link in bio\n\n#3danimation #habits #college #discipline",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

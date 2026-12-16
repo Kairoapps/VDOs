@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "feature_voice",
+  "summary": "Imagine your alarm was your own voice: tonight you record a message for tomorrow's you, and at six it's you, from last night, saying the run was your idea. Unsnooze lets you record your own alarm, up to two minutes, and it plays until you finish a challenge like push-ups or typing your own sentence.",
+  "style": "low_poly",
+  "concept": "imagine-your-alarm-was-your-own-voice",
+  "title": "imagine your alarm was your own voice.",
+  "voice": "elevenlabs",
+  "music": "ambient-thoughtful",
+  "voice_name": "Will",
+  "cta_style": "friend_plus_link",
+  "cta_line": "Send this to that one friend who never listens. Then download Unsnooze, link in bio.",
+  "look": "bold",
+  "hook_shape": "imagine",
+  "subject": "feature_voice"
+}

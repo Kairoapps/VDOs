@@ -1,0 +1,376 @@
+{
+ "id": "A20261216-002",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "your-alarm-never-changes-this-one-changes-every-morning",
+ "title": "your alarm never changes. this one changes every morning.",
+ "summary": "Your alarm never changes, so your hand turns it off before you're awake. Unsnooze has a Random mode that gives you a surprise challenge every morning: a maze on Monday, dancing on Tuesday, Simon Says on Wednesday.",
+ "subject": "random_challenge",
+ "music": "feel-good-feel",
+ "theme": "pop",
+ "hook_shape": "comparison",
+ "voice_name": "River",
+ "voice_id": "SAz9YHcvj6GT2YYXdXww",
+ "voice_settings": {
+  "stability": 0.7,
+  "speed": 1.0
+ },
+ "cta_style": "set_one_alarm",
+ "cta_line": "Set one alarm with Unsnooze tonight. Link in bio.",
+ "cta_card": {
+  "title": [
+   "Set One Alarm",
+   "Tonight"
+  ],
+  "bio": "LINK IN BIO"
+ },
+ "hook_candidates": [
+  "your alarm never changes. this one changes every morning.",
+  "same alarm for years. this one is new every morning.",
+  "you know your alarm by heart. not this one."
+ ],
+ "beats": [
+  {
+   "shot": "alarm_slapped",
+   "min": 3.2,
+   "cap_pos": "top",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SAME ALARM",
+     "big": "DAY 412",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 560
+    }
+   ],
+   "line": "Your alarm never changes. This one changes every morning.",
+   "caption": "your alarm *never changes.*\nthis one changes every morning."
+  },
+  {
+   "shot": "nightstand_ring",
+   "p": {
+    "clock": "6:30"
+   },
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ALARM",
+     "big": "6:30 AM",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "It's the same sound, at the same time,",
+   "caption": "the same sound,\n*the same time,*"
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true,
+    "once": true
+   },
+   "min": 3.0,
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.6,
+     "vol": 0.8
+    }
+   ],
+   "line": "so your hand finds it before you wake up.",
+   "caption": "your hand finds it\n*before you wake up.*"
+  },
+  {
+   "shot": "chair_clothes",
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "NOW",
+     "big": "8:40 AM",
+     "accent": "red",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "vol": 0.6,
+     "dur": 1.6
+    }
+   ],
+   "line": "Then you're hopping into a shoe at eight forty.",
+   "caption": "then you're hopping\ninto a shoe *at 8:40.*"
+  },
+  {
+   "shot": "crosswalk",
+   "p": {
+    "mode": "talk",
+    "view": "close",
+    "tilt": 8
+   },
+   "min": 2.4,
+   "line": "You can sleep through anything you know by heart.",
+   "caption": "you can sleep through anything\nyou *know by heart.*"
+  },
+  {
+   "shot": "crosswalk",
+   "p": {
+    "mode": "phone",
+    "view": "close",
+    "tilt": 8
+   },
+   "lift": true,
+   "min": 2.4,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built an alarm you can't learn: Unsnooze.",
+   "caption": "an alarm you *can't learn:*\nunsnooze."
+  },
+  {
+   "shot": "cafe_order",
+   "p": {
+    "mode": "phone",
+    "view": "close"
+   },
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "screen": "grid"
+    }
+   ],
+   "line": "Set it to Random, and you get a surprise challenge every morning.",
+   "caption": "set it to *random:* a surprise\nchallenge every morning."
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "min": 2.4,
+   "ring": true,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "MONDAY",
+     "big": "MAZE",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "Monday, you draw your way out of a maze.",
+   "caption": "monday: you draw your way\n*out of a maze.*"
+  },
+  {
+   "shot": "dance",
+   "p": {
+    "mode": "freeze"
+   },
+   "min": 3.6,
+   "ring": true,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "TUESDAY",
+     "big": "DANCING",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    },
+    {
+     "type": "stamp",
+     "text": "TIMER FROZEN",
+     "color": "red",
+     "at": 1.7,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "Tuesday, you dance, and the timer freezes when you stop.",
+   "caption": "tuesday: you dance. stop,\nand *the timer freezes.*"
+  },
+  {
+   "shot": "simon_says",
+   "min": 3.4,
+   "ring": true,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "WEDNESDAY",
+     "big": "SIMON SAYS",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 390,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 2.3,
+     "vol": 0.7
+    }
+   ],
+   "line": "Wednesday, it's Simon Says: touch your nose.",
+   "caption": "wednesday: simon says\n*touch your nose.*"
+  },
+  {
+   "shot": "wardrobe",
+   "p": {
+    "mode": "talk",
+    "view": "close",
+    "tilt": 12
+   },
+   "min": 2.4,
+   "line": "You never know which one is coming.",
+   "caption": "you never know\n*which one is coming.*"
+  },
+  {
+   "shot": "wardrobe",
+   "p": {
+    "mode": "phone",
+    "view": "close",
+    "tilt": 12
+   },
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "EXPLORE TAB",
+     "big": "PRACTICE",
+     "accent": "green",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "You can practice them in the Explore tab.",
+   "caption": "practice them\nin the *explore tab.*"
+  },
+  {
+   "shot": "stretch_win",
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "DISMISSED",
+     "color": "green",
+     "at": 0.9,
+     "x": 650,
+     "y": 470
+    }
+   ],
+   "line": "By the time you finish, you're awake,",
+   "caption": "by the time you finish\n*you're awake,*"
+  },
+  {
+   "shot": "breakfast",
+   "p": {
+    "mode": "sit"
+   },
+   "min": 2.4,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.3,
+     "vol": 0.5
+    }
+   ],
+   "line": "you sit down for breakfast,",
+   "caption": "you *sit down*\nfor breakfast,"
+  },
+  {
+   "shot": "crosswalk",
+   "p": {
+    "mode": "calm"
+   },
+   "min": 2.4,
+   "line": "and you walk out with time to spare.",
+   "caption": "and you walk out\n*with time to spare.*"
+  },
+  {
+   "shot": "crosswalk",
+   "p": {
+    "mode": "calm",
+    "view": "close"
+   },
+   "min": 2.4,
+   "line": "Your old alarm never changed. This one changes every morning.",
+   "caption": "your old alarm never changed.\n*this one changes every morning.*"
+  }
+ ],
+ "look": {
+  "name": "gamer room / bun hair",
+  "room": "gamer room",
+  "skin": "#e0ac84",
+  "skinD": "#b88260",
+  "cheek": "#d8826a",
+  "hair": "#a8442a",
+  "hairStyle": "bun",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#f2d24a",
+  "top2": "#d0b030",
+  "pants": "#3a4a3a",
+  "shoe": "#e8556a",
+  "sole": "#2a2a30",
+  "beardColor": "#a8442a",
+  "pack": "#3a9a6a",
+  "capColor": "#3a9a6a",
+  "wall": "#3a3a48",
+  "wallTex": "block",
+  "floorKind": "carpet",
+  "floor": [
+   "#2a2a32",
+   "#26262e"
+  ],
+  "floorLine": "#3a3a46",
+  "quilt": [
+   "#e8556a",
+   "#1a1a22",
+   "#5af08a",
+   "#1a1a22"
+  ],
+  "rug": "#1a1a22",
+  "rugTrim": "#5af08a",
+  "curtain": "#e8556a",
+  "poster": "#5af08a",
+  "wood": "#1a1a22",
+  "frame": "#2a2a32",
+  "sheet": "#c8c8d0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#e8556a",
+  "tall": 1.08,
+  "wide": 1.0,
+  "headS": 1.2,
+  "sleeves": "short",
+  "shorts": false,
+  "acc": "headphones"
+ },
+ "voice_dir": "vo"
+}
