@@ -37,8 +37,9 @@ unless it is one of the two.
   funny recording, the challenge in action) and keep the hook, callback and "talk to the viewer" rules.
 - **Background music is quieter** (`music_gain` 0.25 and a deeper dip under the voice; set in `config.toml`, applied by
   `build.py`). Don't raise it in a spec.
-- **Calls to action keep rotating** (`[animation.ctas]`, 8). Use exactly the one `anim-status` assigns. (Chika, 2026-12-14,
-  turned down `save_this`, `follow_tomorrow` and `try_challenge`: don't add them back.)
+- **Calls to action keep rotating** (`[animation.ctas]`, 5). Use exactly the one `anim-status` assigns. (Chika, 2026-12-14,
+  turned down `save_this`, `follow_tomorrow` and `try_challenge`; 2026-12-17 also dropped `try_tomorrow`, `set_one_alarm`
+  and `name_only`: don't add any of them back.)
 
 ## What Chika asked for (2026-12-12)
 - **30-60 seconds, more dialogue.** 14-20 beats. Full spoken sentences that lead into each other, not three-word fragments.
@@ -49,7 +50,7 @@ unless it is one of the two.
   or no music at all.
 - **Different voices** are allowed now (`[animation.voices]` in `config.toml`). One narrator per video.
 - **Different calls to action** (`[animation.ctas]`): the last spoken line and the wording on the download card change; the card
-  design itself stays. Two of them are special (Chika, 2026-12-12): `comment_unsnooze` ("Comment Unsnooze...") is the only
+  design itself stays. Two of them are special (Chika, 2026-12-12): `comment_unsnooze` ("Comment Unsnooze if you want the app.", Chika 2026-12-17) is the only
   place a video may ask for a comment, and it never promises to send anything (there is no auto-reply yet); `send_to_friend` /
   `friend_plus_link` have a blank ("Send this to that one friend who ___."): fill it to fit the story ("...who has six alarms",
   "...who is always ten minutes late") in both `cta_line` and nothing else. Any other video does not ask for comments.

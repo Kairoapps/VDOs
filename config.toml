@@ -92,12 +92,11 @@ elevenlabs_speed = 0.9
 # a ManyChat auto-reply may be added later; until then never promise to send anything). "Send this to that one friend who ___"
 # is another; fill the blank to fit the video's story, and it can be combined with another call to action.
 # Outside these two entries, videos and descriptions still don't ask for comments.
+# Chika, 2026-12-17: dropped try_tomorrow, set_one_alarm and name_only (don't add them back); comment_unsnooze line is now
+# "Comment Unsnooze if you want the app." (Chika answers those comments by hand for now).
 [animation.ctas]
 link_in_bio = { line = "Download Unsnooze. Link in bio.", title = ["Download", "Unsnooze Today"], bio = "LINK IN BIO" }
 search_app_store = { line = "Search Unsnooze on the App Store.", title = ["Get Unsnooze", "on the App Store"], bio = "SEARCH UNSNOOZE" }
-try_tomorrow = { line = "Try it tomorrow morning. Unsnooze, link in bio.", title = ["Try Unsnooze", "Tomorrow Morning"], bio = "LINK IN BIO" }
-set_one_alarm = { line = "Set one alarm with Unsnooze tonight. Link in bio.", title = ["Set One Alarm", "Tonight"], bio = "LINK IN BIO" }
-name_only = { line = "It's called Unsnooze.", title = ["Unsnooze", "The Challenge Alarm"], bio = "ON THE APP STORE" }
-comment_unsnooze = { line = "Comment Unsnooze if this is you. Link in bio.", title = ["Download", "Unsnooze Today"], bio = "COMMENT UNSNOOZE" }
+comment_unsnooze = { line = "Comment Unsnooze if you want the app.", title = ["Download", "Unsnooze Today"], bio = "COMMENT UNSNOOZE" }
 send_to_friend = { line = "Send this to that one friend who ___.", title = ["Send This to", "That One Friend"], bio = "LINK IN BIO" }
 friend_plus_link = { line = "Send this to that one friend who ___. Then download Unsnooze, link in bio.", title = ["Download", "Unsnooze Today"], bio = "LINK IN BIO" }
