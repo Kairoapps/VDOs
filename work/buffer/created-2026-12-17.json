@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261217-002_v1",
+   "scheduled_at": "2026-12-17T08:00:00-05:00",
+   "time_slot": "08:00",
+   "hashtag_set": "#sleeptok #lowpoly #alarm",
+   "post_caption_style": "soft_pitch",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b2370b39e2b71323a18a60f",
+     "caption": "the alarm that rings again when you lock your phone 😤📱 Unsnooze, link in bio #sleeptok #lowpoly #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b2370b47f34d5a51fd99019",
+     "caption": "the alarm that rings again when you lock your phone 😤📱 Unsnooze, link in bio\n\n#sleeptok #lowpoly #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b2370b47f34d5a51fd9901a",
+     "caption": "the alarm that rings again when you lock your phone 😤📱 Unsnooze, link in bio\n\n#sleeptok #lowpoly #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b2370b4df101201b0d5661e",
+     "caption": "the alarm that rings again when you lock your phone 😤📱 Unsnooze, link in bio\n\n#sleeptok #lowpoly #alarm",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261217-001_v1",
+   "scheduled_at": "2026-12-17T19:00:00-05:00",
+   "time_slot": "19:00",
+   "hashtag_set": "#animation #sleep",
+   "post_caption_style": "one_liner",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b2370b5f2e4ce8c6e60c53c",
+     "caption": "one challenge isn't enough. #animation #sleep",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b2370b5df101201b0d5661f",
+     "caption": "one challenge isn't enough.\n\n#animation #sleep",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b2370b5b22d0a9fb24b7589",
+     "caption": "one challenge isn't enough.\n\n#animation #sleep",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b2370b6b22d0a9fb24b758a",
+     "caption": "one challenge isn't enough.\n\n#animation #sleep",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,382 @@
+{
+ "id": "A20261217-002",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "youve-outsmarted-every-alarm-not-this-one",
+ "title": "you've outsmarted every alarm. not this one.",
+ "summary": "You've outsmarted every alarm you ever set, but this one knows your tricks: lock the phone, swipe it off the lock screen or force-quit the app, and it rings again. The only way out is to finish the challenge, and Emergency Stop is limited to three a week.",
+ "subject": "no_escape",
+ "music": "chill-soft",
+ "theme": "clean",
+ "hook_shape": "comparison",
+ "voice_name": "River",
+ "voice_id": "SAz9YHcvj6GT2YYXdXww",
+ "voice_settings": {
+  "stability": 0.7,
+  "speed": 1.0
+ },
+ "cta_style": "name_only",
+ "cta_line": "It's called Unsnooze.",
+ "cta_card": {
+  "title": [
+   "Unsnooze",
+   "The Challenge Alarm"
+  ],
+  "bio": "ON THE APP STORE"
+ },
+ "hook_candidates": [
+  "you've outsmarted every alarm. not this one.",
+  "every alarm has a way out. this one doesn't.",
+  "your alarm takes no for an answer. this one doesn't."
+ ],
+ "beats": [
+  {
+   "shot": "alarm_thrown",
+   "min": 2.8,
+   "cap_pos": "top",
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 0.8,
+     "vol": 0.8
+    }
+   ],
+   "line": "You've outsmarted every alarm. Not this one.",
+   "caption": "you've outsmarted every alarm.\n*not this one.*"
+  },
+  {
+   "shot": "clock_row",
+   "p": {
+    "mode": "off"
+   },
+   "ring": true,
+   "min": 2.6,
+   "line": "You've turned them off in your sleep,",
+   "caption": "you've turned them off\n*in your sleep,*"
+  },
+  {
+   "shot": "train_platform",
+   "p": {
+    "mode": "talk"
+   },
+   "min": 1.6,
+   "line": "and you know every trick by now.",
+   "caption": "you know *every trick*\nby now."
+  },
+  {
+   "shot": "train_platform",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 2.0,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built an alarm that knows them too.",
+   "caption": "so we built an alarm\nthat *knows them too.*"
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "tap"
+   },
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "YOU",
+     "big": "LOCK IT",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    },
+    {
+     "type": "stamp",
+     "text": "RINGS AGAIN",
+     "color": "red",
+     "at": 1.3,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "Lock your phone, and it rings again.",
+   "caption": "lock your phone:\n*it rings again.*"
+  },
+  {
+   "shot": "snooze_slaps",
+   "ring": true,
+   "min": 2.6,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "YOU",
+     "big": "SWIPE IT AWAY",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 450,
+     "y": 200
+    },
+    {
+     "type": "stamp",
+     "text": "RINGS AGAIN",
+     "color": "red",
+     "at": 1.75,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "Swipe it off your lock screen, and it rings again.",
+   "caption": "swipe it off your lock screen:\n*it rings again.*"
+  },
+  {
+   "shot": "bathroom",
+   "ring": true,
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "YOU",
+     "big": "FORCE-QUIT",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 400,
+     "y": 200
+    },
+    {
+     "type": "stamp",
+     "text": "STILL RINGING",
+     "color": "red",
+     "at": 1.4,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "Force-quit the app mid-challenge, and it comes right back.",
+   "caption": "force-quit the app:\n*it comes right back.*"
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "wake"
+   },
+   "ring": true,
+   "min": 2.2,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SILENT MODE",
+     "big": "ON",
+     "accent": "red",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "Silent mode doesn't stop it, and neither does Focus.",
+   "caption": "silent mode *doesn't stop it.*\nneither does focus."
+  },
+  {
+   "shot": "train_platform",
+   "p": {
+    "mode": "bench"
+   },
+   "min": 2.2,
+   "line": "The only way out is to finish your challenge,",
+   "caption": "the only way out:\n*finish your challenge,*"
+  },
+  {
+   "shot": "walk_steps",
+   "ring": true,
+   "min": 1.8,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "vol": 0.6,
+     "dur": 1.6
+    }
+   ],
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "screen": "walk",
+     "from": 12,
+     "to": 20,
+     "total": 30
+    }
+   ],
+   "line": "like walking around your room,",
+   "caption": "like *walking*\naround your room,"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "ring": true,
+   "min": 2.0,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.7,
+     "vol": 0.8
+    }
+   ],
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "screen": "cups"
+    }
+   ],
+   "line": "or following the ball in a cup shuffle.",
+   "caption": "or following the ball\nin a *cup shuffle.*"
+  },
+  {
+   "shot": "train_platform",
+   "p": {
+    "mode": "talk"
+   },
+   "min": 2.0,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "EMERGENCY STOP",
+     "big": "3 A WEEK",
+     "accent": "red",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "There is an Emergency Stop, for real emergencies,",
+   "caption": "there is an *emergency stop*\nfor real emergencies,"
+  },
+  {
+   "shot": "train_platform",
+   "p": {
+    "mode": "phone"
+   },
+   "min": 3.0,
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.4,
+     "vol": 0.6
+    }
+   ],
+   "line": "but only three a week, and that morning doesn't count toward your streak.",
+   "caption": "only *three a week,* and that\nmorning skips your streak."
+  },
+  {
+   "shot": "keys_hunt",
+   "p": {
+    "mode": "found"
+   },
+   "min": 2.0,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.6,
+     "vol": 0.5
+    }
+   ],
+   "line": "So you stop looking for a way out,",
+   "caption": "so you stop looking\n*for a way out,*"
+  },
+  {
+   "shot": "train_platform",
+   "p": {
+    "mode": "wait"
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.0,
+     "vol": 0.7,
+     "dur": 2.6
+    }
+   ],
+   "line": "and you just get up.",
+   "caption": "and you *just get up.*"
+  },
+  {
+   "shot": "train_inside",
+   "p": {
+    "view": "close"
+   },
+   "min": 2.4,
+   "line": "You've outsmarted every alarm. Not this one.",
+   "caption": "you've outsmarted every alarm.\n*not this one.*"
+  }
+ ],
+ "look": {
+  "name": "green studio / long hair",
+  "room": "green studio",
+  "skin": "#a5673f",
+  "skinD": "#7a4a2c",
+  "cheek": "#c0603f",
+  "hair": "#2a2a2a",
+  "hairStyle": "long",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#2a2a30",
+  "top2": "#404048",
+  "pants": "#8a8a90",
+  "shoe": "#f2f0ea",
+  "sole": "#2a2a30",
+  "beardColor": "#2a2a2a",
+  "pack": "#e8556a",
+  "capColor": "#2a2a30",
+  "wall": "#a8d8b0",
+  "wallTex": "stripes",
+  "floorKind": "wood",
+  "floor": [
+   "#c89a60",
+   "#b88a54",
+   "#d0a468"
+  ],
+  "floorLine": "#8a6238",
+  "quilt": [
+   "#f2e2b0",
+   "#3a7a5a",
+   "#e07a3a",
+   "#f2e2b0"
+  ],
+  "rug": "#e8b23a",
+  "rugTrim": "#3a7a5a",
+  "curtain": "#f2e2b0",
+  "poster": "#3a7a5a",
+  "wood": "#a07040",
+  "frame": "#f2e2b0",
+  "sheet": "#fbf6e8",
+  "plant": true,
+  "lights": false,
+  "art": "#e07a3a",
+  "tall": 1.0,
+  "wide": 1.24,
+  "headS": 1.2,
+  "sleeves": "long",
+  "shorts": true,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

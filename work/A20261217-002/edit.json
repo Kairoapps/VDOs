@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "no_escape",
+  "summary": "You've outsmarted every alarm you ever set, but this one knows your tricks: lock the phone, swipe it off the lock screen or force-quit the app, and it rings again. The only way out is to finish the challenge, and Emergency Stop is limited to three a week.",
+  "style": "low_poly",
+  "concept": "youve-outsmarted-every-alarm-not-this-one",
+  "title": "you've outsmarted every alarm. not this one.",
+  "voice": "elevenlabs",
+  "music": "chill-soft",
+  "voice_name": "River",
+  "cta_style": "name_only",
+  "cta_line": "It's called Unsnooze.",
+  "look": "clean",
+  "hook_shape": "comparison",
+  "subject": "no_escape"
+}

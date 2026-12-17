@@ -1,0 +1,305 @@
+{
+ "id": "A20261217-001",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "one-challenge-wouldnt-wake-you-up-so-stack-them",
+ "title": "admit it: one challenge wouldn't wake you up.",
+ "summary": "Admit it: one challenge wouldn't wake you up, you'd do it half asleep and go back to bed. Unsnooze lets you stack up to four on one alarm: walk to the kitchen to scan your cereal box, climb a real flight of stairs, then the 67, and it rings until they're all done.",
+ "subject": "challenge_stack",
+ "music": "chill-float",
+ "theme": "pop",
+ "hook_shape": "confession",
+ "voice_name": "Jessica",
+ "voice_id": "cgSgspJ2msm6clMCkdW9",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "send_to_friend",
+ "cta_line": "Send this to that one friend who sleeps through everything.",
+ "cta_card": {
+  "title": [
+   "Send This to",
+   "That One Friend"
+  ],
+  "bio": "LINK IN BIO"
+ },
+ "hook_candidates": [
+  "admit it: one challenge wouldn't wake you up.",
+  "be honest: you'd do one challenge half asleep.",
+  "admit it: you'd beat one challenge and go back to bed."
+ ],
+ "beats": [
+  {
+   "shot": "across_room_go",
+   "min": 3.2,
+   "cap_pos": "top",
+   "line": "Admit it: one challenge wouldn't wake you up.",
+   "caption": "admit it: *one challenge*\nwouldn't wake you up."
+  },
+  {
+   "shot": "back_to_bed",
+   "min": 3.2,
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 2.0,
+     "vol": 0.8
+    }
+   ],
+   "line": "You'd do it half asleep and go back to bed.",
+   "caption": "you'd do it half asleep\nand *go back to bed.*"
+  },
+  {
+   "shot": "elevator",
+   "p": {
+    "mode": "talk",
+    "view": "close"
+   },
+   "min": 1.3,
+   "line": "So don't stop at one.",
+   "caption": "so *don't stop* at one."
+  },
+  {
+   "shot": "elevator",
+   "p": {
+    "mode": "phone",
+    "view": "close"
+   },
+   "lift": true,
+   "min": 1.8,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "Unsnooze lets you stack up to four,",
+   "caption": "*unsnooze* lets you\nstack up to four,"
+  },
+  {
+   "shot": "floor_ping",
+   "ring": true,
+   "min": 1.8,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ONE ALARM",
+     "big": "4 IN A ROW",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "and it rings until they're all done.",
+   "caption": "and it rings until\n*they're all done.*"
+  },
+  {
+   "shot": "kitchen_walk",
+   "ring": true,
+   "min": 1.6,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "vol": 0.6,
+     "dur": 1.5
+    }
+   ],
+   "overlay": [
+    {
+     "type": "card",
+     "label": "1 OF 3",
+     "big": "SCAN A CODE",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 420,
+     "y": 200
+    }
+   ],
+   "line": "First, you walk to the kitchen",
+   "caption": "first, you *walk*\nto the kitchen"
+  },
+  {
+   "shot": "kitchen_scan",
+   "min": 2.2,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.5,
+     "vol": 0.8
+    }
+   ],
+   "line": "to scan the barcode on your cereal box.",
+   "caption": "to scan the barcode\non your *cereal box.*"
+  },
+  {
+   "shot": "stair_climb",
+   "min": 2.0,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "vol": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "overlay": [
+    {
+     "type": "card",
+     "label": "2 OF 3",
+     "big": "STAIR CLIMB",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 420,
+     "y": 200
+    }
+   ],
+   "line": "Then you climb a real flight of stairs,",
+   "caption": "then you climb\n*a real flight of stairs,*"
+  },
+  {
+   "shot": "hands_67",
+   "min": 2.0,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "3 OF 3",
+     "big": "67",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    },
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "screen": "67",
+     "from": 20,
+     "to": 40,
+     "total": 67
+    }
+   ],
+   "line": "then it's the six seven, hands up and down.",
+   "caption": "then *the 67:*\nhands up and down."
+  },
+  {
+   "shot": "kitchen_you",
+   "p": {
+    "mug": true,
+    "tilt": 9
+   },
+   "min": 1.6,
+   "line": "Each one wakes you up a little more,",
+   "caption": "each one wakes you up\n*a little more,*"
+  },
+  {
+   "shot": "alarm_held",
+   "min": 1.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.3,
+     "vol": 0.7
+    }
+   ],
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "ALL DONE",
+     "color": "green",
+     "at": 0.5,
+     "x": 650,
+     "y": 470
+    }
+   ],
+   "line": "until your eyes are open.",
+   "caption": "until your eyes\n*are open.*"
+  },
+  {
+   "shot": "door_dash",
+   "p": {
+    "mode": "calm"
+   },
+   "min": 1.4,
+   "line": "Now you're up for real.",
+   "caption": "now you're up *for real.*"
+  },
+  {
+   "shot": "elevator",
+   "p": {
+    "mode": "calm"
+   },
+   "min": 1.8,
+   "line": "One challenge wouldn't wake you up,",
+   "caption": "one challenge\n*wouldn't wake you up,*"
+  },
+  {
+   "shot": "elevator",
+   "p": {
+    "mode": "calm",
+    "view": "close"
+   },
+   "min": 1.6,
+   "line": "so you stack them.",
+   "caption": "so you *stack them.*"
+  }
+ ],
+ "look": {
+  "name": "night owl den / spiky hair",
+  "room": "night owl den",
+  "skin": "#f1c6a6",
+  "skinD": "#d49a7a",
+  "cheek": "#e89a8a",
+  "hair": "#e8e0d0",
+  "hairStyle": "spiky",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#e8556a",
+  "top2": "#c03a50",
+  "pants": "#3a3a40",
+  "shoe": "#e8556a",
+  "sole": "#f2f0ea",
+  "beardColor": "#2a1a12",
+  "pack": "#e8b23a",
+  "capColor": "#e8b23a",
+  "wall": "#7a6ad0",
+  "wallTex": "plain",
+  "floorKind": "carpet",
+  "floor": [
+   "#3a3450",
+   "#342e48"
+  ],
+  "floorLine": "#4a4466",
+  "quilt": [
+   "#2a2a40",
+   "#e8556a",
+   "#2a2a40",
+   "#5ac8e8"
+  ],
+  "rug": "#5ac8e8",
+  "rugTrim": "#2a2a40",
+  "curtain": "#2a2a40",
+  "poster": "#5ac8e8",
+  "wood": "#2a2a34",
+  "frame": "#1a1a22",
+  "sheet": "#d8d4f0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#5ac8e8",
+  "tall": 1.08,
+  "wide": 0.86,
+  "headS": 1.2,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "challenge_stack",
+  "summary": "Admit it: one challenge wouldn't wake you up, you'd do it half asleep and go back to bed. Unsnooze lets you stack up to four on one alarm: walk to the kitchen to scan your cereal box, climb a real flight of stairs, then the 67, and it rings until they're all done.",
+  "style": "low_poly",
+  "concept": "one-challenge-wouldnt-wake-you-up-so-stack-them",
+  "title": "admit it: one challenge wouldn't wake you up.",
+  "voice": "elevenlabs",
+  "music": "chill-float",
+  "voice_name": "Jessica",
+  "cta_style": "send_to_friend",
+  "cta_line": "Send this to that one friend who sleeps through everything.",
+  "look": "pop",
+  "hook_shape": "confession",
+  "subject": "challenge_stack"
+}
