@@ -1,0 +1,288 @@
+{
+ "id": "A20261218-001",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "one-hour-earlier-heres-what-you-get",
+ "title": "one hour earlier. here's what you get.",
+ "summary": "Get up one hour earlier and you get the warm bread, a breakfast you cooked, a seat on the bus and a morning nobody is rushing. The hard part is the snooze button, so Unsnooze rings until you finish a challenge like shaking your phone or solving math.",
+ "subject": "early_benefits",
+ "music": "hiphop-outside",
+ "theme": "bold",
+ "hook_shape": "number",
+ "voice_name": "Will",
+ "voice_id": "bIHbv24MWmeRgasZH58o",
+ "voice_settings": {
+  "stability": 0.6,
+  "speed": 1.0
+ },
+ "cta_style": "comment_unsnooze",
+ "cta_line": "Comment Unsnooze if you want the app.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "COMMENT UNSNOOZE"
+ },
+ "hook_candidates": [
+  "one hour earlier. here's what you get.",
+  "60 minutes nobody else is awake for.",
+  "one extra hour buys you a whole morning."
+ ],
+ "beats": [
+  {
+   "shot": "market",
+   "p": {
+    "mode": "early"
+   },
+   "min": 2.6,
+   "cap_pos": "top",
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.3,
+     "vol": 0.6
+    }
+   ],
+   "line": "One hour earlier. Here's what you get.",
+   "caption": "one hour earlier.\n*here's what you get.*"
+  },
+  {
+   "shot": "market",
+   "p": {
+    "mode": "bread"
+   },
+   "min": 1.5,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.3,
+     "vol": 0.5
+    }
+   ],
+   "line": "You get warm bread,",
+   "caption": "you get\n*warm bread,*"
+  },
+  {
+   "shot": "stove_cook",
+   "min": 1.6,
+   "line": "a breakfast you cooked,",
+   "caption": "a breakfast\n*you cooked,*"
+  },
+  {
+   "shot": "breakfast",
+   "p": {
+    "mode": "sit"
+   },
+   "min": 1.6,
+   "line": "and time to eat it.",
+   "caption": "and time\n*to eat it.*"
+  },
+  {
+   "shot": "bus_inside",
+   "p": {
+    "mode": "sit"
+   },
+   "min": 1.8,
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.0,
+     "vol": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "line": "You get a seat on the bus,",
+   "caption": "you get *a seat*\non the bus,"
+  },
+  {
+   "shot": "door_dash",
+   "p": {
+    "mode": "calm"
+   },
+   "min": 1.8,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "vol": 0.5,
+     "dur": 1.5
+    }
+   ],
+   "line": "a slow walk with your coffee,",
+   "caption": "a *slow walk*\nwith your coffee,"
+  },
+  {
+   "shot": "lecture_hall",
+   "p": {
+    "mode": "early"
+   },
+   "min": 1.8,
+   "line": "and nobody asking where you are.",
+   "caption": "and nobody asking\n*where you are.*"
+  },
+  {
+   "shot": "phone_buzz_asleep",
+   "ring": true,
+   "min": 2.2,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "SNOOZED",
+     "color": "red",
+     "at": 1.2,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "The hard part is your thumb on snooze.",
+   "caption": "the hard part:\n*your thumb on snooze.*"
+  },
+  {
+   "shot": "lecture_hall",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 2.2,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built an alarm for that: Unsnooze.",
+   "caption": "so we built an alarm\nfor that: *unsnooze.*"
+  },
+  {
+   "shot": "shake_phone",
+   "ring": true,
+   "min": 2.0,
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "shake",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "from": 14,
+     "to": 30,
+     "total": 30
+    }
+   ],
+   "line": "It rings until you shake your phone,",
+   "caption": "it rings until you\n*shake your phone,*"
+  },
+  {
+   "shot": "thinking",
+   "ring": true,
+   "min": 1.6,
+   "overlay": [
+    {
+     "type": "tiles",
+     "names": [
+      "math"
+     ],
+     "ats": [
+      0.1
+     ]
+    }
+   ],
+   "line": "or solve math half asleep.",
+   "caption": "or *solve math*\nhalf asleep."
+  },
+  {
+   "shot": "stretch_win",
+   "min": 1.8,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "DISMISSED",
+     "color": "green",
+     "at": 0.9,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.9,
+     "vol": 0.8
+    }
+   ],
+   "line": "When it stops, you're up,",
+   "caption": "when it stops,\n*you're up,*"
+  },
+  {
+   "shot": "dog_walk",
+   "min": 2.0,
+   "line": "and the morning is yours.",
+   "caption": "and the morning\n*is yours.*"
+  },
+  {
+   "shot": "market",
+   "p": {
+    "mode": "bread",
+    "view": "close"
+   },
+   "min": 2.4,
+   "line": "One hour earlier. It's yours.",
+   "caption": "one hour earlier.\n*it's yours.*"
+  }
+ ],
+ "look": {
+  "name": "pastel room / bun hair",
+  "room": "pastel room",
+  "skin": "#5a3520",
+  "skinD": "#3e2414",
+  "cheek": "#7a3a26",
+  "hair": "#6a3e1e",
+  "hairStyle": "bun",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#f2d24a",
+  "top2": "#d0b030",
+  "pants": "#3a4a3a",
+  "shoe": "#5a8af0",
+  "sole": "#f06a39",
+  "beardColor": "#6a3e1e",
+  "pack": "#3a5a9a",
+  "capColor": "#3a5a9a",
+  "wall": "#f8c8d8",
+  "wallTex": "dots",
+  "floorKind": "carpet",
+  "floor": [
+   "#f0e4dc",
+   "#e8dcd4"
+  ],
+  "floorLine": "#d8c4b8",
+  "quilt": [
+   "#ffb0c8",
+   "#b0e0f0",
+   "#fff0b0",
+   "#c8b0f0"
+  ],
+  "rug": "#b0e0f0",
+  "rugTrim": "#ffffff",
+  "curtain": "#ffffff",
+  "poster": "#9a7ae8",
+  "wood": "#e8d0b8",
+  "frame": "#ffffff",
+  "sheet": "#ffffff",
+  "plant": true,
+  "lights": true,
+  "lightsColor": "#ffb0d0",
+  "tall": 1.0,
+  "wide": 0.86,
+  "headS": 1.0,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "headphones"
+ },
+ "voice_dir": "vo"
+}

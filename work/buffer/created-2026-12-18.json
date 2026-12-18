@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261218-002_v1",
+   "scheduled_at": "2026-12-18T09:30:00-05:00",
+   "time_slot": "09:30",
+   "hashtag_set": "#notamorningperson #apps #productivity #college",
+   "post_caption_style": "hook",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b24c26b1944729d88aef765",
+     "caption": "picture an alarm that calls your bluff. #notamorningperson #apps #productivity #college",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b24c27f51188606e6161d44",
+     "caption": "picture an alarm that calls your bluff.\n\n#notamorningperson #apps #productivity #college",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b24c27f1944729d88aefe1e",
+     "caption": "picture an alarm that calls your bluff.\n\n#notamorningperson #apps #productivity #college",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b24c2801944729d88aefe1f",
+     "caption": "picture an alarm that calls your bluff.\n\n#notamorningperson #apps #productivity #college",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261218-001_v1",
+   "scheduled_at": "2026-12-18T20:00:00-05:00",
+   "time_slot": "20:00",
+   "hashtag_set": "#discipline #lifehack #selfimprovement #iphoneapps",
+   "post_caption_style": "download",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b24c28151188606e616231a",
+     "caption": "Download Unsnooze. one hour earlier is a whole different morning. comment Unsnooze #discipline #lifehack #selfimprovement #iphoneapps",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b24c282c0c7ba1de17b0da7",
+     "caption": "Download Unsnooze. one hour earlier is a whole different morning. comment Unsnooze\n\n#discipline #lifehack #selfimprovement #iphoneapps",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b24c2831944729d88aefe22",
+     "caption": "Download Unsnooze. one hour earlier is a whole different morning. comment Unsnooze\n\n#discipline #lifehack #selfimprovement #iphoneapps",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b24c283c0c7ba1de17b113a",
+     "caption": "Download Unsnooze. one hour earlier is a whole different morning. comment Unsnooze\n\n#discipline #lifehack #selfimprovement #iphoneapps",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

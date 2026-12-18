@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "no_escape",
+  "summary": "Imagine an alarm that calls your bluff: lock your phone, swipe it off the lock screen or force-quit the app and it rings again, and Emergency Stop is only three a week. So you do the squats, unscramble the words and say your affirmation, and you're at your desk before anyone else.",
+  "style": "low_poly",
+  "concept": "imagine-an-alarm-that-calls-your-bluff",
+  "title": "imagine an alarm that calls your bluff.",
+  "voice": "elevenlabs",
+  "music": "chill-urban",
+  "voice_name": "Chris",
+  "cta_style": "friend_plus_link",
+  "cta_line": "Send this to that one friend who has a trick for every alarm. Then download Unsnooze, link in bio.",
+  "look": "classic",
+  "hook_shape": "imagine",
+  "subject": "no_escape"
+}

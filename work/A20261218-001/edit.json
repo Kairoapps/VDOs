@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "early_benefits",
+  "summary": "Get up one hour earlier and you get the warm bread, a breakfast you cooked, a seat on the bus and a morning nobody is rushing. The hard part is the snooze button, so Unsnooze rings until you finish a challenge like shaking your phone or solving math.",
+  "style": "low_poly",
+  "concept": "one-hour-earlier-heres-what-you-get",
+  "title": "one hour earlier. here's what you get.",
+  "voice": "elevenlabs",
+  "music": "hiphop-outside",
+  "voice_name": "Will",
+  "cta_style": "comment_unsnooze",
+  "cta_line": "Comment Unsnooze if you want the app.",
+  "look": "bold",
+  "hook_shape": "number",
+  "subject": "early_benefits"
+}

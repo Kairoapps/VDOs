@@ -1,0 +1,389 @@
+{
+ "id": "A20261218-002",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "imagine-an-alarm-that-calls-your-bluff",
+ "title": "imagine an alarm that calls your bluff.",
+ "summary": "Imagine an alarm that calls your bluff: lock your phone, swipe it off the lock screen or force-quit the app and it rings again, and Emergency Stop is only three a week. So you do the squats, unscramble the words and say your affirmation, and you're at your desk before anyone else.",
+ "subject": "no_escape",
+ "music": "chill-urban",
+ "theme": "classic",
+ "hook_shape": "imagine",
+ "voice_name": "Chris",
+ "voice_id": "iP95p4xoKVk53GoZ742B",
+ "voice_settings": {
+  "stability": 0.6,
+  "speed": 1.0
+ },
+ "cta_style": "friend_plus_link",
+ "cta_line": "Send this to that one friend who has a trick for every alarm. Then download Unsnooze, link in bio.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "LINK IN BIO"
+ },
+ "hook_candidates": [
+  "imagine an alarm that calls your bluff.",
+  "imagine running out of ways to cheat your alarm.",
+  "imagine it's thursday and you're out of emergency stops."
+ ],
+ "beats": [
+  {
+   "shot": "alarm_talk",
+   "p": {
+    "face": "determined",
+    "bg": "asleep",
+    "view": 2
+   },
+   "min": 2.6,
+   "cap_pos": "top",
+   "line": "Imagine an alarm that calls your bluff.",
+   "caption": "imagine an alarm that\n*calls your bluff.*"
+  },
+  {
+   "shot": "office_board",
+   "p": {
+    "mode": "bet"
+   },
+   "min": 2.6,
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0.8,
+     "vol": 0.6
+    }
+   ],
+   "line": "Right now you win every morning, and work keeps score.",
+   "caption": "right now you win every morning,\nand *work keeps score.*"
+  },
+  {
+   "shot": "office_in",
+   "p": {
+    "mode": "late",
+    "tilt": 17
+   },
+   "min": 2.2,
+   "line": "You have a trick for every alarm.",
+   "caption": "you have *a trick*\nfor every alarm."
+  },
+  {
+   "shot": "office_in",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built one that knows them all. It's called Unsnooze.",
+   "caption": "so we built one that knows\nthem all. it's called *unsnooze.*"
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true,
+    "once": true
+   },
+   "ring": true,
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "YOU",
+     "big": "LOCK IT",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    },
+    {
+     "type": "stamp",
+     "text": "RINGS AGAIN",
+     "color": "red",
+     "at": 1.3,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "Lock your phone, and it rings again.",
+   "caption": "lock your phone:\n*it rings again.*"
+  },
+  {
+   "shot": "dog_up",
+   "p": {
+    "ring": true
+   },
+   "ring": true,
+   "min": 2.6,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "YOU",
+     "big": "SWIPE IT AWAY",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 450,
+     "y": 200
+    },
+    {
+     "type": "stamp",
+     "text": "RINGS AGAIN",
+     "color": "red",
+     "at": 1.6,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "Swipe it off your lock screen, and it rings again.",
+   "caption": "swipe it off your lock screen:\n*it rings again.*"
+  },
+  {
+   "shot": "floor_ping",
+   "ring": true,
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "YOU",
+     "big": "FORCE-QUIT",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 400,
+     "y": 200
+    },
+    {
+     "type": "stamp",
+     "text": "STILL RINGING",
+     "color": "red",
+     "at": 1.4,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "Force-quit the app, and it comes right back.",
+   "caption": "force-quit the app:\n*it comes right back.*"
+  },
+  {
+   "shot": "vending",
+   "p": {
+    "mode": "talk"
+   },
+   "min": 2.2,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "EMERGENCY STOP",
+     "big": "3 A WEEK",
+     "accent": "red",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "So you find the loophole: Emergency Stop.",
+   "caption": "so you find the loophole:\n*emergency stop.*"
+  },
+  {
+   "shot": "coffee_pot",
+   "p": {
+    "mode": "empty"
+   },
+   "min": 3.2,
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 1.4,
+     "vol": 0.7
+    }
+   ],
+   "line": "But you only get three a week,",
+   "caption": "but you only get\n*three a week,*"
+  },
+  {
+   "shot": "vending",
+   "p": {
+    "mode": "buy"
+   },
+   "min": 2.0,
+   "line": "and that morning skips your streak.",
+   "caption": "and that morning\n*skips your streak.*"
+  },
+  {
+   "shot": "alarm_talk",
+   "p": {
+    "face": "happy",
+    "bg": "asleep",
+    "view": 1
+   },
+   "ring": true,
+   "min": 2.2,
+   "line": "By Thursday, you're out of tricks.",
+   "caption": "by thursday,\n*you're out of tricks.*"
+  },
+  {
+   "shot": "squats",
+   "ring": true,
+   "min": 2.0,
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "squats",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "from": 9,
+     "to": 15,
+     "total": 15
+    }
+   ],
+   "line": "So you do the fifteen squats,",
+   "caption": "so you do the\n*fifteen squats,*"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "ring": true,
+   "min": 1.8,
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "unscramble",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "from": 1,
+     "to": 3,
+     "total": 3
+    }
+   ],
+   "line": "you unscramble the words,",
+   "caption": "you *unscramble*\nthe words,"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "say": true
+   },
+   "ring": true,
+   "min": 2.2,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.9,
+     "vol": 0.8
+    }
+   ],
+   "line": "and you say your affirmation out loud.",
+   "caption": "and you say your affirmation\n*out loud.*"
+  },
+  {
+   "shot": "coffee_pot",
+   "p": {
+    "mode": "full"
+   },
+   "min": 2.6,
+   "line": "When it stops, you're awake, and you're early.",
+   "caption": "when it stops, you're awake,\nand *you're early.*"
+  },
+  {
+   "shot": "office_in",
+   "p": {
+    "mode": "early"
+   },
+   "min": 2.4,
+   "line": "You're at your desk before anyone walks in,",
+   "caption": "you're at your desk\n*before anyone walks in,*"
+  },
+  {
+   "shot": "office_board",
+   "p": {
+    "mode": "check"
+   },
+   "min": 2.2,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.5,
+     "vol": 0.5
+    }
+   ],
+   "line": "and nobody wins the bet that morning.",
+   "caption": "and *nobody wins the bet*\nthat morning."
+  },
+  {
+   "shot": "vending",
+   "p": {
+    "mode": "calm",
+    "view": "close"
+   },
+   "min": 2.6,
+   "line": "That's an alarm that calls your bluff.",
+   "caption": "that's an alarm that\n*calls your bluff.*"
+  }
+ ],
+ "look": {
+  "name": "dorm room / afro hair",
+  "room": "dorm room",
+  "skin": "#7a4a2e",
+  "skinD": "#5a321c",
+  "cheek": "#9a4a32",
+  "hair": "#a8442a",
+  "hairStyle": "afro",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#5a8af0",
+  "top2": "#3e6ad0",
+  "pants": "#d8c8a8",
+  "shoe": "#5a8af0",
+  "sole": "#f2f0ea",
+  "beardColor": "#a8442a",
+  "pack": "#e8556a",
+  "capColor": "#3a5a9a",
+  "wall": "#d8dce0",
+  "wallTex": "block",
+  "floorKind": "tile",
+  "floor": [
+   "#c8c0b0",
+   "#bcb4a4"
+  ],
+  "floorLine": "#9a9284",
+  "quilt": [
+   "#3a5a9a",
+   "#f2f2f2",
+   "#3a5a9a",
+   "#e8b23a"
+  ],
+  "rug": "#3a5a9a",
+  "rugTrim": "#f2f2f2",
+  "curtain": "#8a9aa8",
+  "poster": "#e8556a",
+  "wood": "#b89a70",
+  "frame": "#9aa4ae",
+  "sheet": "#f4f4f4",
+  "plant": false,
+  "lights": false,
+  "art": "#3a5a9a",
+  "tall": 1.0,
+  "wide": 0.86,
+  "headS": 1.2,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-18",
+ "slots": [
+  {
+   "variant_id": "A20261218-002_v1",
+   "clip_id": "A20261218-002",
+   "kind": "animation",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261218-002_v1_1a7b4f.mp4",
+   "file": "A20261218-002_v1_1a7b4f.mp4",
+   "scheduled_at": "2026-12-18T09:30:00-05:00",
+   "time_slot": "09:30",
+   "daypart": "morning",
+   "hashtags": [
+    "#notamorningperson",
+    "#apps",
+    "#productivity",
+    "#college"
+   ],
+   "hashtag_set": "#notamorningperson #apps #productivity #college",
+   "description_style": "hook",
+   "post_caption_style": "hook",
+   "post_emoji": "0",
+   "hook": "imagine an alarm that calls your bluff.",
+   "summary": "Imagine an alarm that calls your bluff: lock your phone, swipe it off the lock screen or force-quit the app and it rings again, and Emergency Stop is only three a week. So you do the squats, unscramble the words and say your affirmation, and you're at your desk before anyone else.",
+   "duration_s": 56.766667,
+   "music": "chill-urban",
+   "voice": "Chris",
+   "cta_style": "friend_plus_link",
+   "cta_line": "Send this to that one friend who has a trick for every alarm. Then download Unsnooze, link in bio.",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  },
+  {
+   "variant_id": "A20261218-001_v1",
+   "clip_id": "A20261218-001",
+   "kind": "animation",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261218-001_v1_a4b034.mp4",
+   "file": "A20261218-001_v1_a4b034.mp4",
+   "scheduled_at": "2026-12-18T20:00:00-05:00",
+   "time_slot": "20:00",
+   "daypart": "night",
+   "hashtags": [
+    "#discipline",
+    "#lifehack",
+    "#selfimprovement",
+    "#iphoneapps"
+   ],
+   "hashtag_set": "#discipline #lifehack #selfimprovement #iphoneapps",
+   "description_style": "download",
+   "post_caption_style": "download",
+   "post_emoji": "0",
+   "hook": "one hour earlier. here's what you get.",
+   "summary": "Get up one hour earlier and you get the warm bread, a breakfast you cooked, a seat on the bus and a morning nobody is rushing. The hard part is the snooze button, so Unsnooze rings until you finish a challenge like shaking your phone or solving math.",
+   "duration_s": 39.2,
+   "music": "hiphop-outside",
+   "voice": "Will",
+   "cta_style": "comment_unsnooze",
+   "cta_line": "Comment Unsnooze if you want the app.",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  }
+ ],
+ "shortfall": 0,
+ "animations_ready": 2,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ]
+}
