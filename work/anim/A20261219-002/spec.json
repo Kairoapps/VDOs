@@ -1,0 +1,307 @@
+{
+ "id": "A20261219-002",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "imagine-an-hour-before-anyone-needs-you",
+ "title": "imagine an hour before anyone needs you.",
+ "summary": "Imagine an hour before anyone needs you: a quiet street, hot coffee, the gym, the long way to class and no texts yet. That hour starts with your alarm, so Unsnooze keeps ringing until you finish a challenge like a memory game or a house hunt.",
+ "subject": "early_benefits",
+ "music": "none",
+ "theme": "classic",
+ "hook_shape": "imagine",
+ "voice_name": "River",
+ "voice_id": "SAz9YHcvj6GT2YYXdXww",
+ "voice_settings": {
+  "stability": 0.7,
+  "speed": 1.0
+ },
+ "cta_style": "friend_plus_link",
+ "cta_line": "Send this to that one friend who isn't a morning person. Then download Unsnooze, link in bio.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "LINK IN BIO"
+ },
+ "hook_candidates": [
+  "imagine an hour before anyone needs you.",
+  "imagine having an hour nobody else gets.",
+  "imagine being awake before your phone is."
+ ],
+ "beats": [
+  {
+   "shot": "park_run",
+   "p": {
+    "mode": "run",
+    "tilt": 5
+   },
+   "min": 2.6,
+   "cap_pos": "top",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "vol": 0.5,
+     "dur": 2.2
+    }
+   ],
+   "line": "Imagine an hour before anyone needs you.",
+   "caption": "imagine an hour before\n*anyone needs you.*"
+  },
+  {
+   "shot": "building",
+   "p": {
+    "mode": "quiet"
+   },
+   "min": 2.4,
+   "line": "The whole street is still asleep,",
+   "caption": "the whole street\n*is still asleep,*"
+  },
+  {
+   "shot": "kitchen_you",
+   "p": {
+    "mug": true,
+    "tilt": 9
+   },
+   "min": 2.2,
+   "line": "nobody has texted you yet, and your coffee is still hot.",
+   "caption": "nobody has texted you yet.\n*your coffee is still hot.*"
+  },
+  {
+   "shot": "shoes_door",
+   "p": {
+    "mode": "tie"
+   },
+   "min": 1.8,
+   "line": "You have time to lace up and stretch,",
+   "caption": "you have time to\n*lace up and stretch,*"
+  },
+  {
+   "shot": "gym_both",
+   "p": {
+    "mode": "look"
+   },
+   "min": 2.0,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "vol": 0.5,
+     "dur": 1.8
+    }
+   ],
+   "line": "and time for the gym before your day starts.",
+   "caption": "and time for *the gym*\nbefore your day starts."
+  },
+  {
+   "shot": "quad",
+   "p": {
+    "mode": "stroll"
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.4,
+     "vol": 0.4
+    }
+   ],
+   "line": "You walk to class the long way,",
+   "caption": "you walk to class\n*the long way,*"
+  },
+  {
+   "shot": "cafe_order",
+   "p": {
+    "mode": "one",
+    "tilt": 8
+   },
+   "min": 2.0,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.3,
+     "vol": 0.5
+    }
+   ],
+   "line": "you stop for a coffee with no line,",
+   "caption": "you stop for a coffee\n*with no line,*"
+  },
+  {
+   "shot": "class_desk",
+   "p": {
+    "mode": "early",
+    "face": "happy"
+   },
+   "min": 1.8,
+   "line": "and you still get there first.",
+   "caption": "and you still\n*get there first.*"
+  },
+  {
+   "shot": "alarm_slapped",
+   "min": 3.2,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "SNOOZED",
+     "color": "red",
+     "at": 0.75,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "The catch is that this hour starts with your alarm,",
+   "caption": "the catch: it starts\n*with your alarm.*"
+  },
+  {
+   "shot": "late_sprint",
+   "min": 2.0,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.2,
+     "vol": 0.5
+    }
+   ],
+   "line": "and you keep snoozing until it's gone.",
+   "caption": "and you keep snoozing\n*until it's gone.*"
+  },
+  {
+   "shot": "gym_talk",
+   "lift": true,
+   "min": 2.4,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built an alarm that gets you up for it: Unsnooze.",
+   "caption": "so we built an alarm that\ngets you up for it: *unsnooze.*"
+  },
+  {
+   "shot": "thinking",
+   "ring": true,
+   "min": 2.0,
+   "overlay": [
+    {
+     "type": "tiles",
+     "names": [
+      "memory"
+     ],
+     "ats": [
+      0.1
+     ]
+    }
+   ],
+   "line": "It rings until you finish a challenge, like a memory game,",
+   "caption": "it rings until you finish\n*a memory game,*"
+  },
+  {
+   "shot": "kitchen_scan",
+   "min": 2.4,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.7,
+     "vol": 0.8
+    }
+   ],
+   "line": "or a house hunt around your home.",
+   "caption": "or *a house hunt*\naround your home."
+  },
+  {
+   "shot": "stretch_win",
+   "min": 2.0,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "DISMISSED",
+     "color": "green",
+     "at": 0.9,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.9,
+     "vol": 0.8
+    }
+   ],
+   "line": "When it stops, you're on your feet and awake,",
+   "caption": "when it stops, you're\n*on your feet and awake,*"
+  },
+  {
+   "shot": "bathroom",
+   "p": {
+    "mode": "brush"
+   },
+   "min": 1.8,
+   "line": "and nobody is rushing you.",
+   "caption": "and nobody is\n*rushing you.*"
+  },
+  {
+   "shot": "park_run",
+   "p": {
+    "mode": "end"
+   },
+   "min": 2.6,
+   "line": "An hour before anyone needs you. It's yours.",
+   "caption": "an hour before anyone\nneeds you. *it's yours.*"
+  }
+ ],
+ "look": {
+  "name": "night owl den / bun hair",
+  "room": "night owl den",
+  "skin": "#a5673f",
+  "skinD": "#7a4a2c",
+  "cheek": "#c0603f",
+  "hair": "#3a6ad0",
+  "hairStyle": "bun",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#ff8ab0",
+  "top2": "#e06a92",
+  "pants": "#f4f0e6",
+  "shoe": "#e8556a",
+  "sole": "#f2f0ea",
+  "beardColor": "#2a1a12",
+  "pack": "#3a5a9a",
+  "capColor": "#2a2a30",
+  "wall": "#7a6ad0",
+  "wallTex": "plain",
+  "floorKind": "carpet",
+  "floor": [
+   "#3a3450",
+   "#342e48"
+  ],
+  "floorLine": "#4a4466",
+  "quilt": [
+   "#2a2a40",
+   "#e8556a",
+   "#2a2a40",
+   "#5ac8e8"
+  ],
+  "rug": "#5ac8e8",
+  "rugTrim": "#2a2a40",
+  "curtain": "#2a2a40",
+  "poster": "#5ac8e8",
+  "wood": "#2a2a34",
+  "frame": "#1a1a22",
+  "sheet": "#d8d4f0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#5ac8e8",
+  "tall": 1.0,
+  "wide": 1.24,
+  "headS": 0.9,
+  "sleeves": "long",
+  "shorts": true,
+  "acc": "headphones"
+ },
+ "voice_dir": "vo"
+}

@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-19",
+ "slots": [
+  {
+   "variant_id": "A20261219-002_v1",
+   "clip_id": "A20261219-002",
+   "kind": "animation",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261219-002_v1_1cfffd.mp4",
+   "file": "A20261219-002_v1_1cfffd.mp4",
+   "scheduled_at": "2026-12-19T08:00:00-05:00",
+   "time_slot": "08:00",
+   "daypart": "morning",
+   "hashtags": [
+    "#motivation",
+    "#snooze",
+    "#habits"
+   ],
+   "hashtag_set": "#motivation #snooze #habits",
+   "description_style": "one_liner",
+   "post_caption_style": "one_liner",
+   "post_emoji": "0",
+   "hook": "imagine an hour before anyone needs you.",
+   "summary": "Imagine an hour before anyone needs you: a quiet street, hot coffee, the gym, the long way to class and no texts yet. That hour starts with your alarm, so Unsnooze keeps ringing until you finish a challenge like a memory game or a house hunt.",
+   "duration_s": 53.833333,
+   "music": "none",
+   "voice": "River",
+   "cta_style": "friend_plus_link",
+   "cta_line": "Send this to that one friend who isn't a morning person. Then download Unsnooze, link in bio.",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  },
+  {
+   "variant_id": "A20261219-001_v1",
+   "clip_id": "A20261219-001",
+   "kind": "animation",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261219-001_v1_74622d.mp4",
+   "file": "A20261219-001_v1_74622d.mp4",
+   "scheduled_at": "2026-12-19T18:00:00-05:00",
+   "time_slot": "18:00",
+   "daypart": "night",
+   "hashtags": [
+    "#morningperson",
+    "#apps",
+    "#studentlife"
+   ],
+   "hashtag_set": "#morningperson #apps #studentlife",
+   "description_style": "download",
+   "post_caption_style": "download",
+   "post_emoji": "1",
+   "hook": "admit it: only your mom could wake you up.",
+   "summary": "Admit it: only your mom could ever wake you up, and now you sleep through her calls too. Unsnooze lets you record a voice as your alarm, up to two minutes, so she records it once and it plays until you finish Simon Says or the dancing challenge.",
+   "duration_s": 38.533333,
+   "music": "ambient-thoughtful",
+   "voice": "Chris",
+   "cta_style": "search_app_store",
+   "cta_line": "Search Unsnooze on the App Store.",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  }
+ ],
+ "shortfall": 0,
+ "animations_ready": 2,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ]
+}

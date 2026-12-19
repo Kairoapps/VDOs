@@ -1,0 +1,297 @@
+{
+ "id": "A20261219-001",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "only-your-mom-could-wake-you-up-so-let-her-record-it",
+ "title": "admit it: only your mom could wake you up.",
+ "summary": "Admit it: only your mom could ever wake you up, and now you sleep through her calls too. Unsnooze lets you record a voice as your alarm, up to two minutes, so she records it once and it plays until you finish Simon Says or the dancing challenge.",
+ "subject": "feature_voice",
+ "music": "ambient-thoughtful",
+ "theme": "bold",
+ "hook_shape": "confession",
+ "voice_name": "Chris",
+ "voice_id": "iP95p4xoKVk53GoZ742B",
+ "voice_settings": {
+  "stability": 0.6,
+  "speed": 1.0
+ },
+ "cta_style": "search_app_store",
+ "cta_line": "Search Unsnooze on the App Store.",
+ "cta_card": {
+  "title": [
+   "Get Unsnooze",
+   "on the App Store"
+  ],
+  "bio": "SEARCH UNSNOOZE"
+ },
+ "hook_candidates": [
+  "admit it: only your mom could wake you up.",
+  "admit it: you'd get up if your mom yelled.",
+  "be honest: your mom was your best alarm."
+ ],
+ "beats": [
+  {
+   "shot": "mom_call",
+   "p": {
+    "mode": "call"
+   },
+   "min": 2.6,
+   "cap_pos": "top",
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.2,
+     "vol": 0.5
+    }
+   ],
+   "line": "Admit it: only your mom could wake you up.",
+   "caption": "admit it: only your mom\n*could wake you up.*"
+  },
+  {
+   "shot": "nightstand_ring",
+   "p": {
+    "clock": "6:00"
+   },
+   "min": 1.5,
+   "ring": true,
+   "line": "You sleep through every alarm,",
+   "caption": "you sleep through\n*every alarm,*"
+  },
+  {
+   "shot": "mom_call",
+   "p": {
+    "mode": "again"
+   },
+   "min": 1.6,
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "mom",
+     "text": "missed call (3)",
+     "side": "left",
+     "at": 0.4,
+     "x": 540,
+     "y": 300
+    }
+   ],
+   "line": "so she still calls you,",
+   "caption": "so she *still calls you,*"
+  },
+  {
+   "shot": "phone_ear",
+   "p": {
+    "mode": "bed"
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 1.9,
+     "vol": 0.7
+    }
+   ],
+   "line": "and you still go back to sleep.",
+   "caption": "and you still\n*go back to sleep.*"
+  },
+  {
+   "shot": "wardrobe",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 2.2,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built an alarm you can record: Unsnooze.",
+   "caption": "so we built an alarm\nyou can record: *unsnooze.*"
+  },
+  {
+   "shot": "wardrobe",
+   "p": {
+    "mode": "talk"
+   },
+   "min": 1.8,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "RECORDING",
+     "big": "0:12",
+     "accent": "red",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "Hand her your phone, and she records it,",
+   "caption": "hand her your phone,\nand *she records it,*"
+  },
+  {
+   "shot": "mom_call",
+   "p": {
+    "mode": "call",
+    "view": "close"
+   },
+   "min": 1.8,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "UP TO",
+     "big": "2:00",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "up to two minutes of get up.",
+   "caption": "up to two minutes\nof *get up.*"
+  },
+  {
+   "shot": "bolt_upright",
+   "min": 1.8,
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "mom (recorded)",
+     "text": "GET UP. i can hear you sleeping.",
+     "side": "left",
+     "at": 0.3,
+     "x": 540,
+     "y": 300
+    }
+   ],
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.1,
+     "vol": 0.5
+    }
+   ],
+   "line": "At six, she plays in your room,",
+   "caption": "at six, she plays\n*in your room,*"
+  },
+  {
+   "shot": "simon_says",
+   "min": 3.0,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ],
+   "line": "until you finish Simon Says,",
+   "caption": "until you finish\n*simon says,*"
+  },
+  {
+   "shot": "dance",
+   "p": {
+    "mode": "freeze"
+   },
+   "min": 3.0,
+   "line": "or dance till the timer runs out.",
+   "caption": "or dance till\n*the timer runs out.*"
+  },
+  {
+   "shot": "wardrobe",
+   "p": {
+    "mode": "hanger"
+   },
+   "min": 1.6,
+   "line": "So you're up, and dressed,",
+   "caption": "so you're up,\n*and dressed,*"
+  },
+  {
+   "shot": "wardrobe",
+   "p": {
+    "mode": "mirror"
+   },
+   "min": 1.5,
+   "line": "before she even calls.",
+   "caption": "before she\n*even calls.*"
+  },
+  {
+   "shot": "phone_ear",
+   "p": {
+    "mode": "kitchen",
+    "view": "close"
+   },
+   "min": 1.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.3,
+     "vol": 0.6
+    }
+   ],
+   "line": "This time, you call her.",
+   "caption": "this time,\n*you call her.*"
+  },
+  {
+   "shot": "mom_call",
+   "p": {
+    "mode": "happy"
+   },
+   "min": 2.6,
+   "line": "Only your mom could wake you up. So let her.",
+   "caption": "only your mom could\nwake you up. *so let her.*"
+  }
+ ],
+ "look": {
+  "name": "green studio / long hair",
+  "room": "green studio",
+  "skin": "#e0ac84",
+  "skinD": "#b88260",
+  "cheek": "#d8826a",
+  "hair": "#e05a9a",
+  "hairStyle": "long",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#f2a03a",
+  "top2": "#d0802a",
+  "pants": "#2e3a5a",
+  "shoe": "#2a2a30",
+  "sole": "#f2f0ea",
+  "beardColor": "#2a1a12",
+  "pack": "#f06a39",
+  "capColor": "#3a9a6a",
+  "wall": "#a8d8b0",
+  "wallTex": "stripes",
+  "floorKind": "wood",
+  "floor": [
+   "#c89a60",
+   "#b88a54",
+   "#d0a468"
+  ],
+  "floorLine": "#8a6238",
+  "quilt": [
+   "#f2e2b0",
+   "#3a7a5a",
+   "#e07a3a",
+   "#f2e2b0"
+  ],
+  "rug": "#e8b23a",
+  "rugTrim": "#3a7a5a",
+  "curtain": "#f2e2b0",
+  "poster": "#3a7a5a",
+  "wood": "#a07040",
+  "frame": "#f2e2b0",
+  "sheet": "#fbf6e8",
+  "plant": true,
+  "lights": false,
+  "art": "#e07a3a",
+  "tall": 1.0,
+  "wide": 0.86,
+  "headS": 1.0,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "scarf"
+ },
+ "voice_dir": "vo"
+}

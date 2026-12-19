@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "feature_voice",
+  "summary": "Admit it: only your mom could ever wake you up, and now you sleep through her calls too. Unsnooze lets you record a voice as your alarm, up to two minutes, so she records it once and it plays until you finish Simon Says or the dancing challenge.",
+  "style": "low_poly",
+  "concept": "only-your-mom-could-wake-you-up-so-let-her-record-it",
+  "title": "admit it: only your mom could wake you up.",
+  "voice": "elevenlabs",
+  "music": "ambient-thoughtful",
+  "voice_name": "Chris",
+  "cta_style": "search_app_store",
+  "cta_line": "Search Unsnooze on the App Store.",
+  "look": "bold",
+  "hook_shape": "confession",
+  "subject": "feature_voice"
+}

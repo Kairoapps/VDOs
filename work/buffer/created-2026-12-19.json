@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261219-002_v1",
+   "scheduled_at": "2026-12-19T08:00:00-05:00",
+   "time_slot": "08:00",
+   "hashtag_set": "#motivation #snooze #habits",
+   "post_caption_style": "one_liner",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b261302b69b913abba2db60",
+     "caption": "an hour nobody else gets. #motivation #snooze #habits",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b26130387352906be0003ba",
+     "caption": "an hour nobody else gets.\n\n#motivation #snooze #habits",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b261303d0c4ec9f2a3a57d0",
+     "caption": "an hour nobody else gets.\n\n#motivation #snooze #habits",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b261304a35e6e409da08995",
+     "caption": "an hour nobody else gets.\n\n#motivation #snooze #habits",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261219-001_v1",
+   "scheduled_at": "2026-12-19T18:00:00-05:00",
+   "time_slot": "18:00",
+   "hashtag_set": "#morningperson #apps #studentlife",
+   "post_caption_style": "download",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b261304d0c4ec9f2a3a57d2",
+     "caption": "Download Unsnooze. let your mom record your alarm 📱 #morningperson #apps #studentlife",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b261305b69b913abba2db69",
+     "caption": "Download Unsnooze. let your mom record your alarm 📱\n\n#morningperson #apps #studentlife",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b261305b69b913abba2db6a",
+     "caption": "Download Unsnooze. let your mom record your alarm 📱\n\n#morningperson #apps #studentlife",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b261306a35e6e409da089c3",
+     "caption": "Download Unsnooze. let your mom record your alarm 📱\n\n#morningperson #apps #studentlife",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

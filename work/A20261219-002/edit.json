@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "early_benefits",
+  "summary": "Imagine an hour before anyone needs you: a quiet street, hot coffee, the gym, the long way to class and no texts yet. That hour starts with your alarm, so Unsnooze keeps ringing until you finish a challenge like a memory game or a house hunt.",
+  "style": "low_poly",
+  "concept": "imagine-an-hour-before-anyone-needs-you",
+  "title": "imagine an hour before anyone needs you.",
+  "voice": "elevenlabs",
+  "music": "none",
+  "voice_name": "River",
+  "cta_style": "friend_plus_link",
+  "cta_line": "Send this to that one friend who isn't a morning person. Then download Unsnooze, link in bio.",
+  "look": "classic",
+  "hook_shape": "imagine",
+  "subject": "early_benefits"
+}
