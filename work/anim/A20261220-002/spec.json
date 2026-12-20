@@ -1,0 +1,299 @@
+{
+ "id": "A20261220-002",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "other-alarms-want-a-tap-this-one-wants-your-cereal",
+ "title": "other alarms want a tap. this one wants your cereal.",
+ "summary": "Other alarms want a tap, and you can tap in your sleep. With the Scan a Code challenge in Unsnooze you save one barcode, like the one on your cereal box, and the alarm keeps ringing until you walk to the kitchen and scan that exact code.",
+ "subject": "challenge_spotlight",
+ "music": "feel-good-feel",
+ "theme": "clean",
+ "hook_shape": "comparison",
+ "voice_name": "Jessica",
+ "voice_id": "cgSgspJ2msm6clMCkdW9",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "send_to_friend",
+ "cta_line": "Send this to that one friend who keeps buying louder alarms.",
+ "cta_card": {
+  "title": [
+   "Send This to",
+   "That One Friend"
+  ],
+  "bio": "LINK IN BIO"
+ },
+ "hook_candidates": [
+  "other alarms want a tap. this one wants your cereal.",
+  "your alarm is by your bed. off is in the kitchen.",
+  "a louder alarm won't work. a cereal box will."
+ ],
+ "beats": [
+  {
+   "shot": "clock_shop",
+   "p": {
+    "mode": "buy"
+   },
+   "min": 2.8,
+   "cap_pos": "top",
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.1,
+     "vol": 0.6
+    }
+   ],
+   "line": "Other alarms want a tap. This one wants your cereal.",
+   "caption": "other alarms want a tap.\n*this one wants your cereal.*"
+  },
+  {
+   "shot": "clock_row",
+   "p": {
+    "mode": "off"
+   },
+   "ring": true,
+   "min": 2.4,
+   "line": "You tap alarms off asleep,",
+   "caption": "you tap alarms off\n*asleep,*"
+  },
+  {
+   "shot": "back_to_bed",
+   "min": 3.2,
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 2.0,
+     "vol": 0.8
+    }
+   ],
+   "line": "or you cross the room and go back to bed.",
+   "caption": "or you cross the room and\n*go back to bed.*"
+  },
+  {
+   "shot": "clock_shop",
+   "p": {
+    "mode": "talk"
+   },
+   "min": 1.3,
+   "line": "So we moved your off switch.",
+   "caption": "so we moved\n*your off switch.*"
+  },
+  {
+   "shot": "clock_shop",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 1.3,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "In Unsnooze, it's Scan a Code.",
+   "caption": "in *unsnooze,* it's\nscan a code."
+  },
+  {
+   "shot": "set_alarm_in_bed",
+   "min": 1.3,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SAVED CODE",
+     "big": "CEREAL BOX",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 290,
+     "y": 200
+    },
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "screen": "barcode"
+    }
+   ],
+   "line": "You save your cereal box's barcode,",
+   "caption": "you save your\n*cereal box's barcode,*"
+  },
+  {
+   "shot": "phone_buzz_asleep",
+   "p": {
+    "clock": "6:30"
+   },
+   "ring": true,
+   "min": 1.3,
+   "line": "and at six thirty, it rings",
+   "caption": "and at six thirty,\n*it rings*"
+  },
+  {
+   "shot": "kitchen_walk",
+   "ring": true,
+   "min": 1.3,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "vol": 0.6,
+     "dur": 2.0
+    }
+   ],
+   "line": "while you walk to the kitchen,",
+   "caption": "while you\n*walk to the kitchen,*"
+  },
+  {
+   "shot": "kitchen_scan",
+   "ring": true,
+   "min": 2.2,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.55,
+     "vol": 0.8
+    }
+   ],
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "CODE MATCHED",
+     "color": "green",
+     "at": 1.6,
+     "x": 650,
+     "y": 300
+    }
+   ],
+   "line": "find the box, and scan that code.",
+   "caption": "find the box, and\n*scan that code.*"
+  },
+  {
+   "shot": "clock_shop",
+   "p": {
+    "mode": "talk",
+    "view": "close"
+   },
+   "min": 1.3,
+   "line": "You can't do that from bed.",
+   "caption": "you can't do that\n*from bed.*"
+  },
+  {
+   "shot": "bathroom",
+   "p": {
+    "mode": "brush"
+   },
+   "min": 1.3,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SAVED CODE",
+     "big": "TOOTHPASTE",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 420,
+     "y": 200
+    }
+   ],
+   "line": "Save your toothpaste, and you end up at the sink.",
+   "caption": "save your toothpaste, and\nyou *end up at the sink.*"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "min": 1.3,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.4,
+     "vol": 0.5
+    }
+   ],
+   "line": "Or pick a maze, or matching cards.",
+   "caption": "or pick *a maze,*\nor matching cards."
+  },
+  {
+   "shot": "breakfast",
+   "p": {
+    "mode": "sit"
+   },
+   "min": 1.3,
+   "line": "When it stops, you're at breakfast.",
+   "caption": "when it stops, you're\n*at breakfast.*"
+  },
+  {
+   "shot": "clock_shop",
+   "p": {
+    "mode": "return",
+    "view": "close"
+   },
+   "min": 2.2,
+   "line": "This one wants your cereal.",
+   "caption": "*this one* wants\nyour cereal.",
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.1,
+     "vol": 0.6
+    }
+   ]
+  }
+ ],
+ "look": {
+  "name": "gamer room / spiky hair",
+  "room": "gamer room",
+  "skin": "#c68a5e",
+  "skinD": "#9a6440",
+  "cheek": "#c86a4a",
+  "hair": "#e8e0d0",
+  "hairStyle": "spiky",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#5a8af0",
+  "top2": "#3e6ad0",
+  "pants": "#d8c8a8",
+  "shoe": "#2a2a30",
+  "sole": "#f2f0ea",
+  "beardColor": "#2a1a12",
+  "pack": "#f06a39",
+  "capColor": "#3a5a9a",
+  "wall": "#3a3a48",
+  "wallTex": "block",
+  "floorKind": "carpet",
+  "floor": [
+   "#2a2a32",
+   "#26262e"
+  ],
+  "floorLine": "#3a3a46",
+  "quilt": [
+   "#e8556a",
+   "#1a1a22",
+   "#5af08a",
+   "#1a1a22"
+  ],
+  "rug": "#1a1a22",
+  "rugTrim": "#5af08a",
+  "curtain": "#e8556a",
+  "poster": "#5af08a",
+  "wood": "#1a1a22",
+  "frame": "#2a2a32",
+  "sheet": "#c8c8d0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#e8556a",
+  "tall": 0.9,
+  "wide": 1.0,
+  "headS": 1.2,
+  "sleeves": "long",
+  "shorts": true,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

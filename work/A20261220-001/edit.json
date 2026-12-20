@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "challenge_stack",
+  "summary": "Your alarm has four levels now: Unsnooze lets you stack up to four challenges on one alarm, and it rings until you clear them. Ten push-ups, laps around your room, a real flight of stairs, then a sentence you type yourself, and by the last one you're up.",
+  "style": "low_poly",
+  "concept": "your-alarm-has-four-levels-now",
+  "title": "your alarm has four levels now.",
+  "voice": "elevenlabs",
+  "music": "electro-softie",
+  "voice_name": "Will",
+  "cta_style": "comment_unsnooze",
+  "cta_line": "Comment Unsnooze if you want the app.",
+  "look": "pop",
+  "hook_shape": "number",
+  "subject": "challenge_stack"
+}

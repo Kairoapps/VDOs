@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "challenge_spotlight",
+  "summary": "Other alarms want a tap, and you can tap in your sleep. With the Scan a Code challenge in Unsnooze you save one barcode, like the one on your cereal box, and the alarm keeps ringing until you walk to the kitchen and scan that exact code.",
+  "style": "low_poly",
+  "concept": "other-alarms-want-a-tap-this-one-wants-your-cereal",
+  "title": "other alarms want a tap. this one wants your cereal.",
+  "voice": "elevenlabs",
+  "music": "feel-good-feel",
+  "voice_name": "Jessica",
+  "cta_style": "send_to_friend",
+  "cta_line": "Send this to that one friend who keeps buying louder alarms.",
+  "look": "clean",
+  "hook_shape": "comparison",
+  "subject": "challenge_spotlight"
+}

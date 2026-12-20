@@ -1,0 +1,342 @@
+{
+ "id": "A20261220-001",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "your-alarm-has-four-levels-now",
+ "title": "your alarm has four levels now.",
+ "summary": "Your alarm has four levels now: Unsnooze lets you stack up to four challenges on one alarm, and it rings until you clear them. Ten push-ups, laps around your room, a real flight of stairs, then a sentence you wrote yourself, and by the last one you're up.",
+ "subject": "challenge_stack",
+ "music": "electro-softie",
+ "theme": "pop",
+ "hook_shape": "number",
+ "voice_name": "Will",
+ "voice_id": "bIHbv24MWmeRgasZH58o",
+ "voice_settings": {
+  "stability": 0.6,
+  "speed": 1.0
+ },
+ "cta_style": "comment_unsnooze",
+ "cta_line": "Comment Unsnooze if you want the app.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "COMMENT UNSNOOZE"
+ },
+ "hook_candidates": [
+  "your alarm has four levels now.",
+  "one alarm. four challenges. good luck sleeping.",
+  "4 challenges stand between you and your bed."
+ ],
+ "beats": [
+  {
+   "shot": "pushups",
+   "ring": true,
+   "min": 2.2,
+   "cap_pos": "top",
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.2,
+     "vol": 0.5
+    }
+   ],
+   "line": "Your alarm has four levels now.",
+   "caption": "your alarm has\n*four levels* now."
+  },
+  {
+   "shot": "snooze_slaps",
+   "ring": true,
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "1 TAP",
+     "color": "red",
+     "at": 1.75,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "Right now, you win in one tap,",
+   "caption": "right now, you win\nin *one tap,*"
+  },
+  {
+   "shot": "home_desk",
+   "p": {
+    "mode": "slump"
+   },
+   "min": 1.2,
+   "line": "and one challenge is too easy,",
+   "caption": "and one challenge\nis *too easy,*"
+  },
+  {
+   "shot": "home_desk",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 1.2,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "so Unsnooze lets you stack four.",
+   "caption": "so *unsnooze* lets you\nstack four."
+  },
+  {
+   "shot": "home_desk",
+   "p": {
+    "mode": "talk"
+   },
+   "min": 1.2,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ONE ALARM",
+     "big": "4 LEVELS",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "It rings until you clear them.",
+   "caption": "it rings until\nyou *clear them.*"
+  },
+  {
+   "shot": "pushups",
+   "ring": true,
+   "min": 1.2,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "LEVEL 1",
+     "big": "PUSH-UPS",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    },
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "screen": "pushups",
+     "from": 6,
+     "to": 10,
+     "total": 10
+    }
+   ],
+   "line": "Level one, ten push-ups,",
+   "caption": "level one:\n*ten push-ups,*"
+  },
+  {
+   "shot": "walk_steps",
+   "ring": true,
+   "min": 1.2,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "vol": 0.6,
+     "dur": 1.6
+    }
+   ],
+   "overlay": [
+    {
+     "type": "card",
+     "label": "LEVEL 2",
+     "big": "WALKING",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "level two, laps around your room,",
+   "caption": "level two: *laps*\naround your room,"
+  },
+  {
+   "shot": "stair_climb",
+   "ring": true,
+   "min": 1.2,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "vol": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "overlay": [
+    {
+     "type": "card",
+     "label": "LEVEL 3",
+     "big": "STAIR CLIMB",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 420,
+     "y": 200
+    }
+   ],
+   "line": "level three, real stairs,",
+   "caption": "level three:\n*real stairs,*"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "ring": true,
+   "min": 1.2,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.2,
+     "vol": 0.8
+    }
+   ],
+   "overlay": [
+    {
+     "type": "card",
+     "label": "LEVEL 4",
+     "big": "TYPING",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    },
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "screen": "typing"
+    }
+   ],
+   "line": "level four, a sentence you type.",
+   "caption": "level four: a sentence\n*you type.*"
+  },
+  {
+   "shot": "floor_ping",
+   "ring": true,
+   "min": 1.2,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "RINGS AGAIN",
+     "color": "red",
+     "at": 0.9,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "Stop halfway, it rings again.",
+   "caption": "stop halfway,\n*it rings again.*"
+  },
+  {
+   "shot": "alarm_held",
+   "min": 1.2,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.3,
+     "vol": 0.7
+    }
+   ],
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "4 / 4 CLEARED",
+     "color": "green",
+     "at": 0.5,
+     "x": 650,
+     "y": 470
+    }
+   ],
+   "line": "Each one wakes you up more,",
+   "caption": "each one wakes you up\n*a little more,*"
+  },
+  {
+   "shot": "home_desk",
+   "p": {
+    "mode": "ready"
+   },
+   "min": 1.2,
+   "line": "so by the last, you're up.",
+   "caption": "so by the last one,\n*you're up.*"
+  },
+  {
+   "shot": "bus_inside",
+   "p": {
+    "mode": "sit",
+    "view": "close"
+   },
+   "min": 2.0,
+   "line": "Clear all four, and you're up.",
+   "caption": "clear all four,\n*and you're up.*"
+  }
+ ],
+ "look": {
+  "name": "sunny apartment / cap hair",
+  "room": "sunny apartment",
+  "skin": "#f1c6a6",
+  "skinD": "#d49a7a",
+  "cheek": "#e89a8a",
+  "hair": "#a8442a",
+  "hairStyle": "cap",
+  "glasses": true,
+  "beard": false,
+  "freckles": false,
+  "top": "#f2d24a",
+  "top2": "#d0b030",
+  "pants": "#3a4a3a",
+  "shoe": "#e8556a",
+  "sole": "#f06a39",
+  "beardColor": "#a8442a",
+  "pack": "#3a9a6a",
+  "capColor": "#f06a39",
+  "wall": "#fbe6b0",
+  "wallTex": "plain",
+  "floorKind": "tile",
+  "floor": [
+   "#e8d8c0",
+   "#dccab0"
+  ],
+  "floorLine": "#c0ac90",
+  "quilt": [
+   "#f2a03a",
+   "#ffffff",
+   "#5a8af0",
+   "#ffffff"
+  ],
+  "rug": "#5a8af0",
+  "rugTrim": "#fbe6b0",
+  "curtain": "#f2a03a",
+  "poster": "#5a8af0",
+  "wood": "#d8b080",
+  "frame": "#ffffff",
+  "sheet": "#ffffff",
+  "plant": true,
+  "lights": false,
+  "art": "#5a8af0",
+  "tall": 0.9,
+  "wide": 0.86,
+  "headS": 0.9,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

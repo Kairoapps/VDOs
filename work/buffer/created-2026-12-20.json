@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261220-002_v1",
+   "scheduled_at": "2026-12-20T08:00:00-05:00",
+   "time_slot": "08:00",
+   "hashtag_set": "#3danimation #selfimprovement #animation #sleeptok",
+   "post_caption_style": "hook",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b2768d5c7a6e541bd11a81d",
+     "caption": "a tap won't turn this alarm off. your cereal box will 🥣 #3danimation #selfimprovement #animation #sleeptok",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b2768d5ba690c34a1214ad0",
+     "caption": "a tap won't turn this alarm off. your cereal box will 🥣\n\n#3danimation #selfimprovement #animation #sleeptok",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b2768d5544619e160e5b1b0",
+     "caption": "a tap won't turn this alarm off. your cereal box will 🥣\n\n#3danimation #selfimprovement #animation #sleeptok",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b2768d6cdca2b4c2a60d582",
+     "caption": "a tap won't turn this alarm off. your cereal box will 🥣\n\n#3danimation #selfimprovement #animation #sleeptok",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261220-001_v1",
+   "scheduled_at": "2026-12-20T19:00:00-05:00",
+   "time_slot": "19:00",
+   "hashtag_set": "#discipline #notamorningperson",
+   "post_caption_style": "soft_pitch",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b2768d68853afb10b0cf7b1",
+     "caption": "the alarm with four levels before it stops 🎮 Unsnooze, link in bio. comment Unsnooze #discipline #notamorningperson",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b2768d6ba690c34a1214ad1",
+     "caption": "the alarm with four levels before it stops 🎮 Unsnooze, link in bio. comment Unsnooze\n\n#discipline #notamorningperson",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b2768d7c7a6e541bd11a820",
+     "caption": "the alarm with four levels before it stops 🎮 Unsnooze, link in bio. comment Unsnooze\n\n#discipline #notamorningperson",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b2768d7ba690c34a1214ad2",
+     "caption": "the alarm with four levels before it stops 🎮 Unsnooze, link in bio. comment Unsnooze\n\n#discipline #notamorningperson",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}
