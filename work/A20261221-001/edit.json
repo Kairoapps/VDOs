@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "streaks",
+  "summary": "Ever lost your whole streak to one bad morning? In Unsnooze a streak freeze saves the day you miss, you can bank up to two, and an evening reminder tells you when no alarm is set, so one late night doesn't send you back to zero.",
+  "style": "low_poly",
+  "concept": "one-bad-morning-shouldnt-cost-you-the-streak",
+  "title": "ever lost your whole streak to one bad morning?",
+  "voice": "elevenlabs",
+  "music": "calm-sketch-piano",
+  "voice_name": "Jack John",
+  "cta_style": "search_app_store",
+  "cta_line": "Search Unsnooze on the App Store.",
+  "look": "classic",
+  "hook_shape": "question",
+  "subject": "streaks"
+}

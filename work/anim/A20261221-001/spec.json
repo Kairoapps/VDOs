@@ -1,0 +1,342 @@
+{
+ "id": "A20261221-001",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "one-bad-morning-shouldnt-cost-you-the-streak",
+ "title": "ever lost your whole streak to one bad morning?",
+ "summary": "Ever lost your whole streak to one bad morning? In Unsnooze a streak freeze saves the day you miss, you can bank up to two, and an evening reminder tells you when no alarm is set, so one late night doesn't send you back to zero.",
+ "subject": "streaks",
+ "music": "calm-sketch-piano",
+ "theme": "classic",
+ "hook_shape": "question",
+ "voice_name": "Jack John",
+ "voice_id": "7EzWGsX10sAS4c9m9cPf",
+ "voice_settings": {
+  "stability": 1.0,
+  "speed": 0.9
+ },
+ "cta_style": "search_app_store",
+ "cta_line": "Search Unsnooze on the App Store.",
+ "cta_card": {
+  "title": [
+   "Get Unsnooze",
+   "on the App Store"
+  ],
+  "bio": "SEARCH UNSNOOZE"
+ },
+ "hook_candidates": [
+  "ever lost your whole streak to one bad morning?",
+  "what happens to day 23 when you oversleep?",
+  "how many streaks has one late night cost you?"
+ ],
+ "beats": [
+  {
+   "shot": "nightstand_ring",
+   "p": {
+    "clock": "6:30"
+   },
+   "ring": true,
+   "min": 2.8,
+   "cap_pos": "top",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "STREAK",
+     "big": "23 DAYS",
+     "accent": "green",
+     "at": 0.15,
+     "x": 300,
+     "y": 560
+    },
+    {
+     "type": "stamp",
+     "text": "BACK TO 0",
+     "color": "red",
+     "at": 1.5,
+     "x": 700,
+     "y": 700
+    }
+   ],
+   "line": "Ever lost your whole streak to one bad morning?",
+   "caption": "ever lost *your whole streak*\nto one bad morning?"
+  },
+  {
+   "shot": "train_platform",
+   "p": {
+    "mode": "wait"
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.0,
+     "dur": 2.6,
+     "vol": 0.6
+    }
+   ],
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ON TIME",
+     "big": "DAY 23",
+     "accent": "green",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "You got up on time twenty-three days straight,",
+   "caption": "you got up on time\n*23 days straight,*"
+  },
+  {
+   "shot": "cinema",
+   "p": {
+    "mode": "watch"
+   },
+   "min": 1.3,
+   "line": "then one late night,",
+   "caption": "then *one late night,*"
+  },
+  {
+   "shot": "late_sprint",
+   "min": 1.5,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.2,
+     "vol": 0.5
+    }
+   ],
+   "line": "and you sleep in.",
+   "caption": "and *you sleep in.*"
+  },
+  {
+   "shot": "train_platform",
+   "p": {
+    "mode": "gone"
+   },
+   "min": 1.6,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "DAY 0",
+     "color": "red",
+     "at": 0.7,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "Normally, you're back to zero,",
+   "caption": "normally, you're\n*back to zero,*"
+  },
+  {
+   "shot": "train_platform",
+   "p": {
+    "mode": "bench"
+   },
+   "min": 1.4,
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 0.1,
+     "vol": 0.6
+    }
+   ],
+   "line": "so you stop trying.",
+   "caption": "so you\n*stop trying.*"
+  },
+  {
+   "shot": "train_platform",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 1.6,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "In Unsnooze, your streak gets a freeze.",
+   "caption": "in *unsnooze,* your streak\ngets a freeze."
+  },
+  {
+   "shot": "train_platform",
+   "p": {
+    "mode": "talk"
+   },
+   "min": 1.6,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "STREAK FREEZE",
+     "big": "DAY SAVED",
+     "accent": "green",
+     "at": 0.15,
+     "x": 330,
+     "y": 200
+    }
+   ],
+   "line": "Miss a day, and it saves your streak.",
+   "caption": "miss a day, and it\n*saves your streak.*"
+  },
+  {
+   "shot": "train_inside",
+   "min": 1.8,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "FREEZES",
+     "big": "2 BANKED",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "You can bank two, and they refill every week.",
+   "caption": "you can *bank two,* and\nthey refill every week."
+  },
+  {
+   "shot": "dinner",
+   "p": {
+    "mode": "there"
+   },
+   "min": 1.8,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.4,
+     "vol": 0.6
+    }
+   ],
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "Unsnooze",
+     "text": "streak at risk: no alarm set",
+     "side": "left",
+     "at": 0.4,
+     "x": 540,
+     "y": 300
+    }
+   ],
+   "line": "No alarm set? It reminds you that evening.",
+   "caption": "no alarm set? it reminds\nyou *that evening.*"
+  },
+  {
+   "shot": "shake_phone",
+   "ring": true,
+   "min": 1.6,
+   "line": "You still earn each day: shake your phone,",
+   "caption": "you still earn each day:\n*shake your phone,*"
+  },
+  {
+   "shot": "thinking",
+   "ring": true,
+   "min": 1.3,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.0,
+     "vol": 0.8
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tiles",
+     "names": [
+      "math"
+     ],
+     "ats": [
+      0.1
+     ]
+    }
+   ],
+   "line": "or do the math.",
+   "caption": "or *do the math.*"
+  },
+  {
+   "shot": "elevator",
+   "p": {
+    "mode": "calm"
+   },
+   "min": 1.5,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "STREAK",
+     "big": "31 DAYS",
+     "accent": "green",
+     "at": 0.15,
+     "x": 300,
+     "y": 560
+    }
+   ],
+   "line": "Your calendar keeps filling up.",
+   "caption": "your calendar\n*keeps filling up.*"
+  },
+  {
+   "shot": "train_inside",
+   "p": {
+    "view": "close"
+   },
+   "min": 2.4,
+   "line": "One bad morning won't cost you the streak.",
+   "caption": "one bad morning won't\n*cost you the streak.*"
+  }
+ ],
+ "look": {
+  "name": "night owl den / long hair",
+  "room": "night owl den",
+  "skin": "#5a3520",
+  "skinD": "#3e2414",
+  "cheek": "#7a3a26",
+  "hair": "#e8e0d0",
+  "hairStyle": "long",
+  "glasses": true,
+  "beard": false,
+  "freckles": true,
+  "top": "#5a8af0",
+  "top2": "#3e6ad0",
+  "pants": "#d8c8a8",
+  "shoe": "#5a8af0",
+  "sole": "#f2f0ea",
+  "beardColor": "#2a1a12",
+  "pack": "#3a5a9a",
+  "capColor": "#e8556a",
+  "wall": "#7a6ad0",
+  "wallTex": "plain",
+  "floorKind": "carpet",
+  "floor": [
+   "#3a3450",
+   "#342e48"
+  ],
+  "floorLine": "#4a4466",
+  "quilt": [
+   "#2a2a40",
+   "#e8556a",
+   "#2a2a40",
+   "#5ac8e8"
+  ],
+  "rug": "#5ac8e8",
+  "rugTrim": "#2a2a40",
+  "curtain": "#2a2a40",
+  "poster": "#5ac8e8",
+  "wood": "#2a2a34",
+  "frame": "#1a1a22",
+  "sheet": "#d8d4f0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#5ac8e8",
+  "tall": 1.08,
+  "wide": 0.86,
+  "headS": 1.2,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

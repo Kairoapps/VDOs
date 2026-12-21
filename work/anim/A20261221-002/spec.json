@@ -1,0 +1,356 @@
+{
+ "id": "A20261221-002",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "imagine-not-knowing-what-your-alarm-wants-today",
+ "title": "imagine not knowing what your alarm wants today.",
+ "summary": "Imagine not knowing what your alarm wants today. Random mode in Unsnooze picks a different challenge every morning, the 67 one day, squats the next, then a cup shuffle, so you're up before you find a way around it.",
+ "subject": "random_challenge",
+ "music": "chill-float",
+ "theme": "classic",
+ "hook_shape": "imagine",
+ "voice_name": "Will",
+ "voice_id": "bIHbv24MWmeRgasZH58o",
+ "voice_settings": {
+  "stability": 0.6,
+  "speed": 1.0
+ },
+ "cta_style": "friend_plus_link",
+ "cta_line": "Send this to that one friend who sleeps through every alarm. Then download Unsnooze, link in bio.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "LINK IN BIO"
+ },
+ "hook_candidates": [
+  "imagine not knowing what your alarm wants today.",
+  "imagine an alarm you can't rehearse for.",
+  "imagine your alarm picking a new dare daily."
+ ],
+ "beats": [
+  {
+   "shot": "dog_up",
+   "p": {
+    "ring": true
+   },
+   "ring": true,
+   "min": 2.6,
+   "cap_pos": "top",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "TODAY'S CHALLENGE",
+     "big": "? ? ?",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 330,
+     "y": 560
+    }
+   ],
+   "line": "Imagine not knowing what your alarm wants today.",
+   "caption": "imagine not knowing what\n*your alarm wants today.*"
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true,
+    "once": true
+   },
+   "min": 1.8,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "1 TAP",
+     "color": "red",
+     "at": 0.8,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "Right now, you give it one tap,",
+   "caption": "right now, you give it\n*one tap,*"
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "short",
+    "tilt": 3
+   },
+   "min": 2.0,
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 0.4,
+     "vol": 0.5
+    },
+    {
+     "name": "thud",
+     "at": 1.1,
+     "vol": 0.5
+    }
+   ],
+   "line": "so your friends start without you.",
+   "caption": "so your friends\n*start without you.*"
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "phone",
+    "tilt": 3
+   },
+   "lift": true,
+   "min": 1.8,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built Random mode into Unsnooze.",
+   "caption": "so we built *random mode*\ninto unsnooze."
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "talk",
+    "tilt": 3
+   },
+   "min": 2.0,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "CHALLENGE",
+     "big": "RANDOM",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 220
+    }
+   ],
+   "line": "Every morning, it picks your challenge for you.",
+   "caption": "every morning, it picks\n*your challenge* for you."
+  },
+  {
+   "shot": "hands_67",
+   "ring": true,
+   "min": 1.6,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "TODAY",
+     "big": "THE 67",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "One day it's the six seven,",
+   "caption": "one day it's\n*the 67,*"
+  },
+  {
+   "shot": "squats",
+   "ring": true,
+   "min": 2.2,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "screen": "squats",
+     "from": 3,
+     "to": 6,
+     "total": 15
+    }
+   ],
+   "line": "the next, squats, and half squats don't count,",
+   "caption": "the next, squats, and\n*half squats don't count,*"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "ring": true,
+   "min": 2.0,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.5,
+     "vol": 0.8
+    }
+   ],
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "screen": "cups"
+    }
+   ],
+   "line": "then you're following a ball under the cups.",
+   "caption": "then you're following\n*a ball under the cups.*"
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "talk",
+    "view": "close"
+   },
+   "min": 1.5,
+   "line": "Even the settings change on you.",
+   "caption": "even the settings\n*change on you.*"
+  },
+  {
+   "shot": "bathroom",
+   "p": {
+    "mode": "text"
+   },
+   "min": 2.0,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ],
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "you",
+     "text": "mine wanted squats. yours??",
+     "side": "right",
+     "at": 0.5,
+     "x": 540,
+     "y": 300
+    }
+   ],
+   "line": "It's the first text you send your friends.",
+   "caption": "it's the first text\nyou *send your friends.*"
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "set"
+   },
+   "min": 2.0,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "EXPLORE TAB",
+     "big": "PRACTICE",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "You can practice them in the Explore tab,",
+   "caption": "you can practice them\nin *the explore tab,*"
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "early",
+    "tilt": 3
+   },
+   "min": 3.0,
+   "line": "but the morning pick stays a surprise,",
+   "caption": "but the morning pick\n*stays a surprise,*"
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "play",
+    "tilt": 3
+   },
+   "min": 3.0,
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 1.5,
+     "vol": 0.6
+    },
+    {
+     "name": "ding",
+     "at": 1.7,
+     "vol": 0.6
+    }
+   ],
+   "line": "so you're up before you find a way around it.",
+   "caption": "so you're up before you\n*find a way around it.*"
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "end",
+    "view": "close"
+   },
+   "min": 2.6,
+   "line": "You won't know what it wants. You'll just be up.",
+   "caption": "you won't know what it wants.\n*you'll just be up.*"
+  }
+ ],
+ "look": {
+  "name": "green studio / spiky hair",
+  "room": "green studio",
+  "skin": "#e0ac84",
+  "skinD": "#b88260",
+  "cheek": "#d8826a",
+  "hair": "#e8e0d0",
+  "hairStyle": "spiky",
+  "glasses": true,
+  "beard": false,
+  "freckles": false,
+  "top": "#f2d24a",
+  "top2": "#d0b030",
+  "pants": "#3a4a3a",
+  "shoe": "#e8556a",
+  "sole": "#f06a39",
+  "beardColor": "#2a1a12",
+  "pack": "#f06a39",
+  "capColor": "#3a9a6a",
+  "wall": "#a8d8b0",
+  "wallTex": "stripes",
+  "floorKind": "wood",
+  "floor": [
+   "#c89a60",
+   "#b88a54",
+   "#d0a468"
+  ],
+  "floorLine": "#8a6238",
+  "quilt": [
+   "#f2e2b0",
+   "#3a7a5a",
+   "#e07a3a",
+   "#f2e2b0"
+  ],
+  "rug": "#e8b23a",
+  "rugTrim": "#3a7a5a",
+  "curtain": "#f2e2b0",
+  "poster": "#3a7a5a",
+  "wood": "#a07040",
+  "frame": "#f2e2b0",
+  "sheet": "#fbf6e8",
+  "plant": true,
+  "lights": false,
+  "art": "#e07a3a",
+  "tall": 0.9,
+  "wide": 0.86,
+  "headS": 1.0,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

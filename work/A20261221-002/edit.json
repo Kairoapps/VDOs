@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "random_challenge",
+  "summary": "Imagine not knowing what your alarm wants today. Random mode in Unsnooze picks a different challenge every morning, the 67 one day, squats the next, then a cup shuffle, so you're up before you find a way around it.",
+  "style": "low_poly",
+  "concept": "imagine-not-knowing-what-your-alarm-wants-today",
+  "title": "imagine not knowing what your alarm wants today.",
+  "voice": "elevenlabs",
+  "music": "chill-float",
+  "voice_name": "Will",
+  "cta_style": "friend_plus_link",
+  "cta_line": "Send this to that one friend who sleeps through every alarm. Then download Unsnooze, link in bio.",
+  "look": "classic",
+  "hook_shape": "imagine",
+  "subject": "random_challenge"
+}

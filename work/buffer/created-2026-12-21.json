@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261221-002_v1",
+   "scheduled_at": "2026-12-21T10:00:00-05:00",
+   "time_slot": "10:00",
+   "hashtag_set": "#sleep #college #lifehack",
+   "post_caption_style": "question",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b28b6cc544619e1606120b7",
+     "caption": "what would your alarm have to ask for to actually get you up? 🤔⏰ #sleep #college #lifehack",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b28b6cce5e3a1422b4f01a3",
+     "caption": "what would your alarm have to ask for to actually get you up? 🤔⏰\n\n#sleep #college #lifehack",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b28b6cdf2c012c1b7a70229",
+     "caption": "what would your alarm have to ask for to actually get you up? 🤔⏰\n\n#sleep #college #lifehack",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b28b6cd1ade8fa540e8e44c",
+     "caption": "what would your alarm have to ask for to actually get you up? 🤔⏰\n\n#sleep #college #lifehack",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261221-001_v1",
+   "scheduled_at": "2026-12-21T20:00:00-05:00",
+   "time_slot": "20:00",
+   "hashtag_set": "#morningperson #3danimation #productivity #lowpoly",
+   "post_caption_style": "soft_pitch",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b28b6ce69ca630ae2753d55",
+     "caption": "one bad morning shouldn't cost you a 23 day streak 🥲🔥 Unsnooze, link in bio #morningperson #3danimation #productivity #lowpoly",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b28b6cef2c012c1b7a7032d",
+     "caption": "one bad morning shouldn't cost you a 23 day streak 🥲🔥 Unsnooze, link in bio\n\n#morningperson #3danimation #productivity #lowpoly",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b28b6ce69ca630ae2753d58",
+     "caption": "one bad morning shouldn't cost you a 23 day streak 🥲🔥 Unsnooze, link in bio\n\n#morningperson #3danimation #productivity #lowpoly",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b28b6cf544619e1606120b8",
+     "caption": "one bad morning shouldn't cost you a 23 day streak 🥲🔥 Unsnooze, link in bio\n\n#morningperson #3danimation #productivity #lowpoly",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}
