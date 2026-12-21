@@ -265,6 +265,32 @@ def app_card(label, big, accent=ORANGE, w=None):
     return c.rotate(-4, expand=True, resample=Image.BICUBIC) if st == "paper" else c
 
 
+def chart(title, cols, rows, shown, accent=ORANGE):
+    """Cheat-sheet card (Chika, 2026-12-21, after @fixsleep.app's breakout reels): a title bar, two column heads and rows that
+    fill in one at a time ("fall asleep -> wake up" times, before/after, challenge -> setting). shown = rows drawn so far."""
+    w, rh = 860, 104
+    h = 150 + 70 + rh * len(rows) + 30
+    c = rr((w, h), 44, (24, 22, 34, 246)); d = ImageDraw.Draw(c)
+    d.rounded_rectangle((0, 0, w - 1, 128), 44, fill=(*accent, 255)); d.rectangle((0, 84, w - 1, 128), fill=(*accent, 255))
+    ft = F(BOLD, 50); tw = d.textlength(title, font=ft); d.text(((w - tw) / 2, 32), title, font=ft, fill=(255, 255, 255, 255))
+    fh = F(BOLD, 30)
+    d.text((56, 160), cols[0], font=fh, fill=(190, 186, 210, 255))
+    d.text((w - 56 - d.textlength(cols[1], font=fh), 160), cols[1], font=fh, fill=(190, 186, 210, 255))
+    fr = F(BOLD, 52)
+    for i, (l, r) in enumerate(rows):
+        y = 220 + i * rh
+        d.rounded_rectangle((30, y, w - 30, y + rh - 16), 26, outline=(70, 66, 92, 255), width=3,
+                            fill=(38, 35, 54, 255) if i < shown else (30, 28, 42, 255))
+        if i >= shown:
+            continue
+        d.text((60, y + 12), l, font=fr, fill=(255, 255, 255, 255))
+        rw = d.textlength(r, font=fr)
+        d.rounded_rectangle((w - 72 - rw - 24, y + 10, w - 48, y + rh - 26), 22, fill=(*accent, 255))
+        d.text((w - 60 - rw, y + 12), r, font=fr, fill=(255, 255, 255, 255))
+        d.line((70 + d.textlength(l, font=fr) + 24, y + 44, w - 96 - rw - 24, y + 44), fill=(120, 114, 150, 255), width=4)
+    return shadowed(c)
+
+
 def stamp(text, color=RED):
     f = F(TF(), 96); tw = int(ImageDraw.Draw(Image.new("RGB", (1, 1))).textlength(text, font=f))
     s = Image.new("RGBA", (tw + 96, 176), (0, 0, 0, 0)); d = ImageDraw.Draw(s)
@@ -455,6 +481,15 @@ def draw_overlays(im, beat, t):
             pop(im, shadowed(phone_screen(o["screen"], n, total)), o.get("x", W / 2 + 295) + jit, o.get("y", 440) + 8 * math.sin((t - a) * 2.2), t, at, 0.3, rot=o.get("rot", -5) + jit * 0.4, scale=o.get("scale", 0.6))
         elif kind == "bubble":
             pop(im, C(key, lambda: bubble(o["text"], o.get("from", ""), o.get("side", "left"))), o.get("x", W / 2 - 60), o.get("y", 330), t, at, 0.2, rot=o.get("rot", 0))
+        elif kind == "chart":
+            rows = [tuple(r) for r in o["rows"]]; step = float(o.get("step", 0.55))
+            st0 = int(o.get("start", 0)); shown = 0 if t < at else min(len(rows), st0 + (1 + int((t - at - 0.25) / step) if t - at >= 0.25 else 0))
+            lay = C((key, shown), lambda: chart(o.get("title", "CHEAT SHEET"), o.get("cols", ["", ""]), rows, shown, COL.get(o.get("accent", "orange"), ORANGE)))
+            if t >= at:
+                if t - at < 0.28:
+                    pop(im, lay, o.get("x", W / 2), o.get("y", 760), t, at)
+                else:
+                    im.alpha_composite(lay, (int(o.get("x", W / 2) - lay.width / 2), int(o.get("y", 760) - lay.height / 2)))
         elif kind == "tiles":
             for q, name in enumerate(o["names"][:3]):
                 x, y, r = [(290, 330, 7), (780, 360, -6), (540, 520, 3)][q]
@@ -844,6 +879,9 @@ def build_audio(path, beats, total, cta0, voice):
             if o["type"] == "tiles":
                 for q in range(len(o["names"][:3])):
                     sfx("pop", b["t0"] + float(o.get("ats", [0.08, 0.78, 1.4])[q]))
+            elif o["type"] == "chart":
+                for q in range(len(o["rows"]) - int(o.get("start", 0))):
+                    sfx("pop", b["t0"] + float(o.get("at", 0.1)) + 0.25 + q * float(o.get("step", 0.55)))
             elif o["type"] != "stamp":
                 sfx("ding" if o["type"] == "bubble" else "pop", b["t0"] + float(o.get("at", 0.1)))
         for e in b.get("sfx", []):

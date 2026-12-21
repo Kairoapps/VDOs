@@ -53,7 +53,7 @@ def tag_exposure(con) -> dict[str, int]:
 
 
 def _pick_hashtags(con, cfg, rng, taken: set[str], n_seen: dict[str, int]) -> list[str]:
-    """2-4 different tags from the pool, none already used today. Little-used tags first, then tags weighted by score."""
+    """3-5 different tags from the pool, none already used today. Little-used tags first, then tags weighted by score."""
     h, a = cfg["hashtags"], cfg["analysis"]
     n = int(_balanced(con, "hashtag_count", [f"{k} tags" for k in h["per_post"]], n_seen, rng, a["min_posts_per_value"], a["exploit_share"]).split()[0])
     pool = [t.lower() for t in h["pool"] if t.lower() not in taken]

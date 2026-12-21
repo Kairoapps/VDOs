@@ -9,7 +9,7 @@ YouTube Shorts and the Facebook Page: one in the morning, one at night. Animatio
 1. pulls every post's numbers from Buffer and scores them,
 2. writes, voices and renders two new animations (`prompts/animation.md`, `anim/`), each one testing a different mix of
    music, voice, call to action, caption look, hook type and length,
-3. schedules them for today (a morning time and a night time, at least 3 hours apart) with 2-4 hashtags and a short
+3. schedules them for today (a morning time and a night time, at least 3 hours apart) with 3-5 hashtags and a short
    description, both chosen as tests,
 4. rebuilds and republishes the dashboard.
 
@@ -31,9 +31,9 @@ working or not (posting time, hashtags, description, music, voice, call to actio
 
 ## What gets tested
 
-- **Every post:** morning and night posting times, 2-4 hashtags from a pool, description style and emoji count.
+- **Every post:** morning and night posting times, 3-5 hashtags from a pool, description style and emoji count.
 - **Every video:** background music (library track, built-in bed, or none), narrator voice, call to action, caption look,
-  hook type, length (30-60 s).
+  hook type, length (30-50 s).
 New options are tried first; once each has a few videos, choices lean 60% toward what scores best and keep testing the rest.
 
 Details: [docs/how-it-works.md](docs/how-it-works.md).

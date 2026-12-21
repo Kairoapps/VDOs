@@ -197,7 +197,7 @@ same channel: views 40%, watch time 30%, shares and saves 15%, comments 15%). An
 <div class="grid g3">{tests}</div>
 <h2 id="hashtags">Hashtags</h2><div class="card"><div class="scroll"><table><thead><tr><th>Hashtag</th><th class="r">Score</th><th class="r">Avg views / video</th><th class="r">Videos</th><th>Data</th></tr></thead>
 <tbody>{tag_rows or '<tr><td colspan="5" class="note">No scored videos yet.</td></tr>'}</tbody></table></div>
-<div class="note">Every post gets 2-4 tags from the pool in config.toml; no tag is used twice on the same day.</div></div>
+<div class="note">Every post gets 3-5 tags from the pool in config.toml; no tag is used twice on the same day.</div></div>
 <h2 id="videos">Every video</h2><div class="card"><div class="scroll"><table id="vids"><thead><tr><th>Posted</th><th>Video</th><th class="r">Score</th><th class="r">Views</th>
 {"".join(f'<th class="r">{SHORT[p]}</th>' for p in analysis.PLATFORMS)}<th class="r">Likes</th><th class="r">Comments</th><th class="r">Shares</th><th class="r">Watched</th><th>Tested</th></tr></thead>
 <tbody>{vids or '<tr><td colspan="13" class="note">No scored videos yet.</td></tr>'}</tbody></table></div>

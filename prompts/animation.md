@@ -15,14 +15,32 @@ one or two").** At most 2 `phone` overlays in a video, and some videos have none
 character doing it (squats, walking to the kitchen, climbing the stairs). No app-screen grid on the "it's called Unsnooze" beat
 unless it is one of the two.
 
-## What Chika asked for (2026-12-14; newest wins over anything below or older in the repo)
+## What Chika asked for (2026-12-21; newest wins over anything below or older in the repo)
+- **Narrator: Liam** ("Liam - Energetic, Social Media Creator", ElevenLabs v3 at "Natural" stability 0.5). Every video, no
+  other voices. v3 tone tags are welcome where they fit the line, sparingly: `[curious]`, `[excited]`, `[laughs]`,
+  `[sighs]`, `[whispers]` (at most 3 per video, never on the call to action). They make the read less flat.
+- **Calls to action: only `link_in_bio`, `comment_unsnooze` and `search_app_store`.** `send_to_friend` and
+  `friend_plus_link` are gone; don't add them back.
+- **Cut what wasn't working** (from the dashboard): no `number` hooks, no `classic`/`clean` caption looks, no 50-60 s
+  videos (30-40 or 40-50 only), no `early_benefits` subject, three weak music tracks removed. `anim-status` already
+  assigns only what is left.
+- **New subject `sleep_tips`** (after the competitor @fixsleep.app, whose breakout reels, 348K and 39K views against
+  ~2K for the rest, are save-worthy cheat sheets: a "fall asleep -> wake up" table that fills in one row at a time while
+  the narrator reads it). Open on the useful thing itself, not a story: a hook like "Fall asleep at one of these times
+  and you won't wake up groggy" or "This is why you wake up tired even after 8 hours". Teach ONE practical idea with a
+  `chart` overlay (see anim/README.md): sleep comes in cycles of roughly 90 minutes, so a bedtime 5 or 6 cycles before
+  the alarm (e.g. fall asleep 10:00 PM -> 5:30 AM, 10:30 -> 6:00, 11:00 -> 6:30, 11:30 -> 7:00, 12:00 -> 7:30); the
+  same wake-up time every day, weekends too; daylight soon after waking; the phone across the room. Give the chart
+  4-6 rows and at least 4 seconds on screen, and let the character act it out around it (bed, alarm, getting up).
+  Then Unsnooze as the way to actually get up at that time. Everyday wording only ("about 90 minutes", "a lot of
+  people"), no medical or health claims, no promises of results. Its hashtags lean on the sleep tags in the pool.
+
+## What Chika asked for (2026-12-14)
 - **Not every video is about waking up.** Each video gets a `subject` from `anim-status` (in its `spec` block); write the story
   for that subject, and the two videos of a night always have different subjects. App facts for every subject:
   `references/unsnooze-app.md` (from the app's own docs; the app now has 21 challenges).
   - `wake_struggle`: the classic one: snoozing, being late, the alarm you sleep through. (The only one built on that pain point.)
-  - `early_benefits`: what waking up earlier gives you (a quiet hour, coffee before anyone texts, breakfast, not rushing, the
-    gym before class). Mostly the good morning, shown; the app arrives late as the way to actually get up for it. Everyday
-    benefits only, no health or science claims.
+  - `sleep_tips`: one save-worthy sleep / wake-up tip on a `chart` cheat sheet (details in the 2026-12-21 section above).
   - `feature_voice`: recording your own voice as the alarm (up to 2 minutes). Tell it through what someone records: a message
     from last-night you, a roommate's recording, a pep talk, a threat to yourself.
   - `challenge_spotlight`: one specific challenge, front to back, as the whole story (e.g. Scan a Code with your toothpaste's
@@ -37,23 +55,21 @@ unless it is one of the two.
   funny recording, the challenge in action) and keep the hook, callback and "talk to the viewer" rules.
 - **Background music is quieter** (`music_gain` 0.25 and a deeper dip under the voice; set in `config.toml`, applied by
   `build.py`). Don't raise it in a spec.
-- **Calls to action keep rotating** (`[animation.ctas]`, 5). Use exactly the one `anim-status` assigns. (Chika, 2026-12-14,
+- **Calls to action keep rotating** (`[animation.ctas]`, 3 since 2026-12-21). Use exactly the one `anim-status` assigns. (Chika, 2026-12-14,
   turned down `save_this`, `follow_tomorrow` and `try_challenge`; 2026-12-17 also dropped `try_tomorrow`, `set_one_alarm`
   and `name_only`: don't add any of them back.)
 
 ## What Chika asked for (2026-12-12)
 - **30-60 seconds, more dialogue.** 14-20 beats. Full spoken sentences that lead into each other, not three-word fragments.
-  `anim-status` gives each video a length target (30-40, 40-50 or 50-60 s); check `seconds` in the build output.
+  `anim-status` gives each video a length target (30-40 or 40-50 s since 2026-12-21); check `seconds` in the build output.
 - **Experiment.** Each video is a test of music, voice, call to action, caption look and hook type. Use what `anim-status`
   assigns (step 1); don't swap in your favourites. The dashboard only learns if the tests are followed.
 - **Music is a test too**: tracks from the free library in `sounds/music/` (all CC0, listed in `library.json`), the built-in bed,
   or no music at all.
-- **Different voices** are allowed now (`[animation.voices]` in `config.toml`). One narrator per video.
+- **Voice**: Liam only since 2026-12-21 (`[animation.voices]` in `config.toml`).
 - **Different calls to action** (`[animation.ctas]`): the last spoken line and the wording on the download card change; the card
   design itself stays. Two of them are special (Chika, 2026-12-12): `comment_unsnooze` ("Comment Unsnooze if you want the app.", Chika 2026-12-17) is the only
-  place a video may ask for a comment, and it never promises to send anything (there is no auto-reply yet); `send_to_friend` /
-  `friend_plus_link` have a blank ("Send this to that one friend who ___."): fill it to fit the story ("...who has six alarms",
-  "...who is always ten minutes late") in both `cta_line` and nothing else. Any other video does not ask for comments.
+  place a video may ask for a comment, and it never promises to send anything (there is no auto-reply yet); (`send_to_friend` / `friend_plus_link` were dropped on 2026-12-21.) Any other video does not ask for comments.
 - **Figma is optional**: for real app UI bits you may read (never edit) the Unsnooze file, key `3Ug3mROsgOOhGXoCAOpZvX`, node
   `80743:1159` (https://www.figma.com/design/3Ug3mROsgOOhGXoCAOpZvX/Unsnooze?node-id=80743-1159). Most videos should keep using
   the phone screens the builder already draws. If the connector isn't there, carry on without it.
@@ -77,7 +93,7 @@ unless it is one of the two.
 - **A real pain point** of heavy sleepers, shown specifically, named before the app appears (for `wake_struggle`; see the subjects above).
 - **The hook decides the video**: beat 1's caption and voice line must work in the first 2 seconds with the sound off:
   <= 9 words on screen, no app name, no greeting, `"cap_pos": "top"`. Write 3 candidates in the hook type `anim-status`
-  assigned (claim, question, number, comparison, confession, imagine) and pick the strongest.
+  assigned (claim, question, comparison, confession, imagine) and pick the strongest.
 - **Never the same video twice**: a scenario not in `concepts_used`; at most 2 shots shared with any of the last 4 specs; a
   different opening and closing shot from the last 3; at most a third of the beats in the bedroom; at least 2 other places, one
   of them not used by the last 3 videos. Add a new place or shot to `anim/lowpoly/index.html` when the story needs one (and

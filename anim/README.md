@@ -166,6 +166,7 @@ and check it with `--snap` before building. Shots must depend only on the time a
 - `stamp`: `{"type": "stamp", "text": "LATE", "color": "red|green", "at": 0.8, "x": 650, "y": 470}` — slams on with a thud.
 - `phone`: `{"type": "phone", "screen": "pushups|walk|shake|squats|grid", "from": 7, "to": 10, "total": 10, "x": 835, "y": 440, "scale": 0.6}` —
   `pushups` and `grid` are the real app screens (from the App Store screenshots); the others are drawn in the app's style.
+- `chart`: `{"type": "chart", "title": "BEST TIME TO WAKE UP", "cols": ["FALL ASLEEP", "WAKE UP"], "rows": [["10:00 PM", "5:30 AM"], ["10:30 PM", "6:00 AM"]], "accent": "orange|red|green", "at": 0.1, "step": 0.55, "x": 540, "y": 760}` — a cheat-sheet card whose rows fill in one at a time (`step` seconds apart, a pop on each). Keep it up 4+ s (to carry it into the next beat, repeat it there with `"at": 0` and `"start"` = the rows already filled, so it continues instead of refilling; with `"start"` = all rows it just stays up). Added 2026-12-21 for `sleep_tips`.
 - `tiles`: `{"type": "tiles", "names": ["math", "memory"], "ats": [0.1, 0.8]}` — real challenge tiles: memory, walking, matching, math, house_hunt, affirmation.
 Keep overlays in the top third; the character is framed below them. Only show challenges and numbers the app really has.
 

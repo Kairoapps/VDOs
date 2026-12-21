@@ -41,7 +41,7 @@ Instagram Reels + YouTube Shorts + Facebook Page Reels. Skip if today is already
 If `shortfall` is not 0, fewer than two new animations were ready: schedule what there is, never a repeat.
 
 Each slot is a test; follow it exactly on every platform:
-- `hashtags`: the 2-4 tags the plan picked, exactly those, after the description. Record `hashtag_set` as given.
+- `hashtags`: the 3-5 tags the plan picked, exactly those, after the description. Record `hashtag_set` as given.
 - `description_style` and `post_emoji`: write the description per `prompts/voice.md`. Short and simple. **It does not have to
   say "Download Unsnooze"** (Chika, 2026-12-12); only the `download` style starts that way.
 - Descriptions don't ask people to comment, except on a video whose `cta_style` is `comment_unsnooze`: there the description may end with "comment Unsnooze" too. Never promise to send or DM anything.

@@ -23,8 +23,10 @@ platforms = ["instagram", "tiktok", "youtube", "facebook"]
 platform_daily_max = { youtube = 5 }
 # One time from each list per day; every time is tested evenly, then the winners get most of the days (see [analysis]).
 # Posting window stays 8:00am-9:00pm Eastern.
-morning_slots = ["08:00", "08:30", "09:00", "09:30", "10:00", "11:00"]
-night_slots = ["17:00", "18:00", "19:00", "19:30", "20:00", "20:30", "21:00"]
+# Chika, 2026-12-21: cut the weakest times. Dropped 10:00 (worst trusted time), 09:30 and 20:00 (bottom scores); added 18:30
+# (best trusted time) and kept 18:00 (best early score).
+morning_slots = ["08:00", "08:30", "09:00", "11:00"]
+night_slots = ["17:00", "18:00", "18:30", "19:00", "19:30", "20:30", "21:00"]
 
 [reuse]
 max_uses = 1               # every animation is posted once, never repeated (Chika, 2026-11-29)
@@ -39,19 +41,21 @@ early_age_days = 2
 
 # ---- per-post tests (picked by `vdos plan`) --------------------------------------------------------------------------
 [hashtags]
-# Chika, 2026-12-12: "Experiment with different hashtags. Each post should have 2-4 unique hashtags."
-# Every post gets 2, 3 or 4 tags drawn from this pool (never the same tag twice in a day). Tags that score well are drawn
-# more often; add or drop tags here any time.
-per_post = [2, 3, 4]
-pool = ["#alarm", "#alarmclock", "#snooze", "#wakeup", "#heavysleeper", "#morningroutine", "#morningperson", "#notamorningperson",
-        "#sleep", "#sleeptok", "#productivity", "#discipline", "#selfimprovement", "#habits", "#motivation", "#college",
-        "#studentlife", "#relatable", "#pov", "#animation", "#3danimation", "#lowpoly", "#apps", "#iphoneapps", "#unsnooze", "#lifehack"]
+# Chika, 2026-12-21: every post gets 3-5 tags (was 2-4). Kept the tags that score well; dropped the ones that don't
+# (#college, #pov, #dayinthelife, #productivity, #apps, #iphoneapps, #motivation, #studentlife, #notamorningperson,
+# #discipline, #habits, #selfimprovement, #lowpoly). Added the sleep tags a competitor (@fixsleep.app) does well with:
+# #sleep #sleeptips #sleepcycle #wakeuptime #wakingup #tired.
+per_post = [3, 4, 5]
+pool = ["#alarm", "#alarmapp", "#alarmclock", "#snooze", "#wakeup", "#wakeupchallenge", "#heavysleeper", "#morningroutine",
+        "#morningperson", "#relatable", "#sleeptok", "#animation", "#3danimation", "#lifehack", "#unsnooze",
+        "#sleep", "#sleeptips", "#sleepcycle", "#wakeuptime", "#wakingup", "#tired"]
 
 [descriptions]
 # The line(s) above the hashtags. Short and simple; "Download Unsnooze" is one style among several, not a fixed first line.
 # hook = the video's hook reworded; question = one real question; relatable = one "me when..." line, no pitch;
 # one_liner = a dry 3-6 word line; soft_pitch = one line + "Unsnooze, link in bio"; download = starts "Download Unsnooze".
-styles = ["hook", "question", "relatable", "one_liner", "soft_pitch", "download"]
+# Chika, 2026-12-21: dropped "hook" and "download" (lowest scores).
+styles = ["one_liner", "relatable", "question", "soft_pitch"]
 emojis = ["0", "1", "2-3"]
 
 # ---- per-video tests (assigned by `vdos anim-status`, written into the spec, stored by `vdos anim-add`) ---------------
@@ -62,32 +66,34 @@ styles = { low_poly = 1.0 }                 # low poly only: the pixelated PS1 l
 # What the video is about (Chika, 2026-12-14: "the video doesn't always have to be about waking up. Test out different
 # scenarios"). Assigned per video by `anim-status` and ranked on the dashboard like every other test. Guidance per subject
 # is in prompts/animation.md; app facts in references/unsnooze-app.md (from the app's own docs).
-subjects = ["wake_struggle", "early_benefits", "feature_voice", "challenge_spotlight", "challenge_stack", "streaks", "no_escape", "random_challenge"]
-length_targets = ["30-40", "40-50", "50-60"]   # seconds (Chika, 2026-12-12: longer, more dialogue, 30-60 s)
-looks = ["classic", "bold", "pop", "clean"]    # caption look: classic = yellow with a black outline (the low-poly skill's captions); bold = big word-by-word; pop / clean = outlined lines
-hook_shapes = ["claim", "question", "number", "comparison", "confession", "imagine"]
+# 2026-12-21: dropped early_benefits (lowest score); added sleep_tips (the save-worthy cheat-sheet format @fixsleep.app breaks out with).
+subjects = ["wake_struggle", "sleep_tips", "feature_voice", "challenge_spotlight", "challenge_stack", "streaks", "no_escape", "random_challenge"]
+length_targets = ["30-40", "40-50"]   # 2026-12-21: dropped 50-60 (scores worst; 30-40 is best)
+#   # seconds (Chika, 2026-12-12: longer, more dialogue, 30-60 s)
+looks = ["bold", "pop", "serif"]       # 2026-12-21: dropped classic and clean (lowest scores); serif is back (steady middle)
+#    # caption look: classic = yellow with a black outline (the low-poly skill's captions); bold = big word-by-word; pop / clean = outlined lines
+hook_shapes = ["claim", "question", "comparison", "confession", "imagine"]   # 2026-12-21: dropped number (lowest)
 # Music: "none" is a real arm (some videos have no music). Library ids are files in sounds/music (all CC0); "builtin" = the lo-fi bed the build writes.
-music = ["none", "builtin", "chill-soft", "chill-float", "chill-urban", "electro-softie", "feel-good-feel", "calm-sketch-piano", "ambient-thoughtful", "hiphop-outside"]
+# 2026-12-21: dropped chill-urban, hiphop-outside and calm-sketch-piano (lowest scores).
+music = ["none", "builtin", "chill-soft", "chill-float", "electro-softie", "feel-good-feel", "ambient-thoughtful"]
 music_gain = 0.25        # Chika, 2026-12-14: "make the bg music quieter" (was 0.48)
 music_duck = 0.6         # under the voice the music drops by this share (was 0.5), so the narrator sits well on top
 voice = "elevenlabs"       # needs ELEVENLABS_API_KEY (given on the build command only; never committed)
 elevenlabs_model = "eleven_v3"
 elevenlabs_continuous = true   # the whole script is read in one take, then cut at the pauses
 # defaults when a spec sets no voice (the original narrator)
-elevenlabs_voice = "Jack John - Conversational and Upbeat"
-elevenlabs_voice_id = "7EzWGsX10sAS4c9m9cPf"
-elevenlabs_stability = 1.0
-elevenlabs_speed = 0.9
+elevenlabs_voice = "Liam - Energetic, Social Media Creator"   # Chika, 2026-12-21: "I like Liam, lets go with it" (was Jack John)
+elevenlabs_voice_id = "TX3LPaxmHKxFdv7VOQHJ"
+elevenlabs_stability = 0.5     # v3 "Natural" (1.0 = "Robust" read flat and robotic)
+elevenlabs_speed = 1.0
 
 # Voices under test (Chika, 2026-12-12: "feel free to toy around with the elevenlabs voice").
 [animation.voices]
-"Jack John" = { id = "7EzWGsX10sAS4c9m9cPf", stability = 1.0, speed = 0.9 }
-"Will" = { id = "bIHbv24MWmeRgasZH58o", stability = 0.6, speed = 1.0 }
-"Jessica" = { id = "cgSgspJ2msm6clMCkdW9", stability = 0.5, speed = 1.0 }
-"Chris" = { id = "iP95p4xoKVk53GoZ742B", stability = 0.6, speed = 1.0 }
-"River" = { id = "SAz9YHcvj6GT2YYXdXww", stability = 0.7, speed = 1.0 }
+# Chika, 2026-12-21: Liam is the narrator for every video (other voices are no longer tested).
+"Liam" = { id = "TX3LPaxmHKxFdv7VOQHJ", stability = 0.5, speed = 1.0 }
 
 # Calls to action under test: the last spoken line + the wording on the download card.
+# Chika, 2026-12-21: only link_in_bio, comment_unsnooze and search_app_store (send_to_friend and friend_plus_link dropped).
 # Chika, 2026-12-12 (later the same day): "comment Unsnooze" is allowed as ONE of the calls to action (if enough people comment,
 # a ManyChat auto-reply may be added later; until then never promise to send anything). "Send this to that one friend who ___"
 # is another; fill the blank to fit the video's story, and it can be combined with another call to action.
@@ -98,5 +104,3 @@ elevenlabs_speed = 0.9
 link_in_bio = { line = "Download Unsnooze. Link in bio.", title = ["Download", "Unsnooze Today"], bio = "LINK IN BIO" }
 search_app_store = { line = "Search Unsnooze on the App Store.", title = ["Get Unsnooze", "on the App Store"], bio = "SEARCH UNSNOOZE" }
 comment_unsnooze = { line = "Comment Unsnooze if you want the app.", title = ["Download", "Unsnooze Today"], bio = "COMMENT UNSNOOZE" }
-send_to_friend = { line = "Send this to that one friend who ___.", title = ["Send This to", "That One Friend"], bio = "LINK IN BIO" }
-friend_plus_link = { line = "Send this to that one friend who ___. Then download Unsnooze, link in bio.", title = ["Download", "Unsnooze Today"], bio = "LINK IN BIO" }
