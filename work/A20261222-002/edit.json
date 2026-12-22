@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "feature_voice",
+  "summary": "You sleep through every ringtone and your kid ends up with the late slip. So your kid records your alarm in Unsnooze, it plays until you finish a challenge, and you both walk in before the bell.",
+  "style": "low_poly",
+  "concept": "what-if-your-kid-recorded-your-alarm",
+  "title": "what if your kid recorded your alarm?",
+  "voice": "elevenlabs",
+  "music": "chill-soft",
+  "voice_name": "Liam",
+  "cta_style": "comment_unsnooze",
+  "cta_line": "Comment Unsnooze if you want the app.",
+  "look": "serif",
+  "hook_shape": "question",
+  "subject": "feature_voice"
+}

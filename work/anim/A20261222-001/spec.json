@@ -1,0 +1,391 @@
+{
+ "id": "A20261222-001",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "your-alarm-isnt-the-problem-your-bedtime-is",
+ "title": "your alarm isn't the problem. your bedtime is.",
+ "summary": "A cheat sheet of bedtimes that sit five 90-minute sleep cycles before your alarm, plus three simple habits: the same wake-up time every day, daylight early, phone across the room. Then Unsnooze as the alarm that makes you actually get up at that time.",
+ "subject": "sleep_tips",
+ "music": "feel-good-feel",
+ "theme": "serif",
+ "hook_shape": "claim",
+ "voice_name": "Liam",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "search_app_store",
+ "cta_line": "Search Unsnooze on the App Store.",
+ "cta_card": {
+  "title": [
+   "Get Unsnooze",
+   "on the App Store"
+  ],
+  "bio": "SEARCH UNSNOOZE"
+ },
+ "hook_candidates": [
+  "your alarm isn't the problem. your bedtime is.",
+  "pick your bedtime from this, not your mood.",
+  "your wake-up is decided the night before."
+ ],
+ "beats": [
+  {
+   "shot": "set_alarm_in_bed",
+   "min": 3.4,
+   "cap_pos": "top",
+   "overlay": [
+    {
+     "type": "chart",
+     "title": "WHEN TO FALL ASLEEP",
+     "cols": [
+      "FALL ASLEEP",
+      "WAKE UP"
+     ],
+     "rows": [
+      [
+       "10:30 PM",
+       "6:00 AM"
+      ],
+      [
+       "11:00 PM",
+       "6:30 AM"
+      ],
+      [
+       "11:30 PM",
+       "7:00 AM"
+      ],
+      [
+       "12:00 AM",
+       "7:30 AM"
+      ]
+     ],
+     "accent": "orange",
+     "x": 540,
+     "y": 830,
+     "at": 0.3,
+     "step": 0.6
+    }
+   ],
+   "line": "Your alarm isn't the problem. Your bedtime is.",
+   "caption": "your alarm isn't the problem.\n*your bedtime is.*"
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "late",
+    "view": "close"
+   },
+   "min": 1.6,
+   "overlay": [
+    {
+     "type": "chart",
+     "title": "WHEN TO FALL ASLEEP",
+     "cols": [
+      "FALL ASLEEP",
+      "WAKE UP"
+     ],
+     "rows": [
+      [
+       "10:30 PM",
+       "6:00 AM"
+      ],
+      [
+       "11:00 PM",
+       "6:30 AM"
+      ],
+      [
+       "11:30 PM",
+       "7:00 AM"
+      ],
+      [
+       "12:00 AM",
+       "7:30 AM"
+      ]
+     ],
+     "accent": "orange",
+     "x": 540,
+     "y": 830,
+     "at": 0,
+     "start": 4
+    }
+   ],
+   "line": "Your sleep runs in cycles of about ninety minutes,",
+   "caption": "your sleep runs in cycles of\n*about 90 minutes,*"
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "set"
+   },
+   "min": 1.6,
+   "overlay": [
+    {
+     "type": "chart",
+     "title": "WHEN TO FALL ASLEEP",
+     "cols": [
+      "FALL ASLEEP",
+      "WAKE UP"
+     ],
+     "rows": [
+      [
+       "10:30 PM",
+       "6:00 AM"
+      ],
+      [
+       "11:00 PM",
+       "6:30 AM"
+      ],
+      [
+       "11:30 PM",
+       "7:00 AM"
+      ],
+      [
+       "12:00 AM",
+       "7:30 AM"
+      ]
+     ],
+     "accent": "orange",
+     "x": 540,
+     "y": 830,
+     "at": 0,
+     "start": 4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.3,
+     "vol": 0.6
+    }
+   ],
+   "line": "so count back five cycles from your alarm.",
+   "caption": "so count back *five cycles*\nfrom your alarm."
+  },
+  {
+   "shot": "stretch_win",
+   "min": 1.8,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.9,
+     "vol": 0.6
+    }
+   ],
+   "line": "A lot of people wake up easier between cycles.",
+   "caption": "a lot of people wake up easier\n*between cycles.*"
+  },
+  {
+   "shot": "market",
+   "p": {
+    "mode": "early",
+    "tilt": 6
+   },
+   "min": 3.0,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SATURDAY",
+     "big": "6:30 AM",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "Then keep that wake-up time every day, weekends too,",
+   "caption": "keep that wake-up time\nevery day, *weekends too,*"
+  },
+  {
+   "shot": "park_run",
+   "p": {
+    "mode": "run",
+    "tilt": 5
+   },
+   "min": 1.6,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "vol": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "line": "get some daylight soon after you're up,",
+   "caption": "get *some daylight*\nsoon after you're up,"
+  },
+  {
+   "shot": "across_room_go",
+   "ring": true,
+   "min": 3.2,
+   "line": "and leave your phone across the room.",
+   "caption": "and leave your phone\n*across the room.*"
+  },
+  {
+   "shot": "snooze_slaps",
+   "ring": true,
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "SNOOZED",
+     "color": "red",
+     "at": 1.75,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "[sighs] The hard part is getting up when it rings.",
+   "caption": "the hard part is *getting up*\nwhen it rings."
+  },
+  {
+   "shot": "market",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 1.6,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built Unsnooze, an alarm that keeps ringing",
+   "caption": "so we built *unsnooze,* an alarm\nthat keeps ringing"
+  },
+  {
+   "shot": "dance",
+   "p": {
+    "mode": "freeze"
+   },
+   "ring": true,
+   "min": 3.0,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "CHALLENGE",
+     "big": "DANCING",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "until you finish a challenge, like dancing,",
+   "caption": "until you finish a challenge,\nlike *dancing,*"
+  },
+  {
+   "shot": "thinking",
+   "ring": true,
+   "min": 1.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.2,
+     "vol": 0.8
+    }
+   ],
+   "overlay": [
+    {
+     "type": "tiles",
+     "names": [
+      "memory"
+     ],
+     "ats": [
+      0.1
+     ]
+    }
+   ],
+   "line": "or a memory game you can't do half asleep.",
+   "caption": "or a *memory game* you can't\ndo half asleep."
+  },
+  {
+   "shot": "market",
+   "p": {
+    "mode": "talk"
+   },
+   "min": 1.5,
+   "line": "Lock your phone, and it rings again.",
+   "caption": "lock your phone, and\n*it rings again.*"
+  },
+  {
+   "shot": "market",
+   "p": {
+    "mode": "bread",
+    "view": "close"
+   },
+   "min": 1.8,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.3,
+     "vol": 0.5
+    }
+   ],
+   "line": "So you're up at six thirty, even on Saturday.",
+   "caption": "so you're up at 6:30,\n*even on saturday.*"
+  },
+  {
+   "shot": "park_run",
+   "p": {
+    "mode": "end"
+   },
+   "min": 2.4,
+   "line": "Your alarm was never the problem. Your bedtime was.",
+   "caption": "your alarm was never the problem.\n*your bedtime was.*"
+  }
+ ],
+ "look": {
+  "name": "sunny apartment / bun hair",
+  "room": "sunny apartment",
+  "skin": "#5a3520",
+  "skinD": "#3e2414",
+  "cheek": "#7a3a26",
+  "hair": "#6a3e1e",
+  "hairStyle": "bun",
+  "glasses": true,
+  "beard": false,
+  "freckles": true,
+  "top": "#e8556a",
+  "top2": "#c03a50",
+  "pants": "#3a3a40",
+  "shoe": "#f2f0ea",
+  "sole": "#f06a39",
+  "beardColor": "#6a3e1e",
+  "pack": "#e8b23a",
+  "capColor": "#e8b23a",
+  "wall": "#fbe6b0",
+  "wallTex": "plain",
+  "floorKind": "tile",
+  "floor": [
+   "#e8d8c0",
+   "#dccab0"
+  ],
+  "floorLine": "#c0ac90",
+  "quilt": [
+   "#f2a03a",
+   "#ffffff",
+   "#5a8af0",
+   "#ffffff"
+  ],
+  "rug": "#5a8af0",
+  "rugTrim": "#fbe6b0",
+  "curtain": "#f2a03a",
+  "poster": "#5a8af0",
+  "wood": "#d8b080",
+  "frame": "#ffffff",
+  "sheet": "#ffffff",
+  "plant": true,
+  "lights": false,
+  "art": "#5a8af0",
+  "tall": 1.0,
+  "wide": 0.86,
+  "headS": 0.9,
+  "sleeves": "short",
+  "shorts": false,
+  "acc": "scarf"
+ },
+ "voice_dir": "vo"
+}

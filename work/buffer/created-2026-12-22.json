@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261222-002_v1",
+   "scheduled_at": "2026-12-22T08:30:00-05:00",
+   "time_slot": "08:30",
+   "hashtag_set": "#wakeuptime #sleepcycle #wakingup #alarm",
+   "post_caption_style": "one_liner",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b2a07b8b3fbd43a63b65926",
+     "caption": "your kid is the alarm now. 😤⏰ #wakeuptime #sleepcycle #wakingup #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b2a07b8b3b57be55d1e4d42",
+     "caption": "your kid is the alarm now. 😤⏰\n\n#wakeuptime #sleepcycle #wakingup #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b2a07b963db521ce125028e",
+     "caption": "your kid is the alarm now. 😤⏰\n\n#wakeuptime #sleepcycle #wakingup #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b2a07b98ce2727aa1224f3a",
+     "caption": "your kid is the alarm now. 😤⏰\n\n#wakeuptime #sleepcycle #wakingup #alarm",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261222-001_v1",
+   "scheduled_at": "2026-12-22T18:00:00-05:00",
+   "time_slot": "18:00",
+   "hashtag_set": "#tired #wakeup #wakeupchallenge",
+   "post_caption_style": "relatable",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b2a07bab3b57be55d1e518f",
+     "caption": "me doing bedtime math at 1 a.m. like it's going to help #tired #wakeup #wakeupchallenge",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b2a07bbb3fbd43a63b661ac",
+     "caption": "me doing bedtime math at 1 a.m. like it's going to help\n\n#tired #wakeup #wakeupchallenge",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b2a07bb8ce2727aa1224fde",
+     "caption": "me doing bedtime math at 1 a.m. like it's going to help\n\n#tired #wakeup #wakeupchallenge",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b2a07bc8ce2727aa1224fdf",
+     "caption": "me doing bedtime math at 1 a.m. like it's going to help\n\n#tired #wakeup #wakeupchallenge",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

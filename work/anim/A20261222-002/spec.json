@@ -1,0 +1,307 @@
+{
+ "id": "A20261222-002",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "what-if-your-kid-recorded-your-alarm",
+ "title": "what if your kid recorded your alarm?",
+ "summary": "You sleep through every ringtone and your kid ends up with the late slip. So your kid records your alarm in Unsnooze, it plays until you finish a challenge, and you both walk in before the bell.",
+ "subject": "feature_voice",
+ "music": "chill-soft",
+ "theme": "serif",
+ "hook_shape": "question",
+ "voice_name": "Liam",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "comment_unsnooze",
+ "cta_line": "Comment Unsnooze if you want the app.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "COMMENT UNSNOOZE"
+ },
+ "hook_candidates": [
+  "what if your kid recorded your alarm?",
+  "would you sleep through your kid's voice?",
+  "who's the one voice you can't sleep through?"
+ ],
+ "beats": [
+  {
+   "shot": "kid_wake",
+   "ring": true,
+   "min": 2.6,
+   "cap_pos": "top",
+   "line": "[curious] What if your kid recorded your alarm?",
+   "caption": "what if *your kid*\nrecorded your alarm?"
+  },
+  {
+   "shot": "phone_buzz_asleep",
+   "p": {
+    "clock": "6:30"
+   },
+   "ring": true,
+   "min": 1.4,
+   "line": "You sleep through every ringtone,",
+   "caption": "you sleep through\n*every ringtone,*"
+  },
+  {
+   "shot": "school_gate",
+   "p": {
+    "mode": "late",
+    "tilt": 6
+   },
+   "min": 1.6,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.1,
+     "vol": 0.6
+    }
+   ],
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "LATE",
+     "color": "red",
+     "at": 0.8,
+     "x": 760,
+     "y": 330
+    }
+   ],
+   "line": "so you're both late again,",
+   "caption": "so you're both\n*late again,*"
+  },
+  {
+   "shot": "school_office",
+   "p": {
+    "mode": "slip"
+   },
+   "min": 1.6,
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 0.1,
+     "vol": 0.6
+    }
+   ],
+   "line": "and your kid gets the late slip.",
+   "caption": "and your kid gets\n*the late slip.*"
+  },
+  {
+   "shot": "school_gate",
+   "p": {
+    "mode": "phone",
+    "tilt": 6
+   },
+   "lift": true,
+   "min": 1.6,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built Unsnooze, an alarm you can record.",
+   "caption": "so we built *unsnooze,*\nan alarm you can record."
+  },
+  {
+   "shot": "school_gate",
+   "p": {
+    "mode": "talk",
+    "tilt": 6
+   },
+   "min": 1.4,
+   "line": "Hand your kid your phone tonight,",
+   "caption": "hand your kid\n*your phone tonight,*"
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "set"
+   },
+   "min": 1.6,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "RECORDING",
+     "big": "UP TO 2:00",
+     "accent": "red",
+     "at": 0.15,
+     "x": 320,
+     "y": 200
+    }
+   ],
+   "line": "and they get up to two minutes.",
+   "caption": "and they get up to\n*two minutes.*"
+  },
+  {
+   "shot": "bolt_upright",
+   "ring": false,
+   "min": 1.6,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.3,
+     "vol": 0.6
+    }
+   ],
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "your alarm",
+     "text": "get up. we're late. again.",
+     "side": "left",
+     "at": 0.3,
+     "x": 540,
+     "y": 300
+    }
+   ],
+   "line": "At six thirty, that's what plays,",
+   "caption": "at 6:30, *that's*\nwhat plays,"
+  },
+  {
+   "shot": "simon_says",
+   "min": 3.0,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "CHALLENGE",
+     "big": "SIMON SAYS",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 330,
+     "y": 200
+    }
+   ],
+   "line": "and it plays until you finish Simon Says,",
+   "caption": "and it plays until you finish\n*simon says,*"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "say": true,
+    "tilt": 9
+   },
+   "min": 1.5,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.1,
+     "vol": 0.8
+    }
+   ],
+   "line": "or say your affirmation out loud.",
+   "caption": "or say your affirmation\n*out loud.*"
+  },
+  {
+   "shot": "stove_cook",
+   "min": 1.5,
+   "line": "So you're up, with time for eggs,",
+   "caption": "so you're up,\nwith *time for eggs,*"
+  },
+  {
+   "shot": "school_gate",
+   "p": {
+    "mode": "early",
+    "tilt": 6
+   },
+   "min": 1.8,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.6,
+     "vol": 0.6
+    }
+   ],
+   "line": "and you both walk in before the bell.",
+   "caption": "and you both walk in\n*before the bell.*"
+  },
+  {
+   "shot": "school_office",
+   "p": {
+    "mode": "empty",
+    "tilt": 5
+   },
+   "min": 1.4,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "ON TIME",
+     "color": "green",
+     "at": 0.5,
+     "x": 700,
+     "y": 330
+    }
+   ],
+   "line": "No late slip today.",
+   "caption": "*no late slip* today."
+  },
+  {
+   "shot": "school_gate",
+   "p": {
+    "mode": "end",
+    "view": "close"
+   },
+   "min": 2.4,
+   "line": "You'd sleep through a ringtone. Not through your kid.",
+   "caption": "you'd sleep through a ringtone.\n*not through your kid.*"
+  }
+ ],
+ "look": {
+  "name": "gamer room / cap hair",
+  "room": "gamer room",
+  "skin": "#a5673f",
+  "skinD": "#7a4a2c",
+  "cheek": "#c0603f",
+  "hair": "#a8442a",
+  "hairStyle": "cap",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#ff8ab0",
+  "top2": "#e06a92",
+  "pants": "#f4f0e6",
+  "shoe": "#5a8af0",
+  "sole": "#f2f0ea",
+  "beardColor": "#a8442a",
+  "pack": "#3a5a9a",
+  "capColor": "#3a9a6a",
+  "wall": "#3a3a48",
+  "wallTex": "block",
+  "floorKind": "carpet",
+  "floor": [
+   "#2a2a32",
+   "#26262e"
+  ],
+  "floorLine": "#3a3a46",
+  "quilt": [
+   "#e8556a",
+   "#1a1a22",
+   "#5af08a",
+   "#1a1a22"
+  ],
+  "rug": "#1a1a22",
+  "rugTrim": "#5af08a",
+  "curtain": "#e8556a",
+  "poster": "#5af08a",
+  "wood": "#1a1a22",
+  "frame": "#2a2a32",
+  "sheet": "#c8c8d0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#e8556a",
+  "tall": 1.08,
+  "wide": 1.24,
+  "headS": 1.2,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

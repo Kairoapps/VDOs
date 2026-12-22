@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "sleep_tips",
+  "summary": "A cheat sheet of bedtimes that sit five 90-minute sleep cycles before your alarm, plus three simple habits. Then Unsnooze as the alarm that makes you actually get up at that time.",
+  "style": "low_poly",
+  "concept": "your-alarm-isnt-the-problem-your-bedtime-is",
+  "title": "your alarm isn't the problem. your bedtime is.",
+  "voice": "elevenlabs",
+  "music": "feel-good-feel",
+  "voice_name": "Liam",
+  "cta_style": "search_app_store",
+  "cta_line": "Search Unsnooze on the App Store.",
+  "look": "serif",
+  "hook_shape": "claim",
+  "subject": "sleep_tips"
+}
