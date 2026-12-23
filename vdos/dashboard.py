@@ -176,7 +176,7 @@ def build(result: dict | None = None, out: Path | None = None) -> Path:
         for s in sorted(r["videos"], key=lambda s: s["scheduled_at"], reverse=True))
     failed = "".join(f"<li>{_e(f['scheduled_at'][:10])} {_e(PLAT.get(f['platform'], f['platform']))}: {_e((f['error'] or '')[:140])}</li>" for f in r["failed"])
     page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Unsnooze videos</title><style>{CSS}</style></head><body><main>
+<title>Unsnooze videos</title><meta name="claude:search" content="A performance dashboard for short animated videos posted to TikTok, Instagram, YouTube Shorts and Facebook. It shows views, likes, comments and shares per video and channel, and ranks what is working and what is not: posting time, hashtags, description style, subject, music, voice, call to action and length."><style>{CSS}</style></head><body><main>
 <header><h1>Unsnooze videos</h1><div class="sub">Updated {_e(r["generated_at"][:16].replace("T", " "))} UTC from Buffer · refreshed every night · {r["n_posts"]} posts tracked</div></header>
 <nav><a href="#top">Overview</a><a href="#channels">Channels</a><a href="#working">What's working</a><a href="#tests">All tests</a>
 <a href="#hashtags">Hashtags</a><a href="#videos">Every video</a></nav>
