@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "challenge_spotlight",
+  "summary": "Admit it: you turn off every alarm lying down. The Stair Climb challenge in Unsnooze keeps ringing until you get up and climb real stairs, and you can stack it with Make Bed or a Maze.",
+  "style": "low_poly",
+  "concept": "you-turn-off-every-alarm-lying-down",
+  "title": "admit it: you turn off every alarm lying down.",
+  "voice": "elevenlabs",
+  "music": "electro-softie",
+  "voice_name": "Liam",
+  "cta_style": "link_in_bio",
+  "cta_line": "Download Unsnooze. Link in bio.",
+  "look": "pop",
+  "hook_shape": "confession",
+  "subject": "challenge_spotlight"
+}

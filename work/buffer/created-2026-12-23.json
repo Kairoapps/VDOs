@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261223-002_v1",
+   "scheduled_at": "2026-12-23T11:00:00-05:00",
+   "time_slot": "11:00",
+   "hashtag_set": "#sleeptips #sleepcycle #wakingup",
+   "post_caption_style": "relatable",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b2b5c620e2d6912ecd5dbb8",
+     "caption": "me turning off my alarm without moving anything but one arm 🫠😴 #sleeptips #sleepcycle #wakingup",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b2b5c63e4cc67a486eb152e",
+     "caption": "me turning off my alarm without moving anything but one arm 🫠😴\n\n#sleeptips #sleepcycle #wakingup",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b2b5c64a30292cd834ea462",
+     "caption": "me turning off my alarm without moving anything but one arm 🫠😴\n\n#sleeptips #sleepcycle #wakingup",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b2b5c650e2d6912ecd5e0ba",
+     "caption": "me turning off my alarm without moving anything but one arm 🫠😴\n\n#sleeptips #sleepcycle #wakingup",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261223-001_v1",
+   "scheduled_at": "2026-12-23T19:00:00-05:00",
+   "time_slot": "19:00",
+   "hashtag_set": "#tired #snooze #wakeuptime",
+   "post_caption_style": "one_liner",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b2b5c670e2d6912ecd5e0cb",
+     "caption": "monday is a jet lag problem. ✈️ #tired #snooze #wakeuptime",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b2b5c68a7f3c17585bf0603",
+     "caption": "monday is a jet lag problem. ✈️\n\n#tired #snooze #wakeuptime",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b2b5c68a7f3c17585bf061c",
+     "caption": "monday is a jet lag problem. ✈️\n\n#tired #snooze #wakeuptime",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b2b5c690e2d6912ecd5e194",
+     "caption": "monday is a jet lag problem. ✈️\n\n#tired #snooze #wakeuptime",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

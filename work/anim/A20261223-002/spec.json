@@ -1,0 +1,309 @@
+{
+ "id": "A20261223-002",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "you-turn-off-every-alarm-lying-down",
+ "title": "admit it: you turn off every alarm lying down.",
+ "summary": "Admit it: you turn off every alarm lying down. The Stair Climb challenge in Unsnooze keeps ringing until you get up and climb real stairs, and you can stack it with Make Bed or a Maze.",
+ "subject": "challenge_spotlight",
+ "music": "electro-softie",
+ "theme": "pop",
+ "hook_shape": "confession",
+ "voice_name": "Liam",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "link_in_bio",
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "LINK IN BIO"
+ },
+ "hook_candidates": [
+  "admit it: you turn off every alarm lying down.",
+  "you've never left your bed for an alarm.",
+  "be honest: your alarm never gets you standing."
+ ],
+ "beats": [
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true
+   },
+   "min": 2.6,
+   "cap_pos": "top",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "STILL IN BED",
+     "color": "red",
+     "at": 1.7,
+     "x": 700,
+     "y": 760
+    }
+   ],
+   "line": "Admit it: you turn off every alarm lying down.",
+   "caption": "admit it: you turn off\n*every alarm lying down.*"
+  },
+  {
+   "shot": "clock_row",
+   "p": {
+    "mode": "off"
+   },
+   "ring": true,
+   "min": 2.3,
+   "line": "One arm out, eyes shut,",
+   "caption": "one arm out,\n*eyes shut,*"
+  },
+  {
+   "shot": "hilltop",
+   "p": {
+    "mode": "friends",
+    "tilt": 5
+   },
+   "min": 2.0,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ],
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "group chat",
+     "text": "we're at the top. where are you??",
+     "side": "left",
+     "at": 0.5,
+     "x": 540,
+     "y": 300
+    }
+   ],
+   "line": "so your friends reach the top without you,",
+   "caption": "so your friends reach the top\n*without you,*"
+  },
+  {
+   "shot": "facepalm",
+   "min": 1.4,
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 0.1,
+     "vol": 0.6
+    }
+   ],
+   "line": "and you blame your alarm.",
+   "caption": "and you\n*blame your alarm.*"
+  },
+  {
+   "shot": "shoes_door",
+   "p": {
+    "mode": "phone",
+    "tilt": 7
+   },
+   "lift": true,
+   "min": 1.6,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So Unsnooze has a challenge called Stair Climb.",
+   "caption": "so *unsnooze* has a challenge\ncalled *stair climb.*"
+  },
+  {
+   "shot": "walk_steps",
+   "ring": true,
+   "min": 1.4,
+   "line": "It rings until you get up,",
+   "caption": "it rings\n*until you get up,*"
+  },
+  {
+   "shot": "stair_climb",
+   "ring": true,
+   "min": 2.2,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "CHALLENGE",
+     "big": "STAIR CLIMB",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 330,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "vol": 0.6,
+     "dur": 2.2
+    }
+   ],
+   "line": "and climb the stairs in your building.",
+   "caption": "and *climb the stairs*\nin your building."
+  },
+  {
+   "shot": "shoes_door",
+   "p": {
+    "mode": "talk",
+    "tilt": 7
+   },
+   "min": 1.4,
+   "line": "Only real stairs count.",
+   "caption": "*only real stairs* count."
+  },
+  {
+   "shot": "alarm_talk",
+   "p": {
+    "face": "happy",
+    "bg": "made",
+    "view": 1,
+    "mood": "day"
+   },
+   "min": 1.5,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "STACK IT WITH",
+     "big": "MAKE BED",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.9,
+     "vol": 0.7
+    }
+   ],
+   "line": "Stack it with Make Bed,",
+   "caption": "stack it with\n*make bed,*"
+  },
+  {
+   "shot": "thinking",
+   "min": 1.5,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "OR",
+     "big": "MAZE",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "or draw your way out of a Maze.",
+   "caption": "or draw your way\nout of *a maze.*"
+  },
+  {
+   "shot": "door_dash",
+   "p": {
+    "mode": "calm"
+   },
+   "min": 1.6,
+   "line": "By then, you're a whole floor from your bed,",
+   "caption": "by then, you're\n*a whole floor from your bed,*"
+  },
+  {
+   "shot": "hilltop",
+   "p": {
+    "mode": "with",
+    "tilt": 5
+   },
+   "min": 2.2,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.2,
+     "vol": 0.6
+    }
+   ],
+   "line": "so this time, you reach the top too,",
+   "caption": "so this time, you\n*reach the top too,*"
+  },
+  {
+   "shot": "stair_climb",
+   "p": {
+    "tilt": 4
+   },
+   "min": 1.5,
+   "line": "because nobody climbs stairs in their sleep.",
+   "caption": "because nobody climbs stairs\n*in their sleep.*"
+  },
+  {
+   "shot": "hilltop",
+   "p": {
+    "mode": "end",
+    "view": "close"
+   },
+   "min": 2.2,
+   "line": "Try turning that off lying down.",
+   "caption": "try turning that off\n*lying down.*"
+  }
+ ],
+ "look": {
+  "name": "night owl den / spiky hair",
+  "room": "night owl den",
+  "skin": "#5a3520",
+  "skinD": "#3e2414",
+  "cheek": "#7a3a26",
+  "hair": "#e05a9a",
+  "hairStyle": "spiky",
+  "glasses": true,
+  "beard": false,
+  "freckles": false,
+  "top": "#f4f0e6",
+  "top2": "#d8d2c4",
+  "pants": "#4a6a9a",
+  "shoe": "#5a8af0",
+  "sole": "#f2f0ea",
+  "beardColor": "#2a1a12",
+  "pack": "#e8b23a",
+  "capColor": "#3a5a9a",
+  "wall": "#7a6ad0",
+  "wallTex": "plain",
+  "floorKind": "carpet",
+  "floor": [
+   "#3a3450",
+   "#342e48"
+  ],
+  "floorLine": "#4a4466",
+  "quilt": [
+   "#2a2a40",
+   "#e8556a",
+   "#2a2a40",
+   "#5ac8e8"
+  ],
+  "rug": "#5ac8e8",
+  "rugTrim": "#2a2a40",
+  "curtain": "#2a2a40",
+  "poster": "#5ac8e8",
+  "wood": "#2a2a34",
+  "frame": "#1a1a22",
+  "sheet": "#d8d4f0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#5ac8e8",
+  "tall": 1.0,
+  "wide": 1.0,
+  "headS": 1.2,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "scarf"
+ },
+ "voice_dir": "vo"
+}

@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "sleep_tips",
+  "summary": "Why is Monday always your worst morning? Your wake-up time slides hours later on the weekend, so Monday's 6:30 feels like the middle of the night; keep one wake-up time every day, weekends too, and Unsnooze makes you actually get up for it.",
+  "style": "low_poly",
+  "concept": "why-is-monday-always-your-worst-morning",
+  "title": "why is monday always your worst morning?",
+  "voice": "elevenlabs",
+  "music": "ambient-thoughtful",
+  "voice_name": "Liam",
+  "cta_style": "link_in_bio",
+  "cta_line": "Download Unsnooze. Link in bio.",
+  "look": "bold",
+  "hook_shape": "question",
+  "subject": "sleep_tips"
+}

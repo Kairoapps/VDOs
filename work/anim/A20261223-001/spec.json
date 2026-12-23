@@ -1,0 +1,414 @@
+{
+ "id": "A20261223-001",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "why-is-monday-always-your-worst-morning",
+ "title": "why is monday always your worst morning?",
+ "summary": "Why is Monday always your worst morning? Your wake-up time slides hours later on the weekend, so Monday's 6:30 feels like the middle of the night; keep one wake-up time every day, weekends too, and Unsnooze makes you actually get up for it.",
+ "subject": "sleep_tips",
+ "music": "ambient-thoughtful",
+ "theme": "bold",
+ "hook_shape": "question",
+ "voice_name": "Liam",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "link_in_bio",
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "LINK IN BIO"
+ },
+ "hook_candidates": [
+  "why is monday always your worst morning?",
+  "why do you wake up tired every monday?",
+  "why does 6:30 feel different on monday?"
+ ],
+ "beats": [
+  {
+   "shot": "alarm_slapped",
+   "min": 3.2,
+   "cap_pos": "top",
+   "overlay": [
+    {
+     "type": "chart",
+     "title": "WHEN YOU WAKE UP",
+     "cols": [
+      "DAY",
+      "WAKE UP"
+     ],
+     "rows": [
+      [
+       "FRIDAY",
+       "6:30 AM"
+      ],
+      [
+       "SATURDAY",
+       "10:00 AM"
+      ],
+      [
+       "SUNDAY",
+       "11:30 AM"
+      ],
+      [
+       "MONDAY",
+       "6:30 AM"
+      ]
+     ],
+     "accent": "red",
+     "x": 540,
+     "y": 880,
+     "at": 0.3,
+     "step": 0.6
+    }
+   ],
+   "line": "[curious] Why is Monday always your worst morning?",
+   "caption": "why is monday always\n*your worst morning?*"
+  },
+  {
+   "shot": "dog_wake",
+   "min": 1.6,
+   "overlay": [
+    {
+     "type": "chart",
+     "title": "WHEN YOU WAKE UP",
+     "cols": [
+      "DAY",
+      "WAKE UP"
+     ],
+     "rows": [
+      [
+       "FRIDAY",
+       "6:30 AM"
+      ],
+      [
+       "SATURDAY",
+       "10:00 AM"
+      ],
+      [
+       "SUNDAY",
+       "11:30 AM"
+      ],
+      [
+       "MONDAY",
+       "6:30 AM"
+      ]
+     ],
+     "accent": "red",
+     "x": 540,
+     "y": 880,
+     "at": 0,
+     "start": 4
+    }
+   ],
+   "line": "Look at when you actually wake up.",
+   "caption": "look at when you\n*actually wake up.*"
+  },
+  {
+   "shot": "dog_wake",
+   "p": {
+    "mode": "paw"
+   },
+   "min": 2.6,
+   "overlay": [
+    {
+     "type": "chart",
+     "title": "WHEN YOU WAKE UP",
+     "cols": [
+      "DAY",
+      "WAKE UP"
+     ],
+     "rows": [
+      [
+       "FRIDAY",
+       "6:30 AM"
+      ],
+      [
+       "SATURDAY",
+       "10:00 AM"
+      ],
+      [
+       "SUNDAY",
+       "11:30 AM"
+      ],
+      [
+       "MONDAY",
+       "6:30 AM"
+      ]
+     ],
+     "accent": "red",
+     "x": 540,
+     "y": 880,
+     "at": 0,
+     "start": 4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.4,
+     "vol": 0.6
+    },
+    {
+     "name": "tick",
+     "at": 1.6,
+     "vol": 0.6
+    }
+   ],
+   "line": "Six thirty all week, then ten, then almost noon,",
+   "caption": "6:30 all week, then ten,\nthen *almost noon,*"
+  },
+  {
+   "shot": "meeting_nod",
+   "p": {
+    "tilt": 7
+   },
+   "min": 2.2,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "MONDAY",
+     "big": "6:30 AM",
+     "accent": "red",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 0.2,
+     "vol": 0.6
+    }
+   ],
+   "line": "so your Monday six thirty feels like the middle of the night.",
+   "caption": "so your monday 6:30 feels like\n*the middle of the night.*"
+  },
+  {
+   "shot": "airport_walk",
+   "min": 2.2,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 0.3,
+     "vol": 0.5
+    }
+   ],
+   "line": "It's like you flew a few time zones away,",
+   "caption": "it's like you flew\n*a few time zones* away,"
+  },
+  {
+   "shot": "cafe_order",
+   "p": {
+    "mode": "talk",
+    "tilt": 8
+   },
+   "min": 1.8,
+   "line": "The fix is simple: you pick one wake-up time,",
+   "caption": "the fix is simple: you pick\n*one wake-up time,*"
+  },
+  {
+   "shot": "breakfast",
+   "p": {
+    "mode": "sit"
+   },
+   "min": 2.2,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SATURDAY + SUNDAY",
+     "big": "7:30 AM",
+     "accent": "green",
+     "at": 0.15,
+     "x": 330,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.3,
+     "vol": 0.6
+    }
+   ],
+   "line": "and you keep it on weekends too.",
+   "caption": "and you keep it\n*on weekends too.*"
+  },
+  {
+   "shot": "back_to_bed",
+   "min": 3.2,
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 2.0,
+     "vol": 0.7
+    }
+   ],
+   "line": "[sighs] The hard part is your Saturday.",
+   "caption": "the hard part is\n*your saturday.*"
+  },
+  {
+   "shot": "cafe_order",
+   "p": {
+    "mode": "phone",
+    "tilt": 8
+   },
+   "lift": true,
+   "min": 1.6,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built Unsnooze. It keeps ringing",
+   "caption": "so we built *unsnooze.*\nit keeps ringing"
+  },
+  {
+   "shot": "kitchen_walk",
+   "ring": true,
+   "min": 2.0,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "CHALLENGE",
+     "big": "WALKING",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "until you walk across your kitchen,",
+   "caption": "until you *walk across*\nyour kitchen,"
+  },
+  {
+   "shot": "pushups",
+   "ring": true,
+   "min": 2.0,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "screen": "pushups",
+     "from": 7,
+     "to": 10,
+     "total": 10
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.6,
+     "vol": 0.8
+    }
+   ],
+   "line": "or do ten push-ups.",
+   "caption": "or do\n*ten push-ups.*"
+  },
+  {
+   "shot": "cafe_order",
+   "p": {
+    "mode": "talk",
+    "view": "close"
+   },
+   "min": 1.6,
+   "line": "You can't tap it off and roll over.",
+   "caption": "you can't *tap it off*\nand roll over."
+  },
+  {
+   "shot": "dog_walk",
+   "min": 2.0,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SATURDAY",
+     "big": "7:30 AM",
+     "accent": "green",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "So your Saturday starts like your Tuesday,",
+   "caption": "so your saturday starts\n*like your tuesday,*",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "vol": 0.6,
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "shot": "dog_end",
+   "min": 2.4,
+   "line": "and Monday stops being your worst morning.",
+   "caption": "and monday stops being\n*your worst morning.*"
+  }
+ ],
+ "look": {
+  "name": "green studio / cap hair",
+  "room": "green studio",
+  "skin": "#7a4a2e",
+  "skinD": "#5a321c",
+  "cheek": "#9a4a32",
+  "hair": "#c89a50",
+  "hairStyle": "cap",
+  "glasses": false,
+  "beard": true,
+  "freckles": true,
+  "top": "#f2a03a",
+  "top2": "#d0802a",
+  "pants": "#2e3a5a",
+  "shoe": "#2a2a30",
+  "sole": "#f06a39",
+  "beardColor": "#c89a50",
+  "pack": "#3a9a6a",
+  "capColor": "#3a5a9a",
+  "wall": "#a8d8b0",
+  "wallTex": "stripes",
+  "floorKind": "wood",
+  "floor": [
+   "#c89a60",
+   "#b88a54",
+   "#d0a468"
+  ],
+  "floorLine": "#8a6238",
+  "quilt": [
+   "#f2e2b0",
+   "#3a7a5a",
+   "#e07a3a",
+   "#f2e2b0"
+  ],
+  "rug": "#e8b23a",
+  "rugTrim": "#3a7a5a",
+  "curtain": "#f2e2b0",
+  "poster": "#3a7a5a",
+  "wood": "#a07040",
+  "frame": "#f2e2b0",
+  "sheet": "#fbf6e8",
+  "plant": true,
+  "lights": false,
+  "art": "#e07a3a",
+  "tall": 1.0,
+  "wide": 0.86,
+  "headS": 1.0,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "scarf"
+ },
+ "voice_dir": "vo"
+}
