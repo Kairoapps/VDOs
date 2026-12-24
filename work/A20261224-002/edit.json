@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "random_challenge",
+  "summary": "What if your alarm was a pop quiz? Right now it's the same test every morning and you know the answer: one tap. Random mode in Unsnooze picks a different challenge every day, matching pairs, unscrambling a word, a House Hunt, so you can't pass it half asleep.",
+  "style": "low_poly",
+  "concept": "what-if-your-alarm-was-a-pop-quiz",
+  "title": "what if your alarm was a pop quiz?",
+  "voice": "elevenlabs",
+  "music": "chill-float",
+  "voice_name": "Liam",
+  "cta_style": "link_in_bio",
+  "cta_line": "Download Unsnooze. Link in bio.",
+  "look": "bold",
+  "hook_shape": "question",
+  "subject": "random_challenge"
+}

@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "challenge_stack",
+  "summary": "You don't wake up all at once: your hand is up first, your legs around the bus stop, your brain about ten. Unsnooze lets you stack up to four challenges on one alarm, shake, math, squats, then scanning your toothpaste, so every part of you is up before it stops.",
+  "style": "low_poly",
+  "concept": "you-dont-wake-up-all-at-once",
+  "title": "you don't wake up all at once.",
+  "voice": "elevenlabs",
+  "music": "none",
+  "voice_name": "Liam",
+  "cta_style": "comment_unsnooze",
+  "cta_line": "Comment Unsnooze if you want the app.",
+  "look": "serif",
+  "hook_shape": "claim",
+  "subject": "challenge_stack"
+}

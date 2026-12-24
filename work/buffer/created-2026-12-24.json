@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261224-002_v1",
+   "scheduled_at": "2026-12-24T08:30:00-05:00",
+   "time_slot": "08:30",
+   "hashtag_set": "#sleeptips #wakeuptime #alarmclock #sleepcycle",
+   "post_caption_style": "soft_pitch",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b2cad6eb187c1e57c9d756c",
+     "caption": "the alarm that's a different challenge every morning. Unsnooze, link in bio #sleeptips #wakeuptime #alarmclock #sleepcycle",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b2cad6eb187c1e57c9d756d",
+     "caption": "the alarm that's a different challenge every morning. Unsnooze, link in bio\n\n#sleeptips #wakeuptime #alarmclock #sleepcycle",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b2cad6fcf4001168b57e067",
+     "caption": "the alarm that's a different challenge every morning. Unsnooze, link in bio\n\n#sleeptips #wakeuptime #alarmclock #sleepcycle",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b2cad6fa67e7d5caa71505a",
+     "caption": "the alarm that's a different challenge every morning. Unsnooze, link in bio\n\n#sleeptips #wakeuptime #alarmclock #sleepcycle",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261224-001_v1",
+   "scheduled_at": "2026-12-24T19:30:00-05:00",
+   "time_slot": "19:30",
+   "hashtag_set": "#tired #wakingup #sleep #snooze #heavysleeper",
+   "post_caption_style": "soft_pitch",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b2cad70b187c1e57c9d756e",
+     "caption": "one alarm, up to four challenges before it stops 😤⏰ Unsnooze, link in bio. comment Unsnooze #tired #wakingup #sleep #snooze #heavysleeper",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b2cad702880381f193732d4",
+     "caption": "one alarm, up to four challenges before it stops 😤⏰ Unsnooze, link in bio. comment Unsnooze\n\n#tired #wakingup #sleep #snooze #heavysleeper",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b2cad71f4651c6202d7f00c",
+     "caption": "one alarm, up to four challenges before it stops 😤⏰ Unsnooze, link in bio. comment Unsnooze\n\n#tired #wakingup #sleep #snooze #heavysleeper",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b2cad71f4651c6202d7f00e",
+     "caption": "one alarm, up to four challenges before it stops 😤⏰ Unsnooze, link in bio. comment Unsnooze\n\n#tired #wakingup #sleep #snooze #heavysleeper",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

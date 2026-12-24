@@ -1,0 +1,337 @@
+{
+ "id": "A20261224-001",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "you-dont-wake-up-all-at-once",
+ "title": "you don't wake up all at once.",
+ "summary": "You don't wake up all at once: your hand is up first, your legs around the bus stop, your brain about ten. Unsnooze lets you stack up to four challenges on one alarm, shake, math, squats, then scanning your toothpaste, so every part of you is up before it stops.",
+ "subject": "challenge_stack",
+ "music": "none",
+ "theme": "serif",
+ "hook_shape": "claim",
+ "voice_name": "Liam",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "comment_unsnooze",
+ "cta_line": "Comment Unsnooze if you want the app.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "COMMENT UNSNOOZE"
+ },
+ "hook_candidates": [
+  "you don't wake up all at once.",
+  "one tap only wakes up your thumb.",
+  "your alarm wakes your hand, not you."
+ ],
+ "beats": [
+  {
+   "shot": "dog_up",
+   "p": {
+    "ring": true
+   },
+   "ring": true,
+   "min": 2.6,
+   "cap_pos": "top",
+   "line": "You don't wake up all at once.",
+   "caption": "you don't wake up\n*all at once.*"
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true,
+    "once": true
+   },
+   "min": 2.2,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "HAND: AWAKE",
+     "color": "green",
+     "at": 0.8,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "Your hand wakes up first, and it turns your alarm off,",
+   "caption": "your *hand* wakes up first,\nand it turns your alarm off,"
+  },
+  {
+   "shot": "bus_stop",
+   "min": 2.9,
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.0,
+     "vol": 0.6,
+     "dur": 2.8
+    }
+   ],
+   "line": "your legs wake up somewhere around the bus stop,",
+   "caption": "your *legs* wake up\naround the bus stop,"
+  },
+  {
+   "shot": "office_in",
+   "p": {
+    "mode": "sit"
+   },
+   "min": 2.2,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "BRAIN",
+     "big": "10:04 AM",
+     "accent": "red",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 0.2,
+     "vol": 0.6
+    }
+   ],
+   "line": "and your brain shows up at about ten.",
+   "caption": "and your *brain* shows up\nat about ten."
+  },
+  {
+   "shot": "office_in",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 2.2,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ONE ALARM",
+     "big": "UP TO 4",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "So Unsnooze lets you stack up to four challenges,",
+   "caption": "so *unsnooze* lets you stack\n*up to four* challenges,"
+  },
+  {
+   "shot": "floor_ping",
+   "ring": true,
+   "min": 2.0,
+   "line": "and it rings until you finish every one.",
+   "caption": "and it rings until\nyou finish *every one.*"
+  },
+  {
+   "shot": "shake_phone",
+   "ring": true,
+   "min": 1.8,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "screen": "shake",
+     "from": 12,
+     "to": 30,
+     "total": 30
+    }
+   ],
+   "line": "First you shake your phone,",
+   "caption": "first you\n*shake your phone,*"
+  },
+  {
+   "shot": "thinking",
+   "ring": true,
+   "min": 1.8,
+   "overlay": [
+    {
+     "type": "tiles",
+     "names": [
+      "math"
+     ],
+     "ats": [
+      0.1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.2,
+     "vol": 0.8
+    }
+   ],
+   "line": "then it's a math problem for your brain,",
+   "caption": "then a *math problem*\nfor your brain,"
+  },
+  {
+   "shot": "squats",
+   "ring": true,
+   "min": 2.0,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "screen": "squats",
+     "from": 14,
+     "to": 20,
+     "total": 20
+    }
+   ],
+   "line": "then twenty squats for your legs,",
+   "caption": "then *twenty squats*\nfor your legs,"
+  },
+  {
+   "shot": "bathroom",
+   "p": {
+    "mode": "text"
+   },
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SCAN A CODE",
+     "big": "TOOTHPASTE",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 420,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.6,
+     "vol": 0.8
+    }
+   ],
+   "line": "and last, you scan your toothpaste, in your bathroom.",
+   "caption": "and last, you scan\n*your toothpaste.*"
+  },
+  {
+   "shot": "kitchen_you",
+   "p": {
+    "mug": true,
+    "tilt": 9
+   },
+   "min": 2.2,
+   "line": "Each one wakes up a different part of you,",
+   "caption": "each one wakes up\n*a different part of you,*"
+  },
+  {
+   "shot": "out_the_door",
+   "min": 1.8,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "vol": 0.6,
+     "dur": 1.6
+    }
+   ],
+   "line": "so all of you walks out together,",
+   "caption": "so *all of you*\nwalks out together,"
+  },
+  {
+   "shot": "bus_stop",
+   "p": {
+    "mode": "catch"
+   },
+   "min": 2.9,
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.3,
+     "vol": 0.6,
+     "dur": 2.4
+    }
+   ],
+   "line": "and you're at the stop before the bus is.",
+   "caption": "and you're at the stop\n*before the bus is.*"
+  },
+  {
+   "shot": "bus_inside",
+   "p": {
+    "mode": "sit",
+    "view": "close"
+   },
+   "min": 2.6,
+   "line": "You don't wake up all at once, so your alarm shouldn't stop at once.",
+   "caption": "you don't wake up all at once.\n*your alarm shouldn't stop at once.*"
+  }
+ ],
+ "look": {
+  "name": "gamer room / bun hair",
+  "room": "gamer room",
+  "skin": "#e0ac84",
+  "skinD": "#b88260",
+  "cheek": "#d8826a",
+  "hair": "#6a3e1e",
+  "hairStyle": "bun",
+  "glasses": true,
+  "beard": false,
+  "freckles": false,
+  "top": "#b07ae8",
+  "top2": "#8a58c8",
+  "pants": "#2a2a30",
+  "shoe": "#5a8af0",
+  "sole": "#f2f0ea",
+  "beardColor": "#6a3e1e",
+  "pack": "#f06a39",
+  "capColor": "#f06a39",
+  "wall": "#3a3a48",
+  "wallTex": "block",
+  "floorKind": "carpet",
+  "floor": [
+   "#2a2a32",
+   "#26262e"
+  ],
+  "floorLine": "#3a3a46",
+  "quilt": [
+   "#e8556a",
+   "#1a1a22",
+   "#5af08a",
+   "#1a1a22"
+  ],
+  "rug": "#1a1a22",
+  "rugTrim": "#5af08a",
+  "curtain": "#e8556a",
+  "poster": "#5af08a",
+  "wood": "#1a1a22",
+  "frame": "#2a2a32",
+  "sheet": "#c8c8d0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#e8556a",
+  "tall": 1.08,
+  "wide": 1.0,
+  "headS": 1.2,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "scarf"
+ },
+ "voice_dir": "vo"
+}

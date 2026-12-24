@@ -1,0 +1,335 @@
+{
+ "id": "A20261224-002",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "what-if-your-alarm-was-a-pop-quiz",
+ "title": "what if your alarm was a pop quiz?",
+ "summary": "What if your alarm was a pop quiz? Right now it's the same test every morning and you know the answer: one tap. Random mode in Unsnooze picks a different challenge every day, matching pairs, unscrambling a word, a House Hunt, so you can't pass it half asleep.",
+ "subject": "random_challenge",
+ "music": "chill-float",
+ "theme": "bold",
+ "hook_shape": "question",
+ "voice_name": "Liam",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "link_in_bio",
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "LINK IN BIO"
+ },
+ "hook_candidates": [
+  "what if your alarm was a pop quiz?",
+  "when did your alarm last surprise you?",
+  "could you turn your alarm off with your eyes shut?"
+ ],
+ "beats": [
+  {
+   "shot": "class_desk",
+   "p": {
+    "mode": "slump",
+    "face": "determined"
+   },
+   "min": 2.4,
+   "cap_pos": "top",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "POP QUIZ",
+     "big": "? ? ?",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 330,
+     "y": 560
+    }
+   ],
+   "line": "[curious] What if your alarm was a pop quiz?",
+   "caption": "what if your alarm\nwas a *pop quiz?*"
+  },
+  {
+   "shot": "nightstand_ring",
+   "p": {
+    "clock": "6:30"
+   },
+   "ring": true,
+   "min": 1.8,
+   "line": "Right now it's the same test every day,",
+   "caption": "right now it's the\n*same test* every day,"
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true,
+    "once": true
+   },
+   "min": 1.8,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "1 TAP",
+     "color": "red",
+     "at": 0.8,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "and the answer is one tap.",
+   "caption": "and the answer\nis *one tap.*"
+  },
+  {
+   "shot": "lecture_hall",
+   "p": {
+    "mode": "late",
+    "tilt": 2
+   },
+   "min": 2.0,
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 0.4,
+     "vol": 0.6
+    }
+   ],
+   "line": "So you pass it in your sleep.",
+   "caption": "so you pass it\n*in your sleep.*"
+  },
+  {
+   "shot": "lecture_hall",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 2.6,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built Random mode into Unsnooze: a different challenge every morning.",
+   "caption": "so we built *random mode:*\na different challenge every morning.",
+   "overlay": [
+    {
+     "type": "card",
+     "label": "CHALLENGE",
+     "big": "RANDOM",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 220
+    }
+   ]
+  },
+  {
+   "shot": "thinking",
+   "ring": true,
+   "min": 1.5,
+   "overlay": [
+    {
+     "type": "tiles",
+     "names": [
+      "matching"
+     ],
+     "ats": [
+      0.1
+     ]
+    }
+   ],
+   "line": "One morning, you're matching pairs,",
+   "caption": "one morning you're\n*matching pairs,*"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "ring": true,
+   "min": 1.6,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "screen": "unscramble",
+     "from": 1,
+     "to": 3,
+     "total": 3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.5,
+     "vol": 0.5
+    }
+   ],
+   "line": "the next, you're unscrambling a word,",
+   "caption": "the next you're\n*unscrambling a word,*"
+  },
+  {
+   "shot": "kitchen_scan",
+   "ring": true,
+   "min": 2.2,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "CHALLENGE",
+     "big": "HOUSE HUNT",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 400,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.6,
+     "vol": 0.8
+    }
+   ],
+   "line": "then it sends you to find something in your kitchen.",
+   "caption": "then it sends you to\n*find something* in your kitchen."
+  },
+  {
+   "shot": "library_study",
+   "p": {
+    "mode": "phone"
+   },
+   "min": 1.8,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "EXPLORE TAB",
+     "big": "PRACTICE",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "You can practice them in the Explore tab,",
+   "caption": "you can *practice* them\nin the explore tab,"
+  },
+  {
+   "shot": "library_study",
+   "p": {
+    "mode": "study"
+   },
+   "min": 1.6,
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0.2,
+     "vol": 0.5
+    }
+   ],
+   "line": "but tomorrow's is always a surprise,",
+   "caption": "but tomorrow's is\nalways *a surprise,*"
+  },
+  {
+   "shot": "stretch_win",
+   "min": 1.8,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "DISMISSED",
+     "color": "green",
+     "at": 0.9,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.9,
+     "vol": 0.8
+    }
+   ],
+   "line": "so you can't pass it half asleep,",
+   "caption": "so you can't pass it\n*half asleep,*"
+  },
+  {
+   "shot": "lecture_hall",
+   "p": {
+    "mode": "early"
+   },
+   "min": 1.8,
+   "line": "and you're in your seat before class starts.",
+   "caption": "and you're in your seat\n*before class starts.*"
+  },
+  {
+   "shot": "lecture_hall",
+   "p": {
+    "mode": "end",
+    "view": "close"
+   },
+   "min": 2.4,
+   "line": "Your alarm is a pop quiz now. Be awake for it.",
+   "caption": "your alarm is a *pop quiz* now.\nbe awake for it."
+  }
+ ],
+ "look": {
+  "name": "sunny apartment / spiky hair",
+  "room": "sunny apartment",
+  "skin": "#a5673f",
+  "skinD": "#7a4a2c",
+  "cheek": "#c0603f",
+  "hair": "#c89a50",
+  "hairStyle": "spiky",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#5a8af0",
+  "top2": "#3e6ad0",
+  "pants": "#d8c8a8",
+  "shoe": "#5a8af0",
+  "sole": "#2a2a30",
+  "beardColor": "#c89a50",
+  "pack": "#3a5a9a",
+  "capColor": "#2a2a30",
+  "wall": "#fbe6b0",
+  "wallTex": "plain",
+  "floorKind": "tile",
+  "floor": [
+   "#e8d8c0",
+   "#dccab0"
+  ],
+  "floorLine": "#c0ac90",
+  "quilt": [
+   "#f2a03a",
+   "#ffffff",
+   "#5a8af0",
+   "#ffffff"
+  ],
+  "rug": "#5a8af0",
+  "rugTrim": "#fbe6b0",
+  "curtain": "#f2a03a",
+  "poster": "#5a8af0",
+  "wood": "#d8b080",
+  "frame": "#ffffff",
+  "sheet": "#ffffff",
+  "plant": true,
+  "lights": false,
+  "art": "#5a8af0",
+  "tall": 1.08,
+  "wide": 0.86,
+  "headS": 1.0,
+  "sleeves": "short",
+  "shorts": false,
+  "acc": "scarf"
+ },
+ "voice_dir": "vo"
+}

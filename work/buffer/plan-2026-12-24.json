@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-24",
+ "slots": [
+  {
+   "variant_id": "A20261224-002_v1",
+   "clip_id": "A20261224-002",
+   "kind": "animation",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261224-002_v1_63223d.mp4",
+   "file": "A20261224-002_v1_63223d.mp4",
+   "scheduled_at": "2026-12-24T08:30:00-05:00",
+   "time_slot": "08:30",
+   "daypart": "morning",
+   "hashtags": [
+    "#sleeptips",
+    "#wakeuptime",
+    "#alarmclock",
+    "#sleepcycle"
+   ],
+   "hashtag_set": "#sleeptips #wakeuptime #alarmclock #sleepcycle",
+   "description_style": "soft_pitch",
+   "post_caption_style": "soft_pitch",
+   "post_emoji": "0",
+   "hook": "what if your alarm was a pop quiz?",
+   "summary": "What if your alarm was a pop quiz? Right now it's the same test every morning and you know the answer: one tap. Random mode in Unsnooze picks a different challenge every day, matching pairs, unscrambling a word, a House Hunt, so you can't pass it half asleep.",
+   "duration_s": 39.033333,
+   "music": "chill-float",
+   "voice": "Liam",
+   "cta_style": "link_in_bio",
+   "cta_line": "Download Unsnooze. Link in bio.",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  },
+  {
+   "variant_id": "A20261224-001_v1",
+   "clip_id": "A20261224-001",
+   "kind": "animation",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261224-001_v1_f50d65.mp4",
+   "file": "A20261224-001_v1_f50d65.mp4",
+   "scheduled_at": "2026-12-24T19:30:00-05:00",
+   "time_slot": "19:30",
+   "daypart": "night",
+   "hashtags": [
+    "#tired",
+    "#wakingup",
+    "#sleep",
+    "#snooze",
+    "#heavysleeper"
+   ],
+   "hashtag_set": "#tired #wakingup #sleep #snooze #heavysleeper",
+   "description_style": "soft_pitch",
+   "post_caption_style": "soft_pitch",
+   "post_emoji": "2-3",
+   "hook": "you don't wake up all at once.",
+   "summary": "You don't wake up all at once: your hand is up first, your legs around the bus stop, your brain about ten. Unsnooze lets you stack up to four challenges on one alarm, shake, math, squats, then scanning your toothpaste, so every part of you is up before it stops.",
+   "duration_s": 44.666667,
+   "music": "none",
+   "voice": "Liam",
+   "cta_style": "comment_unsnooze",
+   "cta_line": "Comment Unsnooze if you want the app.",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  }
+ ],
+ "shortfall": 0,
+ "animations_ready": 2,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ]
+}
