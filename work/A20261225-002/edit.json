@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "no_escape",
+  "summary": "Your old alarm took your word that you were up; this one wants proof. Lock the phone, swipe it off the lock screen or force-quit the app and it rings again, so the only way out is to finish the challenge, and Emergency Stop is limited to three a week.",
+  "style": "low_poly",
+  "concept": "your-old-alarm-trusted-you-this-one-doesnt",
+  "title": "your old alarm trusted you. this one doesn't.",
+  "voice": "elevenlabs",
+  "music": "electro-softie",
+  "voice_name": "Liam",
+  "cta_style": "comment_unsnooze",
+  "cta_line": "Comment Unsnooze if you want the app.",
+  "look": "serif",
+  "hook_shape": "comparison",
+  "subject": "no_escape"
+}

@@ -1,0 +1,359 @@
+{
+ "id": "A20261225-002",
+ "concept": "your-old-alarm-trusted-you-this-one-doesnt",
+ "title": "your old alarm trusted you. this one doesn't.",
+ "summary": "Your old alarm took your word that you were up; this one wants proof. Lock the phone, swipe it off the lock screen or force-quit the app and it rings again, so the only way out is to finish the challenge, and Emergency Stop is limited to three a week.",
+ "subject": "no_escape",
+ "music": "electro-softie",
+ "hook_shape": "comparison",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "theme": "serif",
+ "voice_name": "Liam",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "comment_unsnooze",
+ "cta_line": "Comment Unsnooze if you want the app.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "COMMENT UNSNOOZE"
+ },
+ "hook_candidates": [
+  "your old alarm trusted you. this one doesn't.",
+  "other alarms take your word. this one wants proof.",
+  "a normal alarm believes you're up. this one checks."
+ ],
+ "beats": [
+  {
+   "shot": "court_dock",
+   "min": 3.0,
+   "cap_pos": "top",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "I'M UP",
+     "color": "green",
+     "at": 0.4,
+     "x": 330,
+     "y": 1010
+    }
+   ],
+   "line": "Your old alarm trusted you. This one doesn't.",
+   "caption": "your old alarm trusted you.\n*this one doesn't.*"
+  },
+  {
+   "shot": "back_to_bed",
+   "min": 3.2,
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 2.0,
+     "vol": 0.7
+    }
+   ],
+   "line": "It believed you, so you went back to bed,",
+   "caption": "it believed you, so you\n*went back to bed,*"
+  },
+  {
+   "shot": "interview",
+   "min": 2.6,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "STILL IN BED",
+     "color": "red",
+     "at": 0.5,
+     "x": 330,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.4,
+     "vol": 0.8
+    },
+    {
+     "name": "tick",
+     "at": 1.4,
+     "vol": 0.8
+    }
+   ],
+   "line": "[sighs] so your nine o'clock started without you.",
+   "caption": "so your nine o'clock\n*started without you.*"
+  },
+  {
+   "shot": "court_dock",
+   "p": {
+    "mode": "phone",
+    "view": "close"
+   },
+   "lift": true,
+   "min": 2.0,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built Unsnooze. It wants proof.",
+   "caption": "so we built *unsnooze.*\nit *wants proof.*"
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "tap"
+   },
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "YOU",
+     "big": "LOCK IT",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    },
+    {
+     "type": "stamp",
+     "text": "RINGS AGAIN",
+     "color": "red",
+     "at": 1.3,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "Lock your phone, and it rings again.",
+   "caption": "lock your phone,\nand *it rings again.*"
+  },
+  {
+   "shot": "floor_ping",
+   "ring": true,
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "YOU",
+     "big": "FORCE-QUIT",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 400,
+     "y": 200
+    },
+    {
+     "type": "stamp",
+     "text": "STILL RINGING",
+     "color": "red",
+     "at": 1.4,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "Force-quit the app halfway through, and it rings again.",
+   "caption": "force-quit the app,\nand *it rings again.*"
+  },
+  {
+   "shot": "court_judge",
+   "p": {
+    "mode": "gavel"
+   },
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "OVERRULED",
+     "color": "red",
+     "at": 0.5,
+     "x": 560,
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 1.2,
+     "vol": 0.9
+    },
+    {
+     "name": "thud",
+     "at": 1.9,
+     "vol": 0.9
+    }
+   ],
+   "line": "so every trick you know gets overruled.",
+   "caption": "so every trick you know\ngets *overruled.*"
+  },
+  {
+   "shot": "dance",
+   "p": {
+    "mode": "freeze"
+   },
+   "ring": true,
+   "min": 3.2,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "CHALLENGE",
+     "big": "DANCING",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    },
+    {
+     "type": "stamp",
+     "text": "TIMER FROZEN",
+     "color": "red",
+     "at": 1.6,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "You have to finish a challenge, like dancing,",
+   "caption": "you have to finish a challenge,\nlike *dancing,*"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "say": true,
+    "tilt": 9
+   },
+   "ring": true,
+   "min": 2.2,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.9,
+     "vol": 0.8
+    }
+   ],
+   "overlay": [
+    {
+     "type": "card",
+     "label": "CHALLENGE",
+     "big": "AFFIRMATION",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 380,
+     "y": 200
+    }
+   ],
+   "line": "or saying your affirmation out loud.",
+   "caption": "or saying your *affirmation*\nout loud."
+  },
+  {
+   "shot": "court_dock",
+   "p": {
+    "mode": "guilty"
+   },
+   "min": 2.6,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "EMERGENCY STOP",
+     "big": "3 A WEEK",
+     "accent": "red",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "There is an Emergency Stop, but only three a week,",
+   "caption": "there is an *emergency stop,*\nbut only *three a week,*"
+  },
+  {
+   "shot": "interview",
+   "p": {
+    "mode": "sit"
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.4,
+     "vol": 0.5
+    }
+   ],
+   "line": "so you quit arguing, and you're in the chair on time.",
+   "caption": "so you quit arguing, and you're\nin the chair *on time.*"
+  },
+  {
+   "shot": "court_dock",
+   "p": {
+    "mode": "free",
+    "view": "close"
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ],
+   "line": "Your old alarm trusted you. This one makes you prove it.",
+   "caption": "your old alarm trusted you.\n*this one makes you prove it.*"
+  }
+ ],
+ "look": {
+  "name": "green studio / spiky hair",
+  "room": "green studio",
+  "skin": "#7a4a2e",
+  "skinD": "#5a321c",
+  "cheek": "#9a4a32",
+  "hair": "#3a6ad0",
+  "hairStyle": "spiky",
+  "glasses": false,
+  "beard": false,
+  "freckles": true,
+  "top": "#3a9a6a",
+  "top2": "#2a7a52",
+  "pants": "#c8b89a",
+  "shoe": "#2a2a30",
+  "sole": "#f06a39",
+  "beardColor": "#2a1a12",
+  "pack": "#e8556a",
+  "capColor": "#3a9a6a",
+  "wall": "#a8d8b0",
+  "wallTex": "stripes",
+  "floorKind": "wood",
+  "floor": [
+   "#c89a60",
+   "#b88a54",
+   "#d0a468"
+  ],
+  "floorLine": "#8a6238",
+  "quilt": [
+   "#f2e2b0",
+   "#3a7a5a",
+   "#e07a3a",
+   "#f2e2b0"
+  ],
+  "rug": "#e8b23a",
+  "rugTrim": "#3a7a5a",
+  "curtain": "#f2e2b0",
+  "poster": "#3a7a5a",
+  "wood": "#a07040",
+  "frame": "#f2e2b0",
+  "sheet": "#fbf6e8",
+  "plant": true,
+  "lights": false,
+  "art": "#e07a3a",
+  "tall": 0.9,
+  "wide": 1.24,
+  "headS": 1.0,
+  "sleeves": "short",
+  "shorts": false,
+  "acc": "scarf"
+ },
+ "voice_dir": "vo"
+}

@@ -1,0 +1,363 @@
+{
+ "id": "A20261225-001",
+ "concept": "what-should-you-do-right-after-your-alarm",
+ "title": "what should you do right after your alarm?",
+ "summary": "A four-line cheat sheet for the first five minutes after your alarm: feet on the floor, curtains open, a glass of water, then step outside into the daylight. The hard part is minute zero, so Unsnooze keeps ringing until you finish a challenge like the 67 or typing a sentence you wrote the night before.",
+ "subject": "sleep_tips",
+ "music": "chill-float",
+ "hook_shape": "question",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "theme": "serif",
+ "voice_name": "Liam",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "comment_unsnooze",
+ "cta_line": "Comment Unsnooze if you want the app.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "COMMENT UNSNOOZE"
+ },
+ "hook_candidates": [
+  "what should you do right after your alarm?",
+  "what do your first five minutes look like?",
+  "why are your first five minutes always in bed?"
+ ],
+ "beats": [
+  {
+   "shot": "phone_buzz_asleep",
+   "p": {
+    "clock": "6:30"
+   },
+   "min": 3.6,
+   "cap_pos": "top",
+   "overlay": [
+    {
+     "type": "chart",
+     "title": "RIGHT AFTER YOUR ALARM",
+     "cols": [
+      "MINUTE",
+      "DO THIS"
+     ],
+     "rows": [
+      [
+       "0",
+       "FEET ON FLOOR"
+      ],
+      [
+       "1",
+       "OPEN CURTAINS"
+      ],
+      [
+       "2",
+       "DRINK WATER"
+      ],
+      [
+       "5",
+       "STEP OUTSIDE"
+      ]
+     ],
+     "accent": "orange",
+     "x": 540,
+     "y": 830,
+     "at": 0.3,
+     "step": 0.7
+    }
+   ],
+   "line": "[curious] What should you do right after your alarm?",
+   "caption": "what should you do\n*right after your alarm?*"
+  },
+  {
+   "shot": "stretch_win",
+   "min": 2.0,
+   "overlay": [
+    {
+     "type": "chart",
+     "title": "RIGHT AFTER YOUR ALARM",
+     "cols": [
+      "MINUTE",
+      "DO THIS"
+     ],
+     "rows": [
+      [
+       "0",
+       "FEET ON FLOOR"
+      ],
+      [
+       "1",
+       "OPEN CURTAINS"
+      ],
+      [
+       "2",
+       "DRINK WATER"
+      ],
+      [
+       "5",
+       "STEP OUTSIDE"
+      ]
+     ],
+     "accent": "orange",
+     "x": 540,
+     "y": 830,
+     "at": 0,
+     "start": 4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.3,
+     "vol": 0.6
+    }
+   ],
+   "line": "The second it rings, you put your feet on the floor,",
+   "caption": "the second it rings,\n*feet on the floor,*"
+  },
+  {
+   "shot": "kitchen_you",
+   "p": {
+    "mug": true,
+    "tilt": 9
+   },
+   "min": 2.0,
+   "overlay": [
+    {
+     "type": "chart",
+     "title": "RIGHT AFTER YOUR ALARM",
+     "cols": [
+      "MINUTE",
+      "DO THIS"
+     ],
+     "rows": [
+      [
+       "0",
+       "FEET ON FLOOR"
+      ],
+      [
+       "1",
+       "OPEN CURTAINS"
+      ],
+      [
+       "2",
+       "DRINK WATER"
+      ],
+      [
+       "5",
+       "STEP OUTSIDE"
+      ]
+     ],
+     "accent": "orange",
+     "x": 540,
+     "y": 830,
+     "at": 0,
+     "start": 4
+    }
+   ],
+   "line": "you open your curtains, you drink some water,",
+   "caption": "open your *curtains,*\ndrink some *water,*"
+  },
+  {
+   "shot": "shoes_door",
+   "p": {
+    "mode": "tie"
+   },
+   "min": 2.0,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "vol": 0.6,
+     "dur": 1.4
+    }
+   ],
+   "line": "and within five minutes, you step outside.",
+   "caption": "and within five minutes,\n*you step outside.*"
+  },
+  {
+   "shot": "park_run",
+   "p": {
+    "mode": "run",
+    "tilt": 5
+   },
+   "min": 2.4,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "vol": 0.6,
+     "dur": 2.0
+    }
+   ],
+   "line": "A lot of people feel more awake in daylight,",
+   "caption": "a lot of people feel\nmore awake in *daylight,*"
+  },
+  {
+   "shot": "snooze_slaps",
+   "min": 2.6,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "SNOOZED",
+     "color": "red",
+     "at": 1.75,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "[sighs] but the hard part is minute zero.",
+   "caption": "but the hard part\nis *minute zero.*"
+  },
+  {
+   "shot": "crosswalk",
+   "p": {
+    "mode": "phone",
+    "tilt": 8
+   },
+   "lift": true,
+   "min": 2.0,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built Unsnooze. It keeps ringing",
+   "caption": "so we built *unsnooze.*\nit keeps ringing"
+  },
+  {
+   "shot": "hands_67",
+   "ring": true,
+   "min": 2.0,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "CHALLENGE",
+     "big": "THE 67",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "until you finish a challenge, like the six seven,",
+   "caption": "until you finish a challenge,\nlike *the 67,*"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "ring": true,
+   "min": 2.2,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.9,
+     "vol": 0.8
+    }
+   ],
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "screen": "typing"
+    }
+   ],
+   "line": "or typing a sentence you wrote the night before.",
+   "caption": "or *typing a sentence*\nyou wrote the night before."
+  },
+  {
+   "shot": "crosswalk",
+   "p": {
+    "mode": "calm"
+   },
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "MINUTE 5",
+     "big": "OUTSIDE",
+     "accent": "green",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "so you're up at minute zero, and outside by minute five.",
+   "caption": "so you're up at minute zero,\nand *outside by minute five.*"
+  },
+  {
+   "shot": "crosswalk",
+   "p": {
+    "mode": "calm",
+    "view": "close"
+   },
+   "min": 2.6,
+   "line": "That's what you do after your alarm. You get up.",
+   "caption": "that's what you do after\nyour alarm. *you get up.*"
+  }
+ ],
+ "look": {
+  "name": "night owl den / long hair",
+  "room": "night owl den",
+  "skin": "#e0ac84",
+  "skinD": "#b88260",
+  "cheek": "#d8826a",
+  "hair": "#e05a9a",
+  "hairStyle": "long",
+  "glasses": true,
+  "beard": false,
+  "freckles": false,
+  "top": "#f4f0e6",
+  "top2": "#d8d2c4",
+  "pants": "#4a6a9a",
+  "shoe": "#5a8af0",
+  "sole": "#f2f0ea",
+  "beardColor": "#2a1a12",
+  "pack": "#e8b23a",
+  "capColor": "#e8b23a",
+  "wall": "#7a6ad0",
+  "wallTex": "plain",
+  "floorKind": "carpet",
+  "floor": [
+   "#3a3450",
+   "#342e48"
+  ],
+  "floorLine": "#4a4466",
+  "quilt": [
+   "#2a2a40",
+   "#e8556a",
+   "#2a2a40",
+   "#5ac8e8"
+  ],
+  "rug": "#5ac8e8",
+  "rugTrim": "#2a2a40",
+  "curtain": "#2a2a40",
+  "poster": "#5ac8e8",
+  "wood": "#2a2a34",
+  "frame": "#1a1a22",
+  "sheet": "#d8d4f0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#5ac8e8",
+  "tall": 1.0,
+  "wide": 0.86,
+  "headS": 0.9,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "scarf"
+ },
+ "voice_dir": "vo"
+}

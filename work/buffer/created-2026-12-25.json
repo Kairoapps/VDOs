@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261225-002_v1",
+   "scheduled_at": "2026-12-25T11:00:00-05:00",
+   "time_slot": "11:00",
+   "hashtag_set": "#sleeptips #wakeup #sleepcycle",
+   "post_caption_style": "one_liner",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b2e00862b0a871074afdc2a",
+     "caption": "this alarm wants proof. ⚖️ #sleeptips #wakeup #sleepcycle",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b2e009d9150bd720a1da407",
+     "caption": "this alarm wants proof. ⚖️\n\n#sleeptips #wakeup #sleepcycle",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b2e009d9150bd720a1da409",
+     "caption": "this alarm wants proof. ⚖️\n\n#sleeptips #wakeup #sleepcycle",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b2e009e3b7750b7ea6befab",
+     "caption": "this alarm wants proof. ⚖️\n\n#sleeptips #wakeup #sleepcycle",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261225-001_v1",
+   "scheduled_at": "2026-12-25T21:00:00-05:00",
+   "time_slot": "21:00",
+   "hashtag_set": "#wakingup #3danimation #alarmclock #sleep",
+   "post_caption_style": "soft_pitch",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b2e009e1444d0e1aa29555c",
+     "caption": "what to do in the five minutes after your alarm. Unsnooze gets you through minute zero, link in bio #wakingup #3danimation #alarmclock #sleep",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b2e009f9150bd720a1da40b",
+     "caption": "what to do in the five minutes after your alarm. Unsnooze gets you through minute zero, link in bio\n\n#wakingup #3danimation #alarmclock #sleep",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b2e009fb153ef714d08c47b",
+     "caption": "what to do in the five minutes after your alarm. Unsnooze gets you through minute zero, link in bio\n\n#wakingup #3danimation #alarmclock #sleep",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b2e00a06a8dfd2bf7a45c15",
+     "caption": "what to do in the five minutes after your alarm. Unsnooze gets you through minute zero, link in bio\n\n#wakingup #3danimation #alarmclock #sleep",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}
