@@ -1,0 +1,305 @@
+{
+ "id": "A20261226-002",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "could-you-fall-back-asleep-after-this",
+ "title": "could you fall back asleep after this?",
+ "summary": "After one tap you can fall back asleep, and most mornings you do. Unsnooze lets you stack up to four challenges on one alarm, a walk to the kitchen, a real flight of stairs, ten push-ups and a cup shuffle, and it keeps ringing until you finish every one.",
+ "subject": "challenge_stack",
+ "music": "ambient-thoughtful",
+ "theme": "pop",
+ "hook_shape": "question",
+ "voice_name": "Liam",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "comment_unsnooze",
+ "cta_line": "Comment Unsnooze if you want the app.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "COMMENT UNSNOOZE"
+ },
+ "hook_candidates": [
+  "could you fall back asleep after this?",
+  "how many challenges would it take to wake you up?",
+  "would four challenges in a row get you up?"
+ ],
+ "beats": [
+  {
+   "shot": "stair_climb",
+   "ring": true,
+   "min": 2.8,
+   "cap_pos": "top",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "vol": 0.7,
+     "dur": 2.4
+    }
+   ],
+   "line": "[curious] Could you fall back asleep after this?",
+   "caption": "could you fall back asleep\n*after this?*"
+  },
+  {
+   "shot": "back_to_bed",
+   "min": 3.2,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "1 TAP",
+     "color": "red",
+     "at": 0.6,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 2.0,
+     "vol": 0.7
+    }
+   ],
+   "line": "After one tap, you can, and most mornings you do.",
+   "caption": "after one tap you can, and\n*most mornings you do.*"
+  },
+  {
+   "shot": "gym_talk",
+   "lift": true,
+   "min": 2.6,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So Unsnooze lets you stack up to four challenges,",
+   "caption": "so *unsnooze* lets you stack\nup to *four challenges,*"
+  },
+  {
+   "shot": "dog_up",
+   "p": {
+    "ring": true
+   },
+   "ring": true,
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "ONE ALARM",
+     "big": "UP TO 4",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "and it keeps ringing until you finish every one.",
+   "caption": "and it keeps ringing until\nyou finish *every one.*"
+  },
+  {
+   "shot": "kitchen_walk",
+   "ring": true,
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "1 OF 4",
+     "big": "WALKING",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "vol": 0.6,
+     "dur": 2.0
+    }
+   ],
+   "line": "First, you walk to your kitchen,",
+   "caption": "first you walk\n*to your kitchen,*"
+  },
+  {
+   "shot": "stair_climb",
+   "ring": true,
+   "min": 2.2,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "2 OF 4",
+     "big": "STAIR CLIMB",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 420,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "vol": 0.6,
+     "dur": 1.8
+    }
+   ],
+   "line": "then you climb a real flight of stairs,",
+   "caption": "then you climb a\n*real flight of stairs,*"
+  },
+  {
+   "shot": "pushups",
+   "ring": true,
+   "min": 2.6,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "3 OF 4",
+     "big": "PUSH-UPS",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    },
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "screen": "pushups",
+     "from": 6,
+     "to": 10,
+     "total": 10
+    }
+   ],
+   "line": "then ten push-ups, and half reps don't count,",
+   "caption": "then *ten push-ups,*\nand half reps don't count,"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "ring": true,
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "4 OF 4",
+     "big": "CUP SHUFFLE",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 400,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 2.0,
+     "vol": 0.8
+    }
+   ],
+   "line": "and last, you follow the ball in a cup shuffle.",
+   "caption": "and last you follow the ball\nin a *cup shuffle.*"
+  },
+  {
+   "shot": "gym_both",
+   "p": {
+    "mode": "look"
+   },
+   "min": 3.4,
+   "line": "Each one wakes you up a little more, so you're at the gym before your friend believes it.",
+   "caption": "each one wakes you up a little\nmore, so you're *at the gym first.*",
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "4 / 4 DONE",
+     "color": "green",
+     "at": 0.5,
+     "x": 650,
+     "y": 330
+    }
+   ]
+  },
+  {
+   "shot": "gym_both",
+   "p": {
+    "view": "close"
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ],
+   "line": "Could you fall back asleep after that? Probably not.",
+   "caption": "could you fall back asleep\nafter that? *probably not.*"
+  }
+ ],
+ "look": {
+  "name": "sunny apartment / cap hair",
+  "room": "sunny apartment",
+  "skin": "#a5673f",
+  "skinD": "#7a4a2c",
+  "cheek": "#c0603f",
+  "hair": "#c89a50",
+  "hairStyle": "cap",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#ff8ab0",
+  "top2": "#e06a92",
+  "pants": "#f4f0e6",
+  "shoe": "#f2f0ea",
+  "sole": "#f2f0ea",
+  "beardColor": "#c89a50",
+  "pack": "#3a9a6a",
+  "capColor": "#3a9a6a",
+  "wall": "#fbe6b0",
+  "wallTex": "plain",
+  "floorKind": "tile",
+  "floor": [
+   "#e8d8c0",
+   "#dccab0"
+  ],
+  "floorLine": "#c0ac90",
+  "quilt": [
+   "#f2a03a",
+   "#ffffff",
+   "#5a8af0",
+   "#ffffff"
+  ],
+  "rug": "#5a8af0",
+  "rugTrim": "#fbe6b0",
+  "curtain": "#f2a03a",
+  "poster": "#5a8af0",
+  "wood": "#d8b080",
+  "frame": "#ffffff",
+  "sheet": "#ffffff",
+  "plant": true,
+  "lights": false,
+  "art": "#5a8af0",
+  "tall": 1.08,
+  "wide": 1.0,
+  "headS": 0.9,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

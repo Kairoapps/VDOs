@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "challenge_stack",
+  "summary": "After one tap you can fall back asleep, and most mornings you do. Unsnooze lets you stack up to four challenges on one alarm, a walk to the kitchen, a real flight of stairs, ten push-ups and a cup shuffle, and it keeps ringing until you finish every one.",
+  "style": "low_poly",
+  "concept": "could-you-fall-back-asleep-after-this",
+  "title": "could you fall back asleep after this?",
+  "voice": "elevenlabs",
+  "music": "ambient-thoughtful",
+  "voice_name": "Liam",
+  "cta_style": "comment_unsnooze",
+  "cta_line": "Comment Unsnooze if you want the app.",
+  "look": "pop",
+  "hook_shape": "question",
+  "subject": "challenge_stack"
+}

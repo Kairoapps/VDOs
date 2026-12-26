@@ -1,0 +1,274 @@
+{
+ "id": "A20261226-001",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "would-you-get-up-if-someone-kept-score",
+ "title": "would you get up if someone kept score?",
+ "summary": "Nobody counts your mornings, so you sleep in. Unsnooze keeps score: every morning you finish a challenge goes on your wake-up streak, with a calendar of the days you got up and an evening reminder when the streak is at risk.",
+ "subject": "streaks",
+ "music": "feel-good-feel",
+ "theme": "pop",
+ "hook_shape": "question",
+ "voice_name": "Liam",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "comment_unsnooze",
+ "cta_line": "Comment Unsnooze if you want the app.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "COMMENT UNSNOOZE"
+ },
+ "hook_candidates": [
+  "would you get up if someone kept score?",
+  "what if your mornings had a scoreboard?",
+  "how many mornings in a row have you won?"
+ ],
+ "beats": [
+  {
+   "shot": "court",
+   "p": {
+    "mode": "play"
+   },
+   "min": 3.2,
+   "cap_pos": "top",
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 0.5,
+     "vol": 0.6
+    },
+    {
+     "name": "thud",
+     "at": 1.0,
+     "vol": 0.6
+    },
+    {
+     "name": "ding",
+     "at": 1.6,
+     "vol": 0.8
+    }
+   ],
+   "line": "[curious] Would you get up if someone kept score?",
+   "caption": "would you get up if\n*someone kept score?*"
+  },
+  {
+   "shot": "snooze_slaps",
+   "min": 2.6,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "NO SCORE",
+     "color": "red",
+     "at": 1.75,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "But nobody counts your mornings, so you sleep in.",
+   "caption": "but *nobody counts*\nyour mornings, so you sleep in."
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 2.2,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built Unsnooze, and it keeps score.",
+   "caption": "so we built *unsnooze,*\nand *it keeps score.*"
+  },
+  {
+   "shot": "simon_says",
+   "ring": true,
+   "min": 3.2,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "CHALLENGE",
+     "big": "SIMON SAYS",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 380,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 2.2,
+     "vol": 0.8
+    }
+   ],
+   "line": "Your alarm rings until you finish a challenge, like Simon Says or Memory,",
+   "caption": "your alarm rings until you finish a\nchallenge, like *simon says* or *memory,*"
+  },
+  {
+   "shot": "alarm_held",
+   "min": 2.2,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "WAKE-UP STREAK",
+     "big": "DAY 1",
+     "accent": "green",
+     "at": 0.15,
+     "x": 360,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.4,
+     "vol": 0.6
+    }
+   ],
+   "line": "and that morning goes on your streak.",
+   "caption": "and that morning goes\n*on your streak.*"
+  },
+  {
+   "shot": "breakfast",
+   "p": {
+    "mode": "sit"
+   },
+   "min": 2.2,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "CALENDAR",
+     "big": "9 IN A ROW",
+     "accent": "green",
+     "at": 0.15,
+     "x": 340,
+     "y": 200
+    }
+   ],
+   "line": "Your calendar marks every day you got up,",
+   "caption": "your calendar marks\n*every day you got up,*"
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "late",
+    "view": "close",
+    "tilt": 8
+   },
+   "min": 3.0,
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "Unsnooze",
+     "text": "streak at risk: no alarm set",
+     "side": "left",
+     "at": 0.5,
+     "x": 540,
+     "y": 300
+    }
+   ],
+   "line": "and if you forget tomorrow's alarm, it reminds you that evening.",
+   "caption": "forget tomorrow's alarm, and\n*it reminds you* that evening."
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "early"
+   },
+   "min": 3.0,
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 0.6,
+     "vol": 0.6
+    },
+    {
+     "name": "thud",
+     "at": 1.2,
+     "vol": 0.6
+    }
+   ],
+   "line": "So you keep getting up, because now it counts.",
+   "caption": "so you keep getting up,\nbecause *now it counts.*"
+  },
+  {
+   "shot": "court",
+   "p": {
+    "mode": "end",
+    "view": "close"
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ],
+   "line": "Someone's keeping score now. It's you.",
+   "caption": "someone's keeping score now.\n*it's you.*"
+  }
+ ],
+ "look": {
+  "name": "gamer room / long hair",
+  "room": "gamer room",
+  "skin": "#5a3520",
+  "skinD": "#3e2414",
+  "cheek": "#7a3a26",
+  "hair": "#c89a50",
+  "hairStyle": "long",
+  "glasses": true,
+  "beard": false,
+  "freckles": false,
+  "top": "#f2a03a",
+  "top2": "#d0802a",
+  "pants": "#2e3a5a",
+  "shoe": "#2a2a30",
+  "sole": "#f2f0ea",
+  "beardColor": "#c89a50",
+  "pack": "#e8556a",
+  "capColor": "#2a2a30",
+  "wall": "#3a3a48",
+  "wallTex": "block",
+  "floorKind": "carpet",
+  "floor": [
+   "#2a2a32",
+   "#26262e"
+  ],
+  "floorLine": "#3a3a46",
+  "quilt": [
+   "#e8556a",
+   "#1a1a22",
+   "#5af08a",
+   "#1a1a22"
+  ],
+  "rug": "#1a1a22",
+  "rugTrim": "#5af08a",
+  "curtain": "#e8556a",
+  "poster": "#5af08a",
+  "wood": "#1a1a22",
+  "frame": "#2a2a32",
+  "sheet": "#c8c8d0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#e8556a",
+  "tall": 0.9,
+  "wide": 1.0,
+  "headS": 1.2,
+  "sleeves": "long",
+  "shorts": true,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

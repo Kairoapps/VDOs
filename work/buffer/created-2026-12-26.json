@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261226-002_v1",
+   "scheduled_at": "2026-12-26T11:00:00-05:00",
+   "time_slot": "11:00",
+   "hashtag_set": "#sleeptips #snooze #animation",
+   "post_caption_style": "one_liner",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b2f5121b240e18b87ccf49f",
+     "caption": "one tap was too easy 😤 #sleeptips #snooze #animation",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b2f51352b0a8710741e32f6",
+     "caption": "one tap was too easy 😤\n\n#sleeptips #snooze #animation",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b2f51356a8dfd2bf7140b7b",
+     "caption": "one tap was too easy 😤\n\n#sleeptips #snooze #animation",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b2f513620526577bba5e752",
+     "caption": "one tap was too easy 😤\n\n#sleeptips #snooze #animation",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261226-001_v1",
+   "scheduled_at": "2026-12-26T18:30:00-05:00",
+   "time_slot": "18:30",
+   "hashtag_set": "#tired #lifehack #relatable #morningperson",
+   "post_caption_style": "soft_pitch",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b2f513620526577bba5e75b",
+     "caption": "the alarm that keeps score of your mornings. Unsnooze, link in bio. comment Unsnooze #tired #lifehack #relatable #morningperson",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b2f51379150bd720a8b44c7",
+     "caption": "the alarm that keeps score of your mornings. Unsnooze, link in bio. comment Unsnooze\n\n#tired #lifehack #relatable #morningperson",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b2f51379150bd720a8b44c8",
+     "caption": "the alarm that keeps score of your mornings. Unsnooze, link in bio. comment Unsnooze\n\n#tired #lifehack #relatable #morningperson",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b2f51386a8dfd2bf7140b91",
+     "caption": "the alarm that keeps score of your mornings. Unsnooze, link in bio. comment Unsnooze\n\n#tired #lifehack #relatable #morningperson",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

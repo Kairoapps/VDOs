@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "streaks",
+  "summary": "Nobody counts your mornings, so you sleep in. Unsnooze keeps score: every morning you finish a challenge goes on your wake-up streak, with a calendar and an evening reminder when the streak is at risk.",
+  "style": "low_poly",
+  "concept": "would-you-get-up-if-someone-kept-score",
+  "title": "would you get up if someone kept score?",
+  "voice": "elevenlabs",
+  "music": "feel-good-feel",
+  "voice_name": "Liam",
+  "cta_style": "comment_unsnooze",
+  "cta_line": "Comment Unsnooze if you want the app.",
+  "look": "pop",
+  "hook_shape": "question",
+  "subject": "streaks"
+}
