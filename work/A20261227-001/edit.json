@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "feature_voice",
+  "summary": "Your alarm plays the same polite tune every morning and wakes everyone except you, so let your roommate record it instead. Unsnooze plays up to two minutes of their voice as your alarm and keeps going until you finish a challenge like shaking your phone or solving a maze.",
+  "style": "low_poly",
+  "concept": "your-alarm-asks-nicely-your-roommate-doesnt",
+  "title": "your alarm asks nicely. your roommate doesn't.",
+  "voice": "elevenlabs",
+  "music": "chill-soft",
+  "voice_name": "Liam",
+  "cta_style": "search_app_store",
+  "cta_line": "Search Unsnooze on the App Store.",
+  "look": "pop",
+  "hook_shape": "comparison",
+  "subject": "feature_voice"
+}

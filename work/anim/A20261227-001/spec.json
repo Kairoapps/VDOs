@@ -1,0 +1,287 @@
+{
+ "id": "A20261227-001",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "your-alarm-asks-nicely-your-roommate-doesnt",
+ "title": "your alarm asks nicely. your roommate doesn't.",
+ "summary": "Your alarm plays the same polite tune every morning and wakes everyone except you, so let your roommate record it instead. Unsnooze plays up to two minutes of their voice as your alarm and keeps going until you finish a challenge like shaking your phone or solving a maze.",
+ "subject": "feature_voice",
+ "music": "chill-soft",
+ "theme": "pop",
+ "hook_shape": "comparison",
+ "voice_name": "Liam",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "search_app_store",
+ "cta_line": "Search Unsnooze on the App Store.",
+ "cta_card": {
+  "title": [
+   "Get Unsnooze",
+   "on the App Store"
+  ],
+  "bio": "SEARCH UNSNOOZE"
+ },
+ "hook_candidates": [
+  "your alarm asks nicely. your roommate doesn't.",
+  "a beep is easy to ignore. your roommate isn't.",
+  "your alarm is polite. your roommate is not."
+ ],
+ "beats": [
+  {
+   "shot": "kitchen_mate",
+   "min": 3.0,
+   "cap_pos": "top",
+   "line": "Your alarm asks nicely. Your roommate doesn't.",
+   "caption": "your alarm asks nicely.\n*your roommate doesn't.*"
+  },
+  {
+   "shot": "nightstand_ring",
+   "ring": true,
+   "min": 3.0,
+   "line": "Every morning it plays the same polite little tune, and you sleep right through it,",
+   "caption": "the same polite little tune,\nand you *sleep right through it,*"
+  },
+  {
+   "shot": "building",
+   "min": 3.0,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.5,
+     "vol": 0.5
+    },
+    {
+     "name": "pop",
+     "at": 1.2,
+     "vol": 0.5
+    },
+    {
+     "name": "pop",
+     "at": 1.9,
+     "vol": 0.5
+    }
+   ],
+   "line": "[sighs] while it wakes up everyone in your building except you,",
+   "caption": "while it wakes up everyone\nin your building *except you,*"
+  },
+  {
+   "shot": "roommate_wake",
+   "ring": true,
+   "min": 2.8,
+   "line": "and your roommate ends up standing over your bed.",
+   "caption": "and your roommate ends up\n*standing over your bed.*"
+  },
+  {
+   "shot": "kitchen_mate",
+   "p": {
+    "mode": "text"
+   },
+   "min": 2.8,
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "roommate",
+     "text": "TURN. IT. OFF.",
+     "side": "left",
+     "at": 0.5,
+     "x": 540,
+     "y": 300
+    }
+   ],
+   "line": "They've got plenty to say to you at six a.m.,",
+   "caption": "they've got *plenty to say*\nto you at six a.m.,"
+  },
+  {
+   "shot": "kitchen_you",
+   "p": {
+    "phone": true,
+    "tilt": 9
+   },
+   "lift": true,
+   "min": 2.6,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "so we built Unsnooze, and it lets your alarm be a voice recording.",
+   "caption": "so we built *unsnooze.* your alarm\ncan be a *voice recording.*"
+  },
+  {
+   "shot": "kitchen_mate",
+   "p": {
+    "mode": "text"
+   },
+   "min": 2.8,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "RECORDING",
+     "big": "UP TO 2:00",
+     "accent": "red",
+     "at": 0.15,
+     "x": 320,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.3,
+     "vol": 0.7
+    }
+   ],
+   "line": "Hand your roommate your phone, and they get up to two minutes,",
+   "caption": "hand your roommate your phone,\nthey get *up to two minutes,*"
+  },
+  {
+   "shot": "bed_top",
+   "min": 3.4,
+   "overlay": [
+    {
+     "type": "bubble",
+     "from": "your alarm (roommate)",
+     "text": "GET UP. i can hear you snoring from here.",
+     "side": "left",
+     "at": 0.5,
+     "x": 540,
+     "y": 300
+    }
+   ],
+   "line": "so tomorrow you wake up to: get up, I can hear you snoring from here.",
+   "caption": "so tomorrow you wake up to:\n*\"get up. i can hear you snoring.\"*"
+  },
+  {
+   "shot": "shake_phone",
+   "min": 2.8,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "CHALLENGE",
+     "big": "SHAKE",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "line": "It keeps playing until you finish a challenge, like shaking your phone,",
+   "caption": "it keeps playing until you finish\na challenge, like *shaking your phone,*"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "ring": true,
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "CHALLENGE",
+     "big": "MAZE",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 2.0,
+     "vol": 0.8
+    }
+   ],
+   "line": "or drawing your way out of a maze,",
+   "caption": "or drawing your way\n*out of a maze,*"
+  },
+  {
+   "shot": "stove_cook",
+   "min": 3.0,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 1.3,
+     "vol": 0.5
+    }
+   ],
+   "line": "so you're actually up, and for once you're the one making breakfast.",
+   "caption": "so you're actually up, and for once\n*you're the one making breakfast.*"
+  },
+  {
+   "shot": "kitchen_you",
+   "p": {
+    "mug": true,
+    "view": "close"
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ],
+   "line": "Your alarm asked nicely. Your roommate never will.",
+   "caption": "your alarm asked nicely.\n*your roommate never will.*"
+  }
+ ],
+ "look": {
+  "name": "pastel room / afro hair",
+  "room": "pastel room",
+  "skin": "#f1c6a6",
+  "skinD": "#d49a7a",
+  "cheek": "#e89a8a",
+  "hair": "#3a2416",
+  "hairStyle": "afro",
+  "glasses": false,
+  "beard": true,
+  "freckles": false,
+  "top": "#f2d24a",
+  "top2": "#d0b030",
+  "pants": "#3a4a3a",
+  "shoe": "#2a2a30",
+  "sole": "#2a2a30",
+  "beardColor": "#3a2416",
+  "pack": "#2a2a30",
+  "capColor": "#f06a39",
+  "wall": "#f8c8d8",
+  "wallTex": "dots",
+  "floorKind": "carpet",
+  "floor": [
+   "#f0e4dc",
+   "#e8dcd4"
+  ],
+  "floorLine": "#d8c4b8",
+  "quilt": [
+   "#ffb0c8",
+   "#b0e0f0",
+   "#fff0b0",
+   "#c8b0f0"
+  ],
+  "rug": "#b0e0f0",
+  "rugTrim": "#ffffff",
+  "curtain": "#ffffff",
+  "poster": "#9a7ae8",
+  "wood": "#e8d0b8",
+  "frame": "#ffffff",
+  "sheet": "#ffffff",
+  "plant": true,
+  "lights": true,
+  "lightsColor": "#ffb0d0",
+  "tall": 1.08,
+  "wide": 0.86,
+  "headS": 0.9,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "headphones"
+ },
+ "voice_dir": "vo"
+}

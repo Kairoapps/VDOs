@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261227-002_v1",
+   "scheduled_at": "2026-12-27T08:30:00-05:00",
+   "time_slot": "08:30",
+   "hashtag_set": "#sleeptok #wakeuptime #alarmapp",
+   "post_caption_style": "relatable",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b309fbeeecc05c0d3d22144",
+     "caption": "me walking to the bathroom at 6:30 because my toothpaste is the off switch 🫠 comment Unsnooze #sleeptok #wakeuptime #alarmapp",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b309fbf6a8dfd2bf78aa4a0",
+     "caption": "me walking to the bathroom at 6:30 because my toothpaste is the off switch 🫠 comment Unsnooze\n\n#sleeptok #wakeuptime #alarmapp",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b309fbfc0bef71c691144e9",
+     "caption": "me walking to the bathroom at 6:30 because my toothpaste is the off switch 🫠 comment Unsnooze\n\n#sleeptok #wakeuptime #alarmapp",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b309fc008ffecf39ec7e120",
+     "caption": "me walking to the bathroom at 6:30 because my toothpaste is the off switch 🫠 comment Unsnooze\n\n#sleeptok #wakeuptime #alarmapp",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261227-001_v1",
+   "scheduled_at": "2026-12-27T18:30:00-05:00",
+   "time_slot": "18:30",
+   "hashtag_set": "#morningroutine #heavysleeper #relatable",
+   "post_caption_style": "question",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b309fc0eecc05c0d3d22166",
+     "caption": "what would your roommate say if they got to record your alarm? 🎙️ #morningroutine #heavysleeper #relatable",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b309fc17c55a0d32579b0b0",
+     "caption": "what would your roommate say if they got to record your alarm? 🎙️\n\n#morningroutine #heavysleeper #relatable",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b309fc1b240e18b8742b106",
+     "caption": "what would your roommate say if they got to record your alarm? 🎙️\n\n#morningroutine #heavysleeper #relatable",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b309fc2b240e18b8742b21e",
+     "caption": "what would your roommate say if they got to record your alarm? 🎙️\n\n#morningroutine #heavysleeper #relatable",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

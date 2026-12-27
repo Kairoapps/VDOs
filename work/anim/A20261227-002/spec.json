@@ -1,0 +1,276 @@
+{
+ "id": "A20261227-002",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "what-if-your-toothpaste-turned-off-your-alarm",
+ "title": "what if your toothpaste turned off your alarm?",
+ "summary": "Leaving your phone across the room never worked because you just walked back to bed. With the Scan a Code challenge in Unsnooze you save one barcode, like the one on your toothpaste, and the alarm keeps ringing until you walk to the bathroom and scan it.",
+ "subject": "challenge_spotlight",
+ "music": "none",
+ "theme": "bold",
+ "hook_shape": "question",
+ "voice_name": "Liam",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "comment_unsnooze",
+ "cta_line": "Comment Unsnooze if you want the app.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "COMMENT UNSNOOZE"
+ },
+ "hook_candidates": [
+  "what if your toothpaste turned off your alarm?",
+  "what if your alarm's off switch was in your bathroom?",
+  "would you get out of bed for a barcode?"
+ ],
+ "beats": [
+  {
+   "shot": "bathroom",
+   "p": {
+    "mode": "brush"
+   },
+   "min": 3.0,
+   "cap_pos": "top",
+   "line": "[curious] What if your toothpaste turned off your alarm?",
+   "caption": "what if your *toothpaste*\nturned off your alarm?"
+  },
+  {
+   "shot": "across_room_go",
+   "min": 3.4,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "BACK TO BED",
+     "color": "red",
+     "at": 2.7,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "You tried your phone across the room, and you walked right back to bed,",
+   "caption": "you tried your phone across the room,\nand *walked right back to bed,*"
+  },
+  {
+   "shot": "elevator",
+   "p": {
+    "mode": "phone"
+   },
+   "lift": true,
+   "min": 2.6,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "so we built Unsnooze, with a challenge called Scan a Code.",
+   "caption": "so we built *unsnooze,* with a\nchallenge called *scan a code.*"
+  },
+  {
+   "shot": "set_alarm_in_bed",
+   "min": 3.0,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "SAVED CODE",
+     "big": "TOOTHPASTE",
+     "accent": "orange",
+     "at": 0.3,
+     "x": 360,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.5,
+     "vol": 0.7
+    }
+   ],
+   "line": "At night, you save the barcode on your toothpaste,",
+   "caption": "at night, you save the barcode\n*on your toothpaste,*"
+  },
+  {
+   "shot": "phone_buzz_asleep",
+   "p": {
+    "clock": "6:30"
+   },
+   "min": 2.6,
+   "line": "so when your alarm rings, a tap won't stop it.",
+   "caption": "so when your alarm rings,\n*a tap won't stop it.*"
+  },
+  {
+   "shot": "walk_steps",
+   "min": 3.0,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "vol": 0.6,
+     "dur": 2.4
+    }
+   ],
+   "line": "You have to get up and walk to your bathroom,",
+   "caption": "you have to get up and\n*walk to your bathroom,*"
+  },
+  {
+   "shot": "bathroom",
+   "p": {
+    "mode": "scan"
+   },
+   "ring": true,
+   "min": 3.4,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "screen": "barcode"
+    },
+    {
+     "type": "stamp",
+     "text": "SCANNED",
+     "color": "green",
+     "at": 2.5,
+     "x": 330,
+     "y": 420
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 2.4,
+     "vol": 0.9
+    }
+   ],
+   "line": "scan the tube, and only then does it go quiet.",
+   "caption": "scan the tube, and only then\n*does it go quiet.*"
+  },
+  {
+   "shot": "bathroom",
+   "p": {
+    "mode": "brush",
+    "view": "close"
+   },
+   "min": 3.0,
+   "line": "You're already at the sink, so you brush your teeth.",
+   "caption": "you're already at the sink,\nso *you brush your teeth.*"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "min": 2.6,
+   "overlay": [
+    {
+     "type": "tiles",
+     "names": [
+      "matching"
+     ],
+     "ats": [
+      0.2
+     ]
+    }
+   ],
+   "line": "Or pick another challenge, like matching pairs or a word unscramble.",
+   "caption": "or pick another challenge, like\n*matching pairs* or a *word unscramble.*"
+  },
+  {
+   "shot": "door_dash",
+   "p": {
+    "mode": "calm"
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.3,
+     "vol": 0.5,
+     "dur": 1.6
+    }
+   ],
+   "line": "Either way, you're up, and you're out the door on time.",
+   "caption": "either way, you're up, and\n*out the door on time.*"
+  },
+  {
+   "shot": "elevator",
+   "p": {
+    "mode": "calm",
+    "view": "close"
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ],
+   "line": "So your toothpaste can turn off your alarm. You just have to go get it.",
+   "caption": "your toothpaste can turn off your alarm.\n*you just have to go get it.*"
+  }
+ ],
+ "look": {
+  "name": "dorm room / bun hair",
+  "room": "dorm room",
+  "skin": "#7a4a2e",
+  "skinD": "#5a321c",
+  "cheek": "#9a4a32",
+  "hair": "#c89a50",
+  "hairStyle": "bun",
+  "glasses": true,
+  "beard": false,
+  "freckles": false,
+  "top": "#b07ae8",
+  "top2": "#8a58c8",
+  "pants": "#2a2a30",
+  "shoe": "#f2f0ea",
+  "sole": "#f06a39",
+  "beardColor": "#c89a50",
+  "pack": "#e8b23a",
+  "capColor": "#2a2a30",
+  "wall": "#d8dce0",
+  "wallTex": "block",
+  "floorKind": "tile",
+  "floor": [
+   "#c8c0b0",
+   "#bcb4a4"
+  ],
+  "floorLine": "#9a9284",
+  "quilt": [
+   "#3a5a9a",
+   "#f2f2f2",
+   "#3a5a9a",
+   "#e8b23a"
+  ],
+  "rug": "#3a5a9a",
+  "rugTrim": "#f2f2f2",
+  "curtain": "#8a9aa8",
+  "poster": "#e8556a",
+  "wood": "#b89a70",
+  "frame": "#9aa4ae",
+  "sheet": "#f4f4f4",
+  "plant": false,
+  "lights": false,
+  "art": "#3a5a9a",
+  "tall": 1.0,
+  "wide": 1.24,
+  "headS": 1.0,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "headphones"
+ },
+ "voice_dir": "vo"
+}

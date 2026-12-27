@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "challenge_spotlight",
+  "summary": "Leaving your phone across the room never worked because you just walked back to bed. With the Scan a Code challenge in Unsnooze you save one barcode, like the one on your toothpaste, and the alarm keeps ringing until you walk to the bathroom and scan it.",
+  "style": "low_poly",
+  "concept": "what-if-your-toothpaste-turned-off-your-alarm",
+  "title": "what if your toothpaste turned off your alarm?",
+  "voice": "elevenlabs",
+  "music": "none",
+  "voice_name": "Liam",
+  "cta_style": "comment_unsnooze",
+  "cta_line": "Comment Unsnooze if you want the app.",
+  "look": "bold",
+  "hook_shape": "question",
+  "subject": "challenge_spotlight"
+}

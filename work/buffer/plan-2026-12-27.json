@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-27",
+ "slots": [
+  {
+   "variant_id": "A20261227-002_v1",
+   "clip_id": "A20261227-002",
+   "kind": "animation",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261227-002_v1_997719.mp4",
+   "file": "A20261227-002_v1_997719.mp4",
+   "scheduled_at": "2026-12-27T08:30:00-05:00",
+   "time_slot": "08:30",
+   "daypart": "morning",
+   "hashtags": [
+    "#sleeptok",
+    "#wakeuptime",
+    "#alarmapp"
+   ],
+   "hashtag_set": "#sleeptok #wakeuptime #alarmapp",
+   "description_style": "relatable",
+   "post_caption_style": "relatable",
+   "post_emoji": "1",
+   "hook": "what if your toothpaste turned off your alarm?",
+   "summary": "Leaving your phone across the room never worked because you just walked back to bed. With the Scan a Code challenge in Unsnooze you save one barcode, like the one on your toothpaste, and the alarm keeps ringing until you walk to the bathroom and scan it.",
+   "duration_s": 48.6,
+   "music": "none",
+   "voice": "Liam",
+   "cta_style": "comment_unsnooze",
+   "cta_line": "Comment Unsnooze if you want the app.",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  },
+  {
+   "variant_id": "A20261227-001_v1",
+   "clip_id": "A20261227-001",
+   "kind": "animation",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261227-001_v1_0e05e4.mp4",
+   "file": "A20261227-001_v1_0e05e4.mp4",
+   "scheduled_at": "2026-12-27T18:30:00-05:00",
+   "time_slot": "18:30",
+   "daypart": "night",
+   "hashtags": [
+    "#morningroutine",
+    "#heavysleeper",
+    "#relatable"
+   ],
+   "hashtag_set": "#morningroutine #heavysleeper #relatable",
+   "description_style": "question",
+   "post_caption_style": "question",
+   "post_emoji": "1",
+   "hook": "your alarm asks nicely. your roommate doesn't.",
+   "summary": "Your alarm plays the same polite tune every morning and wakes everyone except you, so let your roommate record it instead. Unsnooze plays up to two minutes of their voice as your alarm and keeps going until you finish a challenge like shaking your phone or solving a maze.",
+   "duration_s": 46.733333,
+   "music": "chill-soft",
+   "voice": "Liam",
+   "cta_style": "search_app_store",
+   "cta_line": "Search Unsnooze on the App Store.",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  }
+ ],
+ "shortfall": 0,
+ "animations_ready": 2,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ]
+}
