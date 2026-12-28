@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "random_challenge",
+  "summary": "Your hand turns off the same alarm in the same spot every morning before you are even awake. Random mode in Unsnooze picks a different challenge every morning, math one day, dancing the next, typing after that, so there is nothing to do on autopilot.",
+  "style": "low_poly",
+  "concept": "your-hand-has-your-alarm-memorized",
+  "title": "your hand has your alarm memorized.",
+  "voice": "elevenlabs",
+  "music": "none",
+  "voice_name": "Liam",
+  "cta_style": "search_app_store",
+  "cta_line": "Search Unsnooze on the App Store.",
+  "look": "bold",
+  "hook_shape": "claim",
+  "subject": "random_challenge"
+}

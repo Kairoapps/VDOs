@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261228-002_v1",
+   "scheduled_at": "2026-12-28T08:30:00-05:00",
+   "time_slot": "08:30",
+   "hashtag_set": "#alarm #heavysleeper #sleepcycle #alarmclock #unsnooze",
+   "post_caption_style": "soft_pitch",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b31f1f4463a1e3678b9add6",
+     "caption": "the alarm that comes back when you force-quit it. Unsnooze, link in bio #alarm #heavysleeper #sleepcycle #alarmclock #unsnooze",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b31f209da623337d276523c",
+     "caption": "the alarm that comes back when you force-quit it. Unsnooze, link in bio\n\n#alarm #heavysleeper #sleepcycle #alarmclock #unsnooze",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b31f20a31208f43e1dc07ca",
+     "caption": "the alarm that comes back when you force-quit it. Unsnooze, link in bio\n\n#alarm #heavysleeper #sleepcycle #alarmclock #unsnooze",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b31f20ad04507edc8c81102",
+     "caption": "the alarm that comes back when you force-quit it. Unsnooze, link in bio\n\n#alarm #heavysleeper #sleepcycle #alarmclock #unsnooze",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261228-001_v1",
+   "scheduled_at": "2026-12-28T20:30:00-05:00",
+   "time_slot": "20:30",
+   "hashtag_set": "#sleeptips #3danimation #wakeup #sleep",
+   "post_caption_style": "question",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b31f20bda623337d2765352",
+     "caption": "how fast can you turn off your alarm with your eyes closed? #sleeptips #3danimation #wakeup #sleep",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b31f20ccd21efd262e80b75",
+     "caption": "how fast can you turn off your alarm with your eyes closed?\n\n#sleeptips #3danimation #wakeup #sleep",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b31f20c463a1e3678b9b3d9",
+     "caption": "how fast can you turn off your alarm with your eyes closed?\n\n#sleeptips #3danimation #wakeup #sleep",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b31f20d463a1e3678b9b3da",
+     "caption": "how fast can you turn off your alarm with your eyes closed?\n\n#sleeptips #3danimation #wakeup #sleep",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "no_escape",
+  "summary": "With a normal alarm you get away with it, and on a trip that means sleeping through the hotel breakfast. Unsnooze rings again if you lock your phone, force-quit the app or swipe it away, so the way out is the challenge.",
+  "style": "low_poly",
+  "concept": "what-happens-when-you-try-to-cheat-your-alarm",
+  "title": "what happens when you try to cheat your alarm?",
+  "voice": "elevenlabs",
+  "music": "builtin",
+  "voice_name": "Liam",
+  "cta_style": "search_app_store",
+  "cta_line": "Search Unsnooze on the App Store.",
+  "look": "serif",
+  "hook_shape": "question",
+  "subject": "no_escape"
+}

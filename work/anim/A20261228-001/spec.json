@@ -1,0 +1,290 @@
+{
+ "id": "A20261228-001",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "your-hand-has-your-alarm-memorized",
+ "title": "your hand has your alarm memorized.",
+ "summary": "Your hand turns off the same alarm in the same spot every morning before you are even awake. Random mode in Unsnooze picks a different challenge every morning, math one day, dancing the next, typing after that, so there is nothing to do on autopilot.",
+ "subject": "random_challenge",
+ "music": "none",
+ "theme": "bold",
+ "hook_shape": "claim",
+ "voice_name": "Liam",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "search_app_store",
+ "cta_line": "Search Unsnooze on the App Store.",
+ "cta_card": {
+  "title": [
+   "Get Unsnooze",
+   "on the App Store"
+  ],
+  "bio": "SEARCH UNSNOOZE"
+ },
+ "hook_candidates": [
+  "your hand has your alarm memorized.",
+  "your alarm is the most predictable thing you own.",
+  "you can't autopilot an alarm you can't predict."
+ ],
+ "beats": [
+  {
+   "shot": "alarm_slapped",
+   "min": 3.2,
+   "cap_pos": "top",
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 0.75,
+     "vol": 0.7
+    },
+    {
+     "name": "flop",
+     "at": 1.5,
+     "vol": 0.7
+    },
+    {
+     "name": "flop",
+     "at": 2.25,
+     "vol": 0.7
+    }
+   ],
+   "line": "Your hand has your alarm memorized.",
+   "caption": "your hand has your\n*alarm memorized.*"
+  },
+  {
+   "shot": "bed_top",
+   "p": {
+    "slap": true
+   },
+   "min": 2.8,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "AUTOPILOT",
+     "color": "red",
+     "at": 1.7,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "Same button, same spot, eyes closed,",
+   "caption": "same button, same spot,\n*eyes closed,*"
+  },
+  {
+   "shot": "taxi_ride",
+   "min": 3.0,
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.5,
+     "vol": 0.8
+    },
+    {
+     "name": "tick",
+     "at": 1.3,
+     "vol": 0.8
+    },
+    {
+     "name": "tick",
+     "at": 2.1,
+     "vol": 0.8
+    }
+   ],
+   "line": "[sighs] so you're in a taxi again, watching the meter.",
+   "caption": "so you're in a taxi again,\n*watching the meter.*"
+  },
+  {
+   "shot": "taxi_ride",
+   "p": {
+    "mode": "phone",
+    "view": "close"
+   },
+   "lift": true,
+   "min": 3.0,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "TOMORROW",
+     "big": "? ? ?",
+     "accent": "orange",
+     "at": 1.2,
+     "x": 300,
+     "y": 200
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built Random mode into Unsnooze. Every morning, a new challenge.",
+   "caption": "so we built *random mode* into *unsnooze.*\na *new challenge* every morning."
+  },
+  {
+   "shot": "thinking",
+   "ring": true,
+   "min": 2.4,
+   "overlay": [
+    {
+     "type": "tiles",
+     "names": [
+      "math"
+     ],
+     "ats": [
+      0.1
+     ]
+    }
+   ],
+   "line": "One morning, you're solving math,",
+   "caption": "one morning you're\n*solving math,*"
+  },
+  {
+   "shot": "dance",
+   "p": {
+    "mode": "freeze"
+   },
+   "ring": true,
+   "min": 3.2,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "CHALLENGE",
+     "big": "DANCING",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    },
+    {
+     "type": "stamp",
+     "text": "TIMER FROZEN",
+     "color": "red",
+     "at": 1.6,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "the next, you're dancing, and the timer freezes when you stop,",
+   "caption": "the next you're *dancing,* and\nthe timer *freezes when you stop,*"
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "ring": true,
+   "min": 2.6,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "screen": "typing"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 2.1,
+     "vol": 0.8
+    }
+   ],
+   "line": "and the day after, you're typing a whole sentence.",
+   "caption": "and the day after, you're\n*typing a whole sentence.*"
+  },
+  {
+   "shot": "crosswalk",
+   "p": {
+    "mode": "calm"
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "vol": 0.5,
+     "dur": 2.2
+    }
+   ],
+   "line": "You can't do that on autopilot, so you're up.",
+   "caption": "you can't do that on autopilot,\nso *you're up.*"
+  },
+  {
+   "shot": "office_in",
+   "p": {
+    "mode": "early",
+    "view": "close"
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ],
+   "line": "Your hand had your alarm memorized. It can't memorize this one.",
+   "caption": "your hand had your alarm memorized.\n*it can't memorize this one.*"
+  }
+ ],
+ "look": {
+  "name": "night owl den / spiky hair",
+  "room": "night owl den",
+  "skin": "#5a3520",
+  "skinD": "#3e2414",
+  "cheek": "#7a3a26",
+  "hair": "#e05a9a",
+  "hairStyle": "spiky",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#f2d24a",
+  "top2": "#d0b030",
+  "pants": "#3a4a3a",
+  "shoe": "#f2f0ea",
+  "sole": "#f06a39",
+  "beardColor": "#2a1a12",
+  "pack": "#f06a39",
+  "capColor": "#e8b23a",
+  "wall": "#7a6ad0",
+  "wallTex": "plain",
+  "floorKind": "carpet",
+  "floor": [
+   "#3a3450",
+   "#342e48"
+  ],
+  "floorLine": "#4a4466",
+  "quilt": [
+   "#2a2a40",
+   "#e8556a",
+   "#2a2a40",
+   "#5ac8e8"
+  ],
+  "rug": "#5ac8e8",
+  "rugTrim": "#2a2a40",
+  "curtain": "#2a2a40",
+  "poster": "#5ac8e8",
+  "wood": "#2a2a34",
+  "frame": "#1a1a22",
+  "sheet": "#d8d4f0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#5ac8e8",
+  "tall": 1.0,
+  "wide": 1.0,
+  "headS": 0.9,
+  "sleeves": "short",
+  "shorts": false,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

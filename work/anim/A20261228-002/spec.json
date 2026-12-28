@@ -1,0 +1,264 @@
+{
+ "id": "A20261228-002",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "what-happens-when-you-try-to-cheat-your-alarm",
+ "title": "what happens when you try to cheat your alarm?",
+ "summary": "With a normal alarm you get away with it, and on a trip that means sleeping through housekeeping and the hotel breakfast. Unsnooze rings again if you lock your phone, force-quit the app or swipe it off the lock screen, so the way out is the challenge.",
+ "subject": "no_escape",
+ "music": "builtin",
+ "theme": "serif",
+ "hook_shape": "question",
+ "voice_name": "Liam",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "search_app_store",
+ "cta_line": "Search Unsnooze on the App Store.",
+ "cta_card": {
+  "title": [
+   "Get Unsnooze",
+   "on the App Store"
+  ],
+  "bio": "SEARCH UNSNOOZE"
+ },
+ "hook_candidates": [
+  "what happens when you try to cheat your alarm?",
+  "how many ways do you know to cheat an alarm?",
+  "what if your alarm knew every trick you had?"
+ ],
+ "beats": [
+  {
+   "shot": "clock_row",
+   "p": {
+    "mode": "off"
+   },
+   "ring": true,
+   "min": 3.0,
+   "cap_pos": "top",
+   "line": "[curious] What happens when you try to cheat your alarm?",
+   "caption": "what happens when you try\nto *cheat your alarm?*"
+  },
+  {
+   "shot": "hotel_hall",
+   "min": 3.2,
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 0.3,
+     "vol": 0.8
+    },
+    {
+     "name": "thud",
+     "at": 0.75,
+     "vol": 0.8
+    },
+    {
+     "name": "thud",
+     "at": 1.2,
+     "vol": 0.8
+    }
+   ],
+   "line": "With a normal alarm, you get away with it,",
+   "caption": "with a normal alarm,\nyou *get away with it,*"
+  },
+  {
+   "shot": "hotel_buffet",
+   "min": 3.0,
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 1.4,
+     "vol": 0.7
+    }
+   ],
+   "line": "[sighs] and you sleep right through breakfast.",
+   "caption": "and you sleep right\n*through breakfast.*"
+  },
+  {
+   "shot": "hotel_buffet",
+   "p": {
+    "mode": "phone",
+    "view": "close"
+   },
+   "lift": true,
+   "min": 2.2,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built Unsnooze, and it doesn't fall for that.",
+   "caption": "so we built *unsnooze,* and\nit *doesn't fall for that.*"
+  },
+  {
+   "shot": "alarm_thrown",
+   "min": 2.8,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "YOU",
+     "big": "LOCK IT",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 300,
+     "y": 200
+    },
+    {
+     "type": "stamp",
+     "text": "RINGS AGAIN",
+     "color": "red",
+     "at": 1.7,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "Lock your phone and toss it, and it rings again.",
+   "caption": "lock your phone and toss it,\nand *it rings again.*"
+  },
+  {
+   "shot": "sofa_nap",
+   "p": {
+    "mode": "tap"
+   },
+   "min": 2.8,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "YOU",
+     "big": "FORCE-QUIT",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 400,
+     "y": 200
+    },
+    {
+     "type": "stamp",
+     "text": "RINGS AGAIN",
+     "color": "red",
+     "at": 1.6,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "Force-quit it, or swipe it away, and it rings again.",
+   "caption": "force-quit it, or swipe it away,\nand *it rings again.*"
+  },
+  {
+   "shot": "squats",
+   "ring": true,
+   "min": 3.0,
+   "overlay": [
+    {
+     "type": "phone",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6,
+     "screen": "squats",
+     "from": 14,
+     "to": 20,
+     "total": 20
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 2.4,
+     "vol": 0.8
+    }
+   ],
+   "line": "So your way out is the challenge, like jumping jacks or twenty squats.",
+   "caption": "your way out is the challenge, like\n*jumping jacks* or *twenty squats.*"
+  },
+  {
+   "shot": "hotel_buffet",
+   "p": {
+    "mode": "early"
+   },
+   "min": 3.2,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 1.8,
+     "vol": 0.6
+    }
+   ],
+   "line": "So you quit cheating, and you get to breakfast while it's still there.",
+   "caption": "so you quit cheating, and get to\nbreakfast *while it's still there.*"
+  },
+  {
+   "shot": "hotel_buffet",
+   "p": {
+    "mode": "end",
+    "view": "close"
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ],
+   "line": "What happens when you try to cheat it? You end up awake.",
+   "caption": "what happens when you try to cheat it?\n*you end up awake.*"
+  }
+ ],
+ "look": {
+  "name": "gamer room / cap hair",
+  "room": "gamer room",
+  "skin": "#7a4a2e",
+  "skinD": "#5a321c",
+  "cheek": "#9a4a32",
+  "hair": "#15100e",
+  "hairStyle": "cap",
+  "glasses": false,
+  "beard": false,
+  "freckles": true,
+  "top": "#f2a03a",
+  "top2": "#d0802a",
+  "pants": "#2e3a5a",
+  "shoe": "#2a2a30",
+  "sole": "#f2f0ea",
+  "beardColor": "#15100e",
+  "pack": "#2a2a30",
+  "capColor": "#3a9a6a",
+  "wall": "#3a3a48",
+  "wallTex": "block",
+  "floorKind": "carpet",
+  "floor": [
+   "#2a2a32",
+   "#26262e"
+  ],
+  "floorLine": "#3a3a46",
+  "quilt": [
+   "#e8556a",
+   "#1a1a22",
+   "#5af08a",
+   "#1a1a22"
+  ],
+  "rug": "#1a1a22",
+  "rugTrim": "#5af08a",
+  "curtain": "#e8556a",
+  "poster": "#5af08a",
+  "wood": "#1a1a22",
+  "frame": "#2a2a32",
+  "sheet": "#c8c8d0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#e8556a",
+  "tall": 0.9,
+  "wide": 1.24,
+  "headS": 1.0,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "scarf"
+ },
+ "voice_dir": "vo"
+}
