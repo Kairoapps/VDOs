@@ -376,6 +376,17 @@ S.s05 = (u, d, k, t) => {       // snoozed, seven times: three slaps, the clock 
   if (rest > 0.6) zzz(new THREE.Vector3(-2.0, 1.05, -1.95), t);
   cam([-0.6, 1.5, 0.7], [-1.95, 0.72, -1.6], [-0.95, 1.3, 0.35], [-2.0, 0.7, -1.55], k, 46, 0.02 * jolt, t);
 };
+S.pause_snooze = (u, d, k, t) => {       // pause game (2026-12-29): ONE slow reach for the snooze button per shot; the hand lands at 80% of the shot. p.clock / p.clock2 = the time before / after
+  const hit = 0.8, on = k >= hit, uh = u - hit * d;
+  mood(PARAM.mood || 'night', 0); setClock(on ? (PARAM.clock2 || '6:09') : (PARAM.clock || '6:00'));
+  const lift = sm(0.08, hit - 0.1, k) * (1 - sm(hit - 0.045, hit, k));
+  if (!on) { M.screen.color.set(0xffffff); rings(ringsO, new THREE.Vector3(-2.0, 0.6, -1.22), t, 2.2, 0.1, 0.42); phoneGlow.position.set(-2.0, 0.8, -1.2); phoneGlow.intensity = 1.8; phone.rotation.y = 0.3 + 0.1 * Math.sin(u * 44); } else M.screen.color.set(0x333333);
+  const jolt = on ? Math.exp(-uh * 14) : 0; phone.rotation.z = 0.25 * jolt;
+  const near = k > 0.74 && !on;
+  pose({ ...LIE, z: -1.98, face: near ? 'shock' : 'sleep', head: [0, 0, -14], aL: [lerp(-8, -62, lift), lerp(-112, -122, lift), -30 * lift], aR: [0, 8, 0] });
+  if (on && uh > 0.12) zzz(new THREE.Vector3(-2.0, 1.05, -1.95), t);
+  const cp = PARAM.c || [-0.75, 1.42, 0.52], cl = PARAM.l || [-1.97, 0.71, -1.58]; cam(cp, cl, cp, cl, 0.5, PARAM.fov || 46, 0.02 * jolt, t);
+};
 S.s06 = (u, d, k, t) => {       // late. again.
   mood('day', 0); setClock('8:47'); quilt.position.set(0.7, 0.62, 0.3); quilt.rotation.set(0, 0.5, 0.12);
   if (u < 0.5) {                 // eyes snap open in bed, clock in frame
@@ -2747,7 +2758,7 @@ S.quad = (u, d, k, t) => {           // PLACE: the campus quad in front of the l
 // story-friendly names for the shots (specs use these)
 const ALIAS = { asleep_smoke_alarm: 's01', bolt_upright: 's02', smoke_alarm_swat: 's03', phone_buzz_asleep: 's04', snooze_slaps: 's05', late_sprint: 's06', set_alarm_in_bed: 's07',
   pushups: 's08', walk_steps: 's09', stretch_win: 's10', floor_ping: 's11', thinking: 's12a', shake_phone: 's12b', out_the_door: 's14', store_art: 'ways' };
-const TILTS = { s05: 5, s06: 11, s07: 12, s08: 10, s09: 13, s10: 14, s11: 12, s12a: 15, s12b: 13, s14: 14, squats: 12, talk: 15, facepalm: 15, alarm_slapped: 8, alarm_talk: -2, alarm_thrown: 8, alarm_held: 6, bus_stop: 12, class_late: 10, class_desk: 4, across_room_go: 10, back_to_bed: 8, cafe_late: 10, cafe_work: -1, cafe_talk: 15, dog_wake: 10, dog_up: 10, dog_door: 10, dog_walk: 12, dog_end: 2, roommate_wake: 9, kitchen_mate: 9, kitchen_you: 15, kitchen_walk: 13, neighbor: 6, building: 0, gym_wait: 10, gym_alone: 8, gym_both: 8, gym_talk: 15, nightstand_ring: 10, phone_tap: 15, kitchen_scan: 15, hands_67: 13, stair_climb: 12, library_study: 9, exam_seat: 7, office_board: 0, office_in: 9, airport_gate: 15, airport_walk: 12, first_ring: 9, sofa_nap: 8, dinner: 9, mom_call: 9, phone_ear: 9, elevator: 9, door_dash: 9, train_platform: 12, train_inside: 9, keys_hunt: 11, court_dock: 6, court_judge: 0, meeting_nod: 9, cafe_order: 13, market: 11, hilltop: 10, taxi_ride: -5, reception: 11, kid_wake: 0, school_gate: 11, school_office: 11, cinema: 9, crosswalk: 11, vending: 11, breakfast: 9, stove_cook: 12, court: 9, bathroom: 10, bus_inside: 10, coffee_pot: 11, interview: 9, lobby: 9, trash_day: 10, truck_back: 6, clock_shop: 8, clock_row: 1, video_call: 0, home_desk: 8, bed_laptop: 8, doorstep: 8, parcel_depot: 8, chair_clothes: 10, wardrobe: 8, hotel_buffet: 8, hotel_hall: 8, lecture_hall: 8, quad: 6, dance: 9, simon_says: 9 };
+const TILTS = { pause_snooze: 5, s05: 5, s06: 11, s07: 12, s08: 10, s09: 13, s10: 14, s11: 12, s12a: 15, s12b: 13, s14: 14, squats: 12, talk: 15, facepalm: 15, alarm_slapped: 8, alarm_talk: -2, alarm_thrown: 8, alarm_held: 6, bus_stop: 12, class_late: 10, class_desk: 4, across_room_go: 10, back_to_bed: 8, cafe_late: 10, cafe_work: -1, cafe_talk: 15, dog_wake: 10, dog_up: 10, dog_door: 10, dog_walk: 12, dog_end: 2, roommate_wake: 9, kitchen_mate: 9, kitchen_you: 15, kitchen_walk: 13, neighbor: 6, building: 0, gym_wait: 10, gym_alone: 8, gym_both: 8, gym_talk: 15, nightstand_ring: 10, phone_tap: 15, kitchen_scan: 15, hands_67: 13, stair_climb: 12, library_study: 9, exam_seat: 7, office_board: 0, office_in: 9, airport_gate: 15, airport_walk: 12, first_ring: 9, sofa_nap: 8, dinner: 9, mom_call: 9, phone_ear: 9, elevator: 9, door_dash: 9, train_platform: 12, train_inside: 9, keys_hunt: 11, court_dock: 6, court_judge: 0, meeting_nod: 9, cafe_order: 13, market: 11, hilltop: 10, taxi_ride: -5, reception: 11, kid_wake: 0, school_gate: 11, school_office: 11, cinema: 9, crosswalk: 11, vending: 11, breakfast: 9, stove_cook: 12, court: 9, bathroom: 10, bus_inside: 10, coffee_pot: 11, interview: 9, lobby: 9, trash_day: 10, truck_back: 6, clock_shop: 8, clock_row: 1, video_call: 0, home_desk: 8, bed_laptop: 8, doorstep: 8, parcel_depot: 8, chair_clothes: 10, wardrobe: 8, hotel_buffet: 8, hotel_hall: 8, lecture_hall: 8, quad: 6, dance: 9, simon_says: 9 };
 window.renderAt = (t) => {
   const sh = SPEC.shots.find((s) => t >= s.t0 && t < s.t1) || SPEC.shots[SPEC.shots.length - 1];
   resetProps();

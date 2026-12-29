@@ -1,0 +1,81 @@
+{
+ "fps": 30,
+ "total": 16.0,
+ "shots": [
+  {
+   "name": "squats",
+   "t0": 0.0,
+   "t1": 1.6,
+   "p": {}
+  },
+  {
+   "name": "pushups",
+   "t0": 1.6,
+   "t1": 3.2,
+   "p": {}
+  },
+  {
+   "name": "dance",
+   "t0": 3.2,
+   "t1": 4.8,
+   "p": {}
+  },
+  {
+   "name": "simon_says",
+   "t0": 4.8,
+   "t1": 6.4,
+   "p": {}
+  },
+  {
+   "name": "stair_climb",
+   "t0": 6.4,
+   "t1": 8.0,
+   "p": {}
+  },
+  {
+   "name": "hands_67",
+   "t0": 8.0,
+   "t1": 9.6,
+   "p": {}
+  },
+  {
+   "name": "shake_phone",
+   "t0": 9.6,
+   "t1": 11.2,
+   "p": {}
+  },
+  {
+   "name": "bathroom",
+   "t0": 11.2,
+   "t1": 12.8,
+   "p": {
+    "mode": "scan"
+   }
+  },
+  {
+   "name": "kitchen_walk",
+   "t0": 12.8,
+   "t1": 14.4,
+   "p": {}
+  },
+  {
+   "name": "phone_tap",
+   "t0": 14.4,
+   "t1": 16.0,
+   "p": {}
+  }
+ ],
+ "id": "challenge",
+ "look": {
+  "hairStyle": "bun",
+  "hair": "#15100e",
+  "skin": "#7a4a2e",
+  "skinD": "#5a321c",
+  "cheek": "#9a4a32",
+  "glasses": true,
+  "top": "#f2d24a",
+  "top2": "#d0b030",
+  "pants": "#3a4a3a"
+ },
+ "render": "ps1"
+}
