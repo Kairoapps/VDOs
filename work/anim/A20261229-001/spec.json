@@ -1,0 +1,417 @@
+{
+ "id": "A20261229-001",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "your-morning-is-decided-the-night-before",
+ "title": "your morning is decided the night before.",
+ "summary": "A five-line cheat sheet for the night before: pick your outfit, shoes by the door, one alarm, phone across the room, lights out. The one choice left for the morning is getting up, so Unsnooze lets you pick a challenge before bed, like Stair Climb or push-ups, and rings until you've done it.",
+ "subject": "sleep_tips",
+ "music": "electro-softie",
+ "theme": "serif",
+ "hook_shape": "claim",
+ "voice_name": "Liam",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "comment_unsnooze",
+ "cta_line": "Comment Unsnooze if you want the app.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "COMMENT UNSNOOZE"
+ },
+ "hook_candidates": [
+  "your morning is decided the night before.",
+  "you don't lose your morning at 6 a.m.",
+  "your morning is won at 10 p.m."
+ ],
+ "beats": [
+  {
+   "shot": "shoes_door",
+   "p": {
+    "mode": "promise"
+   },
+   "min": 3.8,
+   "cap_pos": "top",
+   "overlay": [
+    {
+     "type": "chart",
+     "title": "THE NIGHT BEFORE",
+     "cols": [
+      "TONIGHT",
+      "DO THIS"
+     ],
+     "rows": [
+      [
+       "9:00 PM",
+       "PICK OUTFIT"
+      ],
+      [
+       "9:15 PM",
+       "SHOES BY DOOR"
+      ],
+      [
+       "10:00 PM",
+       "SET ONE ALARM"
+      ],
+      [
+       "10:05 PM",
+       "PHONE FAR AWAY"
+      ],
+      [
+       "10:30 PM",
+       "LIGHTS OUT"
+      ]
+     ],
+     "accent": "orange",
+     "x": 540,
+     "y": 830,
+     "at": 0.3,
+     "step": 0.6
+    }
+   ],
+   "line": "Your morning is decided the night before.",
+   "caption": "your morning is decided\n*the night before.*"
+  },
+  {
+   "shot": "chair_clothes",
+   "p": {
+    "mode": "grab"
+   },
+   "min": 2.2,
+   "sfx": [
+    {
+     "name": "scratch",
+     "at": 0.4,
+     "vol": 0.6
+    }
+   ],
+   "line": "[sighs] At six a.m., you can't even pick a shirt,",
+   "caption": "at 6 a.m., you can't\neven *pick a shirt,*"
+  },
+  {
+   "shot": "keys_hunt",
+   "p": {
+    "mode": "hunt"
+   },
+   "min": 2.2,
+   "sfx": [
+    {
+     "name": "sad",
+     "at": 1.2,
+     "vol": 0.6
+    }
+   ],
+   "line": "or find your keys, so you're already late.",
+   "caption": "or find your keys,\nso you're *already late.*"
+  },
+  {
+   "shot": "wardrobe",
+   "p": {
+    "mode": "hanger"
+   },
+   "min": 2.2,
+   "overlay": [
+    {
+     "type": "chart",
+     "title": "THE NIGHT BEFORE",
+     "cols": [
+      "TONIGHT",
+      "DO THIS"
+     ],
+     "rows": [
+      [
+       "9:00 PM",
+       "PICK OUTFIT"
+      ],
+      [
+       "9:15 PM",
+       "SHOES BY DOOR"
+      ],
+      [
+       "10:00 PM",
+       "SET ONE ALARM"
+      ],
+      [
+       "10:05 PM",
+       "PHONE FAR AWAY"
+      ],
+      [
+       "10:30 PM",
+       "LIGHTS OUT"
+      ]
+     ],
+     "accent": "orange",
+     "x": 540,
+     "y": 830,
+     "at": 0,
+     "start": 5
+    }
+   ],
+   "line": "So tonight, you pick tomorrow's outfit,",
+   "caption": "so tonight, you pick\n*tomorrow's outfit,*"
+  },
+  {
+   "shot": "shoes_door",
+   "p": {
+    "mode": "night"
+   },
+   "min": 2.0,
+   "overlay": [
+    {
+     "type": "chart",
+     "title": "THE NIGHT BEFORE",
+     "cols": [
+      "TONIGHT",
+      "DO THIS"
+     ],
+     "rows": [
+      [
+       "9:00 PM",
+       "PICK OUTFIT"
+      ],
+      [
+       "9:15 PM",
+       "SHOES BY DOOR"
+      ],
+      [
+       "10:00 PM",
+       "SET ONE ALARM"
+      ],
+      [
+       "10:05 PM",
+       "PHONE FAR AWAY"
+      ],
+      [
+       "10:30 PM",
+       "LIGHTS OUT"
+      ]
+     ],
+     "accent": "orange",
+     "x": 540,
+     "y": 830,
+     "at": 0,
+     "start": 5
+    }
+   ],
+   "sfx": [
+    {
+     "name": "thud",
+     "at": 0.3,
+     "vol": 0.5
+    }
+   ],
+   "line": "you leave your shoes by the door,",
+   "caption": "you leave your shoes\n*by the door,*"
+  },
+  {
+   "shot": "set_alarm_in_bed",
+   "min": 2.6,
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.6,
+     "vol": 0.6
+    }
+   ],
+   "line": "and you set one alarm, with your phone across the room.",
+   "caption": "and you set *one alarm,* with\nyour phone across the room."
+  },
+  {
+   "shot": "dog_up",
+   "p": {
+    "ring": true
+   },
+   "ring": true,
+   "min": 2.4,
+   "line": "That leaves one decision for the morning, getting up,",
+   "caption": "that leaves one decision\nfor the morning: *getting up,*"
+  },
+  {
+   "shot": "back_to_bed",
+   "min": 3.2,
+   "sfx": [
+    {
+     "name": "flop",
+     "at": 2.0,
+     "vol": 0.8
+    }
+   ],
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "BED WINS",
+     "color": "red",
+     "at": 2.2,
+     "x": 700,
+     "y": 470
+    }
+   ],
+   "line": "and half asleep, you vote for bed every time.",
+   "caption": "and half asleep, you\n*vote for bed* every time."
+  },
+  {
+   "shot": "shoes_door",
+   "p": {
+    "mode": "phone",
+    "tilt": 7
+   },
+   "lift": true,
+   "min": 2.4,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built Unsnooze, so you decide that the night before too.",
+   "caption": "so we built *unsnooze,* so you decide\nthat the night before too."
+  },
+  {
+   "shot": "stair_climb",
+   "ring": true,
+   "min": 2.4,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "vol": 0.6,
+     "dur": 2.0
+    }
+   ],
+   "overlay": [
+    {
+     "type": "card",
+     "label": "CHALLENGE",
+     "big": "STAIR CLIMB",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 380,
+     "y": 200
+    }
+   ],
+   "line": "You pick a challenge before bed, like climbing real stairs",
+   "caption": "you pick a challenge before bed,\nlike *climbing real stairs*"
+  },
+  {
+   "shot": "pushups",
+   "ring": true,
+   "min": 2.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 2.3,
+     "vol": 0.8
+    }
+   ],
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "pushups",
+     "from": 7,
+     "to": 10,
+     "total": 10,
+     "x": 835,
+     "y": 440,
+     "scale": 0.6
+    }
+   ],
+   "line": "or ten push-ups, and your alarm rings until you've done it.",
+   "caption": "or *ten push-ups,* and your alarm\nrings until you've done it."
+  },
+  {
+   "shot": "lobby",
+   "p": {
+    "mode": "early",
+    "tilt": 5
+   },
+   "min": 2.6,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "INTERVIEW AT 9:00",
+     "big": "YOU: 8:40",
+     "accent": "green",
+     "at": 0.15,
+     "x": 340,
+     "y": 200
+    }
+   ],
+   "line": "So getting up is already decided, and you're early for once.",
+   "caption": "so getting up is already decided,\nand *you're early for once.*"
+  },
+  {
+   "shot": "interview",
+   "p": {
+    "mode": "sit",
+    "view": "close"
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ],
+   "line": "Your morning was decided the night before. You just showed up.",
+   "caption": "your morning was decided the night\nbefore. *you just showed up.*"
+  }
+ ],
+ "look": {
+  "name": "sunny apartment / spiky hair",
+  "room": "sunny apartment",
+  "skin": "#e0ac84",
+  "skinD": "#b88260",
+  "cheek": "#d8826a",
+  "hair": "#3a6ad0",
+  "hairStyle": "spiky",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#f4f0e6",
+  "top2": "#d8d2c4",
+  "pants": "#4a6a9a",
+  "shoe": "#5a8af0",
+  "sole": "#2a2a30",
+  "beardColor": "#2a1a12",
+  "pack": "#3a5a9a",
+  "capColor": "#2a2a30",
+  "wall": "#fbe6b0",
+  "wallTex": "plain",
+  "floorKind": "tile",
+  "floor": [
+   "#e8d8c0",
+   "#dccab0"
+  ],
+  "floorLine": "#c0ac90",
+  "quilt": [
+   "#f2a03a",
+   "#ffffff",
+   "#5a8af0",
+   "#ffffff"
+  ],
+  "rug": "#5a8af0",
+  "rugTrim": "#fbe6b0",
+  "curtain": "#f2a03a",
+  "poster": "#5a8af0",
+  "wood": "#d8b080",
+  "frame": "#ffffff",
+  "sheet": "#ffffff",
+  "plant": true,
+  "lights": false,
+  "art": "#5a8af0",
+  "tall": 1.0,
+  "wide": 1.0,
+  "headS": 1.2,
+  "sleeves": "long",
+  "shorts": true,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

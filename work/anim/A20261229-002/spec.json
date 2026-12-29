@@ -1,0 +1,275 @@
+{
+ "id": "A20261229-002",
+ "style": "low_poly",
+ "voice_sep": " ",
+ "concept": "when-did-you-last-win-something-before-8am",
+ "title": "when did you last win something before 8 a.m.?",
+ "summary": "Most mornings you lose to your pillow, and when you do get up on time nothing marks it. Unsnooze counts every morning you finish a challenge: a wake-up streak, a calendar of the days you got up, and badges like Early Bird and Weekend Warrior.",
+ "subject": "streaks",
+ "music": "chill-soft",
+ "theme": "bold",
+ "hook_shape": "question",
+ "voice_name": "Liam",
+ "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+ "voice_settings": {
+  "stability": 0.5,
+  "speed": 1.0
+ },
+ "cta_style": "link_in_bio",
+ "cta_line": "Download Unsnooze. Link in bio.",
+ "cta_card": {
+  "title": [
+   "Download",
+   "Unsnooze Today"
+  ],
+  "bio": "LINK IN BIO"
+ },
+ "hook_candidates": [
+  "when did you last win something before 8 a.m.?",
+  "what's your record for mornings in a row?",
+  "does anyone notice when you get up on time?"
+ ],
+ "beats": [
+  {
+   "shot": "park_run",
+   "p": {
+    "mode": "empty"
+   },
+   "min": 3.0,
+   "cap_pos": "top",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "vol": 0.6,
+     "dur": 2.2
+    }
+   ],
+   "line": "[curious] When did you last win something before eight a.m.?",
+   "caption": "when did you last win\n*something before 8 a.m.?*"
+  },
+  {
+   "shot": "nightstand_ring",
+   "ring": true,
+   "min": 2.2,
+   "overlay": [
+    {
+     "type": "stamp",
+     "text": "PILLOW 1  YOU 0",
+     "color": "red",
+     "at": 1.2,
+     "x": 560,
+     "y": 470
+    }
+   ],
+   "line": "Most mornings, you lose to your pillow,",
+   "caption": "most mornings, you\n*lose to your pillow,*"
+  },
+  {
+   "shot": "bus_stop",
+   "p": {
+    "mode": "catch"
+   },
+   "min": 3.0,
+   "sfx": [
+    {
+     "name": "bus",
+     "at": 0.3,
+     "dur": 2.4,
+     "vol": 0.8
+    }
+   ],
+   "line": "and when you do get up on time, nothing marks it.",
+   "caption": "and when you do get up\non time, *nothing marks it.*"
+  },
+  {
+   "shot": "cafe_talk",
+   "p": {
+    "phone": true
+   },
+   "lift": true,
+   "min": 2.4,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.2,
+     "vol": 0.7
+    }
+   ],
+   "line": "So we built Unsnooze, and it counts every morning you get up.",
+   "caption": "so we built *unsnooze,* and it\ncounts every morning you get up."
+  },
+  {
+   "shot": "phone_tap",
+   "p": {
+    "place": "kitchen",
+    "tilt": 9
+   },
+   "ring": true,
+   "min": 2.6,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 2.3,
+     "vol": 0.8
+    }
+   ],
+   "overlay": [
+    {
+     "type": "phone",
+     "screen": "cups",
+     "at": 0.05,
+     "x": 835,
+     "y": 440,
+     "rot": 0,
+     "scale": 0.6
+    }
+   ],
+   "line": "Your alarm rings until you finish a challenge, like Cup Shuffle or Memory,",
+   "caption": "your alarm rings until you finish a\nchallenge, like *cup shuffle* or *memory,*"
+  },
+  {
+   "shot": "stretch_win",
+   "min": 2.2,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "WAKE-UP STREAK",
+     "big": "DAY 12",
+     "accent": "green",
+     "at": 0.15,
+     "x": 360,
+     "y": 200
+    }
+   ],
+   "line": "and that morning goes on your wake-up streak.",
+   "caption": "and that morning goes on\nyour *wake-up streak.*"
+  },
+  {
+   "shot": "cafe_order",
+   "p": {
+    "mode": "one",
+    "tilt": 8
+   },
+   "min": 2.2,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.3,
+     "vol": 0.6
+    }
+   ],
+   "overlay": [
+    {
+     "type": "card",
+     "label": "BADGE",
+     "big": "EARLY BIRD",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 340,
+     "y": 200
+    }
+   ],
+   "line": "You earn badges along the way, like Early Bird",
+   "caption": "you earn badges along the way,\nlike *early bird*"
+  },
+  {
+   "shot": "hilltop",
+   "p": {
+    "mode": "with",
+    "tilt": 5
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "vol": 0.5,
+     "dur": 1.6
+    }
+   ],
+   "overlay": [
+    {
+     "type": "card",
+     "label": "BADGE",
+     "big": "WEEKEND WARRIOR",
+     "accent": "orange",
+     "at": 0.15,
+     "x": 540,
+     "y": 200
+    }
+   ],
+   "line": "and Weekend Warrior, and your calendar shows every day you won.",
+   "caption": "and *weekend warrior,* and your\ncalendar shows every day you won."
+  },
+  {
+   "shot": "hilltop",
+   "p": {
+    "mode": "end",
+    "view": "close"
+   },
+   "min": 2.8,
+   "sfx": [
+    {
+     "name": "sparkle",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ],
+   "line": "When did you last win something before eight a.m.? This morning.",
+   "caption": "when did you last win something\nbefore 8 a.m.? *this morning.*"
+  }
+ ],
+ "look": {
+  "name": "green studio / bun hair",
+  "room": "green studio",
+  "skin": "#7a4a2e",
+  "skinD": "#5a321c",
+  "cheek": "#9a4a32",
+  "hair": "#2a2a2a",
+  "hairStyle": "bun",
+  "glasses": true,
+  "beard": false,
+  "freckles": false,
+  "top": "#f2d24a",
+  "top2": "#d0b030",
+  "pants": "#3a4a3a",
+  "shoe": "#e8556a",
+  "sole": "#2a2a30",
+  "beardColor": "#2a2a2a",
+  "pack": "#3a5a9a",
+  "capColor": "#f06a39",
+  "wall": "#a8d8b0",
+  "wallTex": "stripes",
+  "floorKind": "wood",
+  "floor": [
+   "#c89a60",
+   "#b88a54",
+   "#d0a468"
+  ],
+  "floorLine": "#8a6238",
+  "quilt": [
+   "#f2e2b0",
+   "#3a7a5a",
+   "#e07a3a",
+   "#f2e2b0"
+  ],
+  "rug": "#e8b23a",
+  "rugTrim": "#3a7a5a",
+  "curtain": "#f2e2b0",
+  "poster": "#3a7a5a",
+  "wood": "#a07040",
+  "frame": "#f2e2b0",
+  "sheet": "#fbf6e8",
+  "plant": true,
+  "lights": false,
+  "art": "#e07a3a",
+  "tall": 0.9,
+  "wide": 1.0,
+  "headS": 0.9,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "none"
+ },
+ "voice_dir": "vo"
+}

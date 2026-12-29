@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "streaks",
+  "summary": "Most mornings you lose to your pillow, and when you do get up on time nothing marks it. Unsnooze counts every morning you finish a challenge: a wake-up streak, a calendar of the days you got up, and badges like Early Bird and Weekend Warrior.",
+  "style": "low_poly",
+  "concept": "when-did-you-last-win-something-before-8am",
+  "title": "when did you last win something before 8 a.m.?",
+  "voice": "elevenlabs",
+  "music": "chill-soft",
+  "voice_name": "Liam",
+  "cta_style": "link_in_bio",
+  "cta_line": "Download Unsnooze. Link in bio.",
+  "look": "bold",
+  "hook_shape": "question",
+  "subject": "streaks"
+}

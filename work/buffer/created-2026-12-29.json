@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261229-002_v1",
+   "scheduled_at": "2026-12-29T08:00:00-05:00",
+   "time_slot": "08:00",
+   "hashtag_set": "#relatable #alarmclock #alarmapp #sleep #alarm",
+   "post_caption_style": "question",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b33435f7ea0379e221925c4",
+     "caption": "when's the last time you won anything before 8 a.m.? 🏆⏰ #relatable #alarmclock #alarmapp #sleep #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b3343604d86a6890ebb9f11",
+     "caption": "when's the last time you won anything before 8 a.m.? 🏆⏰\n\n#relatable #alarmclock #alarmapp #sleep #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b3343612e0f5d2fa0570249",
+     "caption": "when's the last time you won anything before 8 a.m.? 🏆⏰\n\n#relatable #alarmclock #alarmapp #sleep #alarm",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b3343617cf40506c87947ff",
+     "caption": "when's the last time you won anything before 8 a.m.? 🏆⏰\n\n#relatable #alarmclock #alarmapp #sleep #alarm",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261229-001_v1",
+   "scheduled_at": "2026-12-29T18:00:00-05:00",
+   "time_slot": "18:00",
+   "hashtag_set": "#wakingup #wakeup #morningperson",
+   "post_caption_style": "soft_pitch",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b33436228d8733306e5c6f8",
+     "caption": "the alarm you set up the night before, so morning you can't back out. Unsnooze, link in bio. comment Unsnooze #wakingup #wakeup #morningperson",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b3343627cf40506c8794800",
+     "caption": "the alarm you set up the night before, so morning you can't back out. Unsnooze, link in bio. comment Unsnooze\n\n#wakingup #wakeup #morningperson",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b3343632e0f5d2fa0570262",
+     "caption": "the alarm you set up the night before, so morning you can't back out. Unsnooze, link in bio. comment Unsnooze\n\n#wakingup #wakeup #morningperson",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b334363f01cea63a0d6a6b4",
+     "caption": "the alarm you set up the night before, so morning you can't back out. Unsnooze, link in bio. comment Unsnooze\n\n#wakingup #wakeup #morningperson",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

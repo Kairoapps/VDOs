@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "sleep_tips",
+  "summary": "A five-line cheat sheet for the night before: pick your outfit, shoes by the door, one alarm, phone across the room, lights out. The one choice left for the morning is getting up, so Unsnooze lets you pick a challenge before bed, like Stair Climb or push-ups, and rings until you've done it.",
+  "style": "low_poly",
+  "concept": "your-morning-is-decided-the-night-before",
+  "title": "your morning is decided the night before.",
+  "voice": "elevenlabs",
+  "music": "electro-softie",
+  "voice_name": "Liam",
+  "cta_style": "comment_unsnooze",
+  "cta_line": "Comment Unsnooze if you want the app.",
+  "look": "serif",
+  "hook_shape": "claim",
+  "subject": "sleep_tips"
+}
