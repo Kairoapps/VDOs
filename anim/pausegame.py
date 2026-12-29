@@ -135,7 +135,7 @@ def frames_snooze(work, spec, snap=False):
             if i == round(hit * n): ev.append((len(fr) / FPS, "thud"))
             elif i % 3 == 0 and not snoozed: ev.append((len(fr) / FPS, ("tick", 500 + 900 * p)))
         clock += step
-    return fr, ev, [10, 30, ns[0] - 12, ns[0] - 9, ns[0] + 9, ns[0] + ns[1] - 9, ns[0] + ns[1] + ns[2] - 5, len(fr) - 1]
+    e1 = ns[0] + ns[1]; return fr, ev, [10, 30, round(ns[0] * 0.77), round(ns[0] * 0.9), ns[0] + 9, ns[0] + round(ns[1] * 0.77), e1 - 3, len(fr) - 1]      # sheet: early, mid, the win frame, a miss, ...
 
 # ---------------------------------------------------------------- kind "challenge": pause to get tomorrow's alarm challenge
 # key: (card title, small line, card colour, shot, shot options, seconds into the shot where the action is under way).

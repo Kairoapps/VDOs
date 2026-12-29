@@ -1,3 +1,6 @@
+> **RETIRED 2026-12-29.** Chika: "from now on the videos should be like this" (6-8 second pause games). The nightly run now
+> follows `prompts/pausegame.md`. Everything below describes the old narrated story videos and is kept for reference only.
+
 # Tonight's animations (part of the daily run)
 
 Two brand-new low-poly animated videos every night, one per posting slot. An animation is posted once and never repeated.

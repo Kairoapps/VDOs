@@ -80,7 +80,7 @@ def plan(day: str | None = None, seed: int | None = None) -> dict:
     base = cfg.public_base_url
     a = cfg["analysis"]
     with db.tx() as con:
-        already = con.execute("SELECT COUNT(*) c FROM slots WHERE substr(scheduled_at,1,10)=?", (d.isoformat(),)).fetchone()["c"]
+        already = con.execute("SELECT COUNT(*) c FROM slots s WHERE substr(s.scheduled_at,1,10)=? AND EXISTS (SELECT 1 FROM posts p WHERE p.slot_id=s.id AND p.status!='deleted')", (d.isoformat(),)).fetchone()["c"]      # a slot whose posts were all deleted in Buffer no longer counts (2026-12-29)
         n = max(0, int(cfg["posting"]["posts_per_day"]) - already)
         ready = [r for r in reuse.clip_table(con) if r["status"] == "available" and r["topic"] == "animation"]
         ready.sort(key=lambda r: r["id"], reverse=True)          # newest first: tonight's videos before older stock

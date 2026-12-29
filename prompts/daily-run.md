@@ -1,9 +1,9 @@
 # VDOs daily run (cloud, 12:00am ET)
 
-Animation-only engine (Chika, 2026-12-12: "focus exclusively on animations. No more skits"). Every night this run makes two new
-low-poly animated videos, schedules them in Buffer for the day that just started (one in the morning, one at night), pulls the
-latest numbers from Buffer, and rebuilds the dashboard. It runs entirely in Claude's cloud. Don't stop to ask questions; make the
-best call, keep going, note it in the summary.
+Pause-game engine (Chika, 2026-12-29: "from now on the videos should be like this"). Every night this run makes two new
+6-8 second low-poly pause games (`prompts/pausegame.md`), schedules them in Buffer for the day that just started (one in the
+morning, one at night), pulls the latest numbers from Buffer, and rebuilds the dashboard. It runs entirely in Claude's cloud.
+Don't stop to ask questions; make the best call, keep going, note it in the summary.
 
 **Where things live**
 - GitHub `Kairoapps/VDOs` (public) `main`: code, `anim/` (the animation builder), `sounds/` (alarm sounds + the free music
@@ -21,16 +21,17 @@ Buffer org `6acd0dec0ee270b5947c74de`; channel ids are in `config.toml` `[buffer
 1. `list_posts` with `dueAt.start` = 45 days ago, `includeMetrics: true`, `first: 100`, `sort` dueAt desc, paging with `after`
    until `hasNextPage` is false. Each page is too big to print: the tool saves it to a file. Write each page's JSON object
    (`{"edges": [...], "pageInfo": {...}}`) to `work/buffer/posts-<n>.json` (delete the old `posts-*.json` first) and run
-   `python3 -m vdos sync-buffer work/buffer/posts-<n>.json`.
+   `python3 -m vdos sync-buffer work/buffer/posts-<n>.json`. If posts were deleted in Buffer by hand (a scheduled post from
+   `work/buffer/created-*.json` that Buffer no longer lists), add `--deleted <id>,<id>` so the engine stops counting them.
 2. `python3 -m vdos retire` (animations that have aired leave the library: each one posts once).
 3. `python3 -m vdos review` — scores every post, updates what the planner leans toward, rebuilds `reports/dashboard.html`,
    and prints `summary`, `working`, `not_working`. Read them: they are the brief for tonight's videos (step 2) and go in the
    push notification.
 
-## 2. Tonight's two animations
-Follow `prompts/animation.md`: `python3 -m vdos anim-status` says what each of tonight's two videos tests (subject, music, voice, call to
-action, caption look, hook type, length); write two new stories, build each with `anim/build.py`, check the sheets, add each
-with `vdos anim-add`. If one can't be made right in 3 rebuilds, skip it and say so (that day then has one post).
+## 2. Tonight's two pause games
+Follow `prompts/pausegame.md`: `python3 -m vdos anim-status` says which game kind each of tonight's two videos is; write two new
+specs, build each with `anim/pausegame.py`, check the sheets, add each with `vdos anim-add`. No voice and no ElevenLabs key are
+needed. If one can't be made right in 3 rebuilds, skip it and say so (that day then has one post).
 
 ## 3. Publish
 `python3 -m vdos publish` — `missing` must be empty for anything you are about to schedule.
@@ -44,7 +45,7 @@ Each slot is a test; follow it exactly on every platform:
 - `hashtags`: the 3-5 tags the plan picked, exactly those, after the description. Record `hashtag_set` as given.
 - `description_style` and `post_emoji`: write the description per `prompts/voice.md`. Short and simple. **It does not have to
   say "Download Unsnooze"** (Chika, 2026-12-12); only the `download` style starts that way.
-- Descriptions don't ask people to comment, except on a video whose `cta_style` is `comment_unsnooze`: there the description may end with "comment Unsnooze" too. Never promise to send or DM anything.
+- Descriptions don't ask people to comment (see "Posting notes" in `prompts/pausegame.md`). Never promise to send or DM anything.
 
 Per platform (`create_post`: `mode: "customScheduled"`, `dueAt` = the slot's `scheduled_at`, `schedulingType: "automatic"`,
 `assets: [{"video": {"url": <video_url>}}]`; set `isAiGenerated: true` where the platform has it):
@@ -65,9 +66,9 @@ dashboard artifact (id in `reports/dashboard_artifact.txt`; read it first, then 
 
 ## 6. Save
 `python3 -m vdos alerts --ack`, then `python3 -m vdos cloud-save -m "daily run <date>"`. If the push is rejected,
-`git pull --rebase` and push again. Never write the ElevenLabs key to any file.
+`git pull --rebase` and push again. Never write a key or secret to any file (the repo is public).
 
 ## 7. Summary + push notification (always)
-4-6 lines: the two posts (times, hooks, platforms), what each video tested (music, voice, call to action, look, length,
+4-6 lines: the two posts (times, titles, platforms), what each video tested (game kind, its settings, length,
 hashtags, description style), the `summary` line from `vdos review` (7-day views/likes/comments, what is working and what
 isn't), anything that failed or was skipped.
