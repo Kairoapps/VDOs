@@ -67,15 +67,17 @@ styles = { low_poly = 1.0 }                 # low poly only: the pixelated PS1 l
 # scenarios"). Assigned per video by `anim-status` and ranked on the dashboard like every other test. Guidance per subject
 # is in prompts/animation.md; app facts in references/unsnooze-app.md (from the app's own docs).
 # 2026-12-21: dropped early_benefits (lowest score); added sleep_tips (the save-worthy cheat-sheet format @fixsleep.app breaks out with).
-subjects = ["wake_struggle", "sleep_tips", "feature_voice", "challenge_spotlight", "challenge_stack", "streaks", "no_escape", "random_challenge"]
-length_targets = ["30-40", "40-50"]   # 2026-12-21: dropped 50-60 (scores worst; 30-40 is best)
+# Chika, 2026-12-29: "from now on the videos should be like this": 6-8 s pause games (prompts/pausegame.md), no narration, no music.
+# One subject per game kind in anim/pausegame.py; add "pause_<kind>" here when a new kind is added there.
+subjects = ["pause_snooze", "pause_challenge"]
+length_targets = ["under 30"]   # pause games run 6-8 seconds
 #   # seconds (Chika, 2026-12-12: longer, more dialogue, 30-60 s)
-looks = ["bold", "pop", "serif"]       # 2026-12-21: dropped classic and clean (lowest scores); serif is back (steady middle)
+looks = ["pause_game"]
 #    # caption look: classic = yellow with a black outline (the low-poly skill's captions); bold = big word-by-word; pop / clean = outlined lines
-hook_shapes = ["claim", "question", "comparison", "confession", "imagine"]   # 2026-12-21: dropped number (lowest)
+hook_shapes = ["challenge"]
 # Music: "none" is a real arm (some videos have no music). Library ids are files in sounds/music (all CC0); "builtin" = the lo-fi bed the build writes.
 # 2026-12-21: dropped chill-urban, hiphop-outside and calm-sketch-piano (lowest scores).
-music = ["none", "builtin", "chill-soft", "chill-float", "electro-softie", "feel-good-feel", "ambient-thoughtful"]
+music = ["none"]   # pause games have ticks and a thud only
 music_gain = 0.25        # Chika, 2026-12-14: "make the bg music quieter" (was 0.48)
 music_duck = 0.6         # under the voice the music drops by this share (was 0.5), so the narrator sits well on top
 voice = "elevenlabs"       # needs ELEVENLABS_API_KEY (given on the build command only; never committed)
@@ -90,7 +92,7 @@ elevenlabs_speed = 1.0
 # Voices under test (Chika, 2026-12-12: "feel free to toy around with the elevenlabs voice").
 [animation.voices]
 # Chika, 2026-12-21: Liam is the narrator for every video (other voices are no longer tested).
-"Liam" = { id = "TX3LPaxmHKxFdv7VOQHJ", stability = 0.5, speed = 1.0 }
+"none" = {}   # pause games have no narrator (Liam was the narrator of the story videos until 2026-12-29)
 
 # Calls to action under test: the last spoken line + the wording on the download card.
 # Chika, 2026-12-21: only link_in_bio, comment_unsnooze and search_app_store (send_to_friend and friend_plus_link dropped).
@@ -101,6 +103,5 @@ elevenlabs_speed = 1.0
 # Chika, 2026-12-17: dropped try_tomorrow, set_one_alarm and name_only (don't add them back); comment_unsnooze line is now
 # "Comment Unsnooze if you want the app." (Chika answers those comments by hand for now).
 [animation.ctas]
-link_in_bio = { line = "Download Unsnooze. Link in bio.", title = ["Download", "Unsnooze Today"], bio = "LINK IN BIO" }
-search_app_store = { line = "Search Unsnooze on the App Store.", title = ["Get Unsnooze", "on the App Store"], bio = "SEARCH UNSNOOZE" }
-comment_unsnooze = { line = "Comment Unsnooze if you want the app.", title = ["Download", "Unsnooze Today"], bio = "COMMENT UNSNOOZE" }
+# 2026-12-29: the call to action is the store bar that stays on screen the whole video (icon, "Unsnooze", App Store badge).
+store_bar = { line = "", title = ["Download", "Unsnooze Today"], bio = "" }

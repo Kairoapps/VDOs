@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261229-004_v1",
+   "scheduled_at": "2026-12-29T08:00:00-05:00",
+   "time_slot": "08:00",
+   "hashtag_set": "#wakeuptime #wakeup #wakeupchallenge #heavysleeper",
+   "post_caption_style": "relatable",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b3361ae540cfa94438c9481",
+     "caption": "me pausing 14 times because i refuse to get push-ups 😤⏰ #wakeuptime #wakeup #wakeupchallenge #heavysleeper",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b3361af7ea0379e222477d5",
+     "caption": "me pausing 14 times because i refuse to get push-ups 😤⏰\n\n#wakeuptime #wakeup #wakeupchallenge #heavysleeper",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b3361af2e0f5d2fa06279d3",
+     "caption": "me pausing 14 times because i refuse to get push-ups 😤⏰\n\n#wakeuptime #wakeup #wakeupchallenge #heavysleeper",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b3361b013c76ae0622a1329",
+     "caption": "me pausing 14 times because i refuse to get push-ups 😤⏰\n\n#wakeuptime #wakeup #wakeupchallenge #heavysleeper",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261229-003_v1",
+   "scheduled_at": "2026-12-29T19:30:00-05:00",
+   "time_slot": "19:30",
+   "hashtag_set": "#sleeptok #relatable #alarmapp",
+   "post_caption_style": "soft_pitch",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b3361b12e0f5d2fa06279e2",
+     "caption": "he gets to snooze. you can't just tap this one off 😴 Unsnooze, link in bio #sleeptok #relatable #alarmapp",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b3361b1f01cea63a0e1dd7e",
+     "caption": "he gets to snooze. you can't just tap this one off 😴 Unsnooze, link in bio\n\n#sleeptok #relatable #alarmapp",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b3361b25a6ad1030a2e4537",
+     "caption": "he gets to snooze. you can't just tap this one off 😴 Unsnooze, link in bio\n\n#sleeptok #relatable #alarmapp",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b3361b328d8733306f11623",
+     "caption": "he gets to snooze. you can't just tap this one off 😴 Unsnooze, link in bio\n\n#sleeptok #relatable #alarmapp",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

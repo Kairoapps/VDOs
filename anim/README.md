@@ -4,6 +4,12 @@ Animated Unsnooze videos made entirely in code. Since 2026-12-12 they are the on
 The nightly run writes a story spec, builds it here, checks the contact sheet and adds it to the library with `vdos anim-add`.
 The procedure for the run is in `prompts/animation.md`; this file documents the tool.
 
+## Pause games (2026-12-29: the only videos now)
+`python3 anim/pausegame.py work/anim/<id>/spec.json [--snap]` builds a 6-8 second pause game: the low-poly scene below as the
+picture, the game UI and the always-on store bar (icon, "Unsnooze", App Store badge) drawn on top, ticks and a thud for sound.
+Kinds: `snooze` (shot `pause_snooze`) and `challenge` (the challenge shots). Spec fields and the nightly procedure:
+`prompts/pausegame.md`. `build.py` (the narrated story videos) is no longer used by the nightly run.
+
 ## Styles
 - **low_poly** (live): `anim/lowpoly/` — a PS1-style bedroom and character in three.js (360x640, vertex snapping, dither, pixel textures
   drawn in code), rendered in headless Chrome. The technique comes from the `/low-poly` skill in

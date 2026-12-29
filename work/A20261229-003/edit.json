@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "pause_snooze",
+  "summary": "A pause game: he reaches for the snooze button four times, faster each time. Pause in the two-frame green window and he's up; miss it and he's snoozed another 9 minutes.",
+  "style": "low_poly",
+  "concept": "pause-before-he-hits-snooze-gym-day-1",
+  "title": "pause before he hits snooze",
+  "voice": "none",
+  "music": "none",
+  "voice_name": "none",
+  "cta_style": "store_bar",
+  "cta_line": "Download Unsnooze. Link in bio.",
+  "look": "pause_game",
+  "hook_shape": "challenge",
+  "subject": "pause_snooze"
+}

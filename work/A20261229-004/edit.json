@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "pause_challenge",
+  "summary": "A pause game: ten Unsnooze challenges flick past every tenth of a second with the character doing each one. Whatever you pause on is tomorrow's alarm.",
+  "style": "low_poly",
+  "concept": "pause-to-get-tomorrows-alarm",
+  "title": "pause to get tomorrow's alarm",
+  "voice": "none",
+  "music": "none",
+  "voice_name": "none",
+  "cta_style": "store_bar",
+  "cta_line": "Download Unsnooze. Link in bio.",
+  "look": "pause_game",
+  "hook_shape": "challenge",
+  "subject": "pause_challenge"
+}

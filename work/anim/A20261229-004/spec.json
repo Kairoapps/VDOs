@@ -1,0 +1,49 @@
+{
+ "id": "A20261229-004",
+ "style": "low_poly",
+ "kind": "challenge",
+ "subject": "pause_challenge",
+ "hook_shape": "challenge",
+ "concept": "pause-to-get-tomorrows-alarm",
+ "title": "pause to get tomorrow's alarm",
+ "summary": "A pause game: ten Unsnooze challenges flick past every tenth of a second with the character doing each one. Whatever you pause on is tomorrow's alarm.",
+ "text": {
+  "line1": "pause to get",
+  "line2": "tomorrow's alarm",
+  "sub": "you have to do it to turn it off"
+ },
+ "label": "TOMORROW, 6:30 AM",
+ "seconds": 6.6,
+ "hold": 3,
+ "seed": 11,
+ "challenges": [
+  "squats",
+  "pushups",
+  "dance",
+  "simon_says",
+  "stairs",
+  "67",
+  "shake",
+  "scan",
+  "walk",
+  "typing"
+ ],
+ "look": {
+  "name": "green studio / bun hair",
+  "room": "green studio",
+  "hairStyle": "bun",
+  "hair": "#15100e",
+  "skin": "#7a4a2e",
+  "skinD": "#5a321c",
+  "cheek": "#9a4a32",
+  "glasses": true,
+  "top": "#f2d24a",
+  "top2": "#d0b030",
+  "pants": "#3a4a3a"
+ },
+ "music": "none",
+ "voice_name": "none",
+ "cta_style": "store_bar",
+ "cta_line": "",
+ "theme": "pause_game"
+}
