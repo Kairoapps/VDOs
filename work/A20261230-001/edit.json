@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "pause_snooze",
+  "summary": "A pause game: it's 5:30 a.m. with a flight at 8 and the hand reaches for snooze five times, faster each time. Pause in the two-frame green window and the flight is made; miss it and that's another 10 minutes gone.",
+  "style": "low_poly",
+  "concept": "pause-before-the-snooze-flight-at-8",
+  "title": "pause before the hand hits snooze",
+  "voice": "none",
+  "music": "none",
+  "voice_name": "none",
+  "cta_style": "store_bar",
+  "cta_line": "Download Unsnooze. Link in bio.",
+  "look": "pause_game",
+  "hook_shape": "challenge",
+  "subject": "pause_snooze"
+}

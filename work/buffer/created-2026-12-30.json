@@ -1,0 +1,80 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261230-002_v1",
+   "scheduled_at": "2026-12-30T08:00:00-05:00",
+   "time_slot": "08:00",
+   "hashtag_set": "#wakeupchallenge #sleeptok #heavysleeper",
+   "post_caption_style": "soft_pitch",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b3492a3929979eff79ca9d2",
+     "caption": "i paused on 20 squats. tomorrow is going to hurt 💀🦵 Unsnooze, link in bio #wakeupchallenge #sleeptok #heavysleeper",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b3492a3ee76f8b08e4f63d4",
+     "caption": "i paused on 20 squats. tomorrow is going to hurt 💀🦵 Unsnooze, link in bio\n\n#wakeupchallenge #sleeptok #heavysleeper",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b3492a483506ddadd188e0e",
+     "caption": "i paused on 20 squats. tomorrow is going to hurt 💀🦵 Unsnooze, link in bio\n\n#wakeupchallenge #sleeptok #heavysleeper",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b3492a583506ddadd188e10",
+     "caption": "i paused on 20 squats. tomorrow is going to hurt 💀🦵 Unsnooze, link in bio\n\n#wakeupchallenge #sleeptok #heavysleeper",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261230-001_v1",
+   "scheduled_at": "2026-12-30T21:00:00-05:00",
+   "time_slot": "21:00",
+   "hashtag_set": "#snooze #morningperson #animation",
+   "post_caption_style": "relatable",
+   "post_emoji": "2-3",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b3492a5816c717eb779caa6",
+     "caption": "me pausing 11 times to save a flight that isn't even mine ✈️😩 #snooze #morningperson #animation",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b3492a683506ddadd188e2f",
+     "caption": "me pausing 11 times to save a flight that isn't even mine ✈️😩\n\n#snooze #morningperson #animation",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b3492a61ca8b884eea1d9d1",
+     "caption": "me pausing 11 times to save a flight that isn't even mine ✈️😩\n\n#snooze #morningperson #animation",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b3492a7ee76f8b08e4f64cd",
+     "caption": "me pausing 11 times to save a flight that isn't even mine ✈️😩\n\n#snooze #morningperson #animation",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-30",
+ "slots": [
+  {
+   "variant_id": "A20261230-002_v1",
+   "clip_id": "A20261230-002",
+   "kind": "animation",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261230-002_v1_775bfc.mp4",
+   "file": "A20261230-002_v1_775bfc.mp4",
+   "scheduled_at": "2026-12-30T08:00:00-05:00",
+   "time_slot": "08:00",
+   "daypart": "morning",
+   "hashtags": [
+    "#wakeupchallenge",
+    "#sleeptok",
+    "#heavysleeper"
+   ],
+   "hashtag_set": "#wakeupchallenge #sleeptok #heavysleeper",
+   "description_style": "soft_pitch",
+   "post_caption_style": "soft_pitch",
+   "post_emoji": "2-3",
+   "hook": "whatever you land on you do at 7 a.m.",
+   "summary": "A pause game: eight Unsnooze challenges flick past faster than you can read them, with the character doing each one. Whatever you pause on is the challenge you do at 7 a.m. tomorrow.",
+   "duration_s": 7.2,
+   "music": "none",
+   "voice": "none",
+   "cta_style": "store_bar",
+   "cta_line": "Download Unsnooze. Link in bio.",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  },
+  {
+   "variant_id": "A20261230-001_v1",
+   "clip_id": "A20261230-001",
+   "kind": "animation",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20261230-001_v1_f44b1f.mp4",
+   "file": "A20261230-001_v1_f44b1f.mp4",
+   "scheduled_at": "2026-12-30T21:00:00-05:00",
+   "time_slot": "21:00",
+   "daypart": "night",
+   "hashtags": [
+    "#snooze",
+    "#morningperson",
+    "#animation"
+   ],
+   "hashtag_set": "#snooze #morningperson #animation",
+   "description_style": "relatable",
+   "post_caption_style": "relatable",
+   "post_emoji": "2-3",
+   "hook": "pause before the hand hits snooze",
+   "summary": "A pause game: it's 5:30 a.m. with a flight at 8 and the hand reaches for snooze five times, faster each time. Pause in the two-frame green window and the flight is made; miss it and that's another 10 minutes gone.",
+   "duration_s": 7.3,
+   "music": "none",
+   "voice": "none",
+   "cta_style": "store_bar",
+   "cta_line": "Download Unsnooze. Link in bio.",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  }
+ ],
+ "shortfall": 0,
+ "animations_ready": 2,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ]
+}

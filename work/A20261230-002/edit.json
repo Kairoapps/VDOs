@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "pause_challenge",
+  "summary": "A pause game: eight Unsnooze challenges flick past faster than you can read them, with the character doing each one. Whatever you pause on is the challenge you do at 7 a.m. tomorrow.",
+  "style": "low_poly",
+  "concept": "whatever-you-land-on-you-do-at-7am",
+  "title": "whatever you land on you do at 7 a.m.",
+  "voice": "none",
+  "music": "none",
+  "voice_name": "none",
+  "cta_style": "store_bar",
+  "cta_line": "Download Unsnooze. Link in bio.",
+  "look": "pause_game",
+  "hook_shape": "challenge",
+  "subject": "pause_challenge"
+}
