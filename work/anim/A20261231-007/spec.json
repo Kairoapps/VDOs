@@ -1,0 +1,83 @@
+{
+ "game": "piano",
+ "end": "WHICH LEVEL GOT YOU?",
+ "runs": [
+  [
+   "SLEEPY",
+   108,
+   "a"
+  ],
+  [
+   "WAKING UP",
+   132,
+   "b"
+  ],
+  [
+   "FULL SPEED",
+   172,
+   "all"
+  ]
+ ],
+ "id": "A20261231-007",
+ "style": "low_poly",
+ "look": {
+  "name": "night owl den / buzz hair",
+  "room": "night owl den",
+  "skin": "#7a4a2e",
+  "skinD": "#5a321c",
+  "cheek": "#9a4a32",
+  "hair": "#2a2a2a",
+  "hairStyle": "buzz",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#3a9a6a",
+  "top2": "#2a7a52",
+  "pants": "#c8b89a",
+  "shoe": "#2a2a30",
+  "sole": "#2a2a30",
+  "beardColor": "#2a2a2a",
+  "pack": "#e8556a",
+  "capColor": "#3a5a9a",
+  "wall": "#7a6ad0",
+  "wallTex": "plain",
+  "floorKind": "carpet",
+  "floor": [
+   "#3a3450",
+   "#342e48"
+  ],
+  "floorLine": "#4a4466",
+  "quilt": [
+   "#2a2a40",
+   "#e8556a",
+   "#2a2a40",
+   "#5ac8e8"
+  ],
+  "rug": "#5ac8e8",
+  "rugTrim": "#2a2a40",
+  "curtain": "#2a2a40",
+  "poster": "#5ac8e8",
+  "wood": "#2a2a34",
+  "frame": "#1a1a22",
+  "sheet": "#d8d4f0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#5ac8e8",
+  "tall": 0.9,
+  "wide": 1.24,
+  "headS": 0.9,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "headphones"
+ },
+ "title": "wake him up with 4 fingers",
+ "summary": "Play Frere Jacques with four fingers as the tiles fall. It speeds up over three levels until he is out of bed.",
+ "concept": "play-piano-tiles",
+ "music": "builtin",
+ "voice_name": "none",
+ "cta_style": "store_bar",
+ "cta_line": "",
+ "theme": "play_along",
+ "hook_shape": "challenge",
+ "subject": "play_piano"
+}

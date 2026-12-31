@@ -1,0 +1,93 @@
+{
+ "game": "dodge",
+ "end": "HOW FAR DID YOU GET?",
+ "levels": [
+  [
+   "",
+   1.35,
+   "RLDRLD",
+   0
+  ],
+  [
+   "FASTER!",
+   1.0,
+   "LRDLRDR",
+   0
+  ],
+  [
+   "THEY MOVE!",
+   0.85,
+   "LRLDRLR",
+   1
+  ],
+  [
+   "GOOD LUCK!",
+   0.55,
+   "DLRLDRLR",
+   0
+  ]
+ ],
+ "id": "A20261231-004",
+ "style": "low_poly",
+ "look": {
+  "name": "dorm room / bun hair",
+  "room": "dorm room",
+  "skin": "#f1c6a6",
+  "skinD": "#d49a7a",
+  "cheek": "#e89a8a",
+  "hair": "#e05a9a",
+  "hairStyle": "bun",
+  "glasses": true,
+  "beard": false,
+  "freckles": true,
+  "top": "#e8556a",
+  "top2": "#c03a50",
+  "pants": "#3a3a40",
+  "shoe": "#e8556a",
+  "sole": "#f2f0ea",
+  "beardColor": "#2a1a12",
+  "pack": "#e8556a",
+  "capColor": "#2a2a30",
+  "wall": "#d8dce0",
+  "wallTex": "block",
+  "floorKind": "tile",
+  "floor": [
+   "#c8c0b0",
+   "#bcb4a4"
+  ],
+  "floorLine": "#9a9284",
+  "quilt": [
+   "#3a5a9a",
+   "#f2f2f2",
+   "#3a5a9a",
+   "#e8b23a"
+  ],
+  "rug": "#3a5a9a",
+  "rugTrim": "#f2f2f2",
+  "curtain": "#8a9aa8",
+  "poster": "#e8556a",
+  "wood": "#b89a70",
+  "frame": "#9aa4ae",
+  "sheet": "#f4f4f4",
+  "plant": false,
+  "lights": false,
+  "art": "#3a5a9a",
+  "tall": 0.9,
+  "wide": 1.0,
+  "headS": 0.9,
+  "sleeves": "long",
+  "shorts": false,
+  "acc": "none"
+ },
+ "crf": 25,
+ "title": "dodge SNOOZE with your real head",
+ "summary": "A hallway of angry SNOOZE buttons comes at you and you lean or duck your real head through the gaps. 28 walls, four levels, faster every time.",
+ "concept": "play-dodge-snooze",
+ "music": "builtin",
+ "voice_name": "none",
+ "cta_style": "store_bar",
+ "cta_line": "",
+ "theme": "play_along",
+ "hook_shape": "challenge",
+ "subject": "play_dodge"
+}

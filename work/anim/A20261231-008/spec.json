@@ -1,0 +1,27 @@
+{
+ "game": "spot",
+ "end": "HOW MANY DID YOU FIND?",
+ "seconds": 11,
+ "diffs": [
+  "lamp",
+  "plant",
+  "mug",
+  "poster"
+ ],
+ "id": "A20261231-008",
+ "style": "low_poly",
+ "look": {
+  "name": "original",
+  "plant": true
+ },
+ "title": "find 4 differences before the alarm rings",
+ "summary": "The same bedroom twice. Find the four differences in 11 seconds, before the alarm goes off.",
+ "concept": "play-spot-difference",
+ "music": "builtin",
+ "voice_name": "none",
+ "cta_style": "store_bar",
+ "cta_line": "",
+ "theme": "play_along",
+ "hook_shape": "challenge",
+ "subject": "play_spot"
+}

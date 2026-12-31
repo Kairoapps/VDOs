@@ -72,7 +72,10 @@ styles = { low_poly = 1.0 }                 # low poly only: the pixelated PS1 l
 # 2026-12-21: dropped early_benefits (lowest score); added sleep_tips (the save-worthy cheat-sheet format @fixsleep.app breaks out with).
 # Chika, 2026-12-29: "from now on the videos should be like this": 6-8 s pause games (prompts/pausegame.md), no narration, no music.
 # One subject per game kind in anim/pausegame.py; add "pause_<kind>" here when a new kind is added there.
-subjects = ["pause_snooze", "pause_challenge", "pause_streak"]
+# Chika, 2026-12-31: "I like all these, lets follow this game base format from now on": play-along games (anim/playalong.py,
+# prompts/playalong.md) lead; one pause game a night stays. "play_<game>" / "pause_<kind>".
+subjects = ["play_drums", "play_piano", "play_dodge", "play_shuffle", "play_spot", "pause_snooze", "pause_challenge", "pause_streak"]
+play_per_night = 2           # of new_per_night; the rest are pause games
 length_targets = ["under 30"]   # pause games run 6-8 seconds
 #   # seconds (Chika, 2026-12-12: longer, more dialogue, 30-60 s)
 looks = ["pause_game"]

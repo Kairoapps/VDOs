@@ -89,6 +89,11 @@ def status() -> dict:
     acfg = cfg.get("animation") or {}
     an = cfg["analysis"]
     n_new = int(acfg.get("new_per_night", 2))
+    today = datetime.now(ZoneInfo(cfg["posting"]["timezone"])).date().isoformat()
+    with db.tx() as con:      # videos scheduled ahead for today already fill some of its slots (2026-12-31)
+        ahead = con.execute("SELECT COUNT(*) c FROM slots s WHERE substr(s.scheduled_at,1,10)=? AND EXISTS (SELECT 1 FROM posts p WHERE p.slot_id=s.id AND p.status!='deleted')", (today,)).fetchone()["c"]
+    n_play = int(acfg.get("play_per_night", 0)); mix = (["play_"] * n_play + ["pause_"] * max(0, n_new - n_play))[:n_new]
+    n_new = max(0, n_new - ahead); mix = mix[len(mix) - n_new:]
     rng = random.Random(datetime.now().toordinal())
     with db.tx() as con:
         rows = [r for r in reuse.clip_table(con) if r["topic"] == TOPIC]
@@ -112,10 +117,12 @@ def status() -> dict:
                 "hook_shape": list(acfg.get("hook_shapes", ["claim"])), "length": list(acfg.get("length_targets", ["40-50"])),
                 "subject": list(acfg.get("subjects", ["wake_struggle"]))}
         tonight = []
-        for _ in range(n_new):
+        for i in range(n_new):
             pick = {}
             for k, o in opts.items():
                 o = o[:]
+                if k == "subject":      # play_per_night of the videos are play-along games, the rest pause games; never the same game twice a night
+                    o = [x for x in o if x.startswith(mix[i]) and x not in [t["subject"] for t in tonight]] or o
                 rng.shuffle(o)
                 under = [x for x in o if seen[k].get(x, 0) < an["min_posts_per_value"]]
                 v = min(under, key=lambda x: seen[k].get(x, 0)) if under else (

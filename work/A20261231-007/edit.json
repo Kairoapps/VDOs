@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "play_piano",
+  "summary": "Play Frere Jacques with four fingers as the tiles fall. It speeds up over three levels until he is out of bed.",
+  "style": "low_poly",
+  "concept": "play-piano-tiles",
+  "title": "wake him up with 4 fingers",
+  "voice": "none",
+  "music": "builtin",
+  "voice_name": "none",
+  "cta_style": "store_bar",
+  "cta_line": "Download Unsnooze. Link in bio.",
+  "look": "play_along",
+  "hook_shape": "challenge",
+  "subject": "play_piano"
+}

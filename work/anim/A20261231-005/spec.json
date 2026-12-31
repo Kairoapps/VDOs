@@ -1,0 +1,55 @@
+{
+ "game": "drums",
+ "end": "WHICH LEVEL GOT YOU?",
+ "bpm": 104,
+ "levels": [
+  [
+   "WARM UP",
+   [
+    "L...R...L...R...",
+    "L...R...L...R...",
+    "L...L...R...R..."
+   ]
+  ],
+  [
+   "GROOVE",
+   [
+    "L.L.R...L.L.R...",
+    "L.L.R...L...R.R.",
+    "L.L.R...L.L.R..."
+   ]
+  ],
+  [
+   "BOTH HANDS",
+   [
+    "L.R.B...L.R.B...",
+    "L.L.R.R.B...B...",
+    "L.R.L.R.B.B.B..."
+   ]
+  ],
+  [
+   "ALARM MODE",
+   [
+    "LRLRB...LRLRB...",
+    "L.LRB.R.L.LRB...",
+    "LRLRLRLRB.B.B..."
+   ]
+  ]
+ ],
+ "id": "A20261231-005",
+ "style": "low_poly",
+ "look": {
+  "name": "original",
+  "plant": true
+ },
+ "title": "wake up by drumming with your fingers",
+ "summary": "Tap your left and right fingers as the notes land on two bongos. Four levels, and the character wakes up as the beat gets harder.",
+ "concept": "play-finger-drums",
+ "music": "builtin",
+ "voice_name": "none",
+ "cta_style": "store_bar",
+ "cta_line": "",
+ "theme": "play_along",
+ "hook_shape": "challenge",
+ "subject": "play_drums"
+}

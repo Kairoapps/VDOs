@@ -1,0 +1,194 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261231-004_v1",
+   "scheduled_at": "2026-12-31T11:00:00-05:00",
+   "time_slot": "11:00",
+   "hashtag_set": "#alarmclock #wakeupchallenge #morningroutine #animation",
+   "post_caption_style": "question",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b36057c0ddb17bb3e4b6ee4",
+     "caption": "how many walls did you make it through? 😤\n\n#alarmclock #wakeupchallenge #morningroutine #animation",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b36057b2d966fc1e30e36ba",
+     "caption": "how many walls did you make it through? 😤\n\n#alarmclock #wakeupchallenge #morningroutine #animation",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b36057b066df54c82f0bb77",
+     "caption": "how many walls did you make it through? 😤\n\n#alarmclock #wakeupchallenge #morningroutine #animation",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b36054d2d966fc1e30e3017",
+     "caption": "how many walls did you make it through? 😤 #alarmclock #wakeupchallenge #morningroutine #animation",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261231-006_v1",
+   "scheduled_at": "2027-01-01T13:00:00-05:00",
+   "time_slot": "13:00",
+   "hashtag_set": "#alarm #heavysleeper #3danimation",
+   "post_caption_style": "relatable",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b36057f5871fb99d5bbb3ac",
+     "caption": "me losing it on the very first swap 💀\n\n#alarm #heavysleeper #3danimation",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b36057e897ea29066f04a67",
+     "caption": "me losing it on the very first swap 💀\n\n#alarm #heavysleeper #3danimation",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b36057e6fcef7f14c684a27",
+     "caption": "me losing it on the very first swap 💀\n\n#alarm #heavysleeper #3danimation",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b36057dbb0f54f22dbc1cc3",
+     "caption": "me losing it on the very first swap 💀 #alarm #heavysleeper #3danimation",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261231-005_v1",
+   "scheduled_at": "2027-01-01T18:30:00-05:00",
+   "time_slot": "18:30",
+   "hashtag_set": "#wakeup #morningroutine #sleeptok",
+   "post_caption_style": "relatable",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b3605810ddb17bb3e4b6ee9",
+     "caption": "me practicing drums in bed so i don't have to get up\n\n#wakeup #morningroutine #sleeptok",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b3605806fcef7f14c684a2f",
+     "caption": "me practicing drums in bed so i don't have to get up\n\n#wakeup #morningroutine #sleeptok",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b3605806fcef7f14c684a2d",
+     "caption": "me practicing drums in bed so i don't have to get up\n\n#wakeup #morningroutine #sleeptok",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b3605800ddb17bb3e4b6ee8",
+     "caption": "me practicing drums in bed so i don't have to get up #wakeup #morningroutine #sleeptok",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261231-008_v1",
+   "scheduled_at": "2027-01-02T13:00:00-05:00",
+   "time_slot": "13:00",
+   "hashtag_set": "#morningperson #alarmclock #sleepcycle #relatable",
+   "post_caption_style": "question",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b3605835871fb99d5bbb3b5",
+     "caption": "did you find all 4 before it rang?\n\n#morningperson #alarmclock #sleepcycle #relatable",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b360582897ea29066f04b24",
+     "caption": "did you find all 4 before it rang?\n\n#morningperson #alarmclock #sleepcycle #relatable",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b3605825871fb99d5bbb3b0",
+     "caption": "did you find all 4 before it rang?\n\n#morningperson #alarmclock #sleepcycle #relatable",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b360581066df54c82f0be1b",
+     "caption": "did you find all 4 before it rang? #morningperson #alarmclock #sleepcycle #relatable",
+     "status": "scheduled"
+    }
+   ]
+  },
+  {
+   "variant_id": "A20261231-007_v1",
+   "scheduled_at": "2027-01-02T18:30:00-05:00",
+   "time_slot": "18:30",
+   "hashtag_set": "#alarmapp #wakeupchallenge #tired #sleep",
+   "post_caption_style": "soft_pitch",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b360585066df54c82f0be53",
+     "caption": "he's not getting up until you finish the song 🎹 Unsnooze, link in bio\n\n#alarmapp #wakeupchallenge #tired #sleep",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b3605846fcef7f14c684a3a",
+     "caption": "he's not getting up until you finish the song 🎹 Unsnooze, link in bio\n\n#alarmapp #wakeupchallenge #tired #sleep",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b3605845871fb99d5bbb3b8",
+     "caption": "he's not getting up until you finish the song 🎹 Unsnooze, link in bio\n\n#alarmapp #wakeupchallenge #tired #sleep",
+     "status": "scheduled"
+    },
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b360583897ea29066f04c0a",
+     "caption": "he's not getting up until you finish the song 🎹 Unsnooze, link in bio #alarmapp #wakeupchallenge #tired #sleep",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

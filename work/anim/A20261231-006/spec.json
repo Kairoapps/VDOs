@@ -1,0 +1,82 @@
+{
+ "game": "shuffle",
+ "end": "DID YOU GET IT?",
+ "seed": 5,
+ "alarm": 0,
+ "speeds": [
+  [
+   4,
+   0.62
+  ],
+  [
+   7,
+   0.42
+  ],
+  [
+   10,
+   0.27
+  ]
+ ],
+ "id": "A20261231-006",
+ "style": "low_poly",
+ "look": {
+  "name": "gamer room / long hair",
+  "room": "gamer room",
+  "skin": "#a5673f",
+  "skinD": "#7a4a2c",
+  "cheek": "#c0603f",
+  "hair": "#3a2416",
+  "hairStyle": "long",
+  "glasses": false,
+  "beard": false,
+  "freckles": false,
+  "top": "#f4f0e6",
+  "top2": "#d8d2c4",
+  "pants": "#4a6a9a",
+  "shoe": "#f2f0ea",
+  "sole": "#f06a39",
+  "beardColor": "#3a2416",
+  "pack": "#e8b23a",
+  "capColor": "#3a9a6a",
+  "wall": "#3a3a48",
+  "wallTex": "block",
+  "floorKind": "carpet",
+  "floor": [
+   "#2a2a32",
+   "#26262e"
+  ],
+  "floorLine": "#3a3a46",
+  "quilt": [
+   "#e8556a",
+   "#1a1a22",
+   "#5af08a",
+   "#1a1a22"
+  ],
+  "rug": "#1a1a22",
+  "rugTrim": "#5af08a",
+  "curtain": "#e8556a",
+  "poster": "#5af08a",
+  "wood": "#1a1a22",
+  "frame": "#2a2a32",
+  "sheet": "#c8c8d0",
+  "plant": false,
+  "lights": true,
+  "lightsColor": "#e8556a",
+  "tall": 0.9,
+  "wide": 0.86,
+  "headS": 0.9,
+  "sleeves": "short",
+  "shorts": true,
+  "acc": "none"
+ },
+ "title": "one phone has the alarm. don't lose it",
+ "summary": "Three phones, one is ringing, then they flip over and shuffle. Keep your eye on the one with the alarm and pick 1, 2 or 3.",
+ "concept": "play-phone-shuffle",
+ "music": "builtin",
+ "voice_name": "none",
+ "cta_style": "store_bar",
+ "cta_line": "",
+ "theme": "play_along",
+ "hook_shape": "challenge",
+ "subject": "play_shuffle"
+}

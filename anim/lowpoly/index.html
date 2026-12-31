@@ -2768,19 +2768,121 @@ S.quad = (u, d, k, t) => {           // PLACE: the campus quad in front of the l
     qdS2.e.position.set(-0.3, 0, -3.6); qdS2.e.rotation.set(0, Math.PI, 0); qdS2.e.position.z = -3.6 - 0.5 * u; xPose(qdS2, { face: 'happy', aL: [30 * s2, -6, 0], aR: [-30 * s2, 6, 0] }); }
   TILT = PARAM.tilt !== undefined ? PARAM.tilt : 6; cam([x + 0.9, 1.35, z + 5.4], [x + 0.2, 1.7, z - 2], [x + 0.9, 1.35, z + 5.4], [x + 0.2, 1.7, z - 2], 0, 52, run ? 0.006 : 0.002, t);
 };
+// ================================================================ play-along games (samples, 2026-12-31)
+// HUD layer: a second scene drawn over the bedroom in the same PS1 look. Units = pixels of the 360x640 frame, origin top left.
+const hud = new THREE.Scene(), hcam = new THREE.PerspectiveCamera(40, RW / RH, 10, 4000); hcam.position.z = 320 / Math.tan(20 * D); let HUD = false;
+hud.add(new THREE.HemisphereLight(0xffffff, 0x6a5a90, 1.7)); { const l = new THREE.DirectionalLight(0xffffff, 1.6); l.position.set(-0.5, 1, 1.4); hud.add(l); }
+const hx = (x) => x - 180, hy = (y) => 320 - y;
+const HC = [0xffb43a, 0x3fc8ff, 0xff6aa8, 0x6ae08a];
+const flat = (c, o = 1) => basic({ color: c, transparent: o < 1, opacity: o, depthWrite: o >= 1 });
+// --- drums: two bongos on a table, lanes left and right of the drummer
+const DRX = 0.35, DRZ = -0.1, drumSet = grp(scene, DRX, 0, DRZ), dHead = [];
+{ box(drumSet, 1.75, 0.07, 0.5, M.wood, 0, 0.84, 0.62); for (const s of [-1, 1]) { box(drumSet, 0.09, 0.84, 0.4, M.woodD, s * 0.8, 0.42, 0.62);
+  const g = grp(drumSet, s * 0.56, 0.875, 0.62); const c = HC[s < 0 ? 0 : 1]; const b = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.18, 0.2, 8), lam({ color: c })); b.position.y = 0.1; g.add(b);
+  const h = new THREE.Mesh(new THREE.CylinderGeometry(0.225, 0.225, 0.04, 8), lam({ color: 0xfdf4e0, emissive: 0x000000 })); h.position.y = 0.21; g.add(h); dHead.push({ g, h, c }); } }
+const fingL = box(aL.h, 0.045, 0.13, 0.045, C.skin, 0, -0.15, 0.02), fingR = box(aR.h, 0.045, 0.13, 0.045, C.skin, 0, -0.15, 0.02);
+const lanesG = grp(hud), laneM = [0, 1, 2, 3].map((i) => flat(0x141030, 0.62)), noteM = HC.map((c) => lam({ color: c })), holdM = HC.map((c) => flat(c, 0.55)), white = lam({ color: 0xffffff });
+const NOTES = []; for (let i = 0; i < 40; i++) { const m = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), white); m.visible = false; lanesG.add(m); NOTES.push(m); }
+const tails = []; for (let i = 0; i < 10; i++) { const m = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), white); m.visible = false; lanesG.add(m); tails.push(m); }
+const laneB = [0, 1, 2, 3].map((i) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), laneM[i]); lanesG.add(m); return m; });
+const hitB = [0, 1, 2, 3].map((i) => { const g = grp(lanesG); const a = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), white), b = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), basic({ color: 0x141030 })); g.add(a); g.add(b); return { g, a, b, m: basic({ color: 0xffffff }) }; });
+const sparks = []; for (let i = 0; i < 32; i++) { const m = new THREE.Mesh(new THREE.BoxGeometry(5, 5, 5), white); m.visible = false; lanesG.add(m); sparks.push(m); }
+const lastHit = (hits, t, lane) => { let b = -9; for (const h of hits) { if (h[1] === lane && h[0] <= t && h[0] > b) b = h[0]; } return b; };
+// o: lanes [[x, w]...], top, hit (y of the hit line), lead (s), nh (note height)
+function drawLanes(t, hits, o) { lanesG.visible = true; let n = 0, tl = 0, sp = 0; NOTES.concat(tails, sparks).forEach((m) => { m.visible = false; });
+  const v = (o.hit - o.top) / o.lead;
+  for (let i = 0; i < 4; i++) { const L = o.lanes[i]; laneB[i].visible = hitB[i].g.visible = !!L; if (!L) continue; const age = t - lastHit(hits, t, i), hot = hits.some((h) => h[1] === i && t >= h[0] && t < h[0] + Math.max(0.12, h[2] || 0));
+    laneB[i].scale.set(L[1], o.hit + 14 - o.top, 1); laneB[i].position.set(hx(L[0]), hy((o.top + o.hit + 14) / 2), -20); laneM[i].color.set(hot ? HC[i] : 0x141030); laneM[i].opacity = hot ? 0.42 : 0.5;
+    hitB[i].g.position.set(hx(L[0]), hy(o.hit), -6); hitB[i].a.scale.set(L[1], o.nh + 8, 6); hitB[i].b.scale.set(L[1] - 8, o.nh, 8); hitB[i].a.material = hot ? white : noteM[i]; hitB[i].b.material = hot ? noteM[i] : flatDark;
+    if (age < 0.32) for (let q = 0; q < 6 && sp < 32; q++) { const a = (q / 6) * Math.PI + 0.26, m = sparks[sp++]; m.visible = true; m.material = q % 2 ? white : noteM[i]; const r = L[1] * 0.4 + age * 150; m.position.set(hx(L[0]) + Math.cos(a) * r, hy(o.hit) + Math.sin(a) * r * 0.8, 30); m.rotation.set(age * 9, age * 7, q); m.scale.setScalar(1.3 - age * 3); } }
+  for (const h of hits) { const L = o.lanes[h[1]], len = (h[2] || 0) * v, y = o.hit - (h[0] - t) * v; if (y < o.top + 6 || y - len > o.hit || (!len && y > o.hit)) continue;
+    if (len && tl < 10) { const y1 = Math.min(y, o.hit), y0 = Math.max(o.top, y - len); if (y1 > y0) { const m = tails[tl++]; m.visible = true; m.material = holdM[h[1]]; m.scale.set(L[1] * 0.5, y1 - y0, 4); m.position.set(hx(L[0]), hy((y0 + y1) / 2), 0); } }
+    if (y <= o.hit && n < 40) { const m = NOTES[n++]; m.visible = true; m.material = noteM[h[1]]; m.scale.set(L[1] - 10, o.nh, 12); m.position.set(hx(L[0]), hy(y), 8); m.rotation.x = 0.25; } } }
+const flatDark = basic({ color: 0x141030 });
+S.play_drums = (u, d, k, t) => {     // finger drumming: p.hits [[t, lane 0|1, hold]], p.lead, p.levels [t...] (his face wakes up level by level)
+  const H = PARAM.hits, lv = (PARAM.levels || []).filter((x) => t >= x).length; mood(['dawn', 'dawn', 'dawn', 'day', 'day'][lv] || 'day', 0); HUD = true; drumSet.visible = true; fingL.visible = fingR.visible = true;
+  const arm = (i) => { let nx = 99; for (const h of H) if (h[1] === i && h[0] > t) nx = Math.min(nx, h[0] - t); const ag = t - lastHit(H, t, i); return Math.max(ag < 0.05 ? 1 : 1 - sm(0.05, 0.2, ag), 1 - sm(0, 0.1, nx)); };
+  const a = arm(0), b = arm(1), bt = Math.abs(Math.sin((t - (PARAM.t0 || 0)) * Math.PI / (PARAM.beat || 0.577)));
+  dHead.forEach((q, i) => { const ag = t - lastHit(H, t, i), s = ag < 0.16 ? 1 - ag / 0.16 : 0; q.g.scale.set(1 + 0.16 * s, 1 - 0.3 * s, 1 + 0.16 * s); q.h.material.emissive.set(q.c).multiplyScalar(s * 0.9); });
+  const f = ['sleep', 'groggy', 'neutral', 'determined', 'happy'][lv] || 'happy';
+  pose({ x: DRX, z: DRZ, face: blinkAt(t % 2.7, f, [1.3]), torso: [6 + 3 * bt, 5 * (b - a), 0], head: [(lv < 2 ? 14 : 2) + 7 * bt, 0, 5 * (b - a)], sq: 0.03 * bt, aL: [lerp(-104, -66, a), -21, lerp(-52, -14, a)], aR: [lerp(-104, -66, b), 21, lerp(-52, -14, b)] });
+  TILT = 0; cam([DRX, 1.62, DRZ + 3.05], [DRX, 0.94, DRZ], [DRX, 1.62, DRZ + 3.05], [DRX, 0.94, DRZ], 0, 66);
+  drawLanes(t, H, { lanes: [[58, 78], [302, 78]], top: 172, hit: 326, lead: PARAM.lead || 1.5, nh: 15 });
+};
+// --- piano tiles: four lanes, a big blocky hand on the keys
+const handG = grp(hud), fing = [], keyM = []; { const nail = lam({ color: new THREE.Color(SKIN).lerp(new THREE.Color(0xffe8e0), 0.6) }), sk = lam({ color: SKIN }), cuff = lam({ color: LOOK.top });
+  [[70, 104], [144, 120], [218, 114], [292, 94]].forEach(([x, len], i) => { const g = grp(handG, hx(x - (i - 1.5) * 6), hy(470), 30); box(g, 40, len, 34, sk, 0, len / 2, 0); box(g, 26, 22, 6, nail, 0, len - 15, 17); fing.push(g); });
+  box(handG, 252, 96, 40, sk, 0, hy(508), 24); box(handG, 46, 100, 36, sk, hx(38), hy(540), 28, 0, 0, 0.6); box(handG, 190, 120, 60, cuff, 0, hy(610), 24);
+  for (let i = 0; i < 4; i++) { const m = lam({ color: 0xf8f4ea }); keyM.push(box(handG, 70, 60, 22, m, hx(70 + i * 73.4), hy(376), -4)); } }
+S.play_piano = (u, d, k, t) => {     // p.hits [[t, lane 0-3, hold]]. Behind: the sleeper, waking up level by level
+  const H = PARAM.hits, lv = (PARAM.levels || []).filter((x) => t >= x).length; mood(['dawn', 'dawn', 'dawn', 'day', 'day'][lv], 0); HUD = true; handG.visible = true;
+  if (lv < 3) { pose({ ...LIE, face: 'sleep' }); zzz(new THREE.Vector3(-2.0, 1.1, -2.0), t); } else pose({ ...SIT, face: 'happy', head: [0, 0, 6 * Math.sin(t * 9)], aL: [-150, -20, -20], aR: [-150, 20, -20] });
+  cam([0.9, 2.2, 1.9], [-1.0, 0.9, -2.0], [0.9, 2.2, 1.9], [-1.0, 0.9, -2.0], 0, 56);
+  fing.forEach((g, i) => { let nx = 99; for (const h of H) if (h[1] === i && h[0] > t) nx = Math.min(nx, h[0] - t); const on = H.some((h) => h[1] === i && t >= h[0] && t < h[0] + Math.max(0.1, h[2] || 0)); const p = on ? 1 : 1 - sm(0, 0.07, nx);
+    g.position.y = hy(470) + (on || nx < 0.07 ? 0 : 9) ; g.rotation.x = -0.35 * (1 - p); g.scale.y = 1 + 0.07 * (1 - p); keyM[i].position.z = -4 - 10 * p; keyM[i].material.color.set(on ? HC[i] : 0xf8f4ea); });
+  drawLanes(t, H, { lanes: [[70, 71], [143.4, 71], [216.8, 71], [290, 71]], top: 172, hit: 330, lead: PARAM.lead || 1.4, nh: 26 });
+};
+// --- the snooze hallway: walls of angry SNOOZE buttons, lean your real head through the gap
+const PDX = 300, PDZ = 300, hallG = grp(scene, PDX, 0, PDZ), hallT = grp(hallG), snzT = tex(48, 48, (g) => { px(g, 0, 0, '#8a1c12', 48, 48); px(g, 2, 2, '#f0502c', 44, 44); px(g, 2, 2, '#ff8a4a', 44, 3); const k = '#3a0a08', w = '#fff2dc';
+  px(g, 8, 11, k, 6, 3); px(g, 12, 13, k, 6, 3); px(g, 34, 11, k, 6, 3); px(g, 30, 13, k, 6, 3); px(g, 10, 17, w, 9, 6); px(g, 29, 17, w, 9, 6); px(g, 14, 18, k, 4, 5); px(g, 30, 18, k, 4, 5); px(g, 12, 27, k, 24, 6); for (let i = 0; i < 5; i++) px(g, 13 + i * 5, 27, w, 3, 3);
+  px(g, 6, 36, w, 36, 9); g.fillStyle = '#c03018'; g.font = 'bold 9px Arial'; g.textAlign = 'center'; g.fillText('SNOOZE', 24, 44, 34); });
+const snzM = lam({ map: snzT }), snzS = lam({ color: 0xa82c18 }), gapM = basic({ color: 0x5affc8 }), WALLS = [];
+{ const wM = lam({ map: T.wall, color: 0x8a78d8 }), fM = lam({ map: T.quilt }), cM = lam({ color: 0x9a8ae0, side: THREE.DoubleSide }), trim = lam({ color: 0xf6e8c8 }), lt = basic({ color: 0xffd890 });
+  plane(hallT, 4.2, 40, fM, 0, 0, -17, -Math.PI / 2, 0, 2, 20, 4, 40); plane(hallT, 4.2, 40, cM, 0, 3.6, -17, Math.PI / 2, 0, 1, 1, 4, 40);
+  for (const s of [-1, 1]) { plane(hallT, 40, 3.6, wM, s * 2.1, 1.8, -17, 0, -s * Math.PI / 2, 20, 2, 40, 4); box(hallT, 0.08, 0.16, 40, trim, s * 2.06, 0.08, -17); for (let i = 0; i < 10; i++) box(hallT, 0.1, 0.5, 0.3, lt, s * 2.04, 2.5, 2 - i * 4); }
+  for (let i = 0; i < 5; i++) { const g = grp(hallG), bl = [0, 1, 2, 3].map(() => { const m = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 0.5), [snzS, snzS, snzS, snzS, snzM, snzS]); g.add(m); return m; }), fr = [0, 1, 2, 3].map(() => box(g, 1, 1, 0.12, gapM, 0, 0, 0)); g.visible = false; WALLS.push({ g, bl, fr }); } }
+const GAP = 7; // metres between walls
+S.play_dodge = (u, d, k, t) => {     // p.walls [[time you pass it, 'L'|'R'|'D' (where to lean), moves 0|1]]
+  const W = PARAM.walls; mood('day', 0); setSky(0x2a2058); hallG.visible = true; const at = (i) => i < 0 ? W[0][0] - (0 - i) * 1.35 : W[i][0];
+  let n = W.findIndex((w) => w[0] > t); if (n < 0) n = W.length; const tA = at(n - 1), tB = n < W.length ? W[n][0] : tA + 0.6, f = (t - tA) / (tB - tA), z = -(n - 1 + f) * GAP;
+  const P = (w) => !w ? [0, 1.65, 0] : w[1] === 'L' ? [-1.0, 1.6, 9] : w[1] === 'R' ? [1.0, 1.6, -9] : [0, 0.62, 0], a = P(W[n - 1]), b = P(W[n]), e = sm(0.3, 0.86, f), c = a.map((v, i) => lerp(v, b[i], e));
+  hallT.position.z = Math.round(z / 4) * 4;
+  WALLS.forEach((q, j) => { const i = n - 1 + j, w = W[i]; q.g.visible = !!w; if (!w) return; q.g.position.z = -i * GAP; let s = w[1] === 'L' ? 1 : -1; if (w[2]) { const lead = (w[0] - t) / (w[0] - at(i - 1)); s *= lerp(-1, 1, sm(1.55, 0.85, lead)); }
+    if (w[1] === 'D') { q.bl.forEach((m, r) => { m.visible = true; m.scale.set(2.02, 1.15, 1); m.position.set(r % 2 ? 1.03 : -1.03, r < 2 ? 1.85 : 3.02, 0); }); }
+    else q.bl.forEach((m, r) => { m.visible = r < 3; m.scale.set(2.02, 1.16, 1); m.position.set(s * 1.04, 0.6 + r * 1.18, 0); });
+    const G = w[1] === 'D' ? [0, 0.62, 4.0, 1.2] : [-s * 1.04, 1.78, 1.98, 3.5], th = 0.07; q.fr[0].scale.set(G[2], th, 1); q.fr[0].position.set(G[0], G[1] + G[3] / 2, 0); q.fr[1].scale.set(G[2], th, 1); q.fr[1].position.set(G[0], G[1] - G[3] / 2 + 0.05, 0);
+    q.fr[2].scale.set(th, G[3], 1); q.fr[2].position.set(G[0] - G[2] / 2, G[1], 0); q.fr[3].scale.set(th, G[3], 1); q.fr[3].position.set(G[0] + G[2] / 2, G[1], 0); });
+  TILT = 0; const bob = 0.03 * Math.sin(t * 14); camera.position.set(PDX + c[0], c[1] + bob, PDZ + z + 0.35); camera.fov = 78; camera.updateProjectionMatrix(); camera.rotation.set(-0.02 - 0.06, 0, c[2] * D); scene.fog.near = 12; scene.fog.far = 25;
+};
+// --- phone shuffle: which phone has the alarm?
+const tabG = grp(hud), tabT = grp(tabG, 0, hy(278), 0), sPh = [], ringW = []; tabT.rotation.x = -0.6;
+{ const wd = lam({ map: tex(16, 16, (g) => { noise(g, 0, 0, 16, 16, 0xa8703f, .06); for (let y = 3; y < 16; y += 5) px(g, 0, y, col(0x7a4e2a), 16, 1); }) }); const p = new THREE.Mesh(uvs(new THREE.PlaneGeometry(1400, 2400), 9, 15), wd); p.position.z = -12; tabT.add(p); const mt = lam({ color: 0x3a2f7a }), mt2 = lam({ color: 0xffb43a }); box(tabT, 326, 262, 4, mt2, 0, -6, -10); box(tabT, 316, 252, 5, mt, 0, -6, -9);
+  for (let i = 0; i < 3; i++) { const g = grp(tabT), b = lam({ color: 0x24242c }); box(g, 70, 126, 11, b, 0, 0, 0); const sM = basic({ map: T.screenRing }); const s = new THREE.Mesh(new THREE.PlaneGeometry(60, 114), sM); s.position.z = 6; g.add(s);
+    const bk = lam({ color: 0xf06a39 }); box(g, 62, 118, 3, bk, 0, 0, -6); box(g, 24, 24, 4, b, 14, 42, -8); box(g, 9, 9, 3, lam({ color: 0x8fb8ff }), 14, 42, -11); sPh.push({ g, sM }); }
+  for (let i = 0; i < 3; i++) { const m = new THREE.Mesh(new THREE.RingGeometry(0.88, 1, 14), basic({ color: 0xffd21a, transparent: true, side: THREE.DoubleSide, depthWrite: false })); m.position.z = -5; tabT.add(m); ringW.push(m); } }
+S.play_shuffle = (u, d, k, t) => {   // p.alarm (slot at the start), p.down (s, they flip face down), p.swaps [[t0, dur, slotA, slotB]], p.up (s, reveal)
+  mood('night', 0); pose({ x: 0, y: -5, z: 0, shadow: false }); cam([0, 1.5, 3], [0, 1, 0], [0, 1.5, 3], [0, 1, 0], 0); HUD = true; tabG.visible = true; const X = [-98, 0, 98], pos = [0, 1, 2], P = [0, 1, 2].map((i) => [X[i], 0, 0]);
+  for (const [t0, du, a, b] of PARAM.swaps) { const ia = pos.indexOf(a), ib = pos.indexOf(b); if (t >= t0 + du) { pos[ia] = b; pos[ib] = a; } else if (t >= t0) { const e = sm(0, 1, (t - t0) / du), y = Math.sin(e * Math.PI) * 58; P[ia] = [lerp(X[a], X[b], e), y, y * 0.12]; P[ib] = [lerp(X[b], X[a], e), -y, 0]; pos.moving = [ia, ib]; break; } }
+  const A = PARAM.alarm; let rp = null;
+  sPh.forEach((q, i) => { if (!(pos.moving && pos.moving.includes(i))) P[i] = [X[pos[i]], 0, 0]; const al = i === A, up = al ? sm(PARAM.up, PARAM.up + 0.35, t) : sm(PARAM.up + 0.9, PARAM.up + 1.2, t), fl = sm(PARAM.down, PARAM.down + 0.4, t) * (1 - up), on = al && fl < 0.5, sh = on ? Math.sin(t * 70) * 3 : 0;
+    q.g.position.set(P[i][0] + sh, P[i][1], P[i][2] + 30 * Math.sin(fl * Math.PI)); q.g.rotation.set(0, Math.PI * fl, on ? Math.sin(t * 55) * 0.05 : 0); q.sM.map = al ? T.screenRing : T.screen; q.sM.color.set(al ? 0xffffff : 0x4a4a60); if (on) rp = P[i]; });
+  ringW.forEach((m, i) => { m.visible = !!rp; if (rp) { const ph = (t * 1.3 + i / 3) % 1; m.position.x = rp[0]; m.position.y = rp[1]; m.scale.setScalar(60 + 70 * ph); m.material.opacity = 1 - ph; } });
+};
+// --- spot the difference: the same bedroom twice. p.v 1 = the changed one
+const spMug = grp(stand, 0.2, 0.55, -0.12); box(spMug, 0.13, 0.15, 0.13, lam({ color: 0x4fd0e0 }), 0, 0.075, 0); box(spMug, 0.04, 0.08, 0.03, lam({ color: 0x4fd0e0 }), 0.08, 0.075, 0);
+const POST0 = 0xffffff;
+S.play_spot = (u, d, k, t) => {
+  const v = PARAM.v; mood('day', 0); setClock('7:00'); pose({ ...LIE, face: 'sleep' }); zzz(new THREE.Vector3(-1.95, 1.05, -2.0), u);
+  const df = (k) => v && (PARAM.d || ['lamp', 'plant', 'mug', 'poster']).includes(k);      // what changes in the second picture; positions of each in SPOTS (anim/playalong.py)
+  M.pot.visible = M.leaf.visible = !df('plant'); M.poster.color.set(df('poster') ? 0xb48aff : 0xffffff); spMug.visible = !df('mug'); M.shade.color.set(df('lamp') ? 0xff9ab0 : 0xffd9a0); M.books.visible = !df('books');
+  M.curtain.color.set(LOOK.curtain); if (df('curtain')) M.curtain.color.offsetHSL(0.12, 0, 0.06); M.quilt.color.set(df('quilt') ? 0xffb0d8 : 0xffffff); M.clockFace.map = clockFor(df('clock') ? '7:09' : '7:00');
+  TILT = 0; cam([-0.75, 1.0, 2.85], [-0.75, 1.0, -2.6], [-0.75, 1.0, 2.85], [-0.75, 1.0, -2.6], 0, PARAM.fov || 92);
+};
+const playReset = () => { HUD = false; drumSet.visible = fingL.visible = fingR.visible = lanesG.visible = handG.visible = hallG.visible = tabG.visible = spMug.visible = false; scene.fog.near = 9; scene.fog.far = 22; };
 // story-friendly names for the shots (specs use these)
 const ALIAS = { asleep_smoke_alarm: 's01', bolt_upright: 's02', smoke_alarm_swat: 's03', phone_buzz_asleep: 's04', snooze_slaps: 's05', late_sprint: 's06', set_alarm_in_bed: 's07',
   pushups: 's08', walk_steps: 's09', stretch_win: 's10', floor_ping: 's11', thinking: 's12a', shake_phone: 's12b', out_the_door: 's14', store_art: 'ways' };
 const TILTS = { pause_snooze: 5, s05: 5, s06: 11, s07: 12, s08: 10, s09: 13, s10: 14, s11: 12, s12a: 15, s12b: 13, s14: 14, squats: 12, talk: 15, facepalm: 15, alarm_slapped: 8, alarm_talk: -2, alarm_thrown: 8, alarm_held: 6, bus_stop: 12, class_late: 10, class_desk: 4, across_room_go: 10, back_to_bed: 8, cafe_late: 10, cafe_work: -1, cafe_talk: 15, dog_wake: 10, dog_up: 10, dog_door: 10, dog_walk: 12, dog_end: 2, roommate_wake: 9, kitchen_mate: 9, kitchen_you: 15, kitchen_walk: 13, neighbor: 6, building: 0, gym_wait: 10, gym_alone: 8, gym_both: 8, gym_talk: 15, nightstand_ring: 10, phone_tap: 15, kitchen_scan: 15, hands_67: 13, stair_climb: 12, library_study: 9, exam_seat: 7, office_board: 0, office_in: 9, airport_gate: 15, airport_walk: 12, first_ring: 9, sofa_nap: 8, dinner: 9, mom_call: 9, phone_ear: 9, elevator: 9, door_dash: 9, train_platform: 12, train_inside: 9, keys_hunt: 11, court_dock: 6, court_judge: 0, meeting_nod: 9, cafe_order: 13, market: 11, hilltop: 10, taxi_ride: -5, reception: 11, kid_wake: 0, school_gate: 11, school_office: 11, cinema: 9, crosswalk: 11, vending: 11, breakfast: 9, stove_cook: 12, court: 9, bathroom: 10, bus_inside: 10, coffee_pot: 11, interview: 9, lobby: 9, trash_day: 10, truck_back: 6, clock_shop: 8, clock_row: 1, video_call: 0, home_desk: 8, bed_laptop: 8, doorstep: 8, parcel_depot: 8, chair_clothes: 10, wardrobe: 8, hotel_buffet: 8, hotel_hall: 8, lecture_hall: 8, quad: 6, dance: 9, simon_says: 9 };
 window.renderAt = (t) => {
   const sh = SPEC.shots.find((s) => t >= s.t0 && t < s.t1) || SPEC.shots[SPEC.shots.length - 1];
-  resetProps();
+  resetProps(); playReset();
   const u = t - sh.t0, d = sh.t1 - sh.t0;
   const name = ALIAS[sh.name] || sh.name; PARAM = sh.p || {};
   TILT = (PARAM.tilt !== undefined ? PARAM.tilt : TILTS[name]) || 0;
   S[name](u, d, clamp(u / d, 0, 1), t);
   if (SOFT) shadow.visible = false;
   camera.updateMatrixWorld(); renderer.render(scene, camera);
+  if (HUD) { renderer.autoClear = false; renderer.clearDepth(); renderer.render(hud, hcam); renderer.autoClear = true; }
   return true;
 };
 if (SOFT) {      // soft shadows from the key light; flat room planes only receive

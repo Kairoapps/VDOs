@@ -1,11 +1,12 @@
 # Tonight's pause games (part of the daily run)
 
-**Chika, 2026-12-29: "I like these ... from now on the videos should be like this."** Every video is now a *pause game*: a 6-8
+**Since 2026-12-31 play-along games lead (`prompts/playalong.md`); `vdos anim-status` still assigns one pause game on a full night.**
+**Chika, 2026-12-29: "I like these ... from now on the videos should be like this."** A *pause game*: a 6-8
 second loop the viewer tries to pause on the right frame, modelled on two FixSleep shorts she shared (50K and 13K views against
 ~2K for our narrated stories: "pause it before he hits snooze", "how many tries did it take you?"). No narration, no music, no
 story beats. The narrated story videos (`prompts/animation.md`, `anim/build.py`) are retired; don't make them.
 
-Three brand-new pause games every night, one per posting slot (Chika, 2026-12-31: 3 posts a day, "focusing mainly on these
+One brand-new video per posting slot every night, never a repeat (Chika, 2026-12-31: 3 posts a day, "focusing mainly on these
 formats. I like the pause game a lot"). A video is posted once and never repeated.
 
 ## What never changes

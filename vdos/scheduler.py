@@ -34,6 +34,20 @@ def _balanced(con, dimension: str, options: list[str], seen: dict[str, int], rng
     return opts[0]
 
 
+def _open_times(con, cfg, rng, busy: list[str]) -> list[str]:
+    """Times for the parts of the day (morning / midday / night) that nothing scheduled ahead already fills, each at least
+    `min_gap_hours` from every other post of the day (2026-12-31: videos can be scheduled days ahead)."""
+    p, a = cfg["posting"], cfg["analysis"]; gap = p["min_gap_hours"] * 60; seen = _exposure(con, "time_slot"); out: list[str] = []
+    parts = [("morning_slots", 0, 720), ("midday_slots", 720, 960), ("night_slots", 960, 1440)]
+    for key, lo, hi in parts:
+        if any(lo <= _mins(b) < hi for b in busy): continue
+        ok = [t for t in p.get(key, []) if all(abs(_mins(t) - _mins(b)) >= gap for b in busy + out)]
+        later = [k for k, l, _ in parts if l > lo and not any(l <= _mins(b) < _ for b in busy)]      # leave room for the next open part
+        room = [t for t in ok if all(any(_mins(x) - _mins(t) >= gap for x in p.get(k, [])) for k in later)]
+        if room or ok: out.append(_balanced(con, "time_slot", room or ok, seen, rng, a["min_posts_per_value"], a["exploit_share"]))
+    return out
+
+
 def _pick_times(con, cfg, rng) -> list[str]:
     """One morning, one midday (when 3 posts a day) and one night time, each at least `min_gap_hours` after the one before."""
     p, a = cfg["posting"], cfg["analysis"]
@@ -88,8 +102,10 @@ def plan(day: str | None = None, seed: int | None = None) -> dict:
         n = max(0, int(cfg["posting"]["posts_per_day"]) - already)
         ready = [r for r in reuse.clip_table(con) if r["status"] == "available" and r["topic"] == "animation"]
         ready.sort(key=lambda r: r["id"], reverse=True)          # newest first: tonight's videos before older stock
-        times = _pick_times(con, cfg, rng)[-n:] if n else []
-        picks, taken = [], set()
+        busy = [r["scheduled_at"][11:16] for r in con.execute("SELECT s.scheduled_at FROM slots s WHERE substr(s.scheduled_at,1,10)=? AND EXISTS (SELECT 1 FROM posts p WHERE p.slot_id=s.id AND p.status!='deleted')", (d.isoformat(),))]
+        times = (_open_times(con, cfg, rng, busy)[:n] if busy else _pick_times(con, cfg, rng)[-n:]) if n else []
+        picks = []
+        taken = {t for r in con.execute("SELECT hashtag_set FROM slots WHERE substr(scheduled_at,1,10)=? AND hashtag_set LIKE '#%'", (d.isoformat(),)) for t in r["hashtag_set"].split()}
         style_seen, emoji_seen = _exposure(con, "post_caption_style"), _exposure(con, "post_emoji")
         count_seen: dict[str, int] = {}
         for r in con.execute("SELECT hashtag_set FROM slots WHERE hashtag_set LIKE '#%'"):

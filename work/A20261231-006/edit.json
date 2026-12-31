@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "play_shuffle",
+  "summary": "Three phones, one is ringing, then they flip over and shuffle. Keep your eye on the one with the alarm and pick 1, 2 or 3.",
+  "style": "low_poly",
+  "concept": "play-phone-shuffle",
+  "title": "one phone has the alarm. don't lose it",
+  "voice": "none",
+  "music": "builtin",
+  "voice_name": "none",
+  "cta_style": "store_bar",
+  "cta_line": "Download Unsnooze. Link in bio.",
+  "look": "play_along",
+  "hook_shape": "challenge",
+  "subject": "play_shuffle"
+}

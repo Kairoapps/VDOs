@@ -1,7 +1,7 @@
 # VDOs daily run (cloud, 12:00am ET)
 
-Pause-game engine (Chika, 2026-12-29: "from now on the videos should be like this"). Every night this run makes three new
-6-8 second low-poly pause games (`prompts/pausegame.md`), schedules them in Buffer for the day that just started (morning,
+Game engine (Chika, 2026-12-31: "I like all these, lets follow this game base format from now on"). Every night this run makes the
+day's new low-poly game videos: mostly play-along games (`prompts/playalong.md`), plus a pause game (`prompts/pausegame.md`), schedules them in Buffer for the day that just started (morning,
 midday and night; Chika, 2026-12-31: "up posting back up to 3 times per day"), pulls the latest numbers from Buffer, and rebuilds the dashboard. It runs entirely in Claude's cloud.
 Don't stop to ask questions; make the best call, keep going, note it in the summary.
 
@@ -28,17 +28,18 @@ Buffer org `6acd0dec0ee270b5947c74de`; channel ids are in `config.toml` `[buffer
    and prints `summary`, `working`, `not_working`. Read them: they are the brief for tonight's videos (step 2) and go in the
    push notification.
 
-## 2. Tonight's three pause games
-Follow `prompts/pausegame.md`: `python3 -m vdos anim-status` says which game kind each of tonight's three videos is; write three new
-specs, build each with `anim/pausegame.py`, check the sheets, add each with `vdos anim-add`. No voice and no ElevenLabs key are
+## 2. Tonight's games
+`python3 -m vdos anim-status` says how many to make (`make_tonight`: 3 minus what is already scheduled ahead for today, so it can be
+0-3) and which game each one is: `play_<game>` → `prompts/playalong.md` + `anim/playalong.py`; `pause_<kind>` → `prompts/pausegame.md` +
+`anim/pausegame.py`. Write a new spec for each, build it, check the sheets, add each with `vdos anim-add`. No voice and no ElevenLabs key are
 needed. If one can't be made right in 3 rebuilds, skip it and say so (that day then has one post).
 
 ## 3. Publish
 `python3 -m vdos publish` — `missing` must be empty for anything you are about to schedule.
 
 ## 4. Plan and schedule today
-`python3 -m vdos plan` returns **3 slots: a morning, a midday and a night time, each at least 3 hours after the one before**, each going to TikTok +
-Instagram Reels + YouTube Shorts + Facebook Page Reels. Skip if today is already scheduled. Every `video_url` must answer 200.
+`python3 -m vdos plan` returns **the day's open slots (3 minus the posts already scheduled ahead): a morning, a midday and a night time, each at least 3 hours apart**, each going to TikTok +
+Instagram Reels + YouTube Shorts + Facebook Page Reels. Posts already scheduled ahead for today stay as they are; an empty list means today is full. Every `video_url` must answer 200.
 If `shortfall` is not 0, fewer than three new animations were ready: schedule what there is, never a repeat.
 
 Each slot is a test; follow it exactly on every platform:

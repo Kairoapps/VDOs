@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "play_spot",
+  "summary": "The same bedroom twice. Find the four differences in 11 seconds, before the alarm goes off.",
+  "style": "low_poly",
+  "concept": "play-spot-difference",
+  "title": "find 4 differences before the alarm rings",
+  "voice": "none",
+  "music": "builtin",
+  "voice_name": "none",
+  "cta_style": "store_bar",
+  "cta_line": "Download Unsnooze. Link in bio.",
+  "look": "play_along",
+  "hook_shape": "challenge",
+  "subject": "play_spot"
+}

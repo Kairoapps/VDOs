@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "play_dodge",
+  "summary": "A hallway of angry SNOOZE buttons comes at you and you lean or duck your real head through the gaps. 28 walls, four levels, faster every time.",
+  "style": "low_poly",
+  "concept": "play-dodge-snooze",
+  "title": "dodge SNOOZE with your real head",
+  "voice": "none",
+  "music": "builtin",
+  "voice_name": "none",
+  "cta_style": "store_bar",
+  "cta_line": "Download Unsnooze. Link in bio.",
+  "look": "play_along",
+  "hook_shape": "challenge",
+  "subject": "play_dodge"
+}

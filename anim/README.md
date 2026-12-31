@@ -4,7 +4,12 @@ Animated Unsnooze videos made entirely in code. Since 2026-12-12 they are the on
 The nightly run writes a story spec, builds it here, checks the contact sheet and adds it to the library with `vdos anim-add`.
 The procedure for the run is in `prompts/animation.md`; this file documents the tool.
 
-## Pause games (2026-12-29: the only videos now)
+## Play-along games (2026-12-31: the main format)
+`python3 anim/playalong.py work/anim/<id>/spec.json [--snap t1,t2,...]` builds an 18-33 second game the viewer plays along with:
+`drums`, `piano`, `dodge`, `shuffle`, `spot`. Shots `play_*` in `anim/lowpoly/index.html` (a HUD scene drawn over the bedroom), UI and
+synthesised sound in `playalong.py`. Spec fields and the nightly procedure: `prompts/playalong.md`.
+
+## Pause games (2026-12-29; one a night since 2026-12-31)
 `python3 anim/pausegame.py work/anim/<id>/spec.json [--snap]` builds a 6-8 second pause game: the low-poly scene below as the
 picture, the game UI and the always-on store bar (icon, "Unsnooze", App Store badge) drawn on top, ticks and a thud for sound.
 Kinds: `snooze` (shot `pause_snooze`) and `challenge` (the challenge shots). Spec fields and the nightly procedure:
