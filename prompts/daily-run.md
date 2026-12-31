@@ -1,8 +1,8 @@
 # VDOs daily run (cloud, 12:00am ET)
 
-Pause-game engine (Chika, 2026-12-29: "from now on the videos should be like this"). Every night this run makes two new
-6-8 second low-poly pause games (`prompts/pausegame.md`), schedules them in Buffer for the day that just started (one in the
-morning, one at night), pulls the latest numbers from Buffer, and rebuilds the dashboard. It runs entirely in Claude's cloud.
+Pause-game engine (Chika, 2026-12-29: "from now on the videos should be like this"). Every night this run makes three new
+6-8 second low-poly pause games (`prompts/pausegame.md`), schedules them in Buffer for the day that just started (morning,
+midday and night; Chika, 2026-12-31: "up posting back up to 3 times per day"), pulls the latest numbers from Buffer, and rebuilds the dashboard. It runs entirely in Claude's cloud.
 Don't stop to ask questions; make the best call, keep going, note it in the summary.
 
 **Where things live**
@@ -28,8 +28,8 @@ Buffer org `6acd0dec0ee270b5947c74de`; channel ids are in `config.toml` `[buffer
    and prints `summary`, `working`, `not_working`. Read them: they are the brief for tonight's videos (step 2) and go in the
    push notification.
 
-## 2. Tonight's two pause games
-Follow `prompts/pausegame.md`: `python3 -m vdos anim-status` says which game kind each of tonight's two videos is; write two new
+## 2. Tonight's three pause games
+Follow `prompts/pausegame.md`: `python3 -m vdos anim-status` says which game kind each of tonight's three videos is; write three new
 specs, build each with `anim/pausegame.py`, check the sheets, add each with `vdos anim-add`. No voice and no ElevenLabs key are
 needed. If one can't be made right in 3 rebuilds, skip it and say so (that day then has one post).
 
@@ -37,9 +37,9 @@ needed. If one can't be made right in 3 rebuilds, skip it and say so (that day t
 `python3 -m vdos publish` — `missing` must be empty for anything you are about to schedule.
 
 ## 4. Plan and schedule today
-`python3 -m vdos plan` returns **2 slots: one morning time and one night time, at least 3 hours apart**, each going to TikTok +
+`python3 -m vdos plan` returns **3 slots: a morning, a midday and a night time, each at least 3 hours after the one before**, each going to TikTok +
 Instagram Reels + YouTube Shorts + Facebook Page Reels. Skip if today is already scheduled. Every `video_url` must answer 200.
-If `shortfall` is not 0, fewer than two new animations were ready: schedule what there is, never a repeat.
+If `shortfall` is not 0, fewer than three new animations were ready: schedule what there is, never a repeat.
 
 Each slot is a test; follow it exactly on every platform:
 - `hashtags`: the 3-5 tags the plan picked, exactly those, after the description. Record `hashtag_set` as given.
@@ -69,6 +69,6 @@ dashboard artifact (id in `reports/dashboard_artifact.txt`; read it first, then 
 `git pull --rebase` and push again. Never write a key or secret to any file (the repo is public).
 
 ## 7. Summary + push notification (always)
-4-6 lines: the two posts (times, titles, platforms), what each video tested (game kind, its settings, length,
+4-6 lines: the three posts (times, titles, platforms), what each video tested (game kind, its settings, length,
 hashtags, description style), the `summary` line from `vdos review` (7-day views/likes/comments, what is working and what
 isn't), anything that failed or was skipped.
