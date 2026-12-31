@@ -26,8 +26,7 @@ formats. I like the pause game a lot"). A video is posted once and never repeate
 
 ## Steps
 1. `python3 -m vdos anim-status` → `tonight`: three entries, each with a `subject` (`pause_snooze`, `pause_challenge`, ...: the game
-   kind is the part after `pause_`) and `concepts_used`. With two kinds, two of the night's three videos share a kind: give those two
-   a different title, scenario and settings from each other, or make the third a new kind (see below).
+   kind is the part after `pause_`) and `concepts_used`. The three videos of a night are three different kinds while there are three kinds.
 2. Read the last 6 pause-game specs (`work/anim/A*/spec.json` with a `"kind"`): their titles, scenario lines, challenge sets and
    settings. Tonight's three must differ from all of them in the title or scenario line and in at least two settings.
 3. Write `work/anim/<id>/spec.json`, `<id>` = `A<yyyymmdd>-<n>` (today, Eastern; `anim-add` numbers them in order, so use the
@@ -45,14 +44,19 @@ formats. I like the pause game a lot"). A video is posted once and never repeate
      day, first day at the new job, flight at 8, gym day 1, monday; never one already used), `start`, `snooze_min` (5, 9 or 10),
      `cycles` (4-5 values between 1.1 and 1.9 s, total 6-8 s), `mood` (`night` or `dawn`), and the wording `win` ("PERFECT!
      HE'S UP"), `late` ("TOO LATE"), `stamp` ("SNOOZED!"). `text.line1` <= 22 characters, `line2` one or two words.
-     Options asked for on 2026-12-31: `"window_frames": 1` (the green window is a single frame: harder) and `"win_cta": true`
-     (the winning frame is the download card: icon, "Unsnooze", the App Store badge, big).
+     Standard since 2026-12-31 (Chika: "make the snooze game harder, and the frame where they get it should be the CTA"): the
+     green window is a single frame and the winning frame is the download card (icon, "Unsnooze", the App Store badge, big).
+     Cycles may now go down to 0.8 s; 5-6 of them.
    - **`challenge`** (subject `pause_challenge`): challenge cards flick past (`hold` frames each, 2-4) while the character does
      each one in its own set; whatever you pause on is tomorrow's alarm. Vary: `challenges` (6-10 keys from `CH` in
      `anim/pausegame.py`, or all 21 app challenges (Chika, 2026-12-31: "try to list every challenge in the app"): squats, pushups, dance, simon_says, stairs, 67, shake, scan, walk, typing, cereal,
      jumping_jacks, math, memory, matching, unscramble, cups, maze, tapping, house_hunt, make_bed, affirmation; a different set and
      order each time), `seed`, `hold`, `seconds` (6-8), `label` ("TOMORROW, 6:30 AM"), and the title lines ("pause to get /
      tomorrow's alarm", "whatever you land on / you do at 6 a.m.").
+   - **`streak`** (subject `pause_streak`, added 2026-12-31): the wake-up streak counter races from `from` to `to`, once per
+     entry in `holds` (frames per day, e.g. `[3, 3, 2, 2, 2, 1, 1]`: each run is faster); pause exactly on `target` (day 30)
+     and you land on the download card. Vary: `target` / `from` / `to`, `holds`, the title lines, `label`, `shot` (the scene
+     behind: `stretch_win`, `dance`, ...).
    - **A new kind** is welcome when the two above start to repeat (roughly once a week): add a `frames_<kind>` function and a
      `KINDS` entry in `anim/pausegame.py` (copy the closest one), a shot in `anim/lowpoly/index.html` if it needs one, and
      `"pause_<kind>"` to `subjects` in `config.toml`. It must be a real pause game: something moving fast, one short winning
