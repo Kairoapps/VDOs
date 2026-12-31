@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "pause_streak",
+  "summary": "A pause game: the wake-up streak counter races from day 22 to day 36 seven times, faster each time. Pause exactly on day 30 and you land on the Unsnooze download card; a frame late and you're past it.",
+  "style": "low_poly",
+  "concept": "pause-on-day-30-of-the-streak",
+  "title": "can you pause on day 30?",
+  "voice": "none",
+  "music": "none",
+  "voice_name": "none",
+  "cta_style": "store_bar",
+  "cta_line": "Download Unsnooze. Link in bio.",
+  "look": "pause_game",
+  "hook_shape": "challenge",
+  "subject": "pause_streak"
+}

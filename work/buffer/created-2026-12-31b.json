@@ -1,0 +1,42 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20261231-003_v1",
+   "scheduled_at": "2026-12-31T14:00:00-05:00",
+   "time_slot": "14:00",
+   "hashtag_set": "#3danimation #snooze #tired",
+   "post_caption_style": "relatable",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b35efd4066df54c82e7d182",
+     "caption": "me landing on day 31 every single time #3danimation #snooze #tired",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b35efd4066df54c82e7d53a",
+     "caption": "me landing on day 31 every single time\n\n#3danimation #snooze #tired",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b35efd56fcef7f14c5ee540",
+     "caption": "me landing on day 31 every single time\n\n#3danimation #snooze #tired",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b35efd5066df54c82e7d53c",
+     "caption": "me landing on day 31 every single time\n\n#3danimation #snooze #tired",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

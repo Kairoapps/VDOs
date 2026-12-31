@@ -129,7 +129,7 @@ def frames_snooze(work, spec, snap=False):
     if snap: return render3d(work, shots, spec["look"], [s["t0"] + (s["t1"] - s["t0"]) * k for s in shots[:2] for k in (0.5, 0.77, 0.9)])
     get = render3d(work, shots, spec["look"])
     win, late, miss = spec.get("win", "PERFECT! HE'S UP"), spec.get("late", "TOO LATE"), spec.get("stamp", "SNOOZED!")
-    fr = []; ev = []; clock = start; gi = 0; wf = spec.get("window_frames"); cta = bool(spec.get("win_cta")); g_old = g0
+    fr = []; ev = []; clock = start; gi = 0; wf = spec.get("window_frames", 1); cta = bool(spec.get("win_cta", True)); g_old = g0      # Chika, 2026-12-31: one-frame window and the win frame as the download card are standard; "window_frames": 0 / "win_cta": false turn them off
     for T, n in zip(cycles, ns):
         hi = round(hit * n)
         if wf: g0 = (hi - int(wf)) / n                       # "window_frames": the green window is exactly that many frames (1 = hard)
@@ -220,7 +220,40 @@ def frames_challenge(work, spec, snap=False):
         if f % hold == 0: ev.append((f / FPS, ("tick", 700 + 60 * (ci % 5))))
     n = len(fr); return fr, ev, [int(i * (n - 1) / 7) for i in range(8)]
 
-KINDS = {"snooze": frames_snooze, "challenge": frames_challenge}
+# ---------------------------------------------------------------- kind "streak": pause exactly on day 30 (added 2026-12-31)
+def frames_streak(work, spec, snap=False):
+    """The wake-up streak counter races upward; pause exactly on the target day. Each run is faster (fewer frames per day),
+    so the window shrinks from `holds[0]` frames to one. The winning frame is the download card."""
+    lo, hi, target = int(spec.get("from", 22)), int(spec.get("to", 36)), int(spec.get("target", 30))
+    holds = [int(h) for h in (spec.get("holds") or [3, 3, 2, 2, 2, 1, 1])]
+    shot = spec.get("shot", "stretch_win"); L = 2.4
+    shots = [dict(name=shot, t0=0.0, t1=L, p=spec.get("shot_p") or {})]
+    if snap: return render3d(work, shots, spec["look"], [0.3, 0.9, 1.3, 1.9])
+    get = render3d(work, shots, spec["look"])
+    win = spec.get("win", f"PERFECT! DAY {target}"); fr = []; ev = []
+    for h in holds:
+        for day in range(lo, hi + 1):
+            for j in range(h):
+                f = len(fr); img = get(int((f / FPS) % (L - 0.1) * FPS))
+                if day == target:
+                    fr.append(win_cta(img, win).convert("RGB")); continue
+                over = day > target
+                if over: img = tint(img, (190, 30, 60), 0.42)
+                d = header(img, spec, 470, (255, 226, 110))
+                col = RED if over else (ORANGE if day >= target - 2 else (96, 110, 220))
+                d.rounded_rectangle([90, 478 + HDY, 990, 730 + HDY], radius=44, fill=col, outline=INK, width=9)
+                d.text((540, 506 + HDY), spec.get("label", "WAKE-UP STREAK"), font=F(30, True), fill=WHITE, anchor="mt")
+                d.text((540, 618 + HDY), f"DAY {day}", font=F(120, True), fill=WHITE, anchor="mm")
+                d.text((540, 696 + HDY), f"pause on day {target}", font=F(34), fill=WHITE, anchor="mm")
+                if over: pill(d, 540, 790 + HDY, f"{spec.get('late', 'TOO LATE')}  +{day - target}", F(42, True), RED)
+                elif day >= target - 2: pill(d, 540, 790 + HDY, f"SO CLOSE  -{target - day}", F(42, True), ORANGE)
+                else: pill(d, 540, 790 + HDY, f"TOO EARLY  -{target - day}", F(42, True), (70, 150, 240))
+                put_bar(img); fr.append(img.convert("RGB"))
+                if j == 0: ev.append((f / FPS, "thud" if day == target + 1 else ("tick", 500 + 60 * (day - lo))))
+    per = hi - lo + 1; w0 = (target - lo) * holds[0]
+    return fr, ev, [3, w0 - holds[0], w0, w0 + holds[0], per * holds[0] - 2, per * (holds[0] + holds[1]) + 4, len(fr) - (hi - target) * holds[-1] - 1, len(fr) - 1]
+
+KINDS = {"snooze": frames_snooze, "challenge": frames_challenge, "streak": frames_streak}
 
 # ---------------------------------------------------------------- sound + mux
 def audio(ev, dur, path):
