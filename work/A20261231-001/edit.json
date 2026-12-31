@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "pause_snooze",
+  "summary": "A pause game: it's 6:30 a.m. on January 1st and the hand goes for snooze five times, faster each time. Pause in the two-frame green window and the new year starts on time; miss it and that's another 5 minutes snoozed.",
+  "style": "low_poly",
+  "concept": "can-you-pause-before-snooze-january-1st",
+  "title": "can you pause before snooze?",
+  "voice": "none",
+  "music": "none",
+  "voice_name": "none",
+  "cta_style": "store_bar",
+  "cta_line": "Download Unsnooze. Link in bio.",
+  "look": "pause_game",
+  "hook_shape": "challenge",
+  "subject": "pause_snooze"
+}
