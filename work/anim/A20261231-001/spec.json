@@ -6,7 +6,7 @@
  "hook_shape": "challenge",
  "concept": "can-you-pause-before-snooze-january-1st",
  "title": "can you pause before snooze?",
- "summary": "A pause game: it's 6:30 a.m. on January 1st and the hand goes for snooze five times, faster each time. Pause in the two-frame green window and the new year starts on time; miss it and that's another 5 minutes snoozed.",
+ "summary": "A pause game: it's 6:30 a.m. on January 1st and the hand goes for snooze six times, faster each time. The winning window is a single frame, and pausing on it lands you on the Unsnooze download card; miss it and that's another 5 minutes snoozed.",
  "text": {
   "line1": "can you pause before",
   "line2": "SNOOZE?",
@@ -15,14 +15,15 @@
  "start": "6:30",
  "snooze_min": 5,
  "cycles": [
-  1.9,
-  1.65,
-  1.45,
-  1.25,
-  1.1
+  1.5,
+  1.3,
+  1.15,
+  1.0,
+  0.9,
+  0.8
  ],
  "mood": "dawn",
- "win": "PERFECT! DAY 1 DONE",
+ "win": "PERFECT! YOU'RE UP",
  "late": "TOO LATE",
  "stamp": "SNOOZED!",
  "look": {
@@ -79,5 +80,7 @@
  "voice_name": "none",
  "cta_style": "store_bar",
  "cta_line": "",
- "theme": "pause_game"
+ "theme": "pause_game",
+ "window_frames": 1,
+ "win_cta": true
 }

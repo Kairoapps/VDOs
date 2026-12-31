@@ -16,7 +16,9 @@ channels = { instagram = "6acd0e54778b240e2fe91763", tiktok = "6acd0e18778b240e2
 
 [posting]
 # Chika, 2026-12-12: animations only, 2 posts a day (was 3), at least 3 hours apart, ideally one in the morning and one at night.
-posts_per_day = 2
+# Chika, 2026-12-31: "up posting back up to 3 times per day, focusing mainly on these formats. I like the pause game a lot":
+# 3 posts a day (morning, midday, night), each at least 3 hours after the one before.
+posts_per_day = 3
 timezone = "America/New_York"
 min_gap_hours = 3.0
 platforms = ["instagram", "tiktok", "youtube", "facebook"]
@@ -26,6 +28,7 @@ platform_daily_max = { youtube = 5 }
 # Chika, 2026-12-21: cut the weakest times. Dropped 10:00 (worst trusted time), 09:30 and 20:00 (bottom scores); added 18:30
 # (best trusted time) and kept 18:00 (best early score).
 morning_slots = ["08:00", "08:30", "09:00", "11:00"]
+midday_slots = ["12:00", "12:30", "13:00", "14:00"]
 night_slots = ["17:00", "18:00", "18:30", "19:00", "19:30", "20:30", "21:00"]
 
 [reuse]
@@ -60,7 +63,7 @@ emojis = ["0", "1", "2-3"]
 
 # ---- per-video tests (assigned by `vdos anim-status`, written into the spec, stored by `vdos anim-add`) ---------------
 [animation]
-new_per_night = 2
+new_per_night = 3            # one per posting slot (Chika, 2026-12-31: 3 posts a day)
 max_uses = 1
 styles = { low_poly = 1.0 }                 # low poly only: the pixelated PS1 look of the /low-poly Claude skill (no "render" field in the spec)
 # What the video is about (Chika, 2026-12-14: "the video doesn't always have to be about waking up. Test out different

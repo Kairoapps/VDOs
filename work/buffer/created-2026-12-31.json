@@ -5,35 +5,35 @@
    "scheduled_at": "2026-12-31T11:00:00-05:00",
    "time_slot": "11:00",
    "hashtag_set": "#alarmclock #wakeupchallenge #morningroutine #sleeptips",
-   "post_caption_style": "one_liner",
+   "post_caption_style": "hook",
    "post_emoji": "0",
    "posts": [
     {
      "platform": "tiktok",
      "channel_id": "6acd0e18778b240e2fe9157f",
      "buffer_post_id": "6b35e409897ea29066e312b4",
-     "caption": "i got push-ups. again. #alarmclock #wakeupchallenge #morningroutine #sleeptips",
+     "caption": "pause it. whatever you land on is your alarm tomorrow. #alarmclock #wakeupchallenge #morningroutine #sleeptips",
      "status": "scheduled"
     },
     {
      "platform": "instagram",
      "channel_id": "6acd0e54778b240e2fe91763",
      "buffer_post_id": "6b35e40a066df54c82e3a94b",
-     "caption": "i got push-ups. again.\n\n#alarmclock #wakeupchallenge #morningroutine #sleeptips",
+     "caption": "pause it. whatever you land on is your alarm tomorrow.\n\n#alarmclock #wakeupchallenge #morningroutine #sleeptips",
      "status": "scheduled"
     },
     {
      "platform": "facebook",
      "channel_id": "6b0698338541f09ecb99dbf0",
      "buffer_post_id": "6b35e40b066df54c82e3ab3b",
-     "caption": "i got push-ups. again.\n\n#alarmclock #wakeupchallenge #morningroutine #sleeptips",
+     "caption": "pause it. whatever you land on is your alarm tomorrow.\n\n#alarmclock #wakeupchallenge #morningroutine #sleeptips",
      "status": "scheduled"
     },
     {
      "platform": "youtube",
      "channel_id": "6ad5c498778b240e2f557a0c",
      "buffer_post_id": "6b35e40b1ce30ac4b74b4da1",
-     "caption": "i got push-ups. again.\n\n#alarmclock #wakeupchallenge #morningroutine #sleeptips",
+     "caption": "pause it. whatever you land on is your alarm tomorrow.\n\n#alarmclock #wakeupchallenge #morningroutine #sleeptips",
      "status": "scheduled"
     }
    ]
@@ -43,35 +43,35 @@
    "scheduled_at": "2026-12-31T18:00:00-05:00",
    "time_slot": "18:00",
    "hashtag_set": "#lifehack #alarm #sleep",
-   "post_caption_style": "relatable",
-   "post_emoji": "2-3",
+   "post_caption_style": "question",
+   "post_emoji": "0",
    "posts": [
     {
      "platform": "tiktok",
      "channel_id": "6acd0e18778b240e2fe9157f",
      "buffer_post_id": "6b35e40c2d966fc1e300f29a",
-     "caption": "me pausing 9 times so january 1st me actually gets up 😤⏰ #lifehack #alarm #sleep",
+     "caption": "how many tries did it take you? #lifehack #alarm #sleep",
      "status": "scheduled"
     },
     {
      "platform": "instagram",
      "channel_id": "6acd0e54778b240e2fe91763",
      "buffer_post_id": "6b35e40c5871fb99d5af1c88",
-     "caption": "me pausing 9 times so january 1st me actually gets up 😤⏰\n\n#lifehack #alarm #sleep",
+     "caption": "how many tries did it take you?\n\n#lifehack #alarm #sleep",
      "status": "scheduled"
     },
     {
      "platform": "facebook",
      "channel_id": "6b0698338541f09ecb99dbf0",
      "buffer_post_id": "6b35e40d897ea29066e312b9",
-     "caption": "me pausing 9 times so january 1st me actually gets up 😤⏰\n\n#lifehack #alarm #sleep",
+     "caption": "how many tries did it take you?\n\n#lifehack #alarm #sleep",
      "status": "scheduled"
     },
     {
      "platform": "youtube",
      "channel_id": "6ad5c498778b240e2f557a0c",
      "buffer_post_id": "6b35e40d897ea29066e312ba",
-     "caption": "me pausing 9 times so january 1st me actually gets up 😤⏰\n\n#lifehack #alarm #sleep",
+     "caption": "how many tries did it take you?\n\n#lifehack #alarm #sleep",
      "status": "scheduled"
     }
    ]

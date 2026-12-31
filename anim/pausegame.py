@@ -66,25 +66,50 @@ def store_bar():
     m = Image.new("L", ic.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, 151, 151], radius=36, fill=255)
     im.paste(ic, (32, 32), m)
     d.text((216, 56), "Unsnooze", font=F(60, True), fill=(34, 26, 84), anchor="lm")
-    b = Image.new("RGBA", (500, 148), (0, 0, 0, 0)); bd = ImageDraw.Draw(b)      # the App Store badge, as on the old download card
+    b = badge().resize((372, 110), Image.LANCZOS); im.alpha_composite(b, (214, 92))
+    _BAR = im; return im
+
+def badge():
+    """The black "Download on the App Store" badge, 500x148."""
+    b = Image.new("RGBA", (500, 148), (0, 0, 0, 0)); bd = ImageDraw.Draw(b)
     bd.rounded_rectangle([0, 0, 499, 147], radius=26, fill=(0, 0, 0, 255)); bd.rounded_rectangle([2, 2, 497, 145], radius=24, outline=(166, 166, 166, 255), width=3)
     b.paste((255, 255, 255, 255), (26, 14), Image.open(os.path.join(HERE, "assets", "apple_mask.png")).convert("L"))
     mf = lambda s: ImageFont.truetype(MED, s)
     bd.text((156, 22), "Download on the", font=mf(30), fill=WHITE); bd.text((154, 52), "App Store", font=mf(64), fill=WHITE)
-    b = b.resize((372, 110), Image.LANCZOS); im.alpha_composite(b, (214, 92))
-    _BAR = im; return im
+    return b
 
-def put_bar(img, y=1404): b = store_bar(); img.alpha_composite(b, ((W - b.width + 24) // 2, y))
+# Safe zone (Chika, 2026-12-31, with a YouTube Shorts screenshot: "we need to center the text more, the ui in youtube/insta/tiktok
+# is blocking it"): the apps cover the top ~230 px (their header), everything below ~1440 px (channel name, caption) and the right
+# ~190 px from y 1000 down (like / comment / share). So the title starts lower (HDY), and the store bar sits higher, a little
+# smaller and to the left of the buttons. Spec "bar_y" still moves it.
+HDY = 90
+BAR_Y, BAR_X, BAR_S = 1190, 64, 0.9
+def put_bar(img, y=None):
+    b = store_bar(); b = b.resize((round(b.width * BAR_S), round(b.height * BAR_S)), Image.LANCZOS)
+    img.alpha_composite(b, (BAR_X, BAR_Y if y is None else y))
+
+def win_cta(img, win):
+    """The winning frame as the call to action (Chika, 2026-12-31: "the frame where they get it should be the CTA"): whoever
+    pauses on it is looking at the app icon, the name and the App Store badge, big."""
+    img = tint(img, (16, 40, 30), 0.72); d = ImageDraw.Draw(img, "RGBA")
+    pill(d, 540, 400, win, fit(d, win, 64, 880), GREEN, INK, (44, 24))
+    ic = Image.open(os.path.join(HERE, "assets", "icon.png")).convert("RGBA").resize((340, 340), Image.LANCZOS)
+    m = Image.new("L", ic.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, 339, 339], radius=80, fill=255)
+    d.rounded_rectangle([360, 510, 720, 870], radius=88, fill=WHITE); img.paste(ic, (370, 520), m)
+    text_c(d, (540, 975), "Unsnooze", F(124, True), WHITE, 12)
+    text_c(d, (540, 1085), "the alarm that gets you out of bed", F(44), (236, 252, 240), 6)
+    b = badge().resize((700, 207), Image.LANCZOS); img.alpha_composite(b, (190, 1170))
+    return img
 
 def tint(img, col, a): return Image.blend(img, Image.new("RGBA", img.size, col + (255,)), a)
 
 def header(img, spec, shade_to, c2=ORANGE):
     """Dark band + the two title lines + the small scenario line. The title must read in 2 seconds with the sound off."""
-    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).rectangle([0, 0, W, shade_to], fill=(14, 12, 40, 120)); img.alpha_composite(sh)
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).rectangle([0, 0, W, shade_to + HDY], fill=(14, 12, 40, 120)); img.alpha_composite(sh)
     d = ImageDraw.Draw(img, "RGBA"); t = spec.get("text") or {}
-    text_c(d, (540, 236), t.get("line1", ""), fit(d, t.get("line1", ""), 72, 980), WHITE)
-    text_c(d, (540, 326), t.get("line2", ""), fit(d, t.get("line2", ""), 100, 980), c2)
-    if t.get("sub"): d.text((540, 404), t["sub"], font=fit(d, t["sub"], 36, 960, False), fill=(236, 232, 252), anchor="mm", stroke_width=4, stroke_fill=INK)
+    text_c(d, (540, 236 + HDY), t.get("line1", ""), fit(d, t.get("line1", ""), 72, 980), WHITE)
+    text_c(d, (540, 326 + HDY), t.get("line2", ""), fit(d, t.get("line2", ""), 100, 980), c2)
+    if t.get("sub"): d.text((540, 404 + HDY), t["sub"], font=fit(d, t["sub"], 36, 960, False), fill=(236, 232, 252), anchor="mm", stroke_width=4, stroke_fill=INK)
     return d
 
 # ---------------------------------------------------------------- kind "snooze": pause before the hand lands
@@ -95,7 +120,8 @@ def frames_snooze(work, spec, snap=False):
     cycles = spec.get("cycles") or [1.7, 1.55, 1.4, 1.3]      # seconds per reach; each a little faster. 4-5 of them, 1.1-1.9 s
     step = int(spec.get("snooze_min", 9)); start = hhmm(spec.get("start", "6:00"))
     hit, g0 = 0.80, 0.74                                      # the hand lands at 80 %; the green window is the ~2 frames before
-    cam = {"c": [-1.2, 2.75, 0.75], "l": [-1.82, 0.55, -1.6], "fov": 54, "mood": spec.get("mood", "dawn")}
+    # the camera is framed so the snooze button sits above the store bar and the sleeper below the result pill
+    cam = {"c": spec.get("cam_c", [-1.2, 2.75, 0.75]), "l": spec.get("cam_l", [-1.82, 0.15, -1.6]), "fov": spec.get("cam_fov", 60), "mood": spec.get("mood", "dawn")}
     shots = []; t = 0.0; clock = start; ns = []
     for T in cycles:
         n = round(T * FPS); ns.append(n)
@@ -103,54 +129,70 @@ def frames_snooze(work, spec, snap=False):
     if snap: return render3d(work, shots, spec["look"], [s["t0"] + (s["t1"] - s["t0"]) * k for s in shots[:2] for k in (0.5, 0.77, 0.9)])
     get = render3d(work, shots, spec["look"])
     win, late, miss = spec.get("win", "PERFECT! HE'S UP"), spec.get("late", "TOO LATE"), spec.get("stamp", "SNOOZED!")
-    fr = []; ev = []; clock = start; gi = 0
+    fr = []; ev = []; clock = start; gi = 0; wf = spec.get("window_frames"); cta = bool(spec.get("win_cta")); g_old = g0
     for T, n in zip(cycles, ns):
+        hi = round(hit * n)
+        if wf: g0 = (hi - int(wf)) / n                       # "window_frames": the green window is exactly that many frames (1 = hard)
         for i in range(n):
-            p = i / n; snoozed = p >= hit; perfect = g0 <= p < hit
+            p = i / n; snoozed = i >= hi if wf else p >= hit; perfect = (hi - int(wf) <= i < hi) if wf else g_old <= p < hit
             img = get(gi); gi += 1
+            if perfect and cta:
+                fr.append(win_cta(img, win).convert("RGB")); continue
             if snoozed: img = tint(img, (190, 30, 60), 0.42)
             d = header(img, spec, 640)
-            bx0, bx1, by = 140, 940, 500                      # the timing bar
+            bx0, bx1, by = 140, 940, 500 + HDY                      # the timing bar
             d.rounded_rectangle([bx0, by - 18, bx1, by + 18], radius=18, fill=(96, 110, 220), outline=INK, width=6)
             gx0, gx1 = bx0 + (bx1 - bx0) * g0, bx0 + (bx1 - bx0) * hit
             d.rectangle([gx1, by - 12, bx1 - 7, by + 12], fill=RED); d.rectangle([gx0, by - 12, gx1, by + 12], fill=GREEN)
             mx = bx0 + (bx1 - bx0) * p
             d.polygon([(mx - 24, by - 62), (mx + 24, by - 62), (mx, by - 22)], fill=WHITE, outline=INK)
             ms = round((p - (g0 + hit) / 2) * T * 1000)
-            if perfect: pill(d, 540, 592, win, F(42, True), GREEN, INK)
-            elif snoozed: pill(d, 540, 592, f"{late}  +{ms} ms", F(42, True), RED)
-            elif p > g0 - 0.14: pill(d, 540, 592, f"SO CLOSE  {ms} ms", F(42, True), ORANGE)
-            else: pill(d, 540, 592, f"TOO EARLY  {ms} ms", F(42, True), (70, 150, 240))
+            if perfect: pill(d, 540, 592 + HDY, win, F(42, True), GREEN, INK)
+            elif snoozed: pill(d, 540, 592 + HDY, f"{late}  +{ms} ms", F(42, True), RED)
+            elif p > g0 - 0.14: pill(d, 540, 592 + HDY, f"SO CLOSE  {ms} ms", F(42, True), ORANGE)
+            else: pill(d, 540, 592 + HDY, f"TOO EARLY  {ms} ms", F(42, True), (70, 150, 240))
             c = clock + (step if snoozed else 0)
-            d.rounded_rectangle([700, 660, 980, 770], radius=22, fill=INK, outline=(90, 80, 140), width=5)
-            d.text((840, 714), cs(c), font=F(78, True), fill=(255, 90, 80) if snoozed else (255, 196, 70), anchor="mm")
+            d.rounded_rectangle([600, 660 + HDY, 880, 770 + HDY], radius=22, fill=INK, outline=(90, 80, 140), width=5)
+            d.text((740, 714 + HDY), cs(c), font=F(78, True), fill=(255, 90, 80) if snoozed else (255, 196, 70), anchor="mm")
             if snoozed:
-                d.text((840, 812), f"+{step} MIN", font=F(42, True), fill=WHITE, anchor="mm", stroke_width=6, stroke_fill=INK)
+                d.text((740, 812 + HDY), f"+{step} MIN", font=F(42, True), fill=WHITE, anchor="mm", stroke_width=6, stroke_fill=INK)
                 k = min(1.0, (p - hit) * n / 4); s = int(150 - 30 * k)
                 st = Image.new("RGBA", (860, 280), (0, 0, 0, 0)); sd = ImageDraw.Draw(st)
                 sd.text((430, 140), miss, font=fit(sd, miss, s, 800), fill=(255, 214, 90), anchor="mm", stroke_width=14, stroke_fill=INK)
-                st = st.rotate(8, resample=Image.BICUBIC); img.alpha_composite(st, (190, 1090))
+                st = st.rotate(8, resample=Image.BICUBIC); img.alpha_composite(st, (110, BAR_Y - 250))
             put_bar(img)
             fr.append(img.convert("RGB"))
-            if i == round(hit * n): ev.append((len(fr) / FPS, "thud"))
+            if i == hi: ev.append((len(fr) / FPS, "thud"))
             elif i % 3 == 0 and not snoozed: ev.append((len(fr) / FPS, ("tick", 500 + 900 * p)))
         clock += step
-    e1 = ns[0] + ns[1]; return fr, ev, [10, 30, round(ns[0] * 0.77), round(ns[0] * 0.9), ns[0] + 9, ns[0] + round(ns[1] * 0.77), e1 - 3, len(fr) - 1]      # sheet: early, mid, the win frame, a miss, ...
+    e1 = ns[0] + ns[1]; return fr, ev, [10, 30, round(hit * ns[0]) - 1, round(ns[0] * 0.9), ns[0] + 9, ns[0] + round(hit * ns[1]) - 1, e1 - 3, len(fr) - 1]      # sheet: early, mid, the win frame, a miss, ...
 
 # ---------------------------------------------------------------- kind "challenge": pause to get tomorrow's alarm challenge
 # key: (card title, small line, card colour, shot, shot options, seconds into the shot where the action is under way).
 # Only challenges and settings the app really has (references/unsnooze-app.md).
-CH = {"squats": ("20 SQUATS", "half squats don't count", (240, 106, 57), "squats", {}, 0.3),
-      "pushups": ("10 PUSH-UPS", "phone on the floor", (232, 70, 86), "pushups", {}, 0.3),
-      "dance": ("DANCE", "stop moving and the timer freezes", (240, 90, 170), "dance", {}, 0.2),
+CH = {"squats": ("20 SQUATS", "whole body in frame, half squats don't count", (240, 106, 57), "squats", {}, 0.3),
+      "pushups": ("20 PUSH-UPS", "phone on the floor, half reps don't count", (232, 70, 86), "pushups", {}, 0.3),
+      "dance": ("DANCE FOR 30 SECONDS", "stop moving and the timer freezes", (240, 90, 170), "dance", {}, 0.2),
       "simon_says": ("SIMON SAYS", "touch your nose and hold", (224, 160, 30), "simon_says", {}, 0.6),
-      "stairs": ("CLIMB THE STAIRS", "real stairs", (40, 170, 150), "stair_climb", {}, 0.3),
-      "67": ("THE 67", "both hands, keep going", (150, 110, 240), "hands_67", {}, 0.3),
-      "shake": ("SHAKE YOUR PHONE", "hard", (232, 70, 86), "shake_phone", {}, 0.3),
+      "stairs": ("CLIMB THE STAIRS", "real stairs, it can tell", (40, 170, 150), "stair_climb", {}, 0.3),
+      "67": ("DO THE 67", "both hands, keep going", (150, 110, 240), "hands_67", {}, 0.3),
+      "shake": ("SHAKE IT 50 TIMES", "hard", (232, 70, 86), "shake_phone", {}, 0.3),
       "scan": ("SCAN YOUR TOOTHPASTE", "walk to the bathroom first", (70, 150, 240), "bathroom", {"mode": "scan"}, 0.4),
-      "walk": ("WALK IT OFF", "phone in hand, keep moving", (90, 190, 110), "kitchen_walk", {}, 0.3),
+      "walk": ("WALK 200 STEPS", "phone in hand, keep moving", (90, 190, 110), "kitchen_walk", {}, 0.3),
       "typing": ("TYPE A SENTENCE", "one you wrote last night", (240, 140, 60), "phone_tap", {}, 0.3),
-      "cereal": ("SCAN THE CEREAL BOX", "it's in the kitchen", (60, 130, 220), "kitchen_scan", {}, 0.5)}
+      "cereal": ("SCAN THE CEREAL BOX", "it's in the kitchen", (60, 130, 220), "kitchen_scan", {}, 0.5),
+      # 2026-12-31 (Chika: "try to list every challenge in the app ... be more specific about the settings"): the other ten
+      "jumping_jacks": ("20 JUMPING JACKS", "it counts every one", (240, 120, 40), "jumping_jacks", {}, 0.2),
+      "math": ("SOLVE 3 MATH PROBLEMS", "hard ones", (96, 110, 220), "thinking", {}, 0.3),
+      "memory": ("MEMORY: 2 ROUNDS", "repeat the pattern", (170, 90, 220), "phone_tap", {"place": "kitchen"}, 0.3),
+      "matching": ("MATCH THE PAIRS", "all of them", (40, 160, 190), "phone_tap", {}, 0.3),
+      "unscramble": ("UNSCRAMBLE THE WORD", "half asleep", (220, 150, 30), "phone_tap", {"place": "kitchen"}, 0.3),
+      "cups": ("CUP SHUFFLE: 3 CUPS", "keep your eye on the ball", (232, 90, 120), "phone_tap", {}, 0.3),
+      "maze": ("SOLVE THE MAZE", "draw the path to the flag", (60, 170, 120), "phone_tap", {"place": "kitchen"}, 0.3),
+      "tapping": ("TAP 60 TIMES", "until the balloon pops", (232, 70, 86), "phone_tap", {}, 0.3),
+      "house_hunt": ("HOUSE HUNT", "find the thing it asks for", (60, 130, 220), "kitchen_scan", {}, 0.5),
+      "make_bed": ("MAKE YOUR BED", "then take a photo. it checks", (90, 150, 240), "make_bed", {}, 0.3),
+      "affirmation": ("SAY IT OUT LOUD", "your own words, word for word", (224, 160, 30), "phone_tap", {"say": True}, 0.3)}
 SEG = 1.6
 
 def frames_challenge(work, spec, snap=False):
@@ -169,10 +211,10 @@ def frames_challenge(work, spec, snap=False):
         src = ci * SEG + ch[ci][5] + (f / FPS) % (SEG - ch[ci][5] - 0.1)
         img = get(int(src * FPS))
         d = header(img, spec, 470, (255, 226, 110))
-        d.rounded_rectangle([90, 478, 990, 730], radius=44, fill=col, outline=INK, width=9)
-        d.text((540, 506), label, font=F(30, True), fill=WHITE, anchor="mt")
-        d.text((540, 612), name, font=fit(d, name, 88, 830), fill=WHITE, anchor="mm")
-        d.text((540, 688), sub, font=F(34), fill=WHITE, anchor="mm")
+        d.rounded_rectangle([90, 478 + HDY, 990, 730 + HDY], radius=44, fill=col, outline=INK, width=9)
+        d.text((540, 506 + HDY), label, font=F(30, True), fill=WHITE, anchor="mt")
+        d.text((540, 612 + HDY), name, font=fit(d, name, 88, 830), fill=WHITE, anchor="mm")
+        d.text((540, 688 + HDY), sub, font=F(34), fill=WHITE, anchor="mm")
         put_bar(img)
         fr.append(img.convert("RGB"))
         if f % hold == 0: ev.append((f / FPS, ("tick", 700 + 60 * (ci % 5))))
@@ -200,6 +242,7 @@ def main():
     spec_path = Path(sys.argv[1]).resolve(); snap = "--snap" in sys.argv
     spec = json.loads(spec_path.read_text()); work = str(spec_path.parent); name = spec.get("id") or spec_path.parent.name
     if spec.get("kind") not in KINDS: sys.exit(f"spec.kind must be one of {sorted(KINDS)}")
+    global BAR_Y; BAR_Y = int(spec.get("bar_y", BAR_Y))
     if "render" in spec: sys.exit('no "render" field: pause games use the pixel low-poly look only')
     if not spec.get("look"):                 # a new character + room every video, never the last ones (the story builder's picker)
         sys.path.insert(0, HERE); import build

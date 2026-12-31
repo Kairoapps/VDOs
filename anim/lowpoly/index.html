@@ -998,6 +998,19 @@ S.hands_67 = (u, d, k, t) => {       // the "67" challenge: hands bouncing up an
   pose({ x: 0.2, y: STAND_Y + 0.02 * Math.abs(s), z: 0.0, yaw: 20, face: blinkAt(u, 'groggy', [0.9]), head: [2, 0, 5 * s], torso: [0, 0, 3 * s], aL: [-58 + 26 * s, -14, -70], aR: [-58 - 26 * s, 14, -70], lL: [0, -6, 0], lR: [0, 6, 0] });
   cam([-0.5, 1.2, 2.9], [0.3, 1.0, 0], [-0.1, 1.15, 2.6], [0.3, 1.0, 0], k, 48);
 };
+S.jumping_jacks = (u, d, k, t) => {   // the Jumping Jacks challenge: arms up and legs out, phone ringing on the floor (added 2026-12-31)
+  mood('dawn', 0); setClock('6:00'); floorPhone(t);
+  const a = 0.5 - 0.5 * Math.cos(u * 11), hop = Math.abs(Math.sin(u * 5.5));
+  pose({ x: 0.2, y: STAND_Y + 0.12 * hop, z: 0.0, yaw: 14, face: blinkAt(u, 'pant', [0.9]), head: [-3, 0, 0], aL: [0, lerp(-10, -158, a), 0], aR: [0, lerp(10, 158, a), 0], lL: [0, lerp(-2, -24, a), 0], lR: [0, lerp(2, 24, a), 0] });
+  cam([-0.6, 1.3, 4.6], [0.25, 2.1, 0], [-0.4, 1.3, 4.4], [0.25, 2.1, 0], k, 48);
+};
+S.make_bed = (u, d, k, t) => {        // the Make Bed challenge: standing by the made bed, you hold the phone up and photograph it (added 2026-12-31)
+  mood('day', 0); setClock('6:05');
+  const w = Math.sin(u * 3);
+  pose({ x: -0.1, z: -1.2, yaw: -70, face: blinkAt(u, 'determined', [1.0]), head: [8, 3 * w, 0], torso: [4, 0, 0], aR: [-70, 4, -60], aL: [-10, -8, -20], lL: [0, -4, 0], lR: [0, 4, 0] });
+  handPhone.visible = true; phone.position.set(0, -5, 0);
+  cam([1.3, 1.5, 2.6], [-0.7, 2.0, -1.6], [1.2, 1.5, 2.4], [-0.7, 2.0, -1.6], k, 48);
+};
 // --- a stairwell: one flight of steps going up to the right, a landing, a railing
 const SX = -40, SZ = -40, stairs = grp(scene, SX, 0, SZ), NST = 9, STW = 0.34, STH = 0.2;
 { const g = stairs, wallM = lam({ map: flatTex(0xe4dccc) }), stepM = lam({ color: 0xb8b0a4 }), dark = lam({ color: 0x2a2a30 });
