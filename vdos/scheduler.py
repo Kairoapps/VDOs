@@ -35,13 +35,17 @@ def _balanced(con, dimension: str, options: list[str], seen: dict[str, int], rng
 
 
 def _pick_times(con, cfg, rng) -> list[str]:
-    """One morning and one night time, at least `min_gap_hours` apart."""
+    """One morning, one midday (when 3 posts a day) and one night time, each at least `min_gap_hours` after the one before."""
     p, a = cfg["posting"], cfg["analysis"]
     seen = _exposure(con, "time_slot")
     am = _balanced(con, "time_slot", p["morning_slots"], seen, rng, a["min_posts_per_value"], a["exploit_share"])
-    ok = [t for t in p["night_slots"] if _mins(t) - _mins(am) >= p["min_gap_hours"] * 60] or p["night_slots"][-1:]
+    gap = p["min_gap_hours"] * 60; n = int(p["posts_per_day"]); prev = am; mid = None
+    if n >= 3 and p.get("midday_slots"):
+        ok = [t for t in p["midday_slots"] if _mins(t) - _mins(am) >= gap] or p["midday_slots"][-1:]
+        mid = prev = _balanced(con, "time_slot", ok, seen, rng, a["min_posts_per_value"], a["exploit_share"])
+    ok = [t for t in p["night_slots"] if _mins(t) - _mins(prev) >= gap] or p["night_slots"][-1:]
     pm = _balanced(con, "time_slot", ok, seen, rng, a["min_posts_per_value"], a["exploit_share"])
-    return [am, pm][: int(p["posts_per_day"])]
+    return ([am, mid, pm] if mid else [am, pm])[:n]
 
 
 def tag_exposure(con) -> dict[str, int]:
