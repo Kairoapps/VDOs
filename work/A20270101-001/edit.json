@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "pause_streak",
+  "summary": "A pause game: the wake-up streak counter races from day 359 to day 372 eight times, faster each time. Pause exactly on day 365 and you land on the Unsnooze download card; a frame late and you've gone past a full year.",
+  "style": "low_poly",
+  "concept": "pause-on-day-365-of-the-streak",
+  "title": "pause on day 365",
+  "voice": "none",
+  "music": "none",
+  "voice_name": "none",
+  "cta_style": "store_bar",
+  "cta_line": "Download Unsnooze. Link in bio.",
+  "look": "pause_game",
+  "hook_shape": "challenge",
+  "subject": "pause_streak"
+}

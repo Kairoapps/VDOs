@@ -1,0 +1,42 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20270101-001_v1",
+   "scheduled_at": "2027-01-01T08:30:00-05:00",
+   "time_slot": "08:30",
+   "hashtag_set": "#morningperson #sleep #unsnooze #sleeptips",
+   "post_caption_style": "question",
+   "post_emoji": "1",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b373572392b2fb2d385514b",
+     "caption": "how close did you get to day 365? 🔥 #morningperson #sleep #unsnooze #sleeptips",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b3735734ded4d9c91c4da57",
+     "caption": "how close did you get to day 365? 🔥\n\n#morningperson #sleep #unsnooze #sleeptips",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b3735734ded4d9c91c4da58",
+     "caption": "how close did you get to day 365? 🔥\n\n#morningperson #sleep #unsnooze #sleeptips",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b37357457624d7ef790d455",
+     "caption": "how close did you get to day 365? 🔥\n\n#morningperson #sleep #unsnooze #sleeptips",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}

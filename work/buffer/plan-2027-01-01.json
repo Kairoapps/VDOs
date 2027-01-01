@@ -1,0 +1,46 @@
+{
+ "date": "2027-01-01",
+ "slots": [
+  {
+   "variant_id": "A20270101-001_v1",
+   "clip_id": "A20270101-001",
+   "kind": "animation",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20270101-001_v1_a32c41.mp4",
+   "file": "A20270101-001_v1_a32c41.mp4",
+   "scheduled_at": "2027-01-01T08:30:00-05:00",
+   "time_slot": "08:30",
+   "daypart": "morning",
+   "hashtags": [
+    "#morningperson",
+    "#sleep",
+    "#unsnooze",
+    "#sleeptips"
+   ],
+   "hashtag_set": "#morningperson #sleep #unsnooze #sleeptips",
+   "description_style": "question",
+   "post_caption_style": "question",
+   "post_emoji": "1",
+   "hook": "pause on day 365",
+   "summary": "A pause game: the wake-up streak counter races from day 359 to day 372 eight times, faster each time. Pause exactly on day 365 and you land on the Unsnooze download card; a frame late and you've gone past a full year.",
+   "duration_s": 6.533333,
+   "music": "none",
+   "voice": "none",
+   "cta_style": "store_bar",
+   "cta_line": "Download Unsnooze. Link in bio.",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  }
+ ],
+ "shortfall": 0,
+ "animations_ready": 1,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ]
+}
