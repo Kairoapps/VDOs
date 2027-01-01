@@ -58,7 +58,7 @@ def store_bar():
     the App Store badge. Unsnooze is iPhone only, so one badge. Same on every video; never remove or restyle it."""
     global _BAR
     if _BAR: return _BAR
-    bw, bh = 880, 216
+    bw, bh = (618 if BAR_CENTER else 880), 216      # centred bar: just wide enough for the icon, name and badge
     im = Image.new("RGBA", (bw + 24, bh + 24), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle([6, 14, bw + 6, bh + 14], radius=44, fill=(0, 0, 0, 90))
     d.rounded_rectangle([0, 0, bw, bh], radius=44, fill=WHITE, outline=(110, 90, 200), width=7)
@@ -84,9 +84,10 @@ def badge():
 # smaller and to the left of the buttons. Spec "bar_y" still moves it.
 HDY = 90
 BAR_Y, BAR_X, BAR_S = 1190, 64, 0.9
+BAR_CENTER = False     # spec "bar_center": true centres the bar on screen (Chika, 2027-01-01: "center the div with the Unsnooze icon and the App Store logo")
 def put_bar(img, y=None):
     b = store_bar(); b = b.resize((round(b.width * BAR_S), round(b.height * BAR_S)), Image.LANCZOS)
-    img.alpha_composite(b, (BAR_X, BAR_Y if y is None else y))
+    img.alpha_composite(b, ((W - b.width) // 2 + 6 if BAR_CENTER else BAR_X, BAR_Y if y is None else y))
 
 def win_cta(img, win):
     """The winning frame as the call to action (Chika, 2026-12-31: "the frame where they get it should be the CTA"): whoever
@@ -275,7 +276,7 @@ def main():
     spec_path = Path(sys.argv[1]).resolve(); snap = "--snap" in sys.argv
     spec = json.loads(spec_path.read_text()); work = str(spec_path.parent); name = spec.get("id") or spec_path.parent.name
     if spec.get("kind") not in KINDS: sys.exit(f"spec.kind must be one of {sorted(KINDS)}")
-    global BAR_Y; BAR_Y = int(spec.get("bar_y", BAR_Y))
+    global BAR_Y, BAR_CENTER; BAR_Y = int(spec.get("bar_y", BAR_Y)); BAR_CENTER = bool(spec.get("bar_center", BAR_CENTER))
     if "render" in spec: sys.exit('no "render" field: pause games use the pixel low-poly look only')
     if not spec.get("look"):                 # a new character + room every video, never the last ones (the story builder's picker)
         sys.path.insert(0, HERE); import build

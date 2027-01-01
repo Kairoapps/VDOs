@@ -6,25 +6,24 @@
  "hook_shape": "challenge",
  "concept": "pause-on-day-365-of-the-streak",
  "title": "pause on day 365",
- "summary": "A pause game: the wake-up streak counter races from day 359 to day 372 eight times, faster each time. Pause exactly on day 365 and you land on the Unsnooze download card; a frame late and you've gone past a full year.",
+ "summary": "A pause game: the wake-up streak counter races from day 359 to day 372 seven times at one steady speed. Pause exactly on day 365 and you land on the Unsnooze download card; a frame late and you've gone past a full year.",
  "text": {
   "line1": "can you pause on",
   "line2": "DAY 365?",
-  "sub": "a full year of getting up. one frame"
+  "sub": "a full year of getting up. don't blink"
  },
  "label": "YOUR STREAK",
  "from": 359,
  "to": 372,
  "target": 365,
  "holds": [
-  3,
   2,
   2,
   2,
   2,
-  1,
-  1,
-  1
+  2,
+  2,
+  2
  ],
  "shot": "dance",
  "win": "PERFECT! DAY 365",
@@ -84,5 +83,6 @@
  "voice_name": "none",
  "cta_style": "store_bar",
  "cta_line": "",
- "theme": "pause_game"
+ "theme": "pause_game",
+ "bar_center": true
 }
