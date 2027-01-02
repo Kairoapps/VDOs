@@ -1,0 +1,17 @@
+{
+  "topic": "animation",
+  "format": "animation",
+  "angle": "pause_streak",
+  "summary": "A pause game: the wake-up streak counter climbs from day 88 to day 102 seven times at one steady speed. Pause exactly on day 100 and you land on the Unsnooze download card; one frame late and you're on day 101.",
+  "style": "low_poly",
+  "concept": "pause-on-day-100-of-the-streak",
+  "title": "stop the streak on day 100",
+  "voice": "none",
+  "music": "none",
+  "voice_name": "none",
+  "cta_style": "store_bar",
+  "cta_line": "Download Unsnooze. Link in bio.",
+  "look": "pause_game",
+  "hook_shape": "challenge",
+  "subject": "pause_streak"
+}

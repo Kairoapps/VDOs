@@ -1,0 +1,46 @@
+{
+ "date": "2027-01-02",
+ "slots": [
+  {
+   "variant_id": "A20270102-001_v1",
+   "clip_id": "A20270102-001",
+   "kind": "animation",
+   "video_url": "https://raw.githubusercontent.com/Kairoapps/VDOs/publish/A20270102-001_v1_54bd52.mp4",
+   "file": "A20270102-001_v1_54bd52.mp4",
+   "scheduled_at": "2027-01-02T08:00:00-05:00",
+   "time_slot": "08:00",
+   "daypart": "morning",
+   "hashtags": [
+    "#sleeptok",
+    "#heavysleeper",
+    "#wakingup",
+    "#lifehack"
+   ],
+   "hashtag_set": "#sleeptok #heavysleeper #wakingup #lifehack",
+   "description_style": "question",
+   "post_caption_style": "question",
+   "post_emoji": "0",
+   "hook": "stop the streak on day 100",
+   "summary": "A pause game: the wake-up streak counter climbs from day 88 to day 102 seven times at one steady speed. Pause exactly on day 100 and you land on the Unsnooze download card; one frame late and you're on day 101.",
+   "duration_s": 7.0,
+   "music": "none",
+   "voice": "none",
+   "cta_style": "store_bar",
+   "cta_line": "Download Unsnooze. Link in bio.",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook"
+   ]
+  }
+ ],
+ "shortfall": 0,
+ "animations_ready": 1,
+ "platforms": [
+  "instagram",
+  "tiktok",
+  "youtube",
+  "facebook"
+ ]
+}

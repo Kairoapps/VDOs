@@ -1,0 +1,42 @@
+{
+ "slots": [
+  {
+   "variant_id": "A20270102-001_v1",
+   "scheduled_at": "2027-01-02T08:00:00-05:00",
+   "time_slot": "08:00",
+   "hashtag_set": "#sleeptok #heavysleeper #wakingup #lifehack",
+   "post_caption_style": "question",
+   "post_emoji": "0",
+   "posts": [
+    {
+     "platform": "tiktok",
+     "channel_id": "6acd0e18778b240e2fe9157f",
+     "buffer_post_id": "6b38870a85d68a419c99488f",
+     "caption": "which day did you land on? #sleeptok #heavysleeper #wakingup #lifehack",
+     "status": "scheduled"
+    },
+    {
+     "platform": "instagram",
+     "channel_id": "6acd0e54778b240e2fe91763",
+     "buffer_post_id": "6b38870b4ded4d9c9156354a",
+     "caption": "which day did you land on?\n\n#sleeptok #heavysleeper #wakingup #lifehack",
+     "status": "scheduled"
+    },
+    {
+     "platform": "facebook",
+     "channel_id": "6b0698338541f09ecb99dbf0",
+     "buffer_post_id": "6b38870b85d68a419c994893",
+     "caption": "which day did you land on?\n\n#sleeptok #heavysleeper #wakingup #lifehack",
+     "status": "scheduled"
+    },
+    {
+     "platform": "youtube",
+     "channel_id": "6ad5c498778b240e2f557a0c",
+     "buffer_post_id": "6b38870c6f411e80c7dde660",
+     "caption": "which day did you land on?\n\n#sleeptok #heavysleeper #wakingup #lifehack",
+     "status": "scheduled"
+    }
+   ]
+  }
+ ]
+}
